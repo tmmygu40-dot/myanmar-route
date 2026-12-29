@@ -1,0 +1,90 @@
+2:(function () {
+12:  var $ = function (id) { return document.getElementById(id); };
+14:  function esc(s) {
+15:    return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
+19:  function P(id) { return placesById[id]; }
+20:  function nameOf(id) { var p = P(id); return p ? p.ja : id; }
+24:  function addEdge(a, b, route, reversed) {
+29:  function buildGraph() {
+31:    DATA.routes.forEach(function (r) {
+34:        var rev = r.options.filter(function (op) { return !op.forward_only; });
+45:  function neighbors(a) { return edges[a] ? Object.keys(edges[a]) : []; }
+47:  function edgeDanger(a, b) {
+48:    return edges[a][b].every(function (e) {
+49:      return e.route.options.every(function (op) { return op.verification_status === "運休/危険"; });
+54:  function findPaths(o, d) {
+57:    function score(legs) {
+59:      legs.forEach(function (l) { if (edgeDanger(l[0], l[1])) v++; });
+87:  function reverseOption(op) {
+88:    var steps = op.steps.slice().reverse().map(function (s) {
+102:  function renderTicket(tk) {
+110:    if (tk && tk.notes && tk.notes.length) h += '<ul class="notes">' + tk.notes.map(function (n) { return "<li>" + esc(n) + "</li>"; }).join("") + "</ul>";
+112:      h += '<div class="sources">出典：' + tk.source.map(function (x) {
+123:  function hasCoords(st) {
+126:  function recordedStops(op) {
+129:    return ids.map(function (id) { return stopsById[id]; }).filter(Boolean);
+131:  function optionStops(op) {
+134:  function gmapsDir(fromLat, fromLng, st) {
+139:  function renderStops(op) {
+142:    return '<div class="stops"><div class="meta">乗り場の地図</div>' + list.map(function (st) {
+147:  function routeStops(id) {
+151:    path.legs.forEach(function (l) {
+152:      edges[l[0]][l[1]].forEach(function (e) {
+153:        e.route.options.forEach(function (op) {
+155:          optionStops(o2).forEach(function (st) {
+156:            if (!out.some(function (x) { return x.stop.id === st.id; })) out.push({ stop: st, leg: l, title: op.title });
+163:  function clearStopMarkers() {
+164:    stopMarkers.forEach(function (m) { map.removeLayer(m); });
+167:  function drawStops(id) {
+169:    routeStops(id).forEach(function (x) {
+180:  function distKm(a, b, c, d) {
+186:  function fmtKm(k) { return k < 1 ? Math.round(k * 1000) + " m" : k.toFixed(1) + " km"; }
+188:  function nearestHtml(id) {
+193:  function showNearest(dest, lat, lng, label, fromLatLng) {
+194:    var list = routeStops(dest).map(function (x) {
+196:    }).sort(function (a, b) { return a.d - b.d; });
+198:    list.forEach(function (r) {
+205:    if (out) out.innerHTML = h;
+208:  function onNearClick(btn) {
+212:    function fallback(msg) { showNearest(dest, o.lat, o.lng, msg + esc(o.ja) + "（出発地）", false); }
+214:    if (out) out.innerHTML = '<p class="meta">現在地を調べています…</p>';
+215:    navigator.geolocation.getCurrentPosition(function (pos) {
+217:    }, function () {
+223:  function overviewHtml(path) {
+225:    path.legs.forEach(function (l) {
+226:      edges[l[0]][l[1]].forEach(function (e) {
+227:        e.route.options.forEach(function (op) {
+234:    rows.forEach(function (r) {
+243:  function kindLabel(k) {
+247:  function renderSteps(steps) {
+248:    return '<ol class="steps">' + steps.map(function (s) {
+263:  function safeUrl(u) {
+266:  function statusBadge(op) {
+271:  function evidenceLinks(list) {
+272:    list = (list || []).filter(function (x) { return x && x.url; });
+274:    return '<ul class="evidence">' + list.map(function (x, i) {
+278:  function renderVerification(op) {
+293:      h += '<ul class="vreasons">' + reasons.map(function (x) { shown.push(x); return "<li>" + esc(x) + "</li>"; }).join("") + "</ul>";
+295:    (op.corrections || []).forEach(function (c) {
+308:  function renderOption(op) {
+325:      h += '<ul class="notes">' + op.notes.map(function (n) { return "<li>" + esc(n) + "</li>"; }).join("") + "</ul>";
+328:      h += '<div class="sources">出典：' + op.sources.map(function (s) {
+336:  function renderLeg(a, b, idx, total) {
+340:    list.forEach(function (e) {
+341:      e.route.options.forEach(function (op) {
+348:  function chips(ids) {
+349:    return '<div class="chips">' + ids.map(function (id) {
+355:  function reachableFrom(o) {
+357:    DATA.places.forEach(function (p) {
+366:  function showHome() {
+373:    var feat = ["ngwe_saung", "chaung_tha", "pathein", "bago", "kyaiktiyo", "hpa_an", "mawlamyine", "nyaung_shwe", "kalaw", "bagan", "mandalay", "pyay"].filter(function (id) {
+381:    $("panelBody").innerHTML = h;
+388:  function showPlace(id) {
+406:          var viaNames = path.legs.slice(0, -1).map(function (l) { return nameOf(l[1]); });
+410:        path.legs.forEach(function (l) {
+411:          edges[l[0]][l[1]].forEach(function (e) {
+412:            e.route.options.forEach(function (op) {
+422:            dangers.map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + "</ul>出かける前に、最新の運行状況と安全情報を必ず確認してください。</div>";
+425:        path.legs.forEach(function (l, i) { h += renderLeg(l[0], l[1], i, path.legs.length); });
+435:    $("panelBody").innerHTML = h;
+444:  function drawLine(id) {

@@ -1,0 +1,61 @@
+mandalay -> tamu new | ミニバン・バス
+mandalay -> kalay new | バス（タム発の便）
+yangon -> tamu new | バス
+monywa -> hkamti new | 急行船（現在運休）
+monywa -> homalin new | 急行船（現在運休）
+monywa -> kalewa new | 急行船（現在運休）
+mandalay -> myitkyina new | 列車
+mandalay -> bhamo new | 船（現在運休）
+mandalay -> katha new | 船
+naba -> katha new | 支線の列車・トゥクトゥク
+katha -> bhamo new | 高速船
+myitkyina -> bhamo new | バス・バン（地元の人向け）
+hopin -> indawgyi new | ピックアップ
+myitkyina -> putao new | 飛行機（許可が必要）
+hsipaw -> lashio new | 列車 ; バス
+mandalay -> lashio new | 列車
+pyin_oo_lwin -> gokteik new | 観光列車（週末）
+nyaung_shwe -> lashio new | バス
+kalaw -> hsipaw new | バス（チャウメ・ピンウールィン経由）
+thazi -> kalaw new | 列車
+kalaw -> shwenyaung new | 列車
+thazi -> shwenyaung new | 列車
+kalaw -> loikaw new | ミニバン
+taunggyi -> loikaw new | バス
+yangon -> loikaw new | 飛行機
+tachileik -> kengtung new | バス・乗り合いタクシー（許可が必要）
+heho -> nyaung_shwe correction | タクシー・ピックアップ
+sittwe -> mrauk_u correction | バス・ピックアップ ; 船
+sittwe -> kyaukpyu new | 船（現在運休）
+sittwe -> butbidaung new | 船（現在運休）
+taungup -> sittwe new | 船
+yangon -> sittwe new | バス ; 飛行機
+pyay -> sittwe new | バス
+magway -> mrauk_u new | バス（マンダレー発の便）
+taungup -> mrauk_u new | ミニバス
+thandwe -> mrauk_u correction | 船
+yangon -> maubin new | バス・乗り合いミニバス
+yangon -> pyapon new | バス
+yangon -> bogale new | 道路と船（詳細不明）
+yangon -> labutta new | 長距離バス・ミニバス
+bogale -> mawlamyinegyun new | 船と道路（詳細不明）
+yangon -> hakha new | 長距離バス
+mandalay -> hakha new | 長距離バス
+kalay -> hakha new | バス
+kalay -> falam new | バス
+kalay -> tedim new | バス
+hakha -> mindat new | バス
+mandalay -> mindat new | バス
+yangon -> kanpetlet new | 長距離バス
+mandalay -> kanpetlet new | バス
+NSTOP stop_yangon_aung_mingalar アウンミンガラー・ハイウェイ・バスステーション 16.9305179 96.1558296
+NSTOP stop_yangon_hlaing_thar_yar ラインタヤー・バスステーション（ダゴン・エーヤー・ハイウェイ・バスステーション） 16.8794876 96.0248277
+NSTOP stop_yangon_central_station ヤンゴン中央駅 16.7816106 96.1612804
+NSTOP stop_yangon_advance_booking ヤンゴン鉄道 事前予約窓口（ボージョーアウンサン通り、サクラタワー向かい） None None
+NSTOP stop_yangon_pansodan_jetty パンソーダン船着き場 16.76822 96.1617
+NSTOP stop_dala_jetty ダラ船着き場 16.7627205 96.1566348
+NSTOP stop_yangon_lanthit_jetty ランティット（モータン）船着き場 16.772442 96.1418934
+NSTOP stop_yangon_sawbwagyigone ソーボーヂーゴン・バスステーション（空港近く） None None
+NSTOP stop_mandalay_kywe_se_kan マンダレー ハイウェイ・バスステーション（チャンミャシュエピィ／チュエセカン） 21.924408 96.0875736
+NSTOP stop_mandalay_station マンダレー中央駅 21.9768661 96.0860706
+NSTOP stop_mandalay_gawwein_jetty マンダレー ゴーウェイン船着き場 21.9712201 96.0559382

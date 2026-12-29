@@ -1,0 +1,293 @@
+-rw-r--r-- 1 box box    0 Dec 29 18:59 yangon_nyaungdon.html
+-rw-r--r-- 1 box box    0 Dec 29 19:00 yangon_nyaunglebin.html
+-rw-r--r-- 1 box box    0 Dec 29 19:01 yangon_pakokku.html
+-rw-r--r-- 1 box box    0 Dec 29 18:59 yangon_pantanaw.html
+-rw-r--r-- 1 box box    0 Dec 29 19:00 yangon_pindaya.html
+-rw-r--r-- 1 box box    0 Dec 29 19:01 yangon_pyin-oo-lwin.html
+-rw-r--r-- 1 box box    0 Dec 29 19:00 yangon_pyu.html
+-rw-r--r-- 1 box box    0 Dec 29 19:01 yangon_shwebo.html
+-rw-r--r-- 1 box box    0 Dec 29 19:00 yangon_taunggyi.html
+-rw-r--r-- 1 box box    0 Dec 29 18:59 yangon_taungoo.html
+-rw-r--r-- 1 box box  389 Dec 29 19:01 yangon_taungoo.md
+-rw-r--r-- 1 box box    0 Dec 29 18:59 yangon_tharrawaddy.html
+-rw-r--r-- 1 box box    0 Dec 29 19:00 yangon_thongwa.html
+-rw-r--r-- 1 box box    0 Dec 29 19:00 yangon_twante.html
+-rw-r--r-- 1 box box    0 Dec 29 18:59 yangon_wakema.html
+-rw-r--r-- 1 box box  123 Dec 29 19:01 yangon_wakema.md
+
+/workspace/myanmar-route-research3/sources/web/sme:
+total 288
+drwxr-xr-x 2 box box   4096 Dec 29 19:02 .
+drwxr-xr-x 4 box box   4096 Dec 29 19:02 ..
+-rw-r--r-- 1 box box 142328 Dec 29 19:02 home.html
+-rw-r--r-- 1 box box 142328 Dec 29 19:02 ygn_phyuu.html
+
+/workspace/myanmar-route-research3/sources/wv:
+total 908
+drwxr-xr-x 2 box box   4096 Dec 29 18:58 .
+drwxr-xr-x 7 box box   4096 Dec 29 18:58 ..
+-rw-r--r-- 1 box box  71301 Dec 29 18:58 Bagan.txt
+-rw-r--r-- 1 box box    369 Dec 29 18:57 Bago.txt
+-rw-r--r-- 1 box box    948 Dec 29 18:58 Bokepyin.txt
+-rw-r--r-- 1 box box   2076 Dec 29 18:57 Central_Myanmar.txt
+-rw-r--r-- 1 box box  11873 Dec 29 18:57 Chaung_Tha.txt
+-rw-r--r-- 1 box box  11873 Dec 29 18:57 Chaungtha.txt
+-rw-r--r-- 1 box box   8469 Dec 29 18:58 Dawei.txt
+-rw-r--r-- 1 box box   1362 Dec 29 18:58 Delta.txt
+-rw-r--r-- 1 box box   8893 Dec 29 18:57 Eastern_Myanmar.txt
+-rw-r--r-- 1 box box   1049 Dec 29 18:58 Heho.txt
+-rw-r--r-- 1 box box  41326 Dec 29 18:57 Hpa-An.txt
+-rw-r--r-- 1 box box  41326 Dec 29 18:57 Hpa-an.txt
+-rw-r--r-- 1 box box  34479 Dec 29 18:58 Inle_Lake.txt
+-rw-r--r-- 1 box box   1886 Dec 29 18:58 Irrawaddy_Delta.txt
+-rw-r--r-- 1 box box  10750 Dec 29 18:57 Kalaw.txt
+-rw-r--r-- 1 box box   4574 Dec 29 18:58 Kawthaung.txt
+-rw-r--r-- 1 box box   4574 Dec 29 18:58 Kawthoung.txt
+-rw-r--r-- 1 box box   8893 Dec 29 18:58 Kayah_State.txt
+-rw-r--r-- 1 box box   4545 Dec 29 18:57 Kayin_State.txt
+-rw-r--r-- 1 box box   1216 Dec 29 18:58 Kyaikkami.txt
+-rw-r--r-- 1 box box  18910 Dec 29 18:58 Kyaiktiyo.txt
+-rw-r--r-- 1 box box  18910 Dec 29 18:58 Kyaikto.txt
+-rw-r--r-- 1 box box  10553 Dec 29 18:57 Kyaukpadaung.txt
+-rw-r--r-- 1 box box  15487 Dec 29 18:58 Loikaw.txt
+-rw-r--r-- 1 box box  50565 Dec 29 18:58 Mandalay.txt
+-rw-r--r-- 1 box box  22794 Dec 29 18:58 Mawlamyine.txt
+-rw-r--r-- 1 box box    290 Dec 29 18:58 Mon.txt
+-rw-r--r-- 1 box box   4545 Dec 29 18:57 Mon_State.txt
+-rw-r--r-- 1 box box   3748 Dec 29 18:57 Monywa.txt
+-rw-r--r-- 1 box box  10553 Dec 29 18:58 Mount_Popa.txt
+-rw-r--r-- 1 box box   7753 Dec 29 18:57 Myawaddy.txt
+-rw-r--r-- 1 box box   9237 Dec 29 18:58 Myeik.txt
+-rw-r--r-- 1 box box  12745 Dec 29 18:58 Naypyidaw.txt
+-rw-r--r-- 1 box box  17020 Dec 29 18:57 Ngwe_Saung.txt
+-rw-r--r-- 1 box box   4122 Dec 29 18:57 Northern_Myanmar.txt
+-rw-r--r-- 1 box box  71301 Dec 29 18:58 Nyaung_U.txt
+-rw-r--r-- 1 box box  14757 Dec 29 18:57 Pathein.txt
+-rw-r--r-- 1 box box  13818 Dec 29 18:57 Pyay.txt
+-rw-r--r-- 1 box box  24033 Dec 29 18:57 Pyin_U_Lwin.txt
+-rw-r--r-- 1 box box  12745 Dec 29 18:57 Pyinmana.txt
+-rw-r--r-- 1 box box   8893 Dec 29 18:57 Shan_State.txt
+-rw-r--r-- 1 box box   4545 Dec 29 18:57 Southeastern_Myanmar.txt
+-rw-r--r-- 1 box box   1886 Dec 29 18:57 Southern_Myanmar.txt
+-rw-r--r-- 1 box box   4545 Dec 29 18:58 Tanintharyi.txt
+-rw-r--r-- 1 box box   5473 Dec 29 18:58 Taunggyi.txt
+-rw-r--r-- 1 box box   7154 Dec 29 18:56 Taungoo.txt
+-rw-r--r-- 1 box box   4567 Dec 29 18:58 Thanbyuzayat.txt
+-rw-r--r-- 1 box box    287 Dec 29 18:58 Thaton.txt
+-rw-r--r-- 1 box box   2061 Dec 29 18:57 Thazi.txt
+-rw-r--r-- 1 box box   2112 Dec 29 18:57 Twante.txt
+-rw-r--r-- 1 box box   4160 Dec 29 18:57 Western_Myanmar.txt
+-rw-r--r-- 1 box box 116421 Dec 29 18:57 Yangon.txt
+-rw-r--r-- 1 box box   7422 Dec 29 18:58 Ye.txt
+
+/workspace/myanmar-route-research3/sources/x:
+total 8
+drwxr-xr-x 2 box box 4096 Dec 29 18:56 .
+drwxr-xr-x 7 box box 4096 Dec 29 18:58 ..
+#!/usr/bin/env python3
+# Nominatim geocoding, <=1 req/sec, results cached in sources/geo/nominatim_cache.json
+import json, time, urllib.parse, urllib.request, os, sys
+CACHE="sources/geo/nominatim_cache.json"
+os.makedirs("sources/geo",exist_ok=True)
+cache=json.load(open(CACHE)) if os.path.exists(CACHE) else {}
+UA="MyanmarRouteResearch/1.0 (research for a free travel guide; contact via github tmmygu40-dot)"
+def q(query, extra=""):
+    key=query+"|"+extra
+    if key in cache: return cache[key]
+    url="https://nominatim.openstreetmap.org/search?format=jsonv2&addressdetails=1&limit=5&countrycodes=mm&q="+urllib.parse.quote(query)+extra
+    req=urllib.request.Request(url,headers={"User-Agent":UA,"Accept-Language":"en"})
+    try:
+        with urllib.request.urlopen(req,timeout=30) as r: res=json.load(r)
+    except Exception as e:
+        print("ERR",query,e); return None
+    cache[key]=res
+    json.dump(cache,open(CACHE,"w"),ensure_ascii=False,indent=1)
+    time.sleep(1.2)
+    return res
+queries=json.load(open(sys.argv[1]))
+for item in queries:
+    for qq in item["q"]:
+        res=q(qq)
+        print("==",item["id"],"|",qq)
+        for x in (res or []):
+            print("   ",x.get("lat"),x.get("lon"),"|",x.get("category"),x.get("type"),"|",x.get("display_name")[:110],"| osm",x.get("osm_type"),x.get("osm_id"))
+import re,sys,glob,os
+os.makedirs('sources/getin',exist_ok=True)
+for f in sorted(glob.glob('sources/wv/*.txt')):
+    t=open(f).read()
+    out=[]
+    for m in re.finditer(r'^==\s*(Get in|Get around|By bus|By train|By boat|By ferry|By taxi|By minivan|By car|By plane|By motorbike|By bicycle)\s*==\s*$', t, re.M):
+        lvl=2
+        start=m.end()
+        nxt=re.search(r'^==[^=]', t[start:], re.M)
+        end=start+nxt.start() if nxt else len(t)
+        out.append('### '+m.group(1)+'\n'+t[start:end].strip())
+    # also subsections under Get in
+    name=os.path.basename(f)
+    open('sources/getin/'+name,'w').write('\n\n'.join(out))
+    print(name, sum(len(x) for x in out))
+import json, sys, urllib.request, urllib.parse, time, os
+UA="MyanmarRouteResearch/1.0 (research for a free travel guide; contact via github tmmygu40-dot)"
+for t in sys.argv[1:]:
+    url="https://en.wikivoyage.org/w/api.php?action=parse&prop=wikitext&format=json&redirects=1&page="+urllib.parse.quote(t)
+    try:
+        req=urllib.request.Request(url,headers={"User-Agent":UA})
+        d=json.load(urllib.request.urlopen(req,timeout=30))
+        if 'parse' not in d: print('MISS',t); continue
+        wt=d['parse']['wikitext']['*']
+        fn='sources/wv/'+t.replace(' ','_').replace('/','_')+'.txt'
+        open(fn,'w').write(wt)
+        print('OK',t,len(wt))
+    except Exception as e: print('ERR',t,e)
+    time.sleep(0.5)
+MISS Pyu
+MISS Phyu
+MISS Nyaunglebin
+MISS Letpadan
+MISS Tharrawaddy
+MISS Thayarwady
+MISS Wakema
+MISS Nyaungdon
+MISS Pantanaw
+MISS Myaungmya
+MISS Kyaunggon
+MISS Einme
+MISS Myanaung
+MISS Kyangin
+MISS Bilin
+MISS Mudon
+MISS Chaungzon
+MISS Bilu_Island
+MISS Magway
+MISS Minbu
+MISS Salay
+MISS Pakokku
+MISS Chauk
+MISS Yenangyaung
+MISS Gangaw
+MISS Kyaukse
+MISS Meiktila
+MISS Myingyan
+MISS Mogok
+MISS Singu
+MISS Shwebo
+MISS Kanbalu
+MISS Ye-U
+MISS Pindaya
+MISS Ywangan
+MISS Pekon
+MISS Thongwa
+MISS Kayan
+MISS Kawhmu
+MISS Kungyangon
+MISS Hmawbi
+MISS Taikkyi
+MISS Tanintharyi_Region
+MISS Ayeyarwady_Region
+MISS Bago_Region
+MISS Magway_Region
+MISS Mandalay_Region
+MISS Sagaing_Region
+MISS Yangon_Region
+MISS Mergui_Archipelago
+MISS Hinthada
+MISS Sagaing
+MISS Ayeyarwady Delta
+MISS Kawkareik
+MISS Kyaikmaraw
+MISS Mottama
+MISS Martaban
+MISS Paung
+MISS Maungmagan
+MISS Palaw
+MISS Dedaye
+MISS Kyaiklat
+MISS Danubyu
+MISS Zalun
+MISS Lemyethna
+MISS Thabaung
+MISS Ngapudaw
+MISS Hainggyikyun
+MISS Paungde
+MISS Nattalin
+MISS Zigon
+MISS Gyobingauk
+MISS Okpho
+MISS Monyo
+MISS Padaung
+MISS Shwedaung
+MISS Thegon
+MISS Waw
+MISS Kawa
+MISS Thanatpin
+MISS Daik-U
+MISS Shwegyin
+MISS Kyauktaga
+MISS Oktwin
+MISS Yedashe
+MISS Kyaukkyi
+MISS Tantabin
+MISS Okkan
+MISS Thonze
+MISS Taungdwingyi
+MISS Pyawbwe
+MISS Yamethin
+MISS Natmauk
+MISS Madaya
+MISS Kyaukmyaung
+MISS Myittha
+MISS Wundwin
+MISS Aungban
+MISS Indein
+MISS Nyaungshwe
+OK Heho 1049
+OK Bagan 71234
+OK Nyaung_U 71234
+OK Mount_Popa 10549
+MISS Kalaw_Trek
+OK Inle Lake 34455
+MISS Yangon Circular Railway
+OK Irrawaddy Delta 1872
+OK Delta 1362
+OK Mon 288
+MISS Kayin
+MISS Magway
+MISS Sagaing
+OK Mandalay 50516
+OK Taunggyi 5457
+MISS Pindaya
+OK Loikaw 15487
+OK Kayah State 8893
+MISS Kayah
+OK Naypyidaw 12723
+MISS Bago Region
+MISS Ayeyarwady Region
+MISS Yangon Region
+MISS Tanintharyi Region
+OK Mawlamyine 22757
+OK Thanbyuzayat 4525
+OK Kyaikkami 1215
+OK Kyaikto 18820
+OK Kyaiktiyo 18820
+OK Thaton 287
+MISS Bilin
+MISS Mudon
+MISS Chaungzon
+MISS Bilu Island
+MISS Setse
+OK Ye 7422
+OK Dawei 8469
+OK Myeik 9211
+OK Kawthaung 4574
+MISS Bokpyin
+MISS Palaw
+MISS Maungmagan
+MISS Mergui Archipelago
+MISS Myeik Archipelago
+MISS Lampi Island
+OK Kawthoung 4574
+OK Bokepyin 948
+OK Tanintharyi 4545
+MISS Palaw
+MISS Kyunsu
+OK Myeik 9211

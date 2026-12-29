@@ -1,0 +1,149 @@
+===== myanmar-route/data/routes.json
+PLACES: yangon(Yangon,ヤンゴン地域), mandalay(Mandalay,マンダレー地域), naypyidaw(Naypyidaw,ネピドー連邦領), bagan(Bagan / Nyaung U,マンダレー地域), ngwe_saung(Ngwe Saung,エーヤワディ地域), chaung_tha(Chaung Tha,エーヤワディ地域), pathein(Pathein,エーヤワディ地域), ngapali(Ngapali,ラカイン州), thandwe(Thandwe,ラカイン州), kalaw(Kalaw,シャン州), nyaung_shwe(Nyaung Shwe / Inle Lake,シャン州), hpa_an(Hpa-An,カイン（カレン）州), mawlamyine(Mawlamyine,モン州), kyaiktiyo(Kyaiktiyo / Golden Rock,モン州), kinpun(Kinpun,モン州), kyaikto(Kyaikto,モン州), pyay(Pyay,バゴー地域), bago(Bago,バゴー地域), hsipaw(Hsipaw,シャン州), pyin_oo_lwin(Pyin Oo Lwin,マンダレー地域), mrauk_u(Mrauk U,ラカイン州), taunggyi(Taunggyi,シャン州), monywa(Monywa,ザガイン地域), loikaw(Loikaw,カヤー州), dawei(Dawei,タニンダーリ地域), myeik(Myeik,タニンダーリ地域), kawthaung(Kawthaung,タニンダーリ地域), sittwe(Sittwe,ラカイン州), myitkyina(Myitkyina,カチン州), twante(Twante,ヤンゴン地域), dalah(Dalah / Dala,ヤンゴン地域), thanlyin(Thanlyin,ヤンゴン地域), kyaukme(Kyaukme,シャン州), kyaikkami(Kyaikkami,モン州), thanbyuzayat(Thanbyuzayat,モン州), myawaddy(Myawaddy,カイン（カレン）州), ye(Ye,モン州), taungoo(Taungoo,バゴー地域), lashio(Lashio,シャン州), bhamo(Bhamo,カチン州), mount_popa(Mount Popa,マンダレー地域), kyaukpadaung(Kyaukpadaung,マンダレー地域), taungup(Taungup,ラカイン州), ngathaingchaung(Ngathaingchaung,エーヤワディ地域), magway(Magway,マグウェ地域), heho(Heho,シャン州), hinthada(Hinthada,エーヤワディ地域), thaton(Thaton,モン州), mingun(Mingun,ザガイン地域), amarapura(Amarapura,マンダレー地域), sagaing(Sagaing,ザガイン地域), maubin(Maubin,エーヤワディ地域), bogale(Bogale,エーヤワディ地域), labutta(Labutta,エーヤワディ地域), pyapon(Pyapon,エーヤワディ地域), setse(Setse,モン州)
+ORIGINS: ['yangon', 'mandalay', 'naypyidaw', 'bagan', 'pathein', 'mawlamyine', 'hpa_an', 'bago', 'nyaung_shwe', 'pyin_oo_lwin']
+ROUTES:
+   yangon -> ngwe_saung  [None, None] | 直通バス（乗り換えなし）; パテインで乗り換える（本数が多め）
+   pathein -> ngwe_saung  [None] | ミニバス・乗り合いピックアップ
+   yangon -> chaung_tha  [None, None] | 直通バス; パテインで乗り換える
+   pathein -> chaung_tha  [None] | ローカルバス・乗り合いピックアップ
+   ngwe_saung -> chaung_tha  [None] | 海岸沿いのバイクタクシー
+   yangon -> pathein  [None] | バス
+   pyay -> pathein  [None] | バス
+   yangon -> bago  [None, None] | バス; 列車
+   yangon -> kyaiktiyo  [None, None] | バス（キンプンまで）＋トラック; 列車（チャイトー駅まで）＋ピックアップ＋トラック
+   yangon -> kinpun  [None] | バス
+   bago -> kyaiktiyo  [None] | バス
+   yangon -> hpa_an  [None] | バス
+   mawlamyine -> hpa_an  [None, None] | バス; 船（川を上る景色がきれい）
+   hpa_an -> kyaiktiyo  [None] | バス
+   yangon -> mawlamyine  [None, None] | バス; 列車
+   mawlamyine -> dawei  [None] | バス
+   ye -> mawlamyine  [None] | 列車
+   yangon -> kyaikkami  [None] | バス
+   yangon -> thanbyuzayat  [None, None] | バス; 列車
+   hpa_an -> myawaddy  [None] | バス・乗り合いタクシー
+   yangon -> pyay  [None, None] | バス; 列車
+   yangon -> mandalay  [None, None, None] | 夜行バス; 列車; 飛行機
+   yangon -> naypyidaw  [None, None] | バス; 列車
+   yangon -> bagan  [None, None, None] | 夜行バス; 飛行機; 列車
+   mandalay -> bagan  [None, None] | バス・ミニバス; 列車
+   bagan -> mount_popa  [None] | 乗り合いピックアップ
+   yangon -> kyaukpadaung  [None] | バス
+   yangon -> nyaung_shwe  [None, None] | 夜行バス; 飛行機（ヘーホーまで）＋車
+   bagan -> kalaw  [None] | ミニバス
+   mandalay -> kalaw  [None, None] | 夜行バス; 乗り合いタクシー（昼の便）
+   taunggyi -> nyaung_shwe  [None] | 乗り合いピックアップ
+   yangon -> loikaw  [None] | バス（カロー経由）
+   mandalay -> pyin_oo_lwin  [None, None, None] | 乗り合いピックアップ; 乗り合いタクシー; 列車
+   mandalay -> hsipaw  [None, None, None] | バス; 乗り合いタクシー; 列車（ゴテック鉄橋を渡る）
+   pyin_oo_lwin -> hsipaw  [None] | バス・乗り合いタクシー
+   kyaukme -> hsipaw  [None] | バス
+   mandalay -> kyaukme  [None] | バス
+   mandalay -> monywa  [None] | バス
+   bagan -> monywa  [None] | バス
+   yangon -> ngapali  [None, None] | 夜行バス; タクシー
+   yangon -> thandwe  [None] | バス
+   pyay -> thandwe  [None] | バス
+   thandwe -> taungup  [None] | バス・乗り合いピックアップ
+   pyay -> taungup  [None] | バス
+   yangon -> mrauk_u  [None] | バス（ピィなどを通る）
+   pyay -> mrauk_u  [None] | バス
+   thandwe -> mrauk_u  [None] | ミニバス
+   yangon -> twante  [None] | フェリー（ダラへ）＋乗り合いピックアップ
+   yangon -> dalah  [None] | フェリー
+   yangon -> thanlyin  [None] | 市内バス
+STOPS: stop_aung_mingalar, stop_dagon_ayar, stop_yangon_central, stop_aung_san_stadium, stop_mandalay_highway_bus, stop_mandalay_station
+===== myanmar-route-research/routes_new.json
+PLACES: katha(Katha,ザガイン地域), kengtung(Kengtung,シャン州), tachileik(Tachileik,シャン州), tamu(Tamu,ザガイン地域), kalay(Kalay,ザガイン地域), putao(Putao,カチン州), shwenyaung(Shwenyaung,シャン州), thazi(Thazi,マンダレー地域), aungban(Aungban,シャン州), bokpyin(Bokpyin / Bokepyin,タニンダーリ地域), kyauktan(Kyauktan,ヤンゴン地域), khanaungto(Khanaungto,ヤンゴン地域), hopin(Hopin,カチン州), indawgyi(Indawgyi Lake / Lonton,カチン州), naba(Naba,ザガイン地域), kyaukpyu(Kyaukpyu,ラカイン州), butbidaung(Buthidaung,ラカイン州), homalin(Homalin,ザガイン地域), kalewa(Kalewa,ザガイン地域), hkamti(Hkamti,ザガイン地域), gokteik(Gokteik,シャン州), pindaya(Pindaya,シャン州), inwa(Inwa,マンダレー地域), mudon(Mudon,モン州), bogale(Bogale,エーヤワディ地域), labutta(Labutta,エーヤワディ地域), pyapon(Pyapon,エーヤワディ地域), maubin(Maubin,エーヤワディ地域), mawlamyinegyun(Mawlamyinegyun,エーヤワディ地域), hakha(Hakha,チン州), falam(Falam,チン州), mindat(Mindat,チン州), kanpetlet(Kanpetlet,チン州), tedim(Tedim,チン州)
+ORIGINS: None
+ROUTES:
+   yangon -> dalah ヤンゴン地域 ['運行確認'] | フェリー（IWT公式時刻表）
+   yangon -> khanaungto ヤンゴン地域 ['運休/危険'] | フェリー（現在運休）
+   thanlyin -> kyauktan ヤンゴン地域 ['古い情報'] | 渡し船
+   pathein -> ngathaingchaung エーヤワディ地域 ['古い情報'] | バス（エアコンなし）
+   ngathaingchaung -> thandwe エーヤワディ地域 ['古い情報'] | エアコンバス（ヤンゴン発の通過便）
+   pathein -> thandwe エーヤワディ地域 ['古い情報'] | ガティンジャンで乗り換え
+   hinthada -> pathein エーヤワディ地域 ['古い情報'] | 列車（ヒンタダ〜パテイン）
+   pyay -> pathein エーヤワディ地域 ['古い情報'] | 列車＋現地の移動（既存ルートの補足）
+   yangon -> pyay バゴー地域 ['運行確認'] | 新しいエアコン列車 DEMU（73列車）
+   yangon -> bago バゴー地域 ['古い情報'] | 安い市内バス経由（51番→ソーボーヂーゴン）
+   bago -> mawlamyine バゴー地域 ['古い情報', '古い情報'] | エアコンバス; 列車
+   bago -> hpa_an バゴー地域 ['古い情報'] | バス
+   bago -> nyaung_shwe バゴー地域 ['古い情報'] | 夜行バス
+   bago -> naypyidaw バゴー地域 ['古い情報', '古い情報'] | バス; 列車
+   yangon -> taungoo バゴー地域 ['古い情報'] | 列車（ヤンゴン〜マンダレー線の途中駅）
+   ye -> mawlamyine モン州 ['古い情報'] | バス
+   ye -> dawei モン州 ['古い情報', '古い情報'] | バス; 列車
+   mawlamyine -> dawei タニンダーリ地域 ['古い情報'] | バス（補足）
+   dawei -> myeik タニンダーリ地域 ['古い情報', '古い情報'] | バス・ミニバン; 高速船
+   myeik -> kawthaung タニンダーリ地域 ['古い情報', '古い情報'] | ミニバン・バス（ボピィン経由）; 飛行機
+   dawei -> kawthaung タニンダーリ地域 ['古い情報'] | バス（ミェイク経由）
+   myeik -> bokpyin タニンダーリ地域 ['古い情報'] | バス・ミニバン
+   yangon -> myeik タニンダーリ地域 ['不明'] | 飛行機
+   yangon -> dawei タニンダーリ地域 ['不明'] | 飛行機
+   yangon -> kawthaung タニンダーリ地域 ['運行確認'] | 飛行機
+   thaton -> hpa_an カイン（カレン）州 ['古い情報'] | ピックアップ・バス
+   mawlamyine -> myawaddy カイン（カレン）州 ['古い情報', '古い情報'] | バス; 乗り合いタクシー
+   yangon -> myawaddy カイン（カレン）州 ['古い情報'] | バス
+   hpa_an -> dawei カイン（カレン）州 ['古い情報'] | バス
+   kyaiktiyo -> mawlamyine モン州 ['古い情報'] | バス
+   magway -> bagan マグウェ地域 ['古い情報', '古い情報'] | バス; バス（バガン→マグウェ、ミャウー方面への乗り換え用）
+   pyay -> bagan マグウェ地域 ['古い情報'] | バス
+   magway -> mount_popa マグウェ地域 ['古い情報'] | チャウパダウン経由
+   mandalay -> mount_popa マンダレー地域 ['古い情報'] | メイクテーラ・チャウパダウン経由
+   kyaukpadaung -> mount_popa マンダレー地域 ['古い情報'] | 巡礼者のピックアップ
+   bagan -> nyaung_shwe マンダレー地域 ['古い情報'] | エアコンバス
+   taunggyi -> bagan シャン州 ['古い情報'] | バス（カロー経由）
+   pyay -> bagan マグウェ地域 ['不明'] | フェリー（下り）
+   mandalay -> bagan マンダレー地域 ['不明', '不明'] | 高速船（観光客向け）; 普通のフェリー（地元の人向け）
+   mandalay -> tamu ザガイン地域 ['古い情報'] | ミニバン・バス
+   mandalay -> kalay ザガイン地域 ['古い情報'] | バス（タム発の便）
+   yangon -> tamu ザガイン地域 ['古い情報'] | バス
+   monywa -> hkamti ザガイン地域 ['運休/危険'] | 急行船（現在運休）
+   monywa -> homalin ザガイン地域 ['運休/危険'] | 急行船（現在運休）
+   monywa -> kalewa ザガイン地域 ['運休/危険'] | 急行船（現在運休）
+   mandalay -> myitkyina カチン州 ['不明'] | 列車
+   mandalay -> bhamo カチン州 ['運休/危険'] | 船（現在運休）
+   mandalay -> katha ザガイン地域 ['不明'] | 船
+   naba -> katha ザガイン地域 ['古い情報'] | 支線の列車・トゥクトゥク
+   katha -> bhamo カチン州 ['古い情報'] | 高速船
+   myitkyina -> bhamo カチン州 ['不明'] | バス・バン（地元の人向け）
+   hopin -> indawgyi カチン州 ['古い情報'] | ピックアップ
+   myitkyina -> putao カチン州 ['不明'] | 飛行機（許可が必要）
+   hsipaw -> lashio シャン州 ['不明', '不明'] | 列車; バス
+   mandalay -> lashio シャン州 ['不明'] | 列車
+   pyin_oo_lwin -> gokteik シャン州 ['運行確認'] | 観光列車（週末）
+   nyaung_shwe -> lashio シャン州 ['不明'] | バス
+   kalaw -> hsipaw シャン州 ['古い情報'] | バス（チャウメ・ピンウールィン経由）
+   thazi -> kalaw シャン州 ['古い情報'] | 列車
+   kalaw -> shwenyaung シャン州 ['古い情報'] | 列車
+   thazi -> shwenyaung シャン州 ['古い情報'] | 列車
+   kalaw -> loikaw カヤー州 ['不明'] | ミニバン
+   taunggyi -> loikaw カヤー州 ['不明'] | バス
+   yangon -> loikaw カヤー州 ['不明'] | 飛行機
+   tachileik -> kengtung シャン州 ['不明'] | バス・乗り合いタクシー（許可が必要）
+   heho -> nyaung_shwe シャン州 ['古い情報'] | タクシー・ピックアップ
+   sittwe -> mrauk_u ラカイン州 ['運休/危険', '運休/危険'] | バス・ピックアップ; 船
+   sittwe -> kyaukpyu ラカイン州 ['運休/危険'] | 船（現在運休）
+   sittwe -> butbidaung ラカイン州 ['運休/危険'] | 船（現在運休）
+   taungup -> sittwe ラカイン州 ['運休/危険'] | 船
+   yangon -> sittwe ラカイン州 ['運休/危険', '不明'] | バス; 飛行機
+   pyay -> sittwe ラカイン州 ['運休/危険'] | バス
+   magway -> mrauk_u ラカイン州 ['運休/危険'] | バス（マンダレー発の便）
+   taungup -> mrauk_u ラカイン州 ['運休/危険'] | ミニバス
+   thandwe -> mrauk_u ラカイン州 ['運休/危険'] | 船
+   yangon -> maubin エーヤワディ地域 ['不明'] | バス・乗り合いミニバス
+   yangon -> pyapon エーヤワディ地域 ['不明'] | バス
+   yangon -> bogale エーヤワディ地域 ['不明'] | 道路と船（詳細不明）
+   yangon -> labutta エーヤワディ地域 ['不明'] | 長距離バス・ミニバス
+   bogale -> mawlamyinegyun エーヤワディ地域 ['不明'] | 船と道路（詳細不明）
+   yangon -> hakha チン州 ['運休/危険'] | 長距離バス
+   mandalay -> hakha チン州 ['運休/危険'] | 長距離バス
+   kalay -> hakha チン州 ['運休/危険'] | バス
+   kalay -> falam チン州 ['運休/危険'] | バス
+   kalay -> tedim チン州 ['運休/危険'] | バス
+   hakha -> mindat チン州 ['運休/危険'] | バス
+   mandalay -> mindat チン州 ['運休/危険'] | バス
+   yangon -> kanpetlet チン州 ['運休/危険'] | 長距離バス
+   mandalay -> kanpetlet チン州 ['運休/危険'] | バス
+STOPS: stop_yangon_aung_mingalar, stop_yangon_hlaing_thar_yar, stop_yangon_central_station, stop_yangon_advance_booking, stop_yangon_pansodan_jetty, stop_dala_jetty, stop_yangon_lanthit_jetty, stop_yangon_sawbwagyigone, stop_mandalay_kywe_se_kan, stop_mandalay_station, stop_mandalay_gawwein_jetty, stop_mandalay_pyi_gyi_myat_shin, stop_nyaung_u_jetty, stop_bagan_shwe_pyi_bus, stop_pathein_highway_bus, stop_pathein_city_bus, stop_pyay_station, stop_pyay_highway_bus, stop_hpa_an_clock_tower, stop_mawlamyine_bus, stop_ye_bus, stop_naypyidaw_myoma, stop_loikaw_bus, stop_kalaw_bus, stop_kinpun_truck, stop_sittwe_bus, stop_mrauk_u_bus, stop_thandwe_bus

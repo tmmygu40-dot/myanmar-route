@@ -1,0 +1,1787 @@
+{
+ "meta": {
+  "title": "ミャンマー路線 追加調査データ 第3弾（途中版）",
+  "checked": "2026-12-29",
+  "note": "routes.json と同じ形に、flag（new/correction）、verification_status（運行確認/古い情報/運休/危険/不明）、ticket、boarding_stops を追加。料金・時間はすべて目安。",
+  "disclaimer": "出典の多くは数年前の情報。出発前に現地で確認してください。",
+  "round3_note": "2026-12-29 第3弾。notes.md の調査結果（環状線、ニャウンドン、ビリン、タウンウー、マンダレー ティリマンダラ、ニャウンウーのローカルバス、ビルー島など）を変換。"
+ },
+ "places": [
+  {
+   "id": "yangon_circular",
+   "ja": "ヤンゴン環状線（一周）",
+   "my": "ရန်ကုန် မြို့ပတ်ရထား",
+   "en": "Yangon Circular Railway",
+   "lat": 16.78155,
+   "lng": 96.16114,
+   "kind": "sight",
+   "region": "ヤンゴン地域",
+   "aliases": [
+    "ヤンゴン環状鉄道",
+    "Circular Train",
+    "ヤンゴン市内一周列車"
+   ],
+   "coord_source": "始発のヤンゴン中央駅の座標（既存データ stop_yangon_central と同じ）",
+   "flag": "new"
+  },
+  {
+   "id": "nyaungdon",
+   "ja": "ニャウンドン",
+   "my": "ညောင်တုန်း",
+   "en": "Nyaungdon",
+   "lat": 17.0417987,
+   "lng": 95.64196,
+   "kind": "town",
+   "region": "エーヤワディ地域",
+   "aliases": [
+    "ニャウンドーネ",
+    "Nyaungdone"
+   ],
+   "coord_source": "OpenStreetMap Nominatim: place=town 'Nyaungdon'（way 1333328985、マウビン郡）",
+   "flag": "new"
+  },
+  {
+   "id": "bilin",
+   "ja": "ビリン",
+   "my": "ဘီးလင်း",
+   "en": "Bilin",
+   "lat": 17.2142678,
+   "lng": 97.2318618,
+   "kind": "town",
+   "region": "モン州",
+   "aliases": [
+    "ビーリン",
+    "Belin"
+   ],
+   "coord_source": "OpenStreetMap Nominatim: place=town 'Bilin'（node 3845867853）",
+   "flag": "new"
+  },
+  {
+   "id": "pakokku",
+   "ja": "パコック",
+   "my": "ပခုက္ကူ",
+   "en": "Pakokku",
+   "lat": 21.3343349,
+   "lng": 95.0944271,
+   "kind": "town",
+   "region": "マグウェ地域",
+   "aliases": [
+    "パコク"
+   ],
+   "coord_source": "OpenStreetMap Nominatim: place=city 'Pakokku'（relation 14663704）",
+   "flag": "new"
+  },
+  {
+   "id": "shwebo",
+   "ja": "シュエボ",
+   "my": "ရွှေဘို",
+   "en": "Shwebo",
+   "lat": 22.5666618,
+   "lng": 95.6999989,
+   "kind": "town",
+   "region": "ザガイン地域",
+   "aliases": [
+    "シュエボー"
+   ],
+   "coord_source": "OpenStreetMap Nominatim: place=city 'Shwebo'（node 26576193）",
+   "flag": "new"
+  },
+  {
+   "id": "bilu_island",
+   "ja": "ビルー島（チャウンゾン）",
+   "my": "ဘီလူးကျွန်း",
+   "en": "Bilu Island / Chaungzon",
+   "lat": 16.3824604,
+   "lng": 97.5255968,
+   "kind": "sight",
+   "region": "モン州",
+   "aliases": [
+    "ビールー島",
+    "チャウンゾン",
+    "Chaungzon",
+    "Bilu Kyun",
+    "Ogre Island"
+   ],
+   "coord_source": "OpenStreetMap Nominatim: place=island 'Bilu Island'（node 4616456307）。町チャウンゾンは node 3911019881（16.3536096, 97.5517764）",
+   "flag": "new"
+  },
+  {
+   "id": "meiktila",
+   "ja": "メイクテーラ",
+   "my": "မိတ္ထီလာ",
+   "en": "Meiktila",
+   "lat": 20.8814233,
+   "lng": 95.8619463,
+   "kind": "town",
+   "region": "マンダレー地域",
+   "aliases": [
+    "メイッティーラ"
+   ],
+   "coord_source": "OpenStreetMap Nominatim: place=city 'Meiktila'（node 26576223）",
+   "flag": "new"
+  }
+ ],
+ "stops": [
+  {
+   "id": "stop_mandalay_thiri_mandala",
+   "name": "ティリマンダラ・バスステーション（マンダレー 23rd Street）",
+   "name_my": "သီရိမန္တလာ",
+   "lat": 21.9875131,
+   "lng": 96.0708569,
+   "city": "mandalay",
+   "kind": "stop",
+   "type": "stop",
+   "serves": "モンユワ、シュエボ、パコック方面",
+   "source": {
+    "name": "Travelfish「How to get to Mandalay」（日付なし・古い情報）",
+    "url": "https://www.travelfish.org/transport/burma_myanmar/central_burma_myanmar/mandalay_region/mandalay/all"
+   },
+   "coord_source": "OpenStreetMap Nominatim: amenity=bus_station 'Thiri Mandalar Bus Terminal'（way 264270359、23x24 St）"
+  },
+  {
+   "id": "stop_taungoo_station",
+   "name": "タウンングー駅",
+   "name_my": null,
+   "lat": 18.9353523,
+   "lng": 96.4373016,
+   "city": "taungoo",
+   "kind": "stop",
+   "type": "stop",
+   "serves": "ヤンゴン〜マンダレー線",
+   "source": {
+    "name": "Travelfish「How to get to Taungoo」（日付なし・古い情報）",
+    "url": "https://www.travelfish.org/transport/burma_myanmar/yangon_and_surrounds/bago_region/taungoo/all"
+   },
+   "coord_source": "OpenStreetMap Nominatim: railway=station 'Taungoo Station'（node 1454681924）"
+  },
+  {
+   "id": "stop_mawlamyine_station",
+   "name": "モーラミャイン駅",
+   "name_my": null,
+   "lat": 16.47143,
+   "lng": 97.6355997,
+   "city": "mawlamyine",
+   "kind": "stop",
+   "type": "stop",
+   "serves": "ヤンゴン方面（北）、イェー・ダウェイ方面（南）",
+   "source": {
+    "name": "Travelfish「How to get to Mawlamyine」（2016年ごろ）",
+    "url": "https://www.travelfish.org/transport/burma_myanmar/southern_burma_myanmar/mon_state/mawlamyine/all"
+   },
+   "coord_source": "OpenStreetMap Nominatim: railway=station 'Mawlamyine Station'（node 1953834095）"
+  },
+  {
+   "id": "stop_nyaung_u_local_bus",
+   "name": "ニャウンウー ローカルバス乗り場（メインロード沿い）",
+   "name_my": null,
+   "lat": null,
+   "lng": null,
+   "city": "bagan",
+   "kind": "stop",
+   "type": "stop",
+   "serves": "マグウェ、パコック、モンユワ方面",
+   "source": {
+    "name": "Travelfish「How to get to Bagan」（2016年ごろの料金）",
+    "url": "https://www.travelfish.org/transport/burma_myanmar/central_burma_myanmar/mandalay_region/bagan/all"
+   },
+   "coord_source": "地図上の位置は未確認（Nominatim では見つからず）。出典は「Nyaung U の Main Road にある小さいローカルバス乗り場」とだけ記載"
+  },
+  {
+   "id": "stop_taungoo_bus_kiosks",
+   "name": "タウンングー バス会社の切符売り場（町の東側に点在）",
+   "name_my": null,
+   "lat": null,
+   "lng": null,
+   "city": "taungoo",
+   "kind": "stop",
+   "type": "stop",
+   "serves": "マンダレー、メイクテーラ、カロー方面",
+   "source": {
+    "name": "Travelfish「How to get to Taungoo」（日付なし・古い情報）",
+    "url": "https://www.travelfish.org/transport/burma_myanmar/yangon_and_surrounds/bago_region/taungoo/all"
+   },
+   "coord_source": "地図上の位置は未確認（出典は「町の東側に点在」とだけ記載）"
+  }
+ ],
+ "routes": [
+  {
+   "from": "yangon",
+   "to": "yangon_circular",
+   "both": false,
+   "flag": "new",
+   "region": "ヤンゴン地域",
+   "options": [
+    {
+     "title": "環状線の列車（市内を一周）",
+     "steps": [
+      {
+       "from": "ヤンゴン中央駅",
+       "to": "ヤンゴン中央駅（一周して戻る）",
+       "mode": "列車（環状線）",
+       "fare": "800チャット",
+       "time": "1周およそ2.5時間",
+       "depart": "ヤンゴン中央駅"
+      }
+     ],
+     "fare": "800チャット",
+     "time": "1周およそ2.5時間",
+     "departure": "ヤンゴン中央駅",
+     "notes": [
+      "始発 07:05、最終 16:45（ヤンゴン中央駅発）。中央駅発の時刻例：07:05、08:40、08:55、09:30、11:10、14:00、14:40、16:05、16:45。",
+      "全長およそ46km。",
+      "2026年3月25日から電池式の電気機関車（BEL）が環状線で走り始めた（Eleven Media）。",
+      "駅には兵士が多いので写真・動画は撮らないように、と出典に注意書きあり。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "Myanmar Travels「Yangon Circular Train: Complete 2026 Guide」（2026-08-12 更新）",
+       "url": "https://myanmar-travels.com/yangon-circular-train/"
+      },
+      {
+       "name": "Eleven Media「Battery-Electric Trains Launched on Yangon Circular Railway」（2026-03-25）",
+       "url": "https://elevenmyanmar.com/news/battery-electric-trains-launched-on-yangon-circular-railway"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "運行確認",
+     "ticket": {
+      "where_to_buy": "どの駅でも買える。ヤンゴン中央駅ではホーム上の小さい切符売り場（改札を入り、歩道橋を渡った先）",
+      "how": "駅の切符売り場で買う",
+      "advance_needed": false,
+      "notes": "詳しい時刻は YRS Move アプリで確認できると出典に記載。",
+      "source": [
+       {
+        "name": "Myanmar Travels「Yangon Circular Train: Complete 2026 Guide」（2026-08-12 更新）",
+        "url": "https://myanmar-travels.com/yangon-circular-train/"
+       }
+      ]
+     },
+     "boarding_stops": [
+      "stop_yangon_central"
+     ],
+     "verification_evidence": [
+      {
+       "name": "Eleven Media「Battery-Electric Trains Launched on Yangon Circular Railway」（2026-03-25）",
+       "url": "https://elevenmyanmar.com/news/battery-electric-trains-launched-on-yangon-circular-railway"
+      },
+      {
+       "name": "Myanmar Travels「Yangon Circular Train: Complete 2026 Guide」（2026-08-12 更新）",
+       "url": "https://myanmar-travels.com/yangon-circular-train/"
+      }
+     ]
+    }
+   ],
+   "tips": [
+    {
+     "text_ja": "ヤンゴン中央駅には兵士が多いので、写真や動画は撮らないようにしてください、と案内に書かれています。環状線の切符売り場は、改札を入って歩道橋を渡った先のホームにあります。",
+     "source": {
+      "name": "Myanmar Travels「Yangon Circular Train: Complete 2026 Guide」",
+      "url": "https://myanmar-travels.com/yangon-circular-train/"
+     },
+     "date": "2026-08-12",
+     "checked": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "from": "yangon",
+   "to": "nyaungdon",
+   "both": true,
+   "flag": "new",
+   "region": "エーヤワディ地域",
+   "options": [
+    {
+     "title": "バス",
+     "steps": [
+      {
+       "from": "ヤンゴン（ダゴン・エーヤー・バスターミナル）",
+       "to": "ニャウンドン",
+       "mode": "バス",
+       "fare": "1,000〜2,000チャット",
+       "time": "1時間以内",
+       "depart": "ダゴン・エーヤー・バスターミナル"
+      }
+     ],
+     "fare": "1,000〜2,000チャット",
+     "time": "1時間以内",
+     "departure": "ダゴン・エーヤー・バスターミナル",
+     "notes": [
+      "ヤンゴンから北西に約50km。",
+      "観光客が少ないため、着いたあとパスポートとビザの確認に時間がかかることがある、と出典に記載。",
+      "古い情報です（出典は数年前のもの）。今の料金・時刻とは違う可能性があります。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "MYANMORE「Nyaungdone & Danubyu: Life in the Delta」（2017-10-02）",
+       "url": "https://www.myanmore.com/2017/10/nyaungdone-danubyu-life-delta/"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "古い情報",
+     "ticket": {
+      "where_to_buy": "ダゴン・エーヤー・バスターミナル（ラインタヤー）",
+      "how": null,
+      "advance_needed": null,
+      "notes": "買い方の詳しい記載は出典になし。",
+      "source": [
+       {
+        "name": "MYANMORE「Nyaungdone & Danubyu: Life in the Delta」（2017-10-02）",
+        "url": "https://www.myanmore.com/2017/10/nyaungdone-danubyu-life-delta/"
+       }
+      ]
+     },
+     "boarding_stops": [
+      "stop_dagon_ayar"
+     ],
+     "verification_evidence": [
+      {
+       "name": "MYANMORE「Nyaungdone & Danubyu: Life in the Delta」（2017-10-02）",
+       "url": "https://www.myanmore.com/2017/10/nyaungdone-danubyu-life-delta/"
+      }
+     ]
+    }
+   ],
+   "tips": [
+    {
+     "text_ja": "ニャウンドンは観光客が少ないため、着いたあとパスポートとビザの確認に時間がかかることがあります（2017年の記事）。",
+     "source": {
+      "name": "MYANMORE「Nyaungdone & Danubyu: Life in the Delta」",
+      "url": "https://www.myanmore.com/2017/10/nyaungdone-danubyu-life-delta/"
+     },
+     "date": "2017-10-02",
+     "checked": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "from": "yangon",
+   "to": "bilin",
+   "both": true,
+   "flag": "new",
+   "region": "モン州",
+   "options": [
+    {
+     "title": "バス",
+     "steps": [
+      {
+       "from": "ヤンゴン（アウンミンガラー）",
+       "to": "ビリン",
+       "mode": "バス",
+       "fare": null,
+       "time": "約4時間",
+       "depart": "アウンミンガラー・ハイウェイ・バスステーション"
+      }
+     ],
+     "fare": null,
+     "time": "約4時間",
+     "departure": "アウンミンガラー・ハイウェイ・バスステーション",
+     "notes": [
+      "最初のバスは 06:30、そのあと 14:30 まで1時間おき。",
+      "ヤンゴンから約203km（126マイル）。",
+      "料金は出典に記載なし。",
+      "古い情報です（出典は数年前のもの）。今の料金・時刻とは違う可能性があります。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "Wikitravel「Bilin township」（日付なし）",
+       "url": "https://wikitravel.org/en/Bilin_township"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "古い情報",
+     "ticket": {
+      "where_to_buy": "アウンミンガラー・ハイウェイ・バスステーション、または宿の受付",
+      "how": "宿の受付で手配できることが多い、と出典に記載",
+      "advance_needed": null,
+      "notes": null,
+      "source": [
+       {
+        "name": "Wikitravel「Bilin township」（日付なし）",
+        "url": "https://wikitravel.org/en/Bilin_township"
+       }
+      ]
+     },
+     "boarding_stops": [
+      "stop_aung_mingalar"
+     ],
+     "verification_evidence": [
+      {
+       "name": "Wikitravel「Bilin township」（日付なし）",
+       "url": "https://wikitravel.org/en/Bilin_township"
+      }
+     ]
+    },
+    {
+     "title": "列車",
+     "steps": [
+      {
+       "from": "ヤンゴン中央駅",
+       "to": "ビリン",
+       "mode": "列車",
+       "fare": null,
+       "time": "約4時間",
+       "depart": "ヤンゴン中央駅"
+      }
+     ],
+     "fare": null,
+     "time": "約4時間",
+     "departure": "ヤンゴン中央駅",
+     "notes": [
+      "一番早い列車は 7:15 ごろ。遅れることもある。",
+      "等級はスーパークラスとオーディナリークラス。",
+      "料金は出典に記載なし。ビリン駅の地図上の位置は未確認。",
+      "古い情報です（出典は数年前のもの）。今の料金・時刻とは違う可能性があります。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "Wikitravel「Bilin township」（日付なし）",
+       "url": "https://wikitravel.org/en/Bilin_township"
+      },
+      {
+       "name": "The Man in Seat 61「Train travel in Myanmar」（2024年1月8日以降更新なし。2026年の注意書きあり）",
+       "url": "https://www.seat61.com/Burma.htm"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "古い情報",
+     "ticket": {
+      "where_to_buy": "駅の窓口、またはヤンゴン中心部のサクラビル向かいの事務所（事前予約窓口）",
+      "how": "窓口で買う。外国人はパスポート（またはパスポート番号）が必要と出典に記載",
+      "advance_needed": null,
+      "notes": "外国人には安全上の理由で列車の切符を売っていないとの報告があります（Seat61、2026年）。買う前に確認してください。",
+      "source": [
+       {
+        "name": "Wikitravel「Bilin township」（日付なし）",
+        "url": "https://wikitravel.org/en/Bilin_township"
+       },
+       {
+        "name": "The Man in Seat 61「Train travel in Myanmar」（2024年1月8日以降更新なし。2026年の注意書きあり）",
+        "url": "https://www.seat61.com/Burma.htm"
+       }
+      ]
+     },
+     "boarding_stops": [
+      "stop_yangon_central"
+     ],
+     "verification_evidence": [
+      {
+       "name": "Wikitravel「Bilin township」（日付なし）",
+       "url": "https://wikitravel.org/en/Bilin_township"
+      },
+      {
+       "name": "The Man in Seat 61「Train travel in Myanmar」（2024年1月8日以降更新なし。2026年の注意書きあり）",
+       "url": "https://www.seat61.com/Burma.htm"
+      }
+     ]
+    }
+   ],
+   "tips": [
+    {
+     "text_ja": "アウンミンガラー・バスターミナルで、客引きのブローカーが、着いたお客さんに自分たちのタクシーに乗るよう迫ったり、普通より高い料金を取ったりしていたとして、2026年5月に警察に逮捕されました。降りるときは、料金を先に決めてからタクシーに乗ってください。",
+     "source": {
+      "name": "Eleven Media「Yangon Bus Terminal Brokers Arrested for Extorting Taxi Drivers and Passengers」",
+      "url": "https://elevenmyanmar.com/news/yangon-bus-terminal-brokers-arrested-for-extorting-taxi-drivers-and-passengers"
+     },
+     "date": "2026-05-12",
+     "checked": "2026-12-29"
+    },
+    {
+     "text_ja": "アウンミンガラーは広くて道が入り組んでいて、案内表示も少ないため、初めてだと迷いやすいです。バス会社ごとに乗り場が違うので、切符に書いてある会社名を確かめてから乗り場を探してください。",
+     "source": {
+      "name": "asia-study「Aung Mingalar Highway Bus Terminal Guide」（2026-11-01 更新）",
+      "url": "https://asia-study.com/en/aungmingalar-busstation/"
+     },
+     "date": "2026-11-01",
+     "checked": "2026-12-29"
+    },
+    {
+     "text_ja": "ラカイン州（11/）、シャン州北部のチャウメ・ラシオ・ナムトゥ・シーポー・コンチャン（13/）、モゴック（9/）、マグウェ（8/）、モンユワ・ミャウン・シュエボ（5/）の国民登録証（NRC）を持つ人は、警察署と区の管理者の推薦状がないと高速バスの切符を買えない、とバス会社が発表しています。推薦状は1週間以上前に取る必要があります。ヤンゴンに入る検問所の指示によるものです。",
+     "source": {
+      "name": "IMNA「Bus Companies Refuse Tickets Without Recommendation Letters from Conflict Areas」",
+      "url": "https://monnews.org/2026/02/11/bus-companies-refuse-tickets-without-recommendation-letters-from-conflict-areas/"
+     },
+     "date": "2026-02-11",
+     "checked": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "from": "yangon",
+   "to": "taungoo",
+   "both": true,
+   "flag": "correction",
+   "region": "バゴー地域",
+   "options": [
+    {
+     "title": "バス（追加情報）",
+     "steps": [
+      {
+       "from": "ヤンゴン（アウンミンガラー）",
+       "to": "タウンングー",
+       "mode": "バス",
+       "fare": "4,000チャット",
+       "time": "6〜7時間",
+       "depart": "アウンミンガラー・ハイウェイ・バスステーション"
+      }
+     ],
+     "fare": "4,000チャット",
+     "time": "6〜7時間",
+     "departure": "アウンミンガラー・ハイウェイ・バスステーション",
+     "notes": [
+      "既存データには列車のみ。バスの行き方を追加。",
+      "Wikivoyage では新しい道で3〜4時間（既存データの注記）。",
+      "古い情報です（出典は数年前のもの）。今の料金・時刻とは違う可能性があります。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "Travelfish「How to get to Taungoo」（日付なし・古い情報）",
+       "url": "https://www.travelfish.org/transport/burma_myanmar/yangon_and_surrounds/bago_region/taungoo/all"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "古い情報",
+     "ticket": {
+      "where_to_buy": "アウンミンガラー・ハイウェイ・バスステーション",
+      "how": null,
+      "advance_needed": null,
+      "notes": "タウンングー側では、バス会社の切符売り場が町の東側に点在。宿に聞くか、宿に代わりに買ってもらえる（少し手数料がかかる）。",
+      "source": [
+       {
+        "name": "Travelfish「How to get to Taungoo」（日付なし・古い情報）",
+        "url": "https://www.travelfish.org/transport/burma_myanmar/yangon_and_surrounds/bago_region/taungoo/all"
+       }
+      ]
+     },
+     "boarding_stops": [
+      "stop_aung_mingalar"
+     ],
+     "verification_evidence": [
+      {
+       "name": "Travelfish「How to get to Taungoo」（日付なし・古い情報）",
+       "url": "https://www.travelfish.org/transport/burma_myanmar/yangon_and_surrounds/bago_region/taungoo/all"
+      }
+     ]
+    }
+   ],
+   "tips": [
+    {
+     "text_ja": "アウンミンガラー・バスターミナルで、客引きのブローカーが、着いたお客さんに自分たちのタクシーに乗るよう迫ったり、普通より高い料金を取ったりしていたとして、2026年5月に警察に逮捕されました。降りるときは、料金を先に決めてからタクシーに乗ってください。",
+     "source": {
+      "name": "Eleven Media「Yangon Bus Terminal Brokers Arrested for Extorting Taxi Drivers and Passengers」",
+      "url": "https://elevenmyanmar.com/news/yangon-bus-terminal-brokers-arrested-for-extorting-taxi-drivers-and-passengers"
+     },
+     "date": "2026-05-12",
+     "checked": "2026-12-29"
+    },
+    {
+     "text_ja": "アウンミンガラーは広くて道が入り組んでいて、案内表示も少ないため、初めてだと迷いやすいです。バス会社ごとに乗り場が違うので、切符に書いてある会社名を確かめてから乗り場を探してください。",
+     "source": {
+      "name": "asia-study「Aung Mingalar Highway Bus Terminal Guide」（2026-11-01 更新）",
+      "url": "https://asia-study.com/en/aungmingalar-busstation/"
+     },
+     "date": "2026-11-01",
+     "checked": "2026-12-29"
+    },
+    {
+     "text_ja": "タウンングーでは、バス会社の切符売り場が町の東側に点在しています。どこで買えばいいか宿に聞くか、宿に代わりに買ってもらえます（少し手数料がかかります）。",
+     "source": {
+      "name": "Travelfish「How to get to Taungoo」（日付なし）",
+      "url": "https://www.travelfish.org/transport/burma_myanmar/yangon_and_surrounds/bago_region/taungoo/all"
+     },
+     "date": "日付なし",
+     "checked": "2026-12-29"
+    },
+    {
+     "text_ja": "燃料が高くなって長距離バスの料金が上がり、列車を使う人が増えています。列車の切符は何日も前に売り切れることがあります。ヤンゴン〜マンダレーの新しいエアコン急行（5列車・6列車）は、それぞれ6:00発で約10時間、ファーストクラス34,000チャット、アッパークラス48,000チャット（目安）。バゴー・タウンングー・ネピドー・タジーに停まります。",
+     "source": {
+      "name": "Thailand Construction「Myanmar's Yangon–Mandalay modernised express launches amid fuel crisis」（元の出典：ASEAN NOW）",
+      "url": "https://thailand-construction.com/myanmars-yangon-mandalay-modernised-express-launches-amid-fuel-crisis/"
+     },
+     "date": "2026-05-11",
+     "checked": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "from": "taungoo",
+   "to": "mandalay",
+   "both": true,
+   "flag": "new",
+   "region": "バゴー地域",
+   "options": [
+    {
+     "title": "バス",
+     "steps": [
+      {
+       "from": "タウンングー",
+       "to": "マンダレー",
+       "mode": "バス",
+       "fare": "8,000チャット",
+       "time": null
+      }
+     ],
+     "fare": "8,000チャット",
+     "time": null,
+     "departure": null,
+     "notes": [
+      "古い情報です（出典は数年前のもの）。今の料金・時刻とは違う可能性があります。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "Travelfish「How to get to Taungoo」（日付なし・古い情報）",
+       "url": "https://www.travelfish.org/transport/burma_myanmar/yangon_and_surrounds/bago_region/taungoo/all"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "古い情報",
+     "ticket": {
+      "where_to_buy": "タウンングーのバス会社の切符売り場（町の東側に点在）",
+      "how": "宿に聞くか、宿に代わりに買ってもらう",
+      "advance_needed": null,
+      "notes": null,
+      "source": [
+       {
+        "name": "Travelfish「How to get to Taungoo」（日付なし・古い情報）",
+        "url": "https://www.travelfish.org/transport/burma_myanmar/yangon_and_surrounds/bago_region/taungoo/all"
+       }
+      ]
+     },
+     "boarding_stops": [
+      "stop_taungoo_bus_kiosks"
+     ],
+     "verification_evidence": [
+      {
+       "name": "Travelfish「How to get to Taungoo」（日付なし・古い情報）",
+       "url": "https://www.travelfish.org/transport/burma_myanmar/yangon_and_surrounds/bago_region/taungoo/all"
+      }
+     ]
+    },
+    {
+     "title": "列車",
+     "steps": [
+      {
+       "from": "タウンングー駅",
+       "to": "マンダレー",
+       "mode": "列車",
+       "fare": null,
+       "time": "タジーまで約6時間、そのあとマンダレーまで約3時間",
+       "depart": "タウンングー駅"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": "タウンングー駅",
+     "notes": [
+      "タウンングー発 13:04、21:35、00:04 の3本がタジー・マンダレー方面へ。",
+      "出典の料金はドル表示（タジーまで $11）なのでチャットには直していない。",
+      "古い情報です（出典は数年前のもの）。今の料金・時刻とは違う可能性があります。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "Travelfish「How to get to Taungoo」（日付なし・古い情報）",
+       "url": "https://www.travelfish.org/transport/burma_myanmar/yangon_and_surrounds/bago_region/taungoo/all"
+      },
+      {
+       "name": "The Man in Seat 61「Train travel in Myanmar」（2024年1月8日以降更新なし。2026年の注意書きあり）",
+       "url": "https://www.seat61.com/Burma.htm"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "古い情報",
+     "ticket": {
+      "where_to_buy": "タウンングー駅の窓口",
+      "how": null,
+      "advance_needed": null,
+      "notes": "外国人には安全上の理由で列車の切符を売っていないとの報告があります（Seat61、2026年）。買う前に確認してください。",
+      "source": [
+       {
+        "name": "The Man in Seat 61「Train travel in Myanmar」（2024年1月8日以降更新なし。2026年の注意書きあり）",
+        "url": "https://www.seat61.com/Burma.htm"
+       }
+      ]
+     },
+     "boarding_stops": [
+      "stop_taungoo_station"
+     ],
+     "verification_evidence": [
+      {
+       "name": "Travelfish「How to get to Taungoo」（日付なし・古い情報）",
+       "url": "https://www.travelfish.org/transport/burma_myanmar/yangon_and_surrounds/bago_region/taungoo/all"
+      },
+      {
+       "name": "The Man in Seat 61「Train travel in Myanmar」（2024年1月8日以降更新なし。2026年の注意書きあり）",
+       "url": "https://www.seat61.com/Burma.htm"
+      }
+     ]
+    }
+   ],
+   "tips": [
+    {
+     "text_ja": "タウンングーでは、バス会社の切符売り場が町の東側に点在しています。どこで買えばいいか宿に聞くか、宿に代わりに買ってもらえます（少し手数料がかかります）。",
+     "source": {
+      "name": "Travelfish「How to get to Taungoo」（日付なし）",
+      "url": "https://www.travelfish.org/transport/burma_myanmar/yangon_and_surrounds/bago_region/taungoo/all"
+     },
+     "date": "日付なし",
+     "checked": "2026-12-29"
+    },
+    {
+     "text_ja": "燃料が高くなって長距離バスの料金が上がり、列車を使う人が増えています。列車の切符は何日も前に売り切れることがあります。ヤンゴン〜マンダレーの新しいエアコン急行（5列車・6列車）は、それぞれ6:00発で約10時間、ファーストクラス34,000チャット、アッパークラス48,000チャット（目安）。バゴー・タウンングー・ネピドー・タジーに停まります。",
+     "source": {
+      "name": "Thailand Construction「Myanmar's Yangon–Mandalay modernised express launches amid fuel crisis」（元の出典：ASEAN NOW）",
+      "url": "https://thailand-construction.com/myanmars-yangon-mandalay-modernised-express-launches-amid-fuel-crisis/"
+     },
+     "date": "2026-05-11",
+     "checked": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "from": "taungoo",
+   "to": "meiktila",
+   "both": true,
+   "flag": "new",
+   "region": "バゴー地域",
+   "options": [
+    {
+     "title": "バス",
+     "steps": [
+      {
+       "from": "タウンングー",
+       "to": "メイクテーラ",
+       "mode": "バス",
+       "fare": "5,000チャット",
+       "time": "8〜9時間"
+      }
+     ],
+     "fare": "5,000チャット",
+     "time": "8〜9時間",
+     "departure": null,
+     "notes": [
+      "古い情報です（出典は数年前のもの）。今の料金・時刻とは違う可能性があります。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "Travelfish「How to get to Taungoo」（日付なし・古い情報）",
+       "url": "https://www.travelfish.org/transport/burma_myanmar/yangon_and_surrounds/bago_region/taungoo/all"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "古い情報",
+     "ticket": {
+      "where_to_buy": "タウンングーのバス会社の切符売り場（町の東側に点在）",
+      "how": null,
+      "advance_needed": null,
+      "notes": null,
+      "source": [
+       {
+        "name": "Travelfish「How to get to Taungoo」（日付なし・古い情報）",
+        "url": "https://www.travelfish.org/transport/burma_myanmar/yangon_and_surrounds/bago_region/taungoo/all"
+       }
+      ]
+     },
+     "boarding_stops": [
+      "stop_taungoo_bus_kiosks"
+     ],
+     "verification_evidence": [
+      {
+       "name": "Travelfish「How to get to Taungoo」（日付なし・古い情報）",
+       "url": "https://www.travelfish.org/transport/burma_myanmar/yangon_and_surrounds/bago_region/taungoo/all"
+      }
+     ]
+    }
+   ],
+   "tips": [
+    {
+     "text_ja": "タウンングーでは、バス会社の切符売り場が町の東側に点在しています。どこで買えばいいか宿に聞くか、宿に代わりに買ってもらえます（少し手数料がかかります）。",
+     "source": {
+      "name": "Travelfish「How to get to Taungoo」（日付なし）",
+      "url": "https://www.travelfish.org/transport/burma_myanmar/yangon_and_surrounds/bago_region/taungoo/all"
+     },
+     "date": "日付なし",
+     "checked": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "from": "taungoo",
+   "to": "kalaw",
+   "both": true,
+   "flag": "new",
+   "region": "バゴー地域",
+   "options": [
+    {
+     "title": "夜行バス（直通）",
+     "steps": [
+      {
+       "from": "タウンングー",
+       "to": "カロー",
+       "mode": "夜行バス",
+       "fare": "17,000チャット",
+       "time": null
+      }
+     ],
+     "fare": "17,000チャット",
+     "time": null,
+     "departure": null,
+     "notes": [
+      "夕方〜夜に何本か出る。",
+      "古い情報です（出典は数年前のもの）。今の料金・時刻とは違う可能性があります。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "Travelfish「How to get to Taungoo」（日付なし・古い情報）",
+       "url": "https://www.travelfish.org/transport/burma_myanmar/yangon_and_surrounds/bago_region/taungoo/all"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "古い情報",
+     "ticket": {
+      "where_to_buy": "タウンングーのバス会社の切符売り場（町の東側に点在）",
+      "how": "満席ならヤンゴン発の通過バスに乗れることもある。宿からバス会社に電話して席を取ってもらうのがおすすめ（しないと通路に座ることになりやすい）",
+      "advance_needed": null,
+      "notes": null,
+      "source": [
+       {
+        "name": "Travelfish「How to get to Taungoo」（日付なし・古い情報）",
+        "url": "https://www.travelfish.org/transport/burma_myanmar/yangon_and_surrounds/bago_region/taungoo/all"
+       }
+      ]
+     },
+     "boarding_stops": [
+      "stop_taungoo_bus_kiosks"
+     ],
+     "verification_evidence": [
+      {
+       "name": "Travelfish「How to get to Taungoo」（日付なし・古い情報）",
+       "url": "https://www.travelfish.org/transport/burma_myanmar/yangon_and_surrounds/bago_region/taungoo/all"
+      }
+     ]
+    }
+   ],
+   "tips": [
+    {
+     "text_ja": "タウンングーでは、バス会社の切符売り場が町の東側に点在しています。どこで買えばいいか宿に聞くか、宿に代わりに買ってもらえます（少し手数料がかかります）。",
+     "source": {
+      "name": "Travelfish「How to get to Taungoo」（日付なし）",
+      "url": "https://www.travelfish.org/transport/burma_myanmar/yangon_and_surrounds/bago_region/taungoo/all"
+     },
+     "date": "日付なし",
+     "checked": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "from": "mandalay",
+   "to": "monywa",
+   "both": true,
+   "flag": "correction",
+   "region": "マンダレー地域",
+   "options": [
+    {
+     "title": "乗り場の補足（ティリマンダラ発）",
+     "steps": [
+      {
+       "from": "マンダレー（ティリマンダラ・バスステーション）",
+       "to": "モンユワ",
+       "mode": "バス・乗り合いタクシー",
+       "fare": null,
+       "time": null,
+       "depart": "ティリマンダラ・バスステーション（23rd Street）"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [
+      "マンダレーからモンユワ・シュエボ・パコック方面は、小さめのティリマンダラ・バスステーション（23rd Street）から出る。",
+      "乗り合いタクシーの例：モンユワ 7,000チャット（前の席は 8,000チャット）。乗り合いタクシーは宿まで迎え・送りがある。",
+      "古い情報です（出典は数年前のもの）。今の料金・時刻とは違う可能性があります。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "Travelfish「How to get to Mandalay」（日付なし・古い情報）",
+       "url": "https://www.travelfish.org/transport/burma_myanmar/central_burma_myanmar/mandalay_region/mandalay/all"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "古い情報",
+     "ticket": {
+      "where_to_buy": "ティリマンダラ・バスステーションの窓口、または宿・旅行代理店",
+      "how": "宿の受付で買うのが簡単（少し手数料がかかる）",
+      "advance_needed": null,
+      "notes": null,
+      "source": [
+       {
+        "name": "Travelfish「How to get to Mandalay」（日付なし・古い情報）",
+        "url": "https://www.travelfish.org/transport/burma_myanmar/central_burma_myanmar/mandalay_region/mandalay/all"
+       }
+      ]
+     },
+     "boarding_stops": [
+      "stop_mandalay_thiri_mandala"
+     ],
+     "verification_evidence": [
+      {
+       "name": "Travelfish「How to get to Mandalay」（日付なし・古い情報）",
+       "url": "https://www.travelfish.org/transport/burma_myanmar/central_burma_myanmar/mandalay_region/mandalay/all"
+      }
+     ]
+    }
+   ],
+   "tips": [
+    {
+     "text_ja": "ラカイン州（11/）、シャン州北部のチャウメ・ラシオ・ナムトゥ・シーポー・コンチャン（13/）、モゴック（9/）、マグウェ（8/）、モンユワ・ミャウン・シュエボ（5/）の国民登録証（NRC）を持つ人は、警察署と区の管理者の推薦状がないと高速バスの切符を買えない、とバス会社が発表しています。推薦状は1週間以上前に取る必要があります。ヤンゴンに入る検問所の指示によるものです。",
+     "source": {
+      "name": "IMNA「Bus Companies Refuse Tickets Without Recommendation Letters from Conflict Areas」",
+      "url": "https://monnews.org/2026/02/11/bus-companies-refuse-tickets-without-recommendation-letters-from-conflict-areas/"
+     },
+     "date": "2026-02-11",
+     "checked": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "from": "mandalay",
+   "to": "shwebo",
+   "both": true,
+   "flag": "new",
+   "region": "マンダレー地域",
+   "options": [
+    {
+     "title": "バス・乗り合いタクシー",
+     "steps": [
+      {
+       "from": "マンダレー（ティリマンダラ・バスステーション）",
+       "to": "シュエボ",
+       "mode": "バス・乗り合いタクシー",
+       "fare": null,
+       "time": null,
+       "depart": "ティリマンダラ・バスステーション（23rd Street）"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": "ティリマンダラ・バスステーション（23rd Street）",
+     "notes": [
+      "出典は「ティリマンダラ・バスステーションがモンユワ・シュエボ・パコック方面」とだけ記載。料金・時間・本数は記載なし。",
+      "古い情報です（出典は数年前のもの）。今の料金・時刻とは違う可能性があります。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "Travelfish「How to get to Mandalay」（日付なし・古い情報）",
+       "url": "https://www.travelfish.org/transport/burma_myanmar/central_burma_myanmar/mandalay_region/mandalay/all"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "古い情報",
+     "ticket": {
+      "where_to_buy": "ティリマンダラ・バスステーションの窓口、または宿・旅行代理店",
+      "how": "宿の受付で買うのが簡単（少し手数料がかかる）",
+      "advance_needed": null,
+      "notes": null,
+      "source": [
+       {
+        "name": "Travelfish「How to get to Mandalay」（日付なし・古い情報）",
+        "url": "https://www.travelfish.org/transport/burma_myanmar/central_burma_myanmar/mandalay_region/mandalay/all"
+       }
+      ]
+     },
+     "boarding_stops": [
+      "stop_mandalay_thiri_mandala"
+     ],
+     "verification_evidence": [
+      {
+       "name": "Travelfish「How to get to Mandalay」（日付なし・古い情報）",
+       "url": "https://www.travelfish.org/transport/burma_myanmar/central_burma_myanmar/mandalay_region/mandalay/all"
+      }
+     ]
+    }
+   ],
+   "tips": [
+    {
+     "text_ja": "ラカイン州（11/）、シャン州北部のチャウメ・ラシオ・ナムトゥ・シーポー・コンチャン（13/）、モゴック（9/）、マグウェ（8/）、モンユワ・ミャウン・シュエボ（5/）の国民登録証（NRC）を持つ人は、警察署と区の管理者の推薦状がないと高速バスの切符を買えない、とバス会社が発表しています。推薦状は1週間以上前に取る必要があります。ヤンゴンに入る検問所の指示によるものです。",
+     "source": {
+      "name": "IMNA「Bus Companies Refuse Tickets Without Recommendation Letters from Conflict Areas」",
+      "url": "https://monnews.org/2026/02/11/bus-companies-refuse-tickets-without-recommendation-letters-from-conflict-areas/"
+     },
+     "date": "2026-02-11",
+     "checked": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "from": "mandalay",
+   "to": "pakokku",
+   "both": true,
+   "flag": "new",
+   "region": "マンダレー地域",
+   "options": [
+    {
+     "title": "バス・乗り合いタクシー",
+     "steps": [
+      {
+       "from": "マンダレー（ティリマンダラ・バスステーション）",
+       "to": "パコック",
+       "mode": "バス・乗り合いタクシー",
+       "fare": null,
+       "time": null,
+       "depart": "ティリマンダラ・バスステーション（23rd Street）"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": "ティリマンダラ・バスステーション（23rd Street）",
+     "notes": [
+      "出典は「ティリマンダラ・バスステーションがモンユワ・シュエボ・パコック方面」とだけ記載。料金・時間・本数は記載なし。",
+      "古い情報です（出典は数年前のもの）。今の料金・時刻とは違う可能性があります。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "Travelfish「How to get to Mandalay」（日付なし・古い情報）",
+       "url": "https://www.travelfish.org/transport/burma_myanmar/central_burma_myanmar/mandalay_region/mandalay/all"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "古い情報",
+     "ticket": {
+      "where_to_buy": "ティリマンダラ・バスステーションの窓口、または宿・旅行代理店",
+      "how": "宿の受付で買うのが簡単（少し手数料がかかる）",
+      "advance_needed": null,
+      "notes": null,
+      "source": [
+       {
+        "name": "Travelfish「How to get to Mandalay」（日付なし・古い情報）",
+        "url": "https://www.travelfish.org/transport/burma_myanmar/central_burma_myanmar/mandalay_region/mandalay/all"
+       }
+      ]
+     },
+     "boarding_stops": [
+      "stop_mandalay_thiri_mandala"
+     ],
+     "verification_evidence": [
+      {
+       "name": "Travelfish「How to get to Mandalay」（日付なし・古い情報）",
+       "url": "https://www.travelfish.org/transport/burma_myanmar/central_burma_myanmar/mandalay_region/mandalay/all"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "from": "bagan",
+   "to": "pakokku",
+   "both": true,
+   "flag": "new",
+   "region": "マンダレー地域",
+   "options": [
+    {
+     "title": "ローカルバス",
+     "steps": [
+      {
+       "from": "ニャウンウー（ローカルバス乗り場）",
+       "to": "パコック",
+       "mode": "ローカルバス",
+       "fare": null,
+       "time": null,
+       "depart": "ニャウンウー ローカルバス乗り場（メインロード沿い）"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": "ニャウンウー ローカルバス乗り場（メインロード沿い）",
+     "notes": [
+      "出典は「ニャウンウーのメインロードにある小さいローカルバス乗り場からマグウェ・パコック・モンユワ方面」とだけ記載。料金・時間は記載なし。",
+      "古い情報です（出典は数年前のもの）。今の料金・時刻とは違う可能性があります。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "Travelfish「How to get to Bagan」（2016年ごろの料金）",
+       "url": "https://www.travelfish.org/transport/burma_myanmar/central_burma_myanmar/mandalay_region/bagan/all"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "古い情報",
+     "ticket": {
+      "where_to_buy": "ニャウンウーのローカルバス乗り場（メインロード沿い）、または宿の受付",
+      "how": null,
+      "advance_needed": null,
+      "notes": "買い方の詳しい記載は出典になし。",
+      "source": [
+       {
+        "name": "Travelfish「How to get to Bagan」（2016年ごろの料金）",
+        "url": "https://www.travelfish.org/transport/burma_myanmar/central_burma_myanmar/mandalay_region/bagan/all"
+       }
+      ]
+     },
+     "boarding_stops": [
+      "stop_nyaung_u_local_bus"
+     ],
+     "verification_evidence": [
+      {
+       "name": "Travelfish「How to get to Bagan」（2016年ごろの料金）",
+       "url": "https://www.travelfish.org/transport/burma_myanmar/central_burma_myanmar/mandalay_region/bagan/all"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "from": "bagan",
+   "to": "magway",
+   "both": true,
+   "flag": "correction",
+   "region": "マンダレー地域",
+   "options": [
+    {
+     "title": "乗り場の補足（ニャウンウーのローカルバス乗り場）",
+     "steps": [
+      {
+       "from": "ニャウンウー（ローカルバス乗り場）",
+       "to": "マグウェ",
+       "mode": "ローカルバス",
+       "fare": null,
+       "time": null,
+       "depart": "ニャウンウー ローカルバス乗り場（メインロード沿い）"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [
+      "Travelfish：ニャウンウーのメインロードにある小さいローカルバス乗り場からマグウェ・パコック・モンユワ方面のローカルバスが出る。",
+      "一方 Wikivoyage では、バガン→マグウェのバスは空港近くのバスステーションから 10:00、12:30、23:30 発、6時間、4,000チャット。乗り場が2つあるので、どちらから出るか現地で確認。",
+      "古い情報です（出典は数年前のもの）。今の料金・時刻とは違う可能性があります。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "Travelfish「How to get to Bagan」（2016年ごろの料金）",
+       "url": "https://www.travelfish.org/transport/burma_myanmar/central_burma_myanmar/mandalay_region/bagan/all"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "古い情報",
+     "ticket": {
+      "where_to_buy": "ニャウンウーのローカルバス乗り場（メインロード沿い）、または宿の受付",
+      "how": null,
+      "advance_needed": null,
+      "notes": "買い方の詳しい記載は出典になし。",
+      "source": [
+       {
+        "name": "Travelfish「How to get to Bagan」（2016年ごろの料金）",
+        "url": "https://www.travelfish.org/transport/burma_myanmar/central_burma_myanmar/mandalay_region/bagan/all"
+       }
+      ]
+     },
+     "boarding_stops": [
+      "stop_nyaung_u_local_bus"
+     ],
+     "verification_evidence": [
+      {
+       "name": "Travelfish「How to get to Bagan」（2016年ごろの料金）",
+       "url": "https://www.travelfish.org/transport/burma_myanmar/central_burma_myanmar/mandalay_region/bagan/all"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "from": "bagan",
+   "to": "monywa",
+   "both": true,
+   "flag": "correction",
+   "region": "マンダレー地域",
+   "options": [
+    {
+     "title": "乗り合いタクシー（パコック経由・追加情報）",
+     "steps": [
+      {
+       "from": "バガン（ニャウンウー）",
+       "to": "モンユワ（パコック経由）",
+       "mode": "乗り合いタクシー",
+       "fare": "4,000チャット",
+       "time": "約3.5時間"
+      }
+     ],
+     "fare": "4,000チャット",
+     "time": "約3.5時間",
+     "departure": null,
+     "notes": [
+      "パコックを通ってモンユワへ行く。",
+      "古い情報です（出典は数年前のもの）。今の料金・時刻とは違う可能性があります。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "Travelfish「How to get to Bagan」（2016年ごろの料金）",
+       "url": "https://www.travelfish.org/transport/burma_myanmar/central_burma_myanmar/mandalay_region/bagan/all"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "古い情報",
+     "ticket": {
+      "where_to_buy": "宿の受付",
+      "how": "宿やホテルの受付で予約できる。ピィ行きバス以外は宿まで迎えに来ると出典に記載",
+      "advance_needed": null,
+      "notes": null,
+      "source": [
+       {
+        "name": "Travelfish「How to get to Bagan」（2016年ごろの料金）",
+        "url": "https://www.travelfish.org/transport/burma_myanmar/central_burma_myanmar/mandalay_region/bagan/all"
+       }
+      ]
+     },
+     "boarding_stops": [],
+     "verification_evidence": [
+      {
+       "name": "Travelfish「How to get to Bagan」（2016年ごろの料金）",
+       "url": "https://www.travelfish.org/transport/burma_myanmar/central_burma_myanmar/mandalay_region/bagan/all"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "from": "mawlamyine",
+   "to": "thaton",
+   "both": false,
+   "flag": "new",
+   "region": "モン州",
+   "options": [
+    {
+     "title": "ヤンゴン行きバスの途中下車",
+     "steps": [
+      {
+       "from": "モーラミャイン（メインのバスステーション）",
+       "to": "タトン",
+       "mode": "バス（ヤンゴン行き）",
+       "fare": null,
+       "time": null,
+       "depart": "モーラミャイン メインのバスステーション"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": "モーラミャイン メインのバスステーション",
+     "notes": [
+      "モーラミャイン発のヤンゴン行きバスは1時間おき。途中のタトンで降ろしてもらえる。",
+      "ヤンゴンまでの料金は 6,000チャット（途中下車の料金は記載なし）。",
+      "逆向き（タトンからモーラミャイン）については出典に記載なし。",
+      "古い情報です（出典は数年前のもの）。今の料金・時刻とは違う可能性があります。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "Travelfish「How to get to Mawlamyine」（2016年ごろ）",
+       "url": "https://www.travelfish.org/transport/burma_myanmar/southern_burma_myanmar/mon_state/mawlamyine/all"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "古い情報",
+     "ticket": {
+      "where_to_buy": "モーラミャイン メインのバスステーション（幹線道路沿い、ウーカンティ・パゴダの東）",
+      "how": null,
+      "advance_needed": null,
+      "notes": "途中で降りる場合の料金は出典に記載なし。",
+      "source": [
+       {
+        "name": "Travelfish「How to get to Mawlamyine」（2016年ごろ）",
+        "url": "https://www.travelfish.org/transport/burma_myanmar/southern_burma_myanmar/mon_state/mawlamyine/all"
+       }
+      ]
+     },
+     "boarding_stops": [
+      "stop_mawlamyine_bus"
+     ],
+     "verification_evidence": [
+      {
+       "name": "Travelfish「How to get to Mawlamyine」（2016年ごろ）",
+       "url": "https://www.travelfish.org/transport/burma_myanmar/southern_burma_myanmar/mon_state/mawlamyine/all"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "from": "mawlamyine",
+   "to": "kyaikto",
+   "both": false,
+   "flag": "new",
+   "region": "モン州",
+   "options": [
+    {
+     "title": "ヤンゴン行きバスの途中下車",
+     "steps": [
+      {
+       "from": "モーラミャイン（メインのバスステーション）",
+       "to": "チャイトー",
+       "mode": "バス（ヤンゴン行き）",
+       "fare": null,
+       "time": null,
+       "depart": "モーラミャイン メインのバスステーション"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": "モーラミャイン メインのバスステーション",
+     "notes": [
+      "モーラミャイン発のヤンゴン行きバスは1時間おき。途中のチャイトーで降ろしてもらえる。",
+      "ヤンゴンまでの料金は 6,000チャット（途中下車の料金は記載なし）。",
+      "逆向き（チャイトーからモーラミャイン）については出典に記載なし。",
+      "古い情報です（出典は数年前のもの）。今の料金・時刻とは違う可能性があります。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "Travelfish「How to get to Mawlamyine」（2016年ごろ）",
+       "url": "https://www.travelfish.org/transport/burma_myanmar/southern_burma_myanmar/mon_state/mawlamyine/all"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "古い情報",
+     "ticket": {
+      "where_to_buy": "モーラミャイン メインのバスステーション（幹線道路沿い、ウーカンティ・パゴダの東）",
+      "how": null,
+      "advance_needed": null,
+      "notes": "途中で降りる場合の料金は出典に記載なし。",
+      "source": [
+       {
+        "name": "Travelfish「How to get to Mawlamyine」（2016年ごろ）",
+        "url": "https://www.travelfish.org/transport/burma_myanmar/southern_burma_myanmar/mon_state/mawlamyine/all"
+       }
+      ]
+     },
+     "boarding_stops": [
+      "stop_mawlamyine_bus"
+     ],
+     "verification_evidence": [
+      {
+       "name": "Travelfish「How to get to Mawlamyine」（2016年ごろ）",
+       "url": "https://www.travelfish.org/transport/burma_myanmar/southern_burma_myanmar/mon_state/mawlamyine/all"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "from": "mawlamyine",
+   "to": "bago",
+   "both": false,
+   "flag": "correction",
+   "region": "モン州",
+   "options": [
+    {
+     "title": "ヤンゴン行きバスの途中下車",
+     "steps": [
+      {
+       "from": "モーラミャイン（メインのバスステーション）",
+       "to": "バゴー",
+       "mode": "バス（ヤンゴン行き）",
+       "fare": null,
+       "time": null,
+       "depart": "モーラミャイン メインのバスステーション"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": "モーラミャイン メインのバスステーション",
+     "notes": [
+      "モーラミャイン発のヤンゴン行きバスは1時間おき。途中のバゴーで降ろしてもらえる。",
+      "ヤンゴンまでの料金は 6,000チャット（途中下車の料金は記載なし）。",
+      "逆向き（バゴーからモーラミャイン）については出典に記載なし。",
+      "古い情報です（出典は数年前のもの）。今の料金・時刻とは違う可能性があります。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "Travelfish「How to get to Mawlamyine」（2016年ごろ）",
+       "url": "https://www.travelfish.org/transport/burma_myanmar/southern_burma_myanmar/mon_state/mawlamyine/all"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "古い情報",
+     "ticket": {
+      "where_to_buy": "モーラミャイン メインのバスステーション（幹線道路沿い、ウーカンティ・パゴダの東）",
+      "how": null,
+      "advance_needed": null,
+      "notes": "途中で降りる場合の料金は出典に記載なし。",
+      "source": [
+       {
+        "name": "Travelfish「How to get to Mawlamyine」（2016年ごろ）",
+        "url": "https://www.travelfish.org/transport/burma_myanmar/southern_burma_myanmar/mon_state/mawlamyine/all"
+       }
+      ]
+     },
+     "boarding_stops": [
+      "stop_mawlamyine_bus"
+     ],
+     "verification_evidence": [
+      {
+       "name": "Travelfish「How to get to Mawlamyine」（2016年ごろ）",
+       "url": "https://www.travelfish.org/transport/burma_myanmar/southern_burma_myanmar/mon_state/mawlamyine/all"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "from": "mawlamyine",
+   "to": "yangon",
+   "both": true,
+   "flag": "correction",
+   "region": "モン州",
+   "options": [
+    {
+     "title": "列車（北行きの途中駅・補足）",
+     "steps": [
+      {
+       "from": "モーラミャイン駅",
+       "to": "ヤンゴン",
+       "mode": "列車",
+       "fare": null,
+       "time": null,
+       "depart": "モーラミャイン駅"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [
+      "北行きの列車はタトン、チャイトー（ゴールデンロック）、バゴーを通ってヤンゴンへ。北行きは1日3本（8:00、19:30、20:55）。",
+      "2026年からは新しいエアコン列車 DEMU が走っている（既存データ参照）。",
+      "古い情報です（出典は数年前のもの）。今の料金・時刻とは違う可能性があります。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "Travelfish「How to get to Mawlamyine」（2016年ごろ）",
+       "url": "https://www.travelfish.org/transport/burma_myanmar/southern_burma_myanmar/mon_state/mawlamyine/all"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "古い情報",
+     "ticket": {
+      "where_to_buy": "モーラミャイン駅の窓口",
+      "how": null,
+      "advance_needed": null,
+      "notes": "外国人には安全上の理由で列車の切符を売っていないとの報告があります（Seat61、2026年）。買う前に確認してください。",
+      "source": [
+       {
+        "name": "The Man in Seat 61「Train travel in Myanmar」（2024年1月8日以降更新なし。2026年の注意書きあり）",
+        "url": "https://www.seat61.com/Burma.htm"
+       }
+      ]
+     },
+     "boarding_stops": [
+      "stop_mawlamyine_station"
+     ],
+     "verification_evidence": [
+      {
+       "name": "Travelfish「How to get to Mawlamyine」（2016年ごろ）",
+       "url": "https://www.travelfish.org/transport/burma_myanmar/southern_burma_myanmar/mon_state/mawlamyine/all"
+      }
+     ]
+    }
+   ],
+   "tips": [
+    {
+     "text_ja": "アウンミンガラー・バスターミナルで、客引きのブローカーが、着いたお客さんに自分たちのタクシーに乗るよう迫ったり、普通より高い料金を取ったりしていたとして、2026年5月に警察に逮捕されました。降りるときは、料金を先に決めてからタクシーに乗ってください。",
+     "source": {
+      "name": "Eleven Media「Yangon Bus Terminal Brokers Arrested for Extorting Taxi Drivers and Passengers」",
+      "url": "https://elevenmyanmar.com/news/yangon-bus-terminal-brokers-arrested-for-extorting-taxi-drivers-and-passengers"
+     },
+     "date": "2026-05-12",
+     "checked": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "from": "mawlamyine",
+   "to": "bilu_island",
+   "both": true,
+   "flag": "new",
+   "region": "モン州",
+   "options": [
+    {
+     "title": "橋（ボージョーアウンサン橋）を渡る",
+     "steps": [
+      {
+       "from": "モーラミャイン（ムポン側）",
+       "to": "ビルー島（カニョー村側）",
+       "mode": "橋を渡る（車・バイクなど）",
+       "fare": null,
+       "time": null
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [
+      "ボージョーアウンサン橋（ビルー島橋）は 2017年5月9日に開通。長さ1,586m。",
+      "橋を渡る乗り物（バス・乗り合いなど）の種類・料金は今回の出典では確認できず。"
+     ],
+     "caution": "橋の開通後の乗り物の情報は未確認。",
+     "sources": [
+      {
+       "name": "Wikipedia「Bogyoke Aung San bridge」（2017-05-09 開通）",
+       "url": "https://en.wikipedia.org/wiki/Bogyoke_Aung_San_Bridge"
+      },
+      {
+       "name": "Wikipedia「Bilu Island」",
+       "url": "https://en.wikipedia.org/wiki/Bilu_Island"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "不明",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": "橋を渡る料金の記載は出典になし。",
+      "source": []
+     },
+     "boarding_stops": [],
+     "verification_evidence": [
+      {
+       "name": "Wikipedia「Bogyoke Aung San bridge」（2017-05-09 開通）",
+       "url": "https://en.wikipedia.org/wiki/Bogyoke_Aung_San_Bridge"
+      },
+      {
+       "name": "Wikipedia「Bilu Island」",
+       "url": "https://en.wikipedia.org/wiki/Bilu_Island"
+      }
+     ]
+    },
+    {
+     "title": "渡し船（橋ができる前の情報）",
+     "steps": [
+      {
+       "from": "モーラミャイン（船着き場）",
+       "to": "ビルー島",
+       "mode": "渡し船",
+       "fare": "600チャット",
+       "time": null
+      }
+     ],
+     "fare": "600チャット",
+     "time": null,
+     "departure": null,
+     "notes": [
+      "Wikivoyage：Help Grandmother レストランの隣の船着き場から小さい渡し船が10分おき、600チャット。",
+      "この情報は 2017年の橋の開通より前のもの。今も船が走っているかは不明。",
+      "古い情報です（出典は数年前のもの）。今の料金・時刻とは違う可能性があります。"
+     ],
+     "caution": "橋の開通前の情報です。",
+     "sources": [
+      {
+       "name": "Wikivoyage「Mawlamyine」",
+       "url": "https://en.wikivoyage.org/wiki/Mawlamyine"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "古い情報",
+     "ticket": {
+      "where_to_buy": "船着き場",
+      "how": null,
+      "advance_needed": null,
+      "notes": null,
+      "source": [
+       {
+        "name": "Wikivoyage「Mawlamyine」",
+        "url": "https://en.wikivoyage.org/wiki/Mawlamyine"
+       }
+      ]
+     },
+     "boarding_stops": [],
+     "verification_evidence": [
+      {
+       "name": "Wikivoyage「Mawlamyine」",
+       "url": "https://en.wikivoyage.org/wiki/Mawlamyine"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "corrections_to_existing": [
+  {
+   "route": "mawlamyine -> dawei / ye -> dawei / dawei -> myeik（バス）",
+   "flag": "correction",
+   "issue": "Travelfish（2016年初め時点）：ヤンゴンから南へ向かう通過バスは、途中の町では降ろすだけで乗せないことがある。モーラミャインでは、ヤンゴン〜ダウェイ／ミェイクのバスは乗客を乗せないため、ダウェイ方面へは町の南の「ダウェイ・バスステーション」から出る便を使う。ダウェイからミェイクだけ、などの区間だけのバスは少ない。北から南へ行くときは、その町から出る便を探す必要がある。今も同じかは不明。",
+   "sources": [
+    {
+     "name": "Travelfish「How to get to Dawei」（2016年初め時点の状況と記載）",
+     "url": "https://www.travelfish.org/transport/burma_myanmar/southern_burma_myanmar/tanintharyi_region/dawei/all"
+    },
+    {
+     "name": "Travelfish「How to get to Mawlamyine」（2016年ごろ）",
+     "url": "https://www.travelfish.org/transport/burma_myanmar/southern_burma_myanmar/mon_state/mawlamyine/all"
+    }
+   ],
+   "verification_status": "古い情報"
+  },
+  {
+   "route": "mawlamyine -> bilu_island（渡し船）",
+   "flag": "correction",
+   "issue": "2017年5月9日にボージョーアウンサン橋が開通し、モーラミャインとチャウンゾン（ビルー島）がつながった。橋の前の渡し船の時刻・料金は古い情報として扱う。",
+   "sources": [
+    {
+     "name": "Wikipedia「Bogyoke Aung San bridge」（2017-05-09 開通）",
+     "url": "https://en.wikipedia.org/wiki/Bogyoke_Aung_San_Bridge"
+    }
+   ],
+   "verification_status": "不明"
+  }
+ ],
+ "verification_log": [
+  {
+   "route": "yangon -> yangon_circular（環状線）",
+   "before": "不明",
+   "after": "運行確認",
+   "evidence": [
+    {
+     "name": "Eleven Media「Battery-Electric Trains Launched on Yangon Circular Railway」（2026-03-25）",
+     "url": "https://elevenmyanmar.com/news/battery-electric-trains-launched-on-yangon-circular-railway"
+    },
+    {
+     "name": "Myanmar Travels「Yangon Circular Train: Complete 2026 Guide」（2026-08-12 更新）",
+     "url": "https://myanmar-travels.com/yangon-circular-train/"
+    }
+   ],
+   "checked": "2026-12-29"
+  }
+ ],
+ "common_problems": [
+  {
+   "text_ja": "ラカイン州（11/）、シャン州北部のチャウメ・ラシオ・ナムトゥ・シーポー・コンチャン（13/）、モゴック（9/）、マグウェ（8/）、モンユワ・ミャウン・シュエボ（5/）の国民登録証（NRC）を持つ人は、警察署と区の管理者の推薦状がないと高速バスの切符を買えない、とバス会社が発表しています。推薦状は1週間以上前に取る必要があります。ヤンゴンに入る検問所の指示によるものです。",
+   "source": {
+    "name": "IMNA「Bus Companies Refuse Tickets Without Recommendation Letters from Conflict Areas」",
+    "url": "https://monnews.org/2026/02/11/bus-companies-refuse-tickets-without-recommendation-letters-from-conflict-areas/"
+   },
+   "date": "2026-02-11",
+   "checked": "2026-12-29",
+   "id": "recommendation_letter",
+   "title_ja": "推薦状がないと高速バスの切符が買えないことがある",
+   "applies_to": "高速バス全般（対象の国民登録証を持つ人）"
+  },
+  {
+   "text_ja": "アウンミンガラー・バスターミナルで、客引きのブローカーが、着いたお客さんに自分たちのタクシーに乗るよう迫ったり、普通より高い料金を取ったりしていたとして、2026年5月に警察に逮捕されました。降りるときは、料金を先に決めてからタクシーに乗ってください。",
+   "source": {
+    "name": "Eleven Media「Yangon Bus Terminal Brokers Arrested for Extorting Taxi Drivers and Passengers」",
+    "url": "https://elevenmyanmar.com/news/yangon-bus-terminal-brokers-arrested-for-extorting-taxi-drivers-and-passengers"
+   },
+   "date": "2026-05-12",
+   "checked": "2026-12-29",
+   "id": "aung_mingalar_brokers",
+   "title_ja": "アウンミンガラーでタクシーの客引き・ぼったくり",
+   "applies_to": "アウンミンガラー発着のバス"
+  },
+  {
+   "text_ja": "アウンミンガラーは広くて道が入り組んでいて、案内表示も少ないため、初めてだと迷いやすいです。バス会社ごとに乗り場が違うので、切符に書いてある会社名を確かめてから乗り場を探してください。",
+   "source": {
+    "name": "asia-study「Aung Mingalar Highway Bus Terminal Guide」（2026-11-01 更新）",
+    "url": "https://asia-study.com/en/aungmingalar-busstation/"
+   },
+   "date": "2026-11-01",
+   "checked": "2026-12-29",
+   "id": "aung_mingalar_maze",
+   "title_ja": "アウンミンガラーは広くて迷いやすい",
+   "applies_to": "アウンミンガラー発のバス"
+  },
+  {
+   "text_ja": "ティンジャン（水かけ祭り）の時期は、アウンミンガラーとダゴン・エーヤーの高速バスに、値上げをせず適正な料金で売るように指示が出ています。お客が多ければ便を増やすとも言っています。",
+   "source": {
+    "name": "Myanmar Digital News「Highway bus lines instructed not to raise ticket prices during Thingyan」",
+    "url": "https://mdn.gov.mm/en/highway-bus-lines-instructed-not-raise-ticket-prices-during-thingyan"
+   },
+   "date": "2026-03-30",
+   "checked": "2026-12-29",
+   "id": "thingyan_fare",
+   "title_ja": "ティンジャン中の高速バスの値上げ",
+   "applies_to": "アウンミンガラー・ダゴン・エーヤー発の高速バス"
+  },
+  {
+   "text_ja": "燃料が高くなって長距離バスの料金が上がり、列車を使う人が増えています。列車の切符は何日も前に売り切れることがあります。ヤンゴン〜マンダレーの新しいエアコン急行（5列車・6列車）は、それぞれ6:00発で約10時間、ファーストクラス34,000チャット、アッパークラス48,000チャット（目安）。バゴー・タウンングー・ネピドー・タジーに停まります。",
+   "source": {
+    "name": "Thailand Construction「Myanmar's Yangon–Mandalay modernised express launches amid fuel crisis」（元の出典：ASEAN NOW）",
+    "url": "https://thailand-construction.com/myanmars-yangon-mandalay-modernised-express-launches-amid-fuel-crisis/"
+   },
+   "date": "2026-05-11",
+   "checked": "2026-12-29",
+   "id": "train_sold_out",
+   "title_ja": "列車の切符が売り切れることがある",
+   "applies_to": "ヤンゴン〜マンダレーの列車"
+  },
+  {
+   "text_ja": "マンダレー〜ミッチーナーの幹線道路が通れず、畑の中の回り道を使うため、料金が上がっています。片道は以前およそ270,000チャットでしたが、中型バンでおよそ370,000チャット、パジェロなどの小さい車で650,000〜700,000チャットになっています。時間も3日2泊から4日3泊に延びています（目安）。",
+   "source": {
+    "name": "Burma News International / Kachin News Group「Fares on Mandalay-Myitkyina Route Surge as Vehicles Take Alternative Roads」",
+    "url": "https://www.bnionline.net/en/news/fares-mandalay-myitkyina-route-surge-vehicles-take-alternative-roads"
+   },
+   "date": "2026-12-11",
+   "checked": "2026-12-29",
+   "id": "mandalay_myitkyina_fare",
+   "title_ja": "マンダレー〜ミッチーナーの料金が上がっている",
+   "applies_to": "マンダレー→ミッチーナー"
+  },
+  {
+   "text_ja": "ヤンゴンの市内バス（YBS）は、2026年9月1日から料金が200→300チャット、400→600チャットに上がりました。走っているバスが足りず、バス停や車内が混み合っています。",
+   "source": {
+    "name": "Eleven Media「YBS bus fares to increase from 200 to 300 kyats and 400 to 600 kyats starting September 1」",
+    "url": "https://elevenmyanmar.com/news/ybs-bus-fares-to-increase-from-200-to-300-kyats-and-400-to-600-kyats-starting-september-1"
+   },
+   "date": "2026-08-15",
+   "checked": "2026-12-29",
+   "id": "ybs_fare",
+   "title_ja": "ヤンゴン市内バス（YBS）の値上げ",
+   "applies_to": "ヤンゴン市内バス"
+  },
+  {
+   "text_ja": "ヤンゴンから南へ向かう通過バスは、途中の町では降ろすだけで、乗せないことがあります。南へ行くときは、その町から出る便を探してください（2016年初め時点の情報）。",
+   "source": {
+    "name": "Travelfish「How to get to Dawei」（2016年初め時点と記載）",
+    "url": "https://www.travelfish.org/transport/burma_myanmar/southern_burma_myanmar/tanintharyi_region/dawei/all"
+   },
+   "date": "2016年初め（記事の記載）",
+   "checked": "2026-12-29",
+   "id": "south_through_bus",
+   "title_ja": "南へ向かう通過バスは途中の町で乗せないことがある",
+   "applies_to": "モーラミャイン・イェー・ダウェイ・ミェイク方面"
+  }
+ ]
+}

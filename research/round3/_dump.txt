@@ -1,0 +1,542 @@
+STOP stop_aung_mingalar アウンミンガラー・ハイウェイ・バスステーション 16.93052 96.15583
+STOP stop_dagon_ayar ダゴン・エーヤー・ハイウェイ・バスステーション 16.8795 96.02483
+STOP stop_yangon_central ヤンゴン中央駅（ヤンゴン・セントラル駅） 16.78155 96.16114
+STOP stop_aung_san_stadium アウンサン・スタジアム前（ヤンゴン中央駅前） 16.78381 96.16063
+STOP stop_mandalay_highway_bus マンダレー・ハイウェイ・バスステーション（チャンミャシュエピー／チェセカン） 21.92346 96.08955
+STOP stop_mandalay_station マンダレー中央駅 21.97689 96.08623
+STOP stop_yangon_advance_booking ヤンゴン鉄道 事前予約窓口（ボージョーアウンサン通り、サクラタワー向かい） None None
+STOP stop_yangon_pansodan_jetty パンソーダン船着き場 16.76822 96.1617
+STOP stop_dala_jetty ダラ船着き場 16.7627205 96.1566348
+STOP stop_yangon_lanthit_jetty ランティット（モータン）船着き場 16.772442 96.1418934
+STOP stop_yangon_sawbwagyigone ソーボーヂーゴン・バスステーション（空港近く） None None
+STOP stop_mandalay_gawwein_jetty マンダレー ゴーウェイン船着き場 21.9712201 96.0559382
+STOP stop_mandalay_pyi_gyi_myat_shin ピィヂーミャッシン・バスステーション（マンダレー） 21.9636073 96.1141237
+STOP stop_nyaung_u_jetty ニャウンウー船着き場（バガン） 21.2083929 94.9154751
+STOP stop_bagan_shwe_pyi_bus バガン シュエピィ・ハイウェイ・バスステーション 21.1577419 94.931985
+STOP stop_pathein_highway_bus パテイン ハイウェイ・バスステーション 16.792542 94.763694
+STOP stop_pathein_city_bus パテイン 市内バス乗り場（シュエモードー・パゴダ近く） 16.781129 94.733533
+STOP stop_pyay_station ピィ駅 18.8205116 95.216673
+STOP stop_pyay_highway_bus ピィ ハイウェイ・バスステーション（駅の東 約4km） 18.8186447 95.2496333
+STOP stop_hpa_an_clock_tower パアン 時計塔（交通の中心） 16.8890052 97.634453
+STOP stop_mawlamyine_bus モーラミャイン バスステーション（マウン通り） 16.4783642 97.6324906
+STOP stop_ye_bus イェー バスステーション 15.254647 97.870236
+STOP stop_naypyidaw_myoma ネピドー ミョーマ・バスステーション 19.7521738 96.0914933
+STOP stop_loikaw_bus ロイコー バスステーション 19.6971986 97.2131029
+STOP stop_kalaw_bus カロー 中央バス乗り場 None None
+STOP stop_kinpun_truck キンプン トラック乗り場 17.4003121 97.0778784
+STOP stop_sittwe_bus シットウェ バスステーション（町から約4km） 20.1519955 92.8726823
+STOP stop_mrauk_u_bus ミャウー ハイウェイ・バスステーション（町の北西2km） 20.6108702 93.1767064
+STOP stop_thandwe_bus タンドウェ バスステーション 18.470661 94.3719883
+{"id": "bagan", "ja": "バガン（ニャウンウー）", "my": "ပုဂံ", "en": "Bagan / Nyaung U", "lat": 21.17, "lng": 94.86, "kind": "sight", "region": "マンダレー地域", "aliases": ["ニャウンウー", "Nyaung U", "Bagan"]}
+{"id": "mawlamyine", "ja": "モーラミャイン", "my": "မော်လမြိုင်", "en": "Mawlamyine", "lat": 16.4908, "lng": 97.6285, "kind": "city", "region": "モン州", "aliases": ["モールメイン", "Moulmein"]}
+{"id": "kyaikto", "ja": "チャイトー", "my": "ကျိုက်ထို", "en": "Kyaikto", "lat": 17.3092, "lng": 97.0097, "kind": "town", "region": "モン州", "aliases": []}
+{"id": "bago", "ja": "バゴー", "my": "ပဲခူး", "en": "Bago", "lat": 17.335, "lng": 96.481, "kind": "city", "region": "バゴー地域", "aliases": ["ペグー", "Pegu"]}
+{"id": "monywa", "ja": "モンユワ", "my": "မုံရွာ", "en": "Monywa", "lat": 22.1182, "lng": 95.1325, "kind": "city", "region": "ザガイン地域", "aliases": []}
+{"id": "dawei", "ja": "ダウェイ", "my": "ထားဝယ်", "en": "Dawei", "lat": 14.0797, "lng": 98.199, "kind": "city", "region": "タニンダーリ地域", "aliases": ["タボイ", "Tavoy"]}
+{"id": "taungoo", "ja": "タウンングー", "my": "တောင်ငူ", "en": "Taungoo", "lat": 18.9402, "lng": 96.4333, "kind": "town", "region": "バゴー地域", "aliases": ["タウングー"]}
+{"id": "magway", "ja": "マグウェ", "my": "မကွေး", "en": "Magway", "lat": 20.15, "lng": 94.93, "kind": "city", "region": "マグウェ地域", "aliases": []}
+{"id": "thaton", "ja": "タトン", "my": "သထုံ", "en": "Thaton", "lat": 16.9137, "lng": 97.369, "kind": "town", "region": "モン州", "aliases": []}
+{"id": "mudon", "ja": "ムドン", "my": "မုဒုံ", "en": "Mudon", "lat": 16.2558972, "lng": 97.7292529, "kind": "town", "region": "モン州", "aliases": [], "coord_source": "OpenStreetMap Nominatim: place=town 'Mudon' (node 26576151)。Wikipedia 16.2578,97.7164 と近い", "flag": "new"}
+NEW places katha kengtung tachileik tamu kalay putao shwenyaung thazi aungban bokpyin kyauktan khanaungto hopin indawgyi naba kyaukpyu butbidaung homalin kalewa hkamti gokteik pindaya inwa mudon bogale labutta pyapon maubin mawlamyinegyun hakha falam mindat kanpetlet tedim
+yangon -> dalah correction | フェリー（IWT公式時刻表）
+yangon -> khanaungto new | フェリー（現在運休）
+thanlyin -> kyauktan new | 渡し船
+pathein -> ngathaingchaung new | バス（エアコンなし）
+ngathaingchaung -> thandwe new | エアコンバス（ヤンゴン発の通過便）
+pathein -> thandwe new | ガティンジャンで乗り換え
+hinthada -> pathein new | 列車（ヒンタダ〜パテイン）
+pyay -> pathein correction | 列車＋現地の移動（既存ルートの補足）
+yangon -> pyay correction | 新しいエアコン列車 DEMU（73列車）
+yangon -> bago correction | 安い市内バス経由（51番→ソーボーヂーゴン）
+bago -> mawlamyine new | エアコンバス ; 列車
+bago -> hpa_an new | バス
+bago -> nyaung_shwe new | 夜行バス
+bago -> naypyidaw new | バス ; 列車
+yangon -> taungoo new | 列車（ヤンゴン〜マンダレー線の途中駅）
+ye -> mawlamyine correction | バス
+ye -> dawei new | バス ; 列車
+mawlamyine -> dawei correction | バス（補足）
+dawei -> myeik new | バス・ミニバン ; 高速船
+myeik -> kawthaung new | ミニバン・バス（ボピィン経由） ; 飛行機
+dawei -> kawthaung new | バス（ミェイク経由）
+myeik -> bokpyin new | バス・ミニバン
+yangon -> myeik new | 飛行機
+yangon -> dawei new | 飛行機
+yangon -> kawthaung new | 飛行機
+thaton -> hpa_an new | ピックアップ・バス
+mawlamyine -> myawaddy new | バス ; 乗り合いタクシー
+yangon -> myawaddy new | バス
+hpa_an -> dawei new | バス
+kyaiktiyo -> mawlamyine new | バス
+magway -> bagan new | バス ; バス（バガン→マグウェ、ミャウー方面への乗り換え用）
+pyay -> bagan new | バス
+magway -> mount_popa new | チャウパダウン経由
+mandalay -> mount_popa new | メイクテーラ・チャウパダウン経由
+kyaukpadaung -> mount_popa new | 巡礼者のピックアップ
+bagan -> nyaung_shwe correction | エアコンバス
+taunggyi -> bagan new | バス（カロー経由）
+pyay -> bagan new | フェリー（下り）
+mandalay -> bagan correction | 高速船（観光客向け） ; 普通のフェリー（地元の人向け）
+mandalay -> tamu new | ミニバン・バス
+mandalay -> kalay new | バス（タム発の便）
+yangon -> tamu new | バス
+monywa -> hkamti new | 急行船（現在運休）
+monywa -> homalin new | 急行船（現在運休）
+monywa -> kalewa new | 急行船（現在運休）
+mandalay -> myitkyina new | 列車
+mandalay -> bhamo new | 船（現在運休）
+mandalay -> katha new | 船
+naba -> katha new | 支線の列車・トゥクトゥク
+katha -> bhamo new | 高速船
+myitkyina -> bhamo new | バス・バン（地元の人向け）
+hopin -> indawgyi new | ピックアップ
+myitkyina -> putao new | 飛行機（許可が必要）
+hsipaw -> lashio new | 列車 ; バス
+mandalay -> lashio new | 列車
+pyin_oo_lwin -> gokteik new | 観光列車（週末）
+nyaung_shwe -> lashio new | バス
+kalaw -> hsipaw new | バス（チャウメ・ピンウールィン経由）
+thazi -> kalaw new | 列車
+kalaw -> shwenyaung new | 列車
+thazi -> shwenyaung new | 列車
+kalaw -> loikaw new | ミニバン
+taunggyi -> loikaw new | バス
+yangon -> loikaw new | 飛行機
+tachileik -> kengtung new | バス・乗り合いタクシー（許可が必要）
+heho -> nyaung_shwe correction | タクシー・ピックアップ
+sittwe -> mrauk_u correction | バス・ピックアップ ; 船
+sittwe -> kyaukpyu new | 船（現在運休）
+sittwe -> butbidaung new | 船（現在運休）
+taungup -> sittwe new | 船
+yangon -> sittwe new | バス ; 飛行機
+pyay -> sittwe new | バス
+magway -> mrauk_u new | バス（マンダレー発の便）
+taungup -> mrauk_u new | ミニバス
+thandwe -> mrauk_u correction | 船
+yangon -> maubin new | バス・乗り合いミニバス
+yangon -> pyapon new | バス
+yangon -> bogale new | 道路と船（詳細不明）
+yangon -> labutta new | 長距離バス・ミニバス
+bogale -> mawlamyinegyun new | 船と道路（詳細不明）
+yangon -> hakha new | 長距離バス
+mandalay -> hakha new | 長距離バス
+kalay -> hakha new | バス
+kalay -> falam new | バス
+kalay -> tedim new | バス
+hakha -> mindat new | バス
+mandalay -> mindat new | バス
+yangon -> kanpetlet new | 長距離バス
+mandalay -> kanpetlet new | バス
+NSTOP stop_yangon_aung_mingalar アウンミンガラー・ハイウェイ・バスステーション 16.9305179 96.1558296
+NSTOP stop_yangon_hlaing_thar_yar ラインタヤー・バスステーション（ダゴン・エーヤー・ハイウェイ・バスステーション） 16.8794876 96.0248277
+NSTOP stop_yangon_central_station ヤンゴン中央駅 16.7816106 96.1612804
+NSTOP stop_yangon_advance_booking ヤンゴン鉄道 事前予約窓口（ボージョーアウンサン通り、サクラタワー向かい） None None
+NSTOP stop_yangon_pansodan_jetty パンソーダン船着き場 16.76822 96.1617
+NSTOP stop_dala_jetty ダラ船着き場 16.7627205 96.1566348
+NSTOP stop_yangon_lanthit_jetty ランティット（モータン）船着き場 16.772442 96.1418934
+NSTOP stop_yangon_sawbwagyigone ソーボーヂーゴン・バスステーション（空港近く） None None
+NSTOP stop_mandalay_kywe_se_kan マンダレー ハイウェイ・バスステーション（チャンミャシュエピィ／チュエセカン） 21.924408 96.0875736
+NSTOP stop_mandalay_station マンダレー中央駅 21.9768661 96.0860706
+NSTOP stop_mandalay_gawwein_jetty マンダレー ゴーウェイン船着き場 21.9712201 96.0559382
+NSTOP stop_mandalay_pyi_gyi_myat_shin ピィヂーミャッシン・バスステーション（マンダレー） 21.9636073 96.1141237
+NSTOP stop_nyaung_u_jetty ニャウンウー船着き場（バガン） 21.2083929 94.9154751
+NSTOP stop_bagan_shwe_pyi_bus バガン シュエピィ・ハイウェイ・バスステーション 21.1577419 94.931985
+NSTOP stop_pathein_highway_bus パテイン ハイウェイ・バスステーション 16.792542 94.763694
+NSTOP stop_pathein_city_bus パテイン 市内バス乗り場（シュエモードー・パゴダ近く） 16.781129 94.733533
+NSTOP stop_pyay_station ピィ駅 18.8205116 95.216673
+NSTOP stop_pyay_highway_bus ピィ ハイウェイ・バスステーション（駅の東 約4km） 18.8186447 95.2496333
+NSTOP stop_hpa_an_clock_tower パアン 時計塔（交通の中心） 16.8890052 97.634453
+NSTOP stop_mawlamyine_bus モーラミャイン バスステーション（マウン通り） 16.4783642 97.6324906
+NSTOP stop_ye_bus イェー バスステーション 15.254647 97.870236
+NSTOP stop_naypyidaw_myoma ネピドー ミョーマ・バスステーション 19.7521738 96.0914933
+NSTOP stop_loikaw_bus ロイコー バスステーション 19.6971986 97.2131029
+NSTOP stop_kalaw_bus カロー 中央バス乗り場 None None
+NSTOP stop_kinpun_truck キンプン トラック乗り場 17.4003121 97.0778784
+NSTOP stop_sittwe_bus シットウェ バスステーション（町から約4km） 20.1519955 92.8726823
+NSTOP stop_mrauk_u_bus ミャウー ハイウェイ・バスステーション（町の北西2km） 20.6108702 93.1767064
+NSTOP stop_thandwe_bus タンドウェ バスステーション 18.470661 94.3719883
+/workspace/myanmar-route-research3/sources/geo:
+total 8
+drwxr-xr-x 2 box box 4096 Dec 29 18:56 .
+drwxr-xr-x 7 box box 4096 Dec 29 18:58 ..
+
+/workspace/myanmar-route-research3/sources/web:
+total 372
+drwxr-xr-x 4 box box  4096 Dec 29 19:02 .
+drwxr-xr-x 7 box box  4096 Dec 29 18:58 ..
+drwxr-xr-x 2 box box  4096 Dec 29 19:01 12go
+-rw-r--r-- 1 box box  3622 Dec 29 18:59 asahi_pakokku.md
+-rw-r--r-- 1 box box   305 Dec 29 19:01 bnf_mogok.md
+-rw-r--r-- 1 box box  7800 Dec 29 18:58 curious_pantanaw.md
+-rw-r--r-- 1 box box  2482 Dec 29 18:59 eleven_demu_mandalay.md
+-rw-r--r-- 1 box box  2309 Dec 29 18:59 eleven_demu_pyay.md
+-rw-r--r-- 1 box box 13522 Dec 29 18:58 fromto_mudon.md
+-rw-r--r-- 1 box box 12963 Dec 29 18:59 guchi_ygn_mdy.md
+-rw-r--r-- 1 box box  3167 Dec 29 19:01 imna_letters.md
+-rw-r--r-- 1 box box 28216 Dec 29 18:59 jarnia_transport.md
+-rw-r--r-- 1 box box 28942 Dec 29 18:59 listingal_pathein.md
+-rw-r--r-- 1 box box  8805 Dec 29 18:59 mt_circular.md
+-rw-r--r-- 1 box box  6599 Dec 29 18:58 myanmore_nyaungdon.md
+-rw-r--r-- 1 box box  2626 Dec 29 18:58 r2r_pantanaw_yangon.md
+drwxr-xr-x 2 box box  4096 Dec 29 19:02 sme
+-rw-r--r-- 1 box box    51 Dec 29 19:01 ta_pindaya_kalaw.md
+-rw-r--r-- 1 box box  8880 Dec 29 19:01 td_mogok.md
+-rw-r--r-- 1 box box 17239 Dec 29 19:01 td_pakokku.md
+-rw-r--r-- 1 box box  9688 Dec 29 19:01 td_pindaya.md
+-rw-r--r-- 1 box box 14031 Dec 29 19:02 tf_bagan__bagan_central_burma_myanmar.md
+-rw-r--r-- 1 box box   174 Dec 29 19:02 tf_bago.md
+-rw-r--r-- 1 box box  8149 Dec 29 19:02 tf_dawei__dawei_southern_burma_myanmar.md
+-rw-r--r-- 1 box box  5458 Dec 29 19:02 tf_hpaan.md
+-rw-r--r-- 1 box box   175 Dec 29 19:02 tf_kalaw.md
+-rw-r--r-- 1 box box 11847 Dec 29 19:01 tf_mandalay.md
+-rw-r--r-- 1 box box  6856 Dec 29 19:02 tf_mawlamyine.md
+-rw-r--r-- 1 box box  3394 Dec 29 19:02 tf_myeik__myeik_southern_burma_myanmar.md
+-rw-r--r-- 1 box box   181 Dec 29 19:02 tf_nyaungshwe.md
+-rw-r--r-- 1 box box   185 Dec 29 19:02 tf_pathein.md
+-rw-r--r-- 1 box box   638 Dec 29 19:02 tf_pathein__pathein_yangon_and_surrounds.md
+-rw-r--r-- 1 box box  1720 Dec 29 19:02 tf_pyay__pyay_yangon_and_surrounds.md
+-rw-r--r-- 1 box box   187 Dec 29 19:02 tf_pyinoolwin.md
+-rw-r--r-- 1 box box   178 Dec 29 19:02 tf_taunggyi.md
+-rw-r--r-- 1 box box  1611 Dec 29 19:01 tf_taungoo.md
+-rw-r--r-- 1 box box  5925 Dec 29 19:02 tf_yangon__yangon_yangon_and_surrounds.md
+-rw-r--r-- 1 box box  9218 Dec 29 18:58 travelfish_bilu.md
+-rw-r--r-- 1 box box   145 Dec 29 18:59 tripcom_letpadan.md
+-rw-r--r-- 1 box box 14301 Dec 29 18:59 tyb_wakema.md
+-rw-r--r-- 1 box box  1858 Dec 29 18:59 wiki_bilu.md
+-rw-r--r-- 1 box box  5465 Dec 29 18:59 wiki_bogyoke_bridge.md
+-rw-r--r-- 1 box box   719 Dec 29 18:59 wiki_chaungzon.md
+-rw-r--r-- 1 box box  4110 Dec 29 18:58 wikitravel_bilin.md
+-rw-r--r-- 1 box box  6219 Dec 29 18:58 zormor_wakema.md
+
+/workspace/myanmar-route-research3/sources/web/12go:
+total 24
+drwxr-xr-x 2 box box 4096 Dec 29 19:01 .
+drwxr-xr-x 4 box box 4096 Dec 29 19:02 ..
+-rw-r--r-- 1 box box    0 Dec 29 19:00 bagan_magway.html
+-rw-r--r-- 1 box box    0 Dec 29 19:00 bagan_pakokku.html
+-rw-r--r-- 1 box box    0 Dec 29 19:00 kalaw_pindaya.html
+-rw-r--r-- 1 box box    0 Dec 29 19:00 mandalay_kyaukse.html
+-rw-r--r-- 1 box box    0 Dec 29 19:00 mandalay_meiktila.html
+-rw-r--r-- 1 box box    0 Dec 29 19:00 mandalay_mogok.html
+-rw-r--r-- 1 box box  389 Dec 29 19:01 mandalay_mogok.md
+-rw-r--r-- 1 box box    0 Dec 29 19:00 mandalay_monywa.html
+-rw-r--r-- 1 box box    0 Dec 29 19:00 mandalay_myingyan.html
+-rw-r--r-- 1 box box    0 Dec 29 19:00 mandalay_naypyidaw.html
+-rw-r--r-- 1 box box    0 Dec 29 19:00 mandalay_pakokku.html
+-rw-r--r-- 1 box box    0 Dec 29 19:00 mandalay_pyin-oo-lwin.html
+-rw-r--r-- 1 box box    0 Dec 29 19:00 mandalay_shwebo.html
+-rw-r--r-- 1 box box    0 Dec 29 19:00 mandalay_taunggyi.html
+-rw-r--r-- 1 box box    0 Dec 29 19:00 mawlamyine_bilu-island.html
+-rw-r--r-- 1 box box    0 Dec 29 19:00 mawlamyine_mudon.html
+-rw-r--r-- 1 box box    0 Dec 29 19:00 nyaung-shwe_pindaya.html
+-rw-r--r-- 1 box box    0 Dec 29 19:00 pathein_myaungmya.html
+-rw-r--r-- 1 box box    0 Dec 29 19:00 pathein_wakema.html
+-rw-r--r-- 1 box box    0 Dec 29 19:00 taunggyi_nyaung-shwe.html
+-rw-r--r-- 1 box box    0 Dec 29 19:00 taunggyi_pindaya.html
+-rw-r--r-- 1 box box  395 Dec 29 19:01 taunggyi_pindaya.md
+-rw-r--r-- 1 box box    0 Dec 29 19:00 yangon_bilin.html
+-rw-r--r-- 1 box box    0 Dec 29 19:01 yangon_hinthada.html
+-rw-r--r-- 1 box box    0 Dec 29 19:00 yangon_hmawbi.html
+-rw-r--r-- 1 box box    0 Dec 29 19:00 yangon_kyaikto.html
+-rw-r--r-- 1 box box    0 Dec 29 19:00 yangon_kyaukse.html
+-rw-r--r-- 1 box box    0 Dec 29 18:59 yangon_letpadan.html
+-rw-r--r-- 1 box box    0 Dec 29 19:01 yangon_magway.html
+-rw-r--r-- 1 box box    0 Dec 29 19:01 yangon_maubin.html
+-rw-r--r-- 1 box box    0 Dec 29 19:01 yangon_meiktila.html
+-rw-r--r-- 1 box box    0 Dec 29 19:01 yangon_monywa.html
+-rw-r--r-- 1 box box    0 Dec 29 19:00 yangon_mudon.html
+-rw-r--r-- 1 box box    0 Dec 29 18:59 yangon_myaungmya.html
+-rw-r--r-- 1 box box    0 Dec 29 19:00 yangon_naypyidaw.html
+-rw-r--r-- 1 box box    0 Dec 29 18:59 yangon_nyaungdon.html
+-rw-r--r-- 1 box box    0 Dec 29 19:00 yangon_nyaunglebin.html
+-rw-r--r-- 1 box box    0 Dec 29 19:01 yangon_pakokku.html
+-rw-r--r-- 1 box box    0 Dec 29 18:59 yangon_pantanaw.html
+-rw-r--r-- 1 box box    0 Dec 29 19:00 yangon_pindaya.html
+-rw-r--r-- 1 box box    0 Dec 29 19:01 yangon_pyin-oo-lwin.html
+-rw-r--r-- 1 box box    0 Dec 29 19:00 yangon_pyu.html
+-rw-r--r-- 1 box box    0 Dec 29 19:01 yangon_shwebo.html
+-rw-r--r-- 1 box box    0 Dec 29 19:00 yangon_taunggyi.html
+-rw-r--r-- 1 box box    0 Dec 29 18:59 yangon_taungoo.html
+-rw-r--r-- 1 box box  389 Dec 29 19:01 yangon_taungoo.md
+-rw-r--r-- 1 box box    0 Dec 29 18:59 yangon_tharrawaddy.html
+-rw-r--r-- 1 box box    0 Dec 29 19:00 yangon_thongwa.html
+-rw-r--r-- 1 box box    0 Dec 29 19:00 yangon_twante.html
+-rw-r--r-- 1 box box    0 Dec 29 18:59 yangon_wakema.html
+-rw-r--r-- 1 box box  123 Dec 29 19:01 yangon_wakema.md
+
+/workspace/myanmar-route-research3/sources/web/sme:
+total 288
+drwxr-xr-x 2 box box   4096 Dec 29 19:02 .
+drwxr-xr-x 4 box box   4096 Dec 29 19:02 ..
+-rw-r--r-- 1 box box 142328 Dec 29 19:02 home.html
+-rw-r--r-- 1 box box 142328 Dec 29 19:02 ygn_phyuu.html
+
+/workspace/myanmar-route-research3/sources/wv:
+total 908
+drwxr-xr-x 2 box box   4096 Dec 29 18:58 .
+drwxr-xr-x 7 box box   4096 Dec 29 18:58 ..
+-rw-r--r-- 1 box box  71301 Dec 29 18:58 Bagan.txt
+-rw-r--r-- 1 box box    369 Dec 29 18:57 Bago.txt
+-rw-r--r-- 1 box box    948 Dec 29 18:58 Bokepyin.txt
+-rw-r--r-- 1 box box   2076 Dec 29 18:57 Central_Myanmar.txt
+-rw-r--r-- 1 box box  11873 Dec 29 18:57 Chaung_Tha.txt
+-rw-r--r-- 1 box box  11873 Dec 29 18:57 Chaungtha.txt
+-rw-r--r-- 1 box box   8469 Dec 29 18:58 Dawei.txt
+-rw-r--r-- 1 box box   1362 Dec 29 18:58 Delta.txt
+-rw-r--r-- 1 box box   8893 Dec 29 18:57 Eastern_Myanmar.txt
+-rw-r--r-- 1 box box   1049 Dec 29 18:58 Heho.txt
+-rw-r--r-- 1 box box  41326 Dec 29 18:57 Hpa-An.txt
+-rw-r--r-- 1 box box  41326 Dec 29 18:57 Hpa-an.txt
+-rw-r--r-- 1 box box  34479 Dec 29 18:58 Inle_Lake.txt
+-rw-r--r-- 1 box box   1886 Dec 29 18:58 Irrawaddy_Delta.txt
+-rw-r--r-- 1 box box  10750 Dec 29 18:57 Kalaw.txt
+-rw-r--r-- 1 box box   4574 Dec 29 18:58 Kawthaung.txt
+-rw-r--r-- 1 box box   4574 Dec 29 18:58 Kawthoung.txt
+-rw-r--r-- 1 box box   8893 Dec 29 18:58 Kayah_State.txt
+-rw-r--r-- 1 box box   4545 Dec 29 18:57 Kayin_State.txt
+-rw-r--r-- 1 box box   1216 Dec 29 18:58 Kyaikkami.txt
+-rw-r--r-- 1 box box  18910 Dec 29 18:58 Kyaiktiyo.txt
+-rw-r--r-- 1 box box  18910 Dec 29 18:58 Kyaikto.txt
+-rw-r--r-- 1 box box  10553 Dec 29 18:57 Kyaukpadaung.txt
+-rw-r--r-- 1 box box  15487 Dec 29 18:58 Loikaw.txt
+-rw-r--r-- 1 box box  50565 Dec 29 18:58 Mandalay.txt
+-rw-r--r-- 1 box box  22794 Dec 29 18:58 Mawlamyine.txt
+-rw-r--r-- 1 box box    290 Dec 29 18:58 Mon.txt
+-rw-r--r-- 1 box box   4545 Dec 29 18:57 Mon_State.txt
+-rw-r--r-- 1 box box   3748 Dec 29 18:57 Monywa.txt
+-rw-r--r-- 1 box box  10553 Dec 29 18:58 Mount_Popa.txt
+-rw-r--r-- 1 box box   7753 Dec 29 18:57 Myawaddy.txt
+-rw-r--r-- 1 box box   9237 Dec 29 18:58 Myeik.txt
+-rw-r--r-- 1 box box  12745 Dec 29 18:58 Naypyidaw.txt
+-rw-r--r-- 1 box box  17020 Dec 29 18:57 Ngwe_Saung.txt
+-rw-r--r-- 1 box box   4122 Dec 29 18:57 Northern_Myanmar.txt
+-rw-r--r-- 1 box box  71301 Dec 29 18:58 Nyaung_U.txt
+-rw-r--r-- 1 box box  14757 Dec 29 18:57 Pathein.txt
+-rw-r--r-- 1 box box  13818 Dec 29 18:57 Pyay.txt
+-rw-r--r-- 1 box box  24033 Dec 29 18:57 Pyin_U_Lwin.txt
+-rw-r--r-- 1 box box  12745 Dec 29 18:57 Pyinmana.txt
+-rw-r--r-- 1 box box   8893 Dec 29 18:57 Shan_State.txt
+-rw-r--r-- 1 box box   4545 Dec 29 18:57 Southeastern_Myanmar.txt
+-rw-r--r-- 1 box box   1886 Dec 29 18:57 Southern_Myanmar.txt
+-rw-r--r-- 1 box box   4545 Dec 29 18:58 Tanintharyi.txt
+-rw-r--r-- 1 box box   5473 Dec 29 18:58 Taunggyi.txt
+-rw-r--r-- 1 box box   7154 Dec 29 18:56 Taungoo.txt
+-rw-r--r-- 1 box box   4567 Dec 29 18:58 Thanbyuzayat.txt
+-rw-r--r-- 1 box box    287 Dec 29 18:58 Thaton.txt
+-rw-r--r-- 1 box box   2061 Dec 29 18:57 Thazi.txt
+-rw-r--r-- 1 box box   2112 Dec 29 18:57 Twante.txt
+-rw-r--r-- 1 box box   4160 Dec 29 18:57 Western_Myanmar.txt
+-rw-r--r-- 1 box box 116421 Dec 29 18:57 Yangon.txt
+-rw-r--r-- 1 box box   7422 Dec 29 18:58 Ye.txt
+
+/workspace/myanmar-route-research3/sources/x:
+total 8
+drwxr-xr-x 2 box box 4096 Dec 29 18:56 .
+drwxr-xr-x 7 box box 4096 Dec 29 18:58 ..
+#!/usr/bin/env python3
+# Nominatim geocoding, <=1 req/sec, results cached in sources/geo/nominatim_cache.json
+import json, time, urllib.parse, urllib.request, os, sys
+CACHE="sources/geo/nominatim_cache.json"
+os.makedirs("sources/geo",exist_ok=True)
+cache=json.load(open(CACHE)) if os.path.exists(CACHE) else {}
+UA="MyanmarRouteResearch/1.0 (research for a free travel guide; contact via github tmmygu40-dot)"
+def q(query, extra=""):
+    key=query+"|"+extra
+    if key in cache: return cache[key]
+    url="https://nominatim.openstreetmap.org/search?format=jsonv2&addressdetails=1&limit=5&countrycodes=mm&q="+urllib.parse.quote(query)+extra
+    req=urllib.request.Request(url,headers={"User-Agent":UA,"Accept-Language":"en"})
+    try:
+        with urllib.request.urlopen(req,timeout=30) as r: res=json.load(r)
+    except Exception as e:
+        print("ERR",query,e); return None
+    cache[key]=res
+    json.dump(cache,open(CACHE,"w"),ensure_ascii=False,indent=1)
+    time.sleep(1.2)
+    return res
+queries=json.load(open(sys.argv[1]))
+for item in queries:
+    for qq in item["q"]:
+        res=q(qq)
+        print("==",item["id"],"|",qq)
+        for x in (res or []):
+            print("   ",x.get("lat"),x.get("lon"),"|",x.get("category"),x.get("type"),"|",x.get("display_name")[:110],"| osm",x.get("osm_type"),x.get("osm_id"))
+import re,sys,glob,os
+os.makedirs('sources/getin',exist_ok=True)
+for f in sorted(glob.glob('sources/wv/*.txt')):
+    t=open(f).read()
+    out=[]
+    for m in re.finditer(r'^==\s*(Get in|Get around|By bus|By train|By boat|By ferry|By taxi|By minivan|By car|By plane|By motorbike|By bicycle)\s*==\s*$', t, re.M):
+        lvl=2
+        start=m.end()
+        nxt=re.search(r'^==[^=]', t[start:], re.M)
+        end=start+nxt.start() if nxt else len(t)
+        out.append('### '+m.group(1)+'\n'+t[start:end].strip())
+    # also subsections under Get in
+    name=os.path.basename(f)
+    open('sources/getin/'+name,'w').write('\n\n'.join(out))
+    print(name, sum(len(x) for x in out))
+import json, sys, urllib.request, urllib.parse, time, os
+UA="MyanmarRouteResearch/1.0 (research for a free travel guide; contact via github tmmygu40-dot)"
+for t in sys.argv[1:]:
+    url="https://en.wikivoyage.org/w/api.php?action=parse&prop=wikitext&format=json&redirects=1&page="+urllib.parse.quote(t)
+    try:
+        req=urllib.request.Request(url,headers={"User-Agent":UA})
+        d=json.load(urllib.request.urlopen(req,timeout=30))
+        if 'parse' not in d: print('MISS',t); continue
+        wt=d['parse']['wikitext']['*']
+        fn='sources/wv/'+t.replace(' ','_').replace('/','_')+'.txt'
+        open(fn,'w').write(wt)
+        print('OK',t,len(wt))
+    except Exception as e: print('ERR',t,e)
+    time.sleep(0.5)
+MISS Pyu
+MISS Phyu
+MISS Nyaunglebin
+MISS Letpadan
+MISS Tharrawaddy
+MISS Thayarwady
+MISS Wakema
+MISS Nyaungdon
+MISS Pantanaw
+MISS Myaungmya
+MISS Kyaunggon
+MISS Einme
+MISS Myanaung
+MISS Kyangin
+MISS Bilin
+MISS Mudon
+MISS Chaungzon
+MISS Bilu_Island
+MISS Magway
+MISS Minbu
+MISS Salay
+MISS Pakokku
+MISS Chauk
+MISS Yenangyaung
+MISS Gangaw
+MISS Kyaukse
+MISS Meiktila
+MISS Myingyan
+MISS Mogok
+MISS Singu
+MISS Shwebo
+MISS Kanbalu
+MISS Ye-U
+MISS Pindaya
+MISS Ywangan
+MISS Pekon
+MISS Thongwa
+MISS Kayan
+MISS Kawhmu
+MISS Kungyangon
+MISS Hmawbi
+MISS Taikkyi
+MISS Tanintharyi_Region
+MISS Ayeyarwady_Region
+MISS Bago_Region
+MISS Magway_Region
+MISS Mandalay_Region
+MISS Sagaing_Region
+MISS Yangon_Region
+MISS Mergui_Archipelago
+MISS Hinthada
+MISS Sagaing
+MISS Ayeyarwady Delta
+MISS Kawkareik
+MISS Kyaikmaraw
+MISS Mottama
+MISS Martaban
+MISS Paung
+MISS Maungmagan
+MISS Palaw
+MISS Dedaye
+MISS Kyaiklat
+MISS Danubyu
+MISS Zalun
+MISS Lemyethna
+MISS Thabaung
+MISS Ngapudaw
+MISS Hainggyikyun
+MISS Paungde
+MISS Nattalin
+MISS Zigon
+MISS Gyobingauk
+MISS Okpho
+MISS Monyo
+MISS Padaung
+MISS Shwedaung
+MISS Thegon
+MISS Waw
+MISS Kawa
+MISS Thanatpin
+MISS Daik-U
+MISS Shwegyin
+MISS Kyauktaga
+MISS Oktwin
+MISS Yedashe
+MISS Kyaukkyi
+MISS Tantabin
+MISS Okkan
+MISS Thonze
+MISS Taungdwingyi
+MISS Pyawbwe
+MISS Yamethin
+MISS Natmauk
+MISS Madaya
+MISS Kyaukmyaung
+MISS Myittha
+MISS Wundwin
+MISS Aungban
+MISS Indein
+MISS Nyaungshwe
+OK Heho 1049
+OK Bagan 71234
+OK Nyaung_U 71234
+OK Mount_Popa 10549
+MISS Kalaw_Trek
+OK Inle Lake 34455
+MISS Yangon Circular Railway
+OK Irrawaddy Delta 1872
+OK Delta 1362
+OK Mon 288
+MISS Kayin
+MISS Magway
+MISS Sagaing
+OK Mandalay 50516
+OK Taunggyi 5457
+MISS Pindaya
+OK Loikaw 15487
+OK Kayah State 8893
+MISS Kayah
+OK Naypyidaw 12723
+MISS Bago Region
+MISS Ayeyarwady Region
+MISS Yangon Region
+MISS Tanintharyi Region
+OK Mawlamyine 22757
+OK Thanbyuzayat 4525
+OK Kyaikkami 1215
+OK Kyaikto 18820
+OK Kyaiktiyo 18820
+OK Thaton 287
+MISS Bilin
+MISS Mudon
+MISS Chaungzon
+MISS Bilu Island
+MISS Setse
+OK Ye 7422
+OK Dawei 8469
+OK Myeik 9211
+OK Kawthaung 4574
+MISS Bokpyin
+MISS Palaw
+MISS Maungmagan
+MISS Mergui Archipelago
+MISS Myeik Archipelago
+MISS Lampi Island
+OK Kawthoung 4574
+OK Bokepyin 948
+OK Tanintharyi 4545
+MISS Palaw
+MISS Kyunsu
+OK Myeik 9211
