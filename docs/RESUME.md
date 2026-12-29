@@ -82,3 +82,14 @@
 | ザガイン Sagaing | partial | 2025年4月、地震でザガイン橋が壊れ、無料の渡し船が出たという報道。今の状況は未確認。 |
 | カレーワ Kalewa | partial | モンユワ〜カレーワ道路の戦闘報道（2026年6月）。新しい便情報なし。 |
 | ミンギン Mingin | partial | 道路の古い記載と戦闘報道。 |
+
+## ハットリくん40町の答え：出どころ回答（2026-12-29 19:47受領・未取り込み）
+次のGOで各リンクを開いて確認してから取り込む。裏が取れないものは「確認中」扱い。
+1. タウンジー：Shwe Mandalar公式 ヤンゴン19:00発・75,000チャット https://shwemandalarexpress.com.mm/bus/route-details/247/6370/Yangon/Taunggyi?departureDate=2026-04-24&passenger=local&seat=1&tabKey=sector_ypO3OKWn0zrw
+2. パアン：「1日7便・20,000〜40,000」は元投稿不明。HS Express 30,000（FB 2026-12-06） https://www.facebook.com/groups/243659690352713/permalink/2003168331068498/
+3. メイッティーラ：Mandalar Min 42,000/35,000（TikTok料金表 2026-03-14改定） https://www.tiktok.com/@.express46/photo/7619537825645645077
+   モンユワ：Easybook 55,000〜59,000 https://www.easybook.com/en-mm/bus/booking/yangon-to-monywa
+   マグウェ：Easybook 40,000〜60,000（URL未提示）／パコック：Easybook＋Shwe Mandalar公式／カロー：Shwe Mandalar・Famous Traveller確認、Mahar Express不明
+4. ピイ鉄道：GNLM 2026-07-25 73Up 05:30発→11:30着、1等15,000/上等20,000 https://www.gnlm.com.mm/yangon-pyay-demu-train-service-to-kick-off-on-31-july/
+5. シュエボー封鎖：Irrawaddy 2026-12-16 https://www.irrawaddy.com/news/burma/thousands-flee-as-myanmar-regime-burns-villages-in-push-for-key-sagaing-road.html
+6. 外国人不可表示：Easybook（モンユワ・マグウェ線）、MMBusTicket（Foreign not allowed／NRC）
