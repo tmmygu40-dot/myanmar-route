@@ -1,0 +1,91 @@
+:root{
+  --green:#0b6b4f; --green-d:#084c38; --bg:#f6f7f5; --ink:#1d2421; --muted:#5d6a64;
+  --warn:#b45309; --warn-bg:#fff4e5; --danger:#b91c1c; --danger-bg:#fdecec; --line:#dde3df;
+  --panel-h: 46vh;
+}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Noto Sans JP","Yu Gothic",Meiryo,sans-serif;color:var(--ink);background:var(--bg)}
+body{display:flex;flex-direction:column;height:100dvh}
+.top{background:var(--green);color:#fff;padding:8px 12px 10px;box-shadow:0 2px 6px rgba(0,0,0,.15);z-index:1000}
+.brand h1{margin:0;font-size:20px;letter-spacing:.04em}
+.sub{margin:2px 0 6px;font-size:12px;opacity:.9}
+.controls{display:flex;gap:8px;flex-wrap:wrap}
+.origin{display:flex;align-items:center;gap:6px;font-size:14px;white-space:nowrap}
+.origin select{font-size:16px;padding:8px;border-radius:8px;border:none;min-width:120px}
+.search{position:relative;flex:1;min-width:180px}
+.search input{width:100%;font-size:16px;padding:9px 10px;border-radius:8px;border:none}
+.results{position:absolute;left:0;right:0;top:100%;margin:4px 0 0;padding:4px 0;list-style:none;background:#fff;color:var(--ink);border-radius:8px;box-shadow:0 4px 14px rgba(0,0,0,.2);max-height:50vh;overflow:auto;z-index:2000}
+.results li{padding:10px 12px;border-bottom:1px solid var(--line);cursor:pointer;font-size:15px}
+.results li small{color:var(--muted);margin-left:6px}
+.results li:last-child{border-bottom:none}
+main{position:relative;flex:1;min-height:0;display:flex}
+#map{flex:1;min-height:0}
+.panel{position:absolute;left:0;right:0;bottom:0;max-height:var(--panel-h);background:#fff;border-radius:16px 16px 0 0;box-shadow:0 -4px 16px rgba(0,0,0,.18);z-index:900;display:flex;flex-direction:column;transition:max-height .2s}
+.panel.expanded{max-height:64%}
+.panel-handle{width:44px;height:5px;border-radius:3px;background:#c5cdc8;margin:8px auto 2px;cursor:pointer;flex:none}
+.panel-body{overflow:auto;padding:6px 14px 16px;-webkit-overflow-scrolling:touch}
+.legend{display:flex;gap:10px;flex-wrap:wrap;align-items:center;font-size:12px;padding:5px 10px;background:#fff;border-top:1px solid var(--line);z-index:1000}
+.dot{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:3px;vertical-align:-1px;border:2px solid #fff;box-shadow:0 0 0 1px rgba(0,0,0,.25)}
+.origin-dot{background:#1d4ed8}.ok-dot{background:#0b6b4f}.via-dot{background:#d97706}.unk-dot{background:#9ca3af}
+.linkbtn{margin-left:auto;background:none;border:none;color:var(--green);font-size:12px;text-decoration:underline;cursor:pointer;padding:4px}
+h2{font-size:20px;margin:4px 0 6px}
+h3{font-size:16px;margin:14px 0 6px}
+.place-title{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.place-title .my{color:var(--muted);font-size:15px}
+.place-title .en{color:var(--muted);font-size:13px}
+.meta{font-size:13px;color:var(--muted);margin:2px 0 8px}
+.route-head{font-size:15px;margin:6px 0}
+.badge{display:inline-block;font-size:12px;padding:2px 8px;border-radius:999px;background:#e6f3ee;color:var(--green-d);margin-right:4px}
+.badge.unknown{background:#eceeed;color:#4b5563}
+.badge.warn{background:var(--warn-bg);color:var(--warn)}
+.option{border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:10px 0;background:#fcfdfc}
+.option h3{margin:0 0 6px;font-size:16px}
+.summary{display:grid;grid-template-columns:auto 1fr;gap:3px 10px;font-size:15px;margin:4px 0 8px}
+.summary dt{color:var(--muted);white-space:nowrap}
+.summary dd{margin:0;font-weight:600}
+.steps{list-style:none;margin:6px 0;padding:0;counter-reset:st}
+.steps li{position:relative;padding:6px 0 6px 34px;border-left:3px solid #b9d8cc;margin-left:12px}
+.steps li::before{counter-increment:st;content:counter(st);position:absolute;left:-14px;top:6px;width:25px;height:25px;border-radius:50%;background:var(--green);color:#fff;font-size:13px;display:flex;align-items:center;justify-content:center}
+.steps .leg{font-weight:700}
+.steps .detail{font-size:14px;color:#33403a}
+.steps .note{font-size:13px;color:var(--muted)}
+.notes{font-size:13px;color:#33403a;padding-left:18px;margin:6px 0}
+.caution{background:var(--danger-bg);color:var(--danger);border-radius:8px;padding:8px 10px;font-size:13px;margin:8px 0}
+.caution.warn{background:var(--warn-bg);color:var(--warn)}
+.sources{font-size:12px;color:var(--muted);margin-top:6px}
+.sources a{color:var(--green)}
+.unknown-box{background:#f1f2f1;border-radius:10px;padding:10px 12px;margin:8px 0}
+.btn{display:inline-block;background:var(--green);color:#fff;border:none;border-radius:8px;padding:9px 14px;font-size:15px;text-decoration:none;cursor:pointer}
+.btn.secondary{background:#fff;color:var(--green);border:1px solid var(--green)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}
+.chip{border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 11px;font-size:14px;cursor:pointer}
+.chip.beach{border-color:#7cc4e8}
+dialog{border:none;border-radius:14px;max-width:520px;width:92%;padding:18px}
+dialog::backdrop{background:rgba(0,0,0,.45)}
+.small{font-size:12px;color:var(--muted)}
+.pin{border-radius:50%;border:2px solid #fff;box-shadow:0 1px 4px rgba(0,0,0,.4)}
+.lbl{background:rgba(255,255,255,.88);border:none;box-shadow:none;font-size:11px;padding:0 3px;color:#1d2421;font-weight:600}
+.lbl::before{display:none}
+@media (min-width: 820px){
+  main{flex-direction:row}
+  .panel{position:relative;left:auto;right:auto;bottom:auto;width:420px;max-height:none;border-radius:0;box-shadow:-2px 0 8px rgba(0,0,0,.08);order:2}
+  .panel.expanded{max-height:none}
+  .panel-handle{display:none}
+  #map{order:1}
+  .top{display:flex;align-items:center;gap:16px}
+  .controls{flex:1;justify-content:flex-end}
+  .search{max-width:420px}
+}
+.ticket{background:#f3f8fb;border-radius:10px;padding:8px 10px;margin:8px 0}
+.ticket h4{margin:0 0 4px;font-size:15px}
+.small-sum{font-size:14px}
+.small-sum dd{font-weight:500}
+.stops{margin:6px 0}
+.stop-row{font-size:14px;margin:2px 0}
+.stop-row a,.near-list a{color:var(--green)}
+.stop-pin{font-size:18px;line-height:24px;text-align:center;background:#fff;border:2px solid #1d4ed8;border-radius:6px;width:26px;height:26px}
+.nearest{margin:12px 0}
+.near-list{padding-left:20px;font-size:14px}
+.near-list li{margin:6px 0}
+.small-btn{padding:4px 8px;font-size:13px}
+body{font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Noto Sans JP","Yu Gothic",Meiryo,"Padauk","Noto Sans Myanmar",sans-serif}

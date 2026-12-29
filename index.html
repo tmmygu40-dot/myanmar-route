@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b6b4f">
+<meta name="description" content="ミャンマーの地図で行き先を押すと、行き方・料金・所要時間の目安がわかるアプリ">
+<title>ミャンマー路線</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="vendor/leaflet/leaflet.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <h1>ミャンマー路線</h1>
+    <p class="sub">地図で行き先を押すと、行き方・料金・時間の目安が出ます</p>
+  </div>
+  <div class="controls">
+    <label class="origin">
+      <span>出発地</span>
+      <select id="origin" aria-label="出発地"></select>
+    </label>
+    <div class="search">
+      <input id="search" type="search" placeholder="地名で探す（例：グエサウン、Ngwe Saung）" autocomplete="off" aria-label="地名で探す">
+      <ul id="results" class="results" hidden></ul>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div id="map" aria-label="ミャンマーの地図"></div>
+  <section id="panel" class="panel" aria-live="polite">
+    <div class="panel-handle" id="panelHandle" aria-hidden="true"></div>
+    <div id="panelBody" class="panel-body"></div>
+  </section>
+</main>
+
+<footer class="legend">
+  <span><i class="dot origin-dot"></i>出発地</span>
+  <span><i class="dot ok-dot"></i>行き方あり</span>
+  <span><i class="dot via-dot"></i>乗り換えで行ける</span>
+  <span><i class="dot unk-dot"></i>情報未確認</span>
+  <button type="button" id="aboutBtn" class="linkbtn">注意書き・情報を送る</button>
+</footer>
+
+<dialog id="about">
+  <h2>ご利用にあたって</h2>
+  <p id="aboutDisclaimer"></p>
+  <p id="aboutSafety"></p>
+  <p><a id="aboutSafetyLink" href="#" target="_blank" rel="noopener">外務省の最新の危険情報を見る</a></p>
+  <h3>情報を送る</h3>
+  <p>料金や行き方が違っていたら、教えてください。GitHubのページが開きます（GitHubのアカウントが必要です）。</p>
+  <p><a id="feedbackLink" class="btn" href="#" target="_blank" rel="noopener">情報を送る（GitHub）</a></p>
+  <p class="small">地図：© OpenStreetMap contributors　／　データ確認日：<span id="aboutChecked"></span></p>
+  <form method="dialog"><button class="btn">閉じる</button></form>
+</dialog>
+
+<script src="vendor/leaflet/leaflet.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
