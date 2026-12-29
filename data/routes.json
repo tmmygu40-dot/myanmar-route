@@ -21254,6 +21254,78 @@
      "stops": [
       "stop_mandalay_thiri_mandala"
      ]
+    },
+    {
+     "title": "回り道（2026年12月の報道）",
+     "steps": [
+      {
+       "from": "マンダレー",
+       "to": "シュエボ",
+       "mode": "回り道",
+       "fare": "迂回の運賃は65,000、90,000、100,000チャット程度（目安）。以前は35,000〜50,000チャット",
+       "time": "丸一日、または1泊2日（目安）",
+       "depart": "マンダレー"
+      }
+     ],
+     "fare": "迂回の運賃は65,000、90,000、100,000チャット程度（目安）。以前は35,000〜50,000チャット",
+     "time": "丸一日、または1泊2日（目安）",
+     "departure": "マンダレー",
+     "notes": [
+      "DVB（2026年12月17日）：マンダレー〜シュエボは、以前は3〜4時間でしたが、戦闘のため直行できず、ザガイン〜アウトウ分岐〜モンユワ〜ミンムー〜ティーサウン、またはアラドー〜ナウンジーアイン〜デパイェイン〜ムーカンジー〜セイッククン方面の回り道になり、丸一日、または1泊2日かかると報じられました。",
+      "Moe Maka（2026年12月29日）は、シュエボ〜マンダレー道路が2026年12月10日から一時閉鎖され、12月28日にも再開していないと伝えています。",
+      "イラワジ（2026年12月16日）は、迂回路も封鎖されたと報じています。回り道が今も通れるかは、出発前に現地で確認してください。",
+      "直行できるという確認ではありません。運休・危険の表示は変えていません。",
+      "料金・時間は目安です。確認日：2026-12-29。",
+      "この行き方はマンダレー出発の報道です。反対向きは現地で確認してください。"
+     ],
+     "caution": "2026年12月、シュエボ方面の道路封鎖と迂回路の封鎖が報じられています。出発前に道路の状況を確認してください。 シュエボ〜マンダレー道路は2026年12月10日から軍事状況により一時閉鎖され、12月28日にも再開していないとの警告が出ています。12月16日の報道では迂回路も封鎖されたとされています。料金や所要時間が大きく変わる可能性があります。出発前に道路の状況を確認してください。",
+     "sources": [
+      {
+       "name": "DVB「ရွှေဘို-မန္တလေး ကားလမ်းပိုင်း စစ်ရေးအခြေအနေကြောင့် ယာဉ်စီးခနှင့် ကုန်တင်ခ မြင့်တက်」（2026年12月17日）",
+       "url": "https://burmese.dvb.no/post/927172",
+       "checked": "2026-12-29",
+       "date": "2026-12-17"
+      },
+      {
+       "name": "Moe Maka「December 29, 2026 (m.CDM Domestic News)」",
+       "url": "https://moemaka.net/eng/2026/12/december-29-2026-m-cdm-domestic-news/",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "The Irrawaddy「Thousands Flee as Myanmar Regime Burns Villages in Push for Key Sagaing Road」（2026年12月16日）",
+       "url": "https://www.irrawaddy.com/news/burma/thousands-flee-as-myanmar-regime-burns-villages-in-push-for-key-sagaing-road.html",
+       "checked": "2026-12-29",
+       "date": "2026-12-16"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "不明",
+     "flag": "new",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [],
+      "source": []
+     },
+     "verification_evidence": [
+      {
+       "name": "DVB「ရွှေဘို-မန္တလေး ကားလမ်းပိုင်း စစ်ရေးအခြေအနေကြောင့် ယာဉ်စီးခနှင့် ကုန်တင်ခ မြင့်တက်」（2026年12月17日）",
+       "url": "https://burmese.dvb.no/post/927172"
+      },
+      {
+       "name": "Moe Maka「December 29, 2026 (m.CDM Domestic News)」",
+       "url": "https://moemaka.net/eng/2026/12/december-29-2026-m-cdm-domestic-news/"
+      },
+      {
+       "name": "The Irrawaddy「Thousands Flee as Myanmar Regime Burns Villages in Push for Key Sagaing Road」（2026年12月16日）",
+       "url": "https://www.irrawaddy.com/news/burma/thousands-flee-as-myanmar-regime-burns-villages-in-push-for-key-sagaing-road.html"
+      }
+     ],
+     "stops": [],
+     "boarding_stops": []
     }
    ],
    "tips": [
@@ -21264,10 +21336,6 @@
       "url": "https://monnews.org/2026/02/11/bus-companies-refuse-tickets-without-recommendation-letters-from-conflict-areas/"
      },
      "date": "2026-02-11",
-     "checked": "2026-12-29"
-    },
-    {
-     "text_ja": "2025年以降の情報が見つからない",
      "checked": "2026-12-29"
     },
     {
@@ -30782,12 +30850,7 @@
      "stops": []
     }
    ],
-   "tips": [
-    {
-     "text_ja": "2025年以降の情報が見つからない",
-     "checked": "2026-12-29"
-    }
-   ]
+   "tips": []
   },
   {
    "from": "yangon",

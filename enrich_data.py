@@ -166,3 +166,8 @@ if __name__ == "__main__" and os.path.exists(_apply21):
 _apply22 = os.path.join(BASE, "data", "research", "round22", "apply_round22.py")
 if __name__ == "__main__" and os.path.exists(_apply22):
     subprocess.run([sys.executable, _apply22], check=True)
+
+# 第23弾：2025〜2026年の情報がある路線の「見つからない」注記を外す。第22弾のあとに当てる。
+_apply23 = os.path.join(BASE, "data", "research", "round23", "apply_round23.py")
+if __name__ == "__main__" and os.path.exists(_apply23):
+    subprocess.run([sys.executable, _apply23], check=True)
