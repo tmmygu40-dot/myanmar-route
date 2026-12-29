@@ -42,7 +42,7 @@
   <span><i class="dot ok-dot"></i>行き方あり</span>
   <span><i class="dot via-dot"></i>乗り換えで行ける</span>
   <span><i class="dot unk-dot"></i>情報未確認</span>
-  <button type="button" id="aboutBtn" class="linkbtn">注意書き・情報を送る</button>
+  <div class="footer-actions"><button type="button" class="btn small-btn report-open">不具合・まちがいを報告</button><button type="button" id="aboutBtn" class="linkbtn">注意書き</button></div>
 </footer>
 
 <dialog id="about">
@@ -50,11 +50,40 @@
   <p id="aboutDisclaimer"></p>
   <p id="aboutSafety"></p>
   <p><a id="aboutSafetyLink" href="#" target="_blank" rel="noopener">外務省の最新の危険情報を見る</a></p>
-  <h3>情報を送る</h3>
-  <p>料金や行き方が違っていたら、教えてください。GitHubのページが開きます（GitHubのアカウントが必要です）。</p>
-  <p><a id="feedbackLink" class="btn" href="#" target="_blank" rel="noopener">情報を送る（GitHub）</a></p>
+  <h3>表示の見方</h3>
+  <p class="status-legend"><span class="vbadge v-ok">運行確認</span> 運行の資料あり<br>
+  <span class="vbadge v-old">古い情報</span> 古い資料<br>
+  <span class="vbadge v-unknown">不明</span> 今の運行は未確認<br>
+  <span class="vbadge v-danger">⚠ 運休/危険</span> 運休、または危険な地域</p>
+  <h3>不具合・まちがいを報告</h3>
+  <p>アプリの不具合や、料金・行き方のまちがいがあれば教えてください。登録やログインは不要です。</p>
+  <p><button type="button" class="btn report-open">不具合・まちがいを報告</button></p>
+  <p><a id="feedbackLink" href="#" target="_blank" rel="noopener">GitHubで報告する（GitHubのアカウントが必要）</a></p>
   <p class="small">地図：© OpenStreetMap contributors　／　データ確認日：<span id="aboutChecked"></span></p>
   <form method="dialog"><button class="btn">閉じる</button></form>
+</dialog>
+
+<dialog id="reportDialog" aria-labelledby="reportTitle">
+  <h2 id="reportTitle">不具合・まちがいを報告</h2>
+  <p>登録やログインはいりません。内容を書いて「メールを作る」を押し、メールの画面で送ってください。</p>
+  <label class="report-label" for="reportKind">種類</label>
+  <select id="reportKind">
+    <option>情報がまちがっている</option>
+    <option>アプリがうまく動かない</option>
+    <option>ご意見・新しい情報</option>
+  </select>
+  <label class="report-label" for="reportText">内容</label>
+  <textarea id="reportText" rows="4" maxlength="800" placeholder="例：料金が変わっていた、画面が開かない など"></textarea>
+  <details><summary>一緒に送る情報を見る</summary><pre id="reportDiagnostics"></pre></details>
+  <p class="small">見ていたページ、場所、経路、端末の情報が自動で入ります。現在地の位置情報は入りません。</p>
+  <div class="report-buttons">
+    <a id="reportMail" class="btn" href="#">メールを作る</a>
+    <button type="button" id="reportCopy" class="btn secondary">内容をコピー</button>
+  </div>
+  <p id="reportCopyMsg" class="small" role="status"></p>
+  <p class="small">メールが開かないときは、内容をコピーして <span id="reportAddress"></span> へ送ってください。</p>
+  <p class="small"><a id="reportGithub" href="#" target="_blank" rel="noopener">別の方法：GitHubで報告する（GitHubのアカウントが必要・内容は誰でも見られます）</a></p>
+  <form method="dialog"><button class="btn secondary">閉じる</button></form>
 </dialog>
 
 <script src="vendor/leaflet/leaflet.js"></script>

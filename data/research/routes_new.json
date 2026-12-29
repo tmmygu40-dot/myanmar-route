@@ -1,0 +1,6185 @@
+{
+ "meta": {
+  "title": "ミャンマー路線 追加調査データ（途中版）",
+  "checked": "2026-12-29",
+  "note": "routes.json と同じ形に、flag（new/correction）、verification_status（運行確認/古い情報/運休/危険/不明）、ticket、boarding_stops を追加。料金・時間はすべて目安。",
+  "disclaimer": "出典の多くは数年前の情報。出発前に現地で確認してください。",
+  "t2_note": "2026-12-29 T-2 で、緯度経度、X・報道での確認、切符の買い方、デルタとチン州のルートを追加。"
+ },
+ "places": [
+  {
+   "id": "katha",
+   "ja": "カタ",
+   "my": "ကသာ",
+   "en": "Katha",
+   "lat": 24.1822,
+   "lng": 96.3306,
+   "kind": "town",
+   "region": "ザガイン地域",
+   "aliases": [
+    "カター"
+   ],
+   "coord_source": "Wikivoyage Katha",
+   "flag": "new"
+  },
+  {
+   "id": "kengtung",
+   "ja": "ケンタン",
+   "my": "ကျိုင်းတုံ",
+   "en": "Kengtung",
+   "lat": 21.2833,
+   "lng": 99.6,
+   "kind": "town",
+   "region": "シャン州",
+   "aliases": [
+    "チャイントン",
+    "Kyaingtong"
+   ],
+   "coord_source": "Wikivoyage Kengtung",
+   "flag": "new"
+  },
+  {
+   "id": "tachileik",
+   "ja": "タチレク",
+   "my": "တာချီလိတ်",
+   "en": "Tachileik",
+   "lat": 20.45,
+   "lng": 99.8833,
+   "kind": "town",
+   "region": "シャン州",
+   "aliases": [
+    "タチレック"
+   ],
+   "coord_source": "Wikivoyage Tachileik",
+   "flag": "new"
+  },
+  {
+   "id": "tamu",
+   "ja": "タム",
+   "my": "တမူး",
+   "en": "Tamu",
+   "lat": 24.219472,
+   "lng": 94.308694,
+   "kind": "town",
+   "region": "ザガイン地域",
+   "aliases": [],
+   "coord_source": "Wikivoyage Tamu",
+   "flag": "new"
+  },
+  {
+   "id": "kalay",
+   "ja": "カレー",
+   "my": "ကလေး",
+   "en": "Kalay",
+   "lat": 23.1958442,
+   "lng": 94.014583,
+   "kind": "town",
+   "region": "ザガイン地域",
+   "aliases": [
+    "Kalaymyo",
+    "カレーミョー"
+   ],
+   "coord_source": "OpenStreetMap Nominatim: place=city 'Kalay' (node 2473890571)。Wikipedia 'Kalay' 23.1944,94.0236 とほぼ一致",
+   "flag": "new"
+  },
+  {
+   "id": "putao",
+   "ja": "プータオ",
+   "my": "ပူတာအို",
+   "en": "Putao",
+   "lat": 27.333056,
+   "lng": 97.4275,
+   "kind": "town",
+   "region": "カチン州",
+   "aliases": [],
+   "coord_source": "Wikivoyage Putao",
+   "flag": "new"
+  },
+  {
+   "id": "shwenyaung",
+   "ja": "シュエニャウン",
+   "my": "ရွှေညောင်",
+   "en": "Shwenyaung",
+   "lat": 20.7614941,
+   "lng": 96.9376843,
+   "kind": "town",
+   "region": "シャン州",
+   "aliases": [],
+   "coord_source": "OpenStreetMap Nominatim: place=town 'Shwenyaung' (node 597415974)",
+   "flag": "new"
+  },
+  {
+   "id": "thazi",
+   "ja": "タジー",
+   "my": "သာစည်",
+   "en": "Thazi",
+   "lat": 20.8506295,
+   "lng": 96.0591951,
+   "kind": "town",
+   "region": "マンダレー地域",
+   "aliases": [],
+   "coord_source": "OpenStreetMap Nominatim: place=town 'Thazi' (node 4821010711)",
+   "flag": "new"
+  },
+  {
+   "id": "aungban",
+   "ja": "アウンバン",
+   "my": "အောင်ပန်း",
+   "en": "Aungban",
+   "lat": 20.6599788,
+   "lng": 96.6329522,
+   "kind": "town",
+   "region": "シャン州",
+   "aliases": [],
+   "coord_source": "OpenStreetMap Nominatim: place=city 'Aungpan' (node 1198370690)。Wikipedia 'Aungban' 20.6667,96.6333 とほぼ一致",
+   "flag": "new"
+  },
+  {
+   "id": "bokpyin",
+   "ja": "ボピィン",
+   "my": "ဘုတ်ပြင်း",
+   "en": "Bokpyin / Bokepyin",
+   "lat": 11.2637031,
+   "lng": 98.7608184,
+   "kind": "town",
+   "region": "タニンダーリ地域",
+   "aliases": [
+    "ボケピン"
+   ],
+   "coord_source": "OpenStreetMap Nominatim: place=town 'Bokepyin' (node 3148245885)。Wikipedia 'Bokepyin' 11.25,98.75 とほぼ一致",
+   "flag": "new"
+  },
+  {
+   "id": "kyauktan",
+   "ja": "チャウタン",
+   "my": "ကျောက်တန်း",
+   "en": "Kyauktan",
+   "lat": 16.63805556,
+   "lng": 96.32277778,
+   "kind": "town",
+   "region": "ヤンゴン地域",
+   "aliases": [],
+   "coord_source": "Wikipedia 'Kyauktan Township' の座標（OSMのチャウタン・ミョーマ市場 16.6327,96.3261 とほぼ一致）",
+   "flag": "new"
+  },
+  {
+   "id": "khanaungto",
+   "ja": "カナウントー",
+   "my": "ခနောင်တို",
+   "en": "Khanaungto",
+   "lat": 16.7664243,
+   "lng": 96.1126671,
+   "kind": "town",
+   "region": "ヤンゴン地域",
+   "aliases": [],
+   "coord_source": "OpenStreetMap Nominatim: セイヂーカナウントー郡区の境界の代表点 (relation 5996821)。町の中心ではなくおおよその位置",
+   "flag": "new"
+  },
+  {
+   "id": "hopin",
+   "ja": "ホーピン",
+   "my": "ဟိုပင်",
+   "en": "Hopin",
+   "lat": 24.9915677,
+   "lng": 96.5279517,
+   "kind": "town",
+   "region": "カチン州",
+   "aliases": [],
+   "coord_source": "OpenStreetMap Nominatim: place=town 'Hopin' (node 4347726673)",
+   "flag": "new"
+  },
+  {
+   "id": "indawgyi",
+   "ja": "インドーチー湖（ロントン）",
+   "my": "အင်းတော်ကြီး",
+   "en": "Indawgyi Lake / Lonton",
+   "lat": 25.0921586,
+   "lng": 96.2872419,
+   "kind": "sight",
+   "region": "カチン州",
+   "aliases": [
+    "ロントン",
+    "Longton"
+   ],
+   "coord_source": "OpenStreetMap Nominatim: place=town 'Indawgyi'（ビルマ語 လုံးတုံး で検索、node 3748684996）。ロントンの集落の位置とみなした",
+   "flag": "new"
+  },
+  {
+   "id": "naba",
+   "ja": "ナバ",
+   "my": "နဘား",
+   "en": "Naba",
+   "lat": 24.252374,
+   "lng": 96.1806713,
+   "kind": "town",
+   "region": "ザガイン地域",
+   "aliases": [],
+   "coord_source": "OpenStreetMap Nominatim: place=village 'Na Bar'（ビルマ語 နဘား、way 869076136）、インドー郡区・カタ地区",
+   "flag": "new"
+  },
+  {
+   "id": "kyaukpyu",
+   "ja": "チャウピュー",
+   "my": "ကျောက်ဖြူ",
+   "en": "Kyaukpyu",
+   "lat": 19.4266675,
+   "lng": 93.5479844,
+   "kind": "town",
+   "region": "ラカイン州",
+   "aliases": [],
+   "coord_source": "OpenStreetMap Nominatim: place=town 'Kyaukpyu' (node 1984103891)。Wikipedia 19.425,93.5315 とほぼ一致",
+   "flag": "new"
+  },
+  {
+   "id": "butbidaung",
+   "ja": "ブーディータウン",
+   "my": "ဘူးသီးတောင်",
+   "en": "Buthidaung",
+   "lat": 20.8747257,
+   "lng": 92.5280099,
+   "kind": "town",
+   "region": "ラカイン州",
+   "aliases": [],
+   "coord_source": "OpenStreetMap Nominatim: place=town 'Buthidaung' (node 4031229436)。Wikipedia 20.8667,92.5333 とほぼ一致",
+   "flag": "new"
+  },
+  {
+   "id": "homalin",
+   "ja": "ホマリン",
+   "my": "ဟုမ္မလင်း",
+   "en": "Homalin",
+   "lat": 24.8688705,
+   "lng": 94.9168779,
+   "kind": "town",
+   "region": "ザガイン地域",
+   "aliases": [],
+   "coord_source": "OpenStreetMap Nominatim: place=town 'Homalin' (node 487433292)。Wikipedia 24.8889,94.9239 とほぼ一致",
+   "flag": "new"
+  },
+  {
+   "id": "kalewa",
+   "ja": "カレーワ",
+   "my": "ကလေးဝ",
+   "en": "Kalewa",
+   "lat": 23.1986756,
+   "lng": 94.3007869,
+   "kind": "town",
+   "region": "ザガイン地域",
+   "aliases": [],
+   "coord_source": "OpenStreetMap Nominatim: place=town 'Kalewa' (node 3800343118)。Wikipedia 23.2133,94.3183 と近い",
+   "flag": "new"
+  },
+  {
+   "id": "hkamti",
+   "ja": "カンティ",
+   "my": "ခန္တီး",
+   "en": "Hkamti",
+   "lat": 26.0021393,
+   "lng": 95.6912728,
+   "kind": "town",
+   "region": "ザガイン地域",
+   "aliases": [],
+   "coord_source": "OpenStreetMap Nominatim: place=town 'Hkamti' (node 4176322910)",
+   "flag": "new"
+  },
+  {
+   "id": "gokteik",
+   "ja": "ゴテック（鉄橋）",
+   "my": "ဂုတ်ထိပ်",
+   "en": "Gokteik",
+   "lat": 22.3417212,
+   "lng": 96.8592827,
+   "kind": "sight",
+   "region": "シャン州",
+   "aliases": [
+    "ゴテイク"
+   ],
+   "coord_source": "OpenStreetMap Nominatim: tourism=attraction 'Gokteik Viaduct' (way 117348531)",
+   "flag": "new"
+  },
+  {
+   "id": "pindaya",
+   "ja": "ピンダヤ",
+   "my": "ပင်းတယ",
+   "en": "Pindaya",
+   "lat": 20.9415263,
+   "lng": 96.6626154,
+   "kind": "town",
+   "region": "シャン州",
+   "aliases": [],
+   "coord_source": "OpenStreetMap Nominatim: place=town 'Pindaya' (node 4807284180)",
+   "flag": "new"
+  },
+  {
+   "id": "inwa",
+   "ja": "インワ",
+   "my": "အင်းဝ",
+   "en": "Inwa",
+   "lat": 21.8583011,
+   "lng": 95.9830438,
+   "kind": "sight",
+   "region": "マンダレー地域",
+   "aliases": [
+    "アワ"
+   ],
+   "coord_source": "OpenStreetMap Nominatim: place=locality 'Inwa' (node 1694613492)。Wikipedia 'Inwa' 21.8578,95.985 とほぼ一致",
+   "flag": "new"
+  },
+  {
+   "id": "mudon",
+   "ja": "ムドン",
+   "my": "မုဒုံ",
+   "en": "Mudon",
+   "lat": 16.2558972,
+   "lng": 97.7292529,
+   "kind": "town",
+   "region": "モン州",
+   "aliases": [],
+   "coord_source": "OpenStreetMap Nominatim: place=town 'Mudon' (node 26576151)。Wikipedia 16.2578,97.7164 と近い",
+   "flag": "new"
+  },
+  {
+   "id": "bogale",
+   "ja": "ボガレ",
+   "my": "ဘိုကလေး",
+   "en": "Bogale",
+   "lat": 16.2905973,
+   "lng": 95.3968502,
+   "kind": "town",
+   "region": "エーヤワディ地域",
+   "aliases": [
+    "ボガレイ"
+   ],
+   "coord_source": "OpenStreetMap Nominatim: place=town 'Bogale'（way 462420052）。Wikipedia 16.2875,95.3978 とほぼ一致",
+   "flag": "new"
+  },
+  {
+   "id": "labutta",
+   "ja": "ラプッタ",
+   "my": "လပွတ္တာ",
+   "en": "Labutta",
+   "lat": 16.1448288,
+   "lng": 94.758597,
+   "kind": "town",
+   "region": "エーヤワディ地域",
+   "aliases": [],
+   "coord_source": "OpenStreetMap Nominatim: place=town 'Labutta'（node 263784856）。Wikipedia 16.1467,94.7611 とほぼ一致",
+   "flag": "new"
+  },
+  {
+   "id": "pyapon",
+   "ja": "ピャポン",
+   "my": "ဖျာပုံ",
+   "en": "Pyapon",
+   "lat": 16.2890879,
+   "lng": 95.6800743,
+   "kind": "town",
+   "region": "エーヤワディ地域",
+   "aliases": [],
+   "coord_source": "OpenStreetMap Nominatim: place=town 'Pyapon'（node 26576231）。Wikipedia 16.2860,95.6658 と近い",
+   "flag": "new"
+  },
+  {
+   "id": "maubin",
+   "ja": "マウビン",
+   "my": "မအူပင်",
+   "en": "Maubin",
+   "lat": 16.733333,
+   "lng": 95.65,
+   "kind": "town",
+   "region": "エーヤワディ地域",
+   "aliases": [
+    "マウピン"
+   ],
+   "coord_source": "OpenStreetMap Nominatim: place=town 'Maubin'（node 26576198）。Wikipedia 'Ma-ubin' 16.73,95.65 と一致",
+   "flag": "new"
+  },
+  {
+   "id": "mawlamyinegyun",
+   "ja": "モーラミャインジュン",
+   "my": "မော်လမြိုင်ကျွန်း",
+   "en": "Mawlamyinegyun",
+   "lat": 16.383333,
+   "lng": 95.266667,
+   "kind": "town",
+   "region": "エーヤワディ地域",
+   "aliases": [],
+   "coord_source": "OpenStreetMap Nominatim: place=town 'Mawlamyinegyunn'（ビルマ語で検索、node 26576166）。Wikipedia 16.3833,95.2667 と一致",
+   "flag": "new"
+  },
+  {
+   "id": "hakha",
+   "ja": "ハッカ",
+   "my": "ဟားခါး",
+   "en": "Hakha",
+   "lat": 22.6427551,
+   "lng": 93.6096217,
+   "kind": "town",
+   "region": "チン州",
+   "aliases": [
+    "ハカ"
+   ],
+   "coord_source": "OpenStreetMap Nominatim: place=city 'Hakha'（node 3689758728）。Wikipedia 22.6455,93.6050 とほぼ一致",
+   "flag": "new"
+  },
+  {
+   "id": "falam",
+   "ja": "ファラム",
+   "my": "ဖလမ်း",
+   "en": "Falam",
+   "lat": 22.9139433,
+   "lng": 93.6790091,
+   "kind": "town",
+   "region": "チン州",
+   "aliases": [],
+   "coord_source": "OpenStreetMap Nominatim: place=town 'Falam'（node 26576168）",
+   "flag": "new"
+  },
+  {
+   "id": "mindat",
+   "ja": "ミンダッ",
+   "my": "မင်းတပ်",
+   "en": "Mindat",
+   "lat": 21.371757,
+   "lng": 93.973654,
+   "kind": "town",
+   "region": "チン州",
+   "aliases": [],
+   "coord_source": "OpenStreetMap Nominatim: place=town 'Mindat'（node 4815806920）",
+   "flag": "new"
+  },
+  {
+   "id": "kanpetlet",
+   "ja": "カンペレッ",
+   "my": "ကန်ပက်လက်",
+   "en": "Kanpetlet",
+   "lat": 21.2,
+   "lng": 94.01666667,
+   "kind": "town",
+   "region": "チン州",
+   "aliases": [
+    "カンペレット"
+   ],
+   "coord_source": "Wikipedia 'Kanpetlet' の座標",
+   "flag": "new"
+  },
+  {
+   "id": "tedim",
+   "ja": "ティディム",
+   "my": "တီးတိန်",
+   "en": "Tedim",
+   "lat": 23.3755955,
+   "lng": 93.655654,
+   "kind": "town",
+   "region": "チン州",
+   "aliases": [],
+   "coord_source": "OpenStreetMap Nominatim: place=town 'Tedim'（node 3690186700）",
+   "flag": "new"
+  }
+ ],
+ "stops": [
+  {
+   "id": "stop_yangon_aung_mingalar",
+   "name": "アウンミンガラー・ハイウェイ・バスステーション",
+   "name_my": "အောင်မင်္ဂလာ အဝေးပြေး",
+   "lat": 16.9305179,
+   "lng": 96.1558296,
+   "city": "yangon",
+   "kind": "stop",
+   "type": "stop",
+   "serves": "バガン、カロー、マンダレー、タウンジー、バゴー、パアン、モーラミャイン、ピィ、ラシオ方面",
+   "source": {
+    "name": "Wikivoyage「Yangon」",
+    "url": "https://en.wikivoyage.org/wiki/Yangon"
+   },
+   "coord_source": "OpenStreetMap Nominatim: 'Aung Mingalar Highway Bus Terminal' (node 6712972085)"
+  },
+  {
+   "id": "stop_yangon_hlaing_thar_yar",
+   "name": "ラインタヤー・バスステーション（ダゴン・エーヤー・ハイウェイ・バスステーション）",
+   "name_my": "လှိုင်သာယာ အဝေးပြေး",
+   "lat": 16.8794876,
+   "lng": 96.0248277,
+   "city": "yangon",
+   "kind": "stop",
+   "type": "stop",
+   "serves": "パテイン、チャウター、グエサウン、チャイティーヨー、モーラミャイン、シットウェ、タンドウェ方面",
+   "source": {
+    "name": "Wikivoyage「Yangon」",
+    "url": "https://en.wikivoyage.org/wiki/Yangon"
+   },
+   "coord_source": "OpenStreetMap Nominatim: bus_station 'Dagon Ayeyar'（ラインタヤー西、way 252276601）"
+  },
+  {
+   "id": "stop_yangon_central_station",
+   "name": "ヤンゴン中央駅",
+   "name_my": "ရန်ကုန်ဘူတာကြီး",
+   "lat": 16.7816106,
+   "lng": 96.1612804,
+   "city": "yangon",
+   "kind": "stop",
+   "type": "stop",
+   "serves": "列車（マンダレー、ピィ、モーラミャイン、バガン方面）",
+   "source": {
+    "name": "Wikivoyage「Yangon」",
+    "url": "https://en.wikivoyage.org/wiki/Yangon"
+   },
+   "coord_source": "OpenStreetMap Nominatim: 'Yangon Central Railway Station' (way 102685394)"
+  },
+  {
+   "id": "stop_yangon_advance_booking",
+   "name": "ヤンゴン鉄道 事前予約窓口（ボージョーアウンサン通り、サクラタワー向かい）",
+   "name_my": null,
+   "lat": null,
+   "lng": null,
+   "city": "yangon",
+   "kind": "stop",
+   "type": "stop",
+   "serves": "列車の切符（1〜3日前、7:00〜15:00）",
+   "source": {
+    "name": "The Man in Seat 61「Train travel in Myanmar」（2024年1月8日以降更新なし。2026年の注意書きあり）",
+    "url": "https://www.seat61.com/Burma.htm"
+   },
+   "coord_source": "未取得：事前予約窓口そのものは見つからず。近くのサクラタワーは 16.7790441, 96.1593809（OSM）だが、窓口の位置ではないので入れない"
+  },
+  {
+   "id": "stop_yangon_pansodan_jetty",
+   "name": "パンソーダン船着き場",
+   "name_my": null,
+   "lat": 16.76822,
+   "lng": 96.1617,
+   "city": "yangon",
+   "kind": "stop",
+   "type": "stop",
+   "serves": "ダラ行きフェリー",
+   "source": {
+    "name": "ミャンマー内陸水運公社（IWT）公式「Delta Division」",
+    "url": "https://www.iwt.gov.mm/en/delta_division"
+   },
+   "coord_source": "Wikivoyage「Yangon」の地図マーカー 'Nan Thida Ferry Terminal and Pansodan Ferry Terminal'（パンソーダン通りとストランド通りの角）"
+  },
+  {
+   "id": "stop_dala_jetty",
+   "name": "ダラ船着き場",
+   "name_my": null,
+   "lat": 16.7627205,
+   "lng": 96.1566348,
+   "city": "dalah",
+   "kind": "stop",
+   "type": "stop",
+   "serves": "ヤンゴン行きフェリー",
+   "source": {
+    "name": "ミャンマー内陸水運公社（IWT）公式「Delta Division」",
+    "url": "https://www.iwt.gov.mm/en/delta_division"
+   },
+   "coord_source": "OpenStreetMap Nominatim: ferry_terminal 'Dala Ferry Station'（ダラ側、node 4900815130）"
+  },
+  {
+   "id": "stop_yangon_lanthit_jetty",
+   "name": "ランティット（モータン）船着き場",
+   "name_my": null,
+   "lat": 16.772442,
+   "lng": 96.1418934,
+   "city": "yangon",
+   "kind": "stop",
+   "type": "stop",
+   "serves": "カナウントー行きフェリー（運休中）、ピィ・デルタ方面の船",
+   "source": {
+    "name": "ミャンマー内陸水運公社（IWT）公式「Delta Division」",
+    "url": "https://www.iwt.gov.mm/en/delta_division1"
+   },
+   "coord_source": "OpenStreetMap Nominatim: ferry_terminal 'Lan Thit Jetty'（node 4954593084）"
+  },
+  {
+   "id": "stop_yangon_sawbwagyigone",
+   "name": "ソーボーヂーゴン・バスステーション（空港近く）",
+   "name_my": null,
+   "lat": null,
+   "lng": null,
+   "city": "yangon",
+   "kind": "stop",
+   "type": "stop",
+   "serves": "バゴー行きの安いバス",
+   "source": {
+    "name": "Wikivoyage「Bago (Myanmar)」",
+    "url": "https://en.wikivoyage.org/wiki/Bago_(Myanmar)"
+   },
+   "coord_source": "未取得：ソーボーヂーゴン地区の 'A Way Pyayy (Highway)' バス停（16.8885348, 96.1228961）は見つかったが、バスステーション本体か確信できないので入れない"
+  },
+  {
+   "id": "stop_mandalay_kywe_se_kan",
+   "name": "マンダレー ハイウェイ・バスステーション（チャンミャシュエピィ／チュエセカン）",
+   "name_my": null,
+   "lat": 21.924408,
+   "lng": 96.0875736,
+   "city": "mandalay",
+   "kind": "stop",
+   "type": "stop",
+   "serves": "長距離バス",
+   "source": {
+    "name": "Wikivoyage「Mandalay」",
+    "url": "https://en.wikivoyage.org/wiki/Mandalay"
+   },
+   "coord_source": "OpenStreetMap Nominatim: 'Chan Mya Shwe Pyi (Kwe Se Kan) bus station'（node 5276942022）"
+  },
+  {
+   "id": "stop_mandalay_station",
+   "name": "マンダレー中央駅",
+   "name_my": null,
+   "lat": 21.9768661,
+   "lng": 96.0860706,
+   "city": "mandalay",
+   "kind": "stop",
+   "type": "stop",
+   "serves": "列車（切符は2階の窓口）",
+   "source": {
+    "name": "The Man in Seat 61「Train travel in Myanmar」（2024年1月8日以降更新なし。2026年の注意書きあり）",
+    "url": "https://www.seat61.com/Burma.htm"
+   },
+   "coord_source": "OpenStreetMap Nominatim: 'Mandalay Railway Station' (way 963608868)"
+  },
+  {
+   "id": "stop_mandalay_gawwein_jetty",
+   "name": "マンダレー ゴーウェイン船着き場",
+   "name_my": null,
+   "lat": 21.9712201,
+   "lng": 96.0559382,
+   "city": "mandalay",
+   "kind": "stop",
+   "type": "stop",
+   "serves": "バガン・バモー方面の船",
+   "source": {
+    "name": "Wikivoyage「Bagan」",
+    "url": "https://en.wikivoyage.org/wiki/Bagan"
+   },
+   "coord_source": "OpenStreetMap Nominatim: ferry_terminal 'GAW WEIN JETTY'（node 5801873753）"
+  },
+  {
+   "id": "stop_mandalay_pyi_gyi_myat_shin",
+   "name": "ピィヂーミャッシン・バスステーション（マンダレー）",
+   "name_my": null,
+   "lat": 21.9636073,
+   "lng": 96.1141237,
+   "city": "mandalay",
+   "kind": "stop",
+   "type": "stop",
+   "serves": "シーポー方面バス",
+   "source": {
+    "name": "Wikivoyage「Hsipaw」",
+    "url": "https://en.wikivoyage.org/wiki/Hsipaw"
+   },
+   "coord_source": "OpenStreetMap Nominatim: 'Pyi Gyi Myat Shin Bus Terminal'（way 264407469）"
+  },
+  {
+   "id": "stop_nyaung_u_jetty",
+   "name": "ニャウンウー船着き場（バガン）",
+   "name_my": null,
+   "lat": 21.2083929,
+   "lng": 94.9154751,
+   "city": "bagan",
+   "kind": "stop",
+   "type": "stop",
+   "serves": "マンダレー方面の船",
+   "source": {
+    "name": "Wikivoyage「Bagan」",
+    "url": "https://en.wikivoyage.org/wiki/Bagan"
+   },
+   "coord_source": "OpenStreetMap Nominatim: 'Nyaung U Jetty'（node 253298357）。Wikivoyage「Bagan」マーカー 21.208326,94.916266 とほぼ一致"
+  },
+  {
+   "id": "stop_bagan_shwe_pyi_bus",
+   "name": "バガン シュエピィ・ハイウェイ・バスステーション",
+   "name_my": null,
+   "lat": 21.1577419,
+   "lng": 94.931985,
+   "city": "bagan",
+   "kind": "stop",
+   "type": "stop",
+   "serves": "長距離バス",
+   "source": {
+    "name": "Wikivoyage「Bagan」",
+    "url": "https://en.wikivoyage.org/wiki/Bagan"
+   },
+   "coord_source": "OpenStreetMap Nominatim: 'Bagan Shwe Pyi Highway Bus Terminal'（way 722660017）"
+  },
+  {
+   "id": "stop_pathein_highway_bus",
+   "name": "パテイン ハイウェイ・バスステーション",
+   "name_my": null,
+   "lat": 16.792542,
+   "lng": 94.763694,
+   "city": "pathein",
+   "kind": "stop",
+   "type": "stop",
+   "serves": "ガティンジャン・ヤンゴン方面",
+   "source": {
+    "name": "Wikivoyage「Pathein」",
+    "url": "https://en.wikivoyage.org/wiki/Pathein"
+   },
+   "coord_source": "Wikivoyage「Pathein」の地図マーカー 'Highway Bus Station'"
+  },
+  {
+   "id": "stop_pathein_city_bus",
+   "name": "パテイン 市内バス乗り場（シュエモードー・パゴダ近く）",
+   "name_my": null,
+   "lat": 16.781129,
+   "lng": 94.733533,
+   "city": "pathein",
+   "kind": "stop",
+   "type": "stop",
+   "serves": "グエサウン・チャウター方面",
+   "source": {
+    "name": "Wikivoyage「Pathein」",
+    "url": "https://en.wikivoyage.org/wiki/Pathein"
+   },
+   "coord_source": "Wikivoyage「Pathein」の地図マーカー 'City Bus Station'"
+  },
+  {
+   "id": "stop_pyay_station",
+   "name": "ピィ駅",
+   "name_my": null,
+   "lat": 18.8205116,
+   "lng": 95.216673,
+   "city": "pyay",
+   "kind": "stop",
+   "type": "stop",
+   "serves": "列車",
+   "source": {
+    "name": "Wikivoyage「Pyay」",
+    "url": "https://en.wikivoyage.org/wiki/Pyay"
+   },
+   "coord_source": "OpenStreetMap Nominatim: railway=station 'Pyay'（node 2710540675）。Wikivoyage「Pyay」マーカー 18.820414,95.216469 とほぼ一致"
+  },
+  {
+   "id": "stop_pyay_highway_bus",
+   "name": "ピィ ハイウェイ・バスステーション（駅の東 約4km）",
+   "name_my": null,
+   "lat": 18.8186447,
+   "lng": 95.2496333,
+   "city": "pyay",
+   "kind": "stop",
+   "type": "stop",
+   "serves": "長距離バス",
+   "source": {
+    "name": "Wikivoyage「Pyay」",
+    "url": "https://en.wikivoyage.org/wiki/Pyay"
+   },
+   "coord_source": "OpenStreetMap Nominatim: 'Highway bus station pyay'（node 4391647389）"
+  },
+  {
+   "id": "stop_hpa_an_clock_tower",
+   "name": "パアン 時計塔（交通の中心）",
+   "name_my": null,
+   "lat": 16.8890052,
+   "lng": 97.634453,
+   "city": "hpa_an",
+   "kind": "stop",
+   "type": "stop",
+   "serves": "乗り合いタクシー・バス",
+   "source": {
+    "name": "Wikivoyage「Hpa-an」",
+    "url": "https://en.wikivoyage.org/wiki/Hpa-an"
+   },
+   "coord_source": "OpenStreetMap Nominatim: 'Hpa-an clock tower'（way 453582346）"
+  },
+  {
+   "id": "stop_mawlamyine_bus",
+   "name": "モーラミャイン バスステーション（マウン通り）",
+   "name_my": null,
+   "lat": 16.4783642,
+   "lng": 97.6324906,
+   "city": "mawlamyine",
+   "kind": "stop",
+   "type": "stop",
+   "serves": "長距離バス",
+   "source": {
+    "name": "Wikivoyage「Mawlamyine」",
+    "url": "https://en.wikivoyage.org/wiki/Mawlamyine"
+   },
+   "coord_source": "OpenStreetMap Nominatim: 'Highway Bus Station'（ミョーシャウン通り、way 283435028）。Wikivoyage「Mawlamyine」マーカー 'The main bus station' 16.47838,97.6327 とほぼ一致"
+  },
+  {
+   "id": "stop_ye_bus",
+   "name": "イェー バスステーション",
+   "name_my": null,
+   "lat": 15.254647,
+   "lng": 97.870236,
+   "city": "ye",
+   "kind": "stop",
+   "type": "stop",
+   "serves": "モーラミャイン方面",
+   "source": {
+    "name": "Wikivoyage「Ye」",
+    "url": "https://en.wikivoyage.org/wiki/Ye"
+   },
+   "coord_source": "OpenStreetMap Nominatim: 'Ye Bus Station'（node 3016173955）"
+  },
+  {
+   "id": "stop_naypyidaw_myoma",
+   "name": "ネピドー ミョーマ・バスステーション",
+   "name_my": null,
+   "lat": 19.7521738,
+   "lng": 96.0914933,
+   "city": "naypyidaw",
+   "kind": "stop",
+   "type": "stop",
+   "serves": "ヤンゴン方面バス",
+   "source": {
+    "name": "Wikivoyage「Naypyidaw」",
+    "url": "https://en.wikivoyage.org/wiki/Naypyidaw"
+   },
+   "coord_source": "OpenStreetMap Nominatim: 'Myoma Bus station Naypyitaw'（node 6576167688）"
+  },
+  {
+   "id": "stop_loikaw_bus",
+   "name": "ロイコー バスステーション",
+   "name_my": null,
+   "lat": 19.6971986,
+   "lng": 97.2131029,
+   "city": "loikaw",
+   "kind": "stop",
+   "type": "stop",
+   "serves": "カロー・タウンジー方面",
+   "source": {
+    "name": "Wikivoyage「Loikaw」",
+    "url": "https://en.wikivoyage.org/wiki/Loikaw"
+   },
+   "coord_source": "OpenStreetMap Nominatim: 'Loikaw Bus Terminal'（node 4133829016）"
+  },
+  {
+   "id": "stop_kalaw_bus",
+   "name": "カロー 中央バス乗り場",
+   "name_my": null,
+   "lat": null,
+   "lng": null,
+   "city": "kalaw",
+   "kind": "stop",
+   "type": "stop",
+   "serves": "バス",
+   "source": {
+    "name": "Wikivoyage「Kalaw」",
+    "url": "https://en.wikivoyage.org/wiki/Kalaw"
+   },
+   "coord_source": "未取得：カローの中央バス乗り場は見つからず（JJ/Pine City の乗り場はあるが同じ場所か不明）"
+  },
+  {
+   "id": "stop_kinpun_truck",
+   "name": "キンプン トラック乗り場",
+   "name_my": null,
+   "lat": 17.4003121,
+   "lng": 97.0778784,
+   "city": "kinpun",
+   "kind": "stop",
+   "type": "stop",
+   "serves": "ゴールデンロックへのトラック",
+   "source": {
+    "name": "Wikivoyage「Kyaiktiyo」",
+    "url": "https://en.wikivoyage.org/wiki/Kyaiktiyo"
+   },
+   "coord_source": "OpenStreetMap Nominatim: 'Kinpun Base Bus Station - Truck station'（node 1946810043）。Wikivoyage「Kyaiktiyo」マーカー 'Kinpun Truck Station' 17.400380,97.077834 とほぼ一致"
+  },
+  {
+   "id": "stop_sittwe_bus",
+   "name": "シットウェ バスステーション（町から約4km）",
+   "name_my": null,
+   "lat": 20.1519955,
+   "lng": 92.8726823,
+   "city": "sittwe",
+   "kind": "stop",
+   "type": "stop",
+   "serves": "ミャウー方面",
+   "source": {
+    "name": "Wikivoyage「Sittwe」",
+    "url": "https://en.wikivoyage.org/wiki/Sittwe"
+   },
+   "coord_source": "OpenStreetMap Nominatim: bus_station 'Bus and minibus to Mrauk U and Yangon'（シットウェ、node 4303580894）"
+  },
+  {
+   "id": "stop_mrauk_u_bus",
+   "name": "ミャウー ハイウェイ・バスステーション（町の北西2km）",
+   "name_my": null,
+   "lat": 20.6108702,
+   "lng": 93.1767064,
+   "city": "mrauk_u",
+   "kind": "stop",
+   "type": "stop",
+   "serves": "長距離バス",
+   "source": {
+    "name": "Wikivoyage「Mrauk U」",
+    "url": "https://en.wikivoyage.org/wiki/Mrauk_U"
+   },
+   "coord_source": "OpenStreetMap Nominatim: 'Bus station'（ミャウー、node 3058559045）"
+  },
+  {
+   "id": "stop_thandwe_bus",
+   "name": "タンドウェ バスステーション",
+   "name_my": null,
+   "lat": 18.470661,
+   "lng": 94.3719883,
+   "city": "thandwe",
+   "kind": "stop",
+   "type": "stop",
+   "serves": "長距離バス",
+   "source": {
+    "name": "Wikivoyage「Thandwe」",
+    "url": "https://en.wikivoyage.org/wiki/Thandwe"
+   },
+   "coord_source": "OpenStreetMap Nominatim: 'Thandwe bus station'（node 7208733789）"
+  }
+ ],
+ "routes": [
+  {
+   "from": "yangon",
+   "to": "dalah",
+   "both": true,
+   "options": [
+    {
+     "title": "フェリー（IWT公式時刻表）",
+     "steps": [
+      {
+       "from": "ヤンゴン（パンソーダン船着き場）",
+       "to": "ダラ",
+       "mode": "フェリー",
+       "fare": null,
+       "time": "約10分",
+       "depart": "パンソーダン船着き場"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": "パンソーダン船着き場",
+     "notes": [
+      "IWT公式：毎日41便。パンソーダン発 6:00〜19:00は20分おき、最終19:45。ダラ発は5:30〜19:00。",
+      "料金は公式ページに記載なし（既存データの往復4,000チャットは別出典）。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "ミャンマー内陸水運公社（IWT）公式「Myitwa (Delta) Division 時刻表（ページ日付 2026-12-28）」",
+       "url": "https://www.iwt.gov.mm/en/delta_division"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "運行確認",
+     "ticket": {
+      "where_to_buy": "船着き場の窓口、または乗船時",
+      "how": "窓口で切符を買うか乗船時に払う（詳細は出典に記載なし）",
+      "advance_needed": false,
+      "notes": null,
+      "source": [
+       {
+        "name": "ミャンマー内陸水運公社（IWT）公式「Delta Division」",
+        "url": "https://www.iwt.gov.mm/en/delta_division"
+       }
+      ]
+     },
+     "boarding_stops": [
+      "stop_yangon_pansodan_jetty",
+      "stop_dala_jetty"
+     ]
+    }
+   ],
+   "flag": "correction",
+   "region": "ヤンゴン地域"
+  },
+  {
+   "from": "yangon",
+   "to": "khanaungto",
+   "both": true,
+   "options": [
+    {
+     "title": "フェリー（現在運休）",
+     "steps": [
+      {
+       "from": "ヤンゴン（ランティット船着き場）",
+       "to": "カナウントー",
+       "mode": "フェリー",
+       "fare": null,
+       "time": null
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": "ランティット（モータン）船着き場",
+     "notes": [
+      "IWT公式：Yangon-Khanaungto は毎日1便（週末除く）だったが、「Services routes are temporarily closed.」（一時運休）と表示（ページ日付 2026-12-28）。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "ミャンマー内陸水運公社（IWT）公式「Myitwa (Delta) Division（2026-12-28）」",
+       "url": "https://www.iwt.gov.mm/en/delta_division"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "運休/危険",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": null,
+      "source": []
+     },
+     "boarding_stops": []
+    }
+   ],
+   "flag": "new",
+   "region": "ヤンゴン地域"
+  },
+  {
+   "from": "thanlyin",
+   "to": "kyauktan",
+   "both": true,
+   "options": [
+    {
+     "title": "渡し船",
+     "steps": [
+      {
+       "from": "タンリン",
+       "to": "チャウタン",
+       "mode": "船",
+       "fare": "1,500チャット",
+       "time": "数分"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [
+      "古い情報です（出典は数年前のもの）。今の料金・時刻とは違う可能性があります。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "Wikivoyage「Thanlyin」",
+       "url": "https://en.wikivoyage.org/wiki/Thanlyin"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "古い情報",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": null,
+      "source": []
+     },
+     "boarding_stops": []
+    }
+   ],
+   "flag": "new",
+   "region": "ヤンゴン地域"
+  },
+  {
+   "from": "pathein",
+   "to": "ngathaingchaung",
+   "both": true,
+   "options": [
+    {
+     "title": "バス（エアコンなし）",
+     "steps": [
+      {
+       "from": "パテイン（ハイウェイ・バスステーション）",
+       "to": "ガティンジャン",
+       "mode": "バス",
+       "fare": "1,500チャット",
+       "time": "約3時間",
+       "depart": "パテイン ハイウェイ・バスステーション",
+       "note": "9:30発"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": "パテイン ハイウェイ・バスステーション",
+     "notes": [
+      "ンガパリ方面へ行く途中の乗り換え地点。ガティンジャンでは大きな橋を渡って西へ約300m、町の端からンガパリ行きのエアコンバスを拾える。",
+      "古い情報です（出典は数年前のもの）。今の料金・時刻とは違う可能性があります。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "Wikivoyage「Thandwe」",
+       "url": "https://en.wikivoyage.org/wiki/Thandwe"
+      },
+      {
+       "name": "Wikivoyage「Pathein」",
+       "url": "https://en.wikivoyage.org/wiki/Pathein"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "古い情報",
+     "ticket": {
+      "where_to_buy": "パテイン ハイウェイ・バスステーションの窓口",
+      "how": null,
+      "advance_needed": null,
+      "notes": "買い方の詳しい記載は出典になし。",
+      "source": [
+       {
+        "name": "Wikivoyage「Pathein」",
+        "url": "https://en.wikivoyage.org/wiki/Pathein"
+       }
+      ]
+     },
+     "boarding_stops": [
+      "stop_pathein_highway_bus"
+     ]
+    }
+   ],
+   "flag": "new",
+   "region": "エーヤワディ地域"
+  },
+  {
+   "from": "ngathaingchaung",
+   "to": "thandwe",
+   "both": true,
+   "options": [
+    {
+     "title": "エアコンバス（ヤンゴン発の通過便）",
+     "steps": [
+      {
+       "from": "ガティンジャン",
+       "to": "タンドウェ",
+       "mode": "バス",
+       "fare": null,
+       "time": null
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [
+      "ヤンゴンから来る便が通るので、手を挙げて止める。パテイン→タンドウェ全体で12〜21時間、8,500〜12,000チャット（Thandwe）。",
+      "古い情報です（出典は数年前のもの）。今の料金・時刻とは違う可能性があります。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "Wikivoyage「Thandwe」",
+       "url": "https://en.wikivoyage.org/wiki/Thandwe"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "古い情報",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": null,
+      "source": []
+     },
+     "boarding_stops": []
+    }
+   ],
+   "flag": "new",
+   "region": "エーヤワディ地域"
+  },
+  {
+   "from": "pathein",
+   "to": "thandwe",
+   "both": true,
+   "options": [
+    {
+     "title": "ガティンジャンで乗り換え",
+     "steps": [
+      {
+       "from": "パテイン",
+       "to": "ガティンジャン",
+       "mode": "バス",
+       "fare": "1,500チャット",
+       "time": "約3時間"
+      },
+      {
+       "from": "ガティンジャン",
+       "to": "タンドウェ",
+       "mode": "バス（通過便）",
+       "fare": null,
+       "time": null
+      }
+     ],
+     "fare": "全体 8,500〜12,000チャット",
+     "time": "全体 12〜21時間",
+     "departure": null,
+     "notes": [
+      "古い情報です（出典は数年前のもの）。今の料金・時刻とは違う可能性があります。"
+     ],
+     "caution": "タンドウェ地区は外務省レベル3（戒厳令地区）。ラカイン方面は危険。",
+     "sources": [
+      {
+       "name": "Wikivoyage「Thandwe」",
+       "url": "https://en.wikivoyage.org/wiki/Thandwe"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "古い情報",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": null,
+      "source": []
+     },
+     "boarding_stops": []
+    }
+   ],
+   "flag": "new",
+   "region": "エーヤワディ地域"
+  },
+  {
+   "from": "hinthada",
+   "to": "pathein",
+   "both": true,
+   "options": [
+    {
+     "title": "列車（ヒンタダ〜パテイン）",
+     "steps": [
+      {
+       "from": "ヒンタダ",
+       "to": "パテイン",
+       "mode": "列車",
+       "fare": null,
+       "time": null
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [
+      "Wikivoyage Pathein：パテイン行きの列車はチャンキン（Kyankin）またはヒンタダから出る。ピィからは列車がエーヤワディ川を渡らないため、チャンキンかヒンタダまで別の移動が必要。料金・時刻は記載なし。",
+      "古い情報です（出典は数年前のもの）。今の料金・時刻とは違う可能性があります。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "Wikivoyage「Pathein」",
+       "url": "https://en.wikivoyage.org/wiki/Pathein"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "古い情報",
+     "ticket": {
+      "where_to_buy": "出発する駅の窓口（ヤンゴンでは事前予約窓口＝ボージョーアウンサン通り、サクラタワー向かい）",
+      "how": "駅の窓口で事前に買う（Wikivoyage）。",
+      "advance_needed": null,
+      "notes": "外国人には安全上の理由で列車の切符を売っていないとの報告あり（Seat61、2026年）。要確認。",
+      "source": [
+       {
+        "name": "The Man in Seat 61「Train travel in Myanmar」（2024年1月8日以降更新なし。2026年の注意書きあり）",
+        "url": "https://www.seat61.com/Burma.htm"
+       }
+      ]
+     },
+     "boarding_stops": []
+    }
+   ],
+   "flag": "new",
+   "region": "エーヤワディ地域"
+  },
+  {
+   "from": "pyay",
+   "to": "pathein",
+   "both": true,
+   "options": [
+    {
+     "title": "列車＋現地の移動（既存ルートの補足）",
+     "steps": [
+      {
+       "from": "ピィ",
+       "to": "ヒンタダまたはチャンキン",
+       "mode": "列車",
+       "fare": "2,000チャット（ピィ発5:30）",
+       "time": null
+      },
+      {
+       "from": "ヒンタダまたはチャンキン",
+       "to": "パテイン",
+       "mode": "列車",
+       "fare": null,
+       "time": null
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [
+      "既存の pyay→pathein はバスのみ。列車はピィ発5:30、2,000チャットでヒンタダ・チャンキンに止まるが、ピィ〜チャンキン間は川を渡れないので現地の移動か船が必要。",
+      "古い情報です（出典は数年前のもの）。今の料金・時刻とは違う可能性があります。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "Wikivoyage「Pyay」",
+       "url": "https://en.wikivoyage.org/wiki/Pyay"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "古い情報",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": null,
+      "source": []
+     },
+     "boarding_stops": []
+    }
+   ],
+   "flag": "correction",
+   "region": "エーヤワディ地域"
+  },
+  {
+   "from": "yangon",
+   "to": "pyay",
+   "both": true,
+   "options": [
+    {
+     "title": "新しいエアコン列車 DEMU（73列車）",
+     "steps": [
+      {
+       "from": "ヤンゴン中央駅",
+       "to": "ピィ",
+       "mode": "列車（DEMU）",
+       "fare": "アッパー 20,000チャット／ファースト 15,000チャット",
+       "time": "約6時間",
+       "depart": "ヤンゴン中央駅 5:30発"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": "ヤンゴン中央駅",
+     "notes": [
+      "2026年7月31日運行開始。毎日1往復。帰りはピィ13:00発、ヤンゴン19:00着（74列車）。途中停車：タニンゴン、タヤワディ、レパダン、ミンフラ、チャウピンガウ、ナタリン、パウンデー。",
+      "既存データの列車（アッパー3,900／オーディナリー1,950チャット）は古い普通列車の料金。DEMUは別料金。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "Eleven Media「Modern air-conditioned DEMU train begins service on Yangon–Pyay railway line（2026年8月1日）」",
+       "url": "https://elevenmyanmar.com/news/modern-air-conditioned-demu-train-begins-service-on-yangon-pyay-railway-line"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "運行確認",
+     "ticket": {
+      "where_to_buy": "駅の窓口、またはオンライン乗車券システム ORTP",
+      "how": "記事によると既存の急行71/72列車はORTPで、全区間は7日前から、途中駅間は5日前から買える。DEMUの買い方は記事に記載なし。",
+      "advance_needed": null,
+      "notes": "外国人への販売制限の報告あり（Seat61）。要確認。",
+      "source": [
+       {
+        "name": "Eleven Media「Eleven 2026-08-01」",
+        "url": "https://elevenmyanmar.com/news/modern-air-conditioned-demu-train-begins-service-on-yangon-pyay-railway-line"
+       },
+       {
+        "name": "The Man in Seat 61「Train travel in Myanmar」（2024年1月8日以降更新なし。2026年の注意書きあり）",
+        "url": "https://www.seat61.com/Burma.htm"
+       }
+      ]
+     },
+     "boarding_stops": [
+      "stop_yangon_central_station",
+      "stop_pyay_station"
+     ]
+    }
+   ],
+   "flag": "correction",
+   "region": "バゴー地域"
+  },
+  {
+   "from": "yangon",
+   "to": "bago",
+   "both": true,
+   "options": [
+    {
+     "title": "安い市内バス経由（51番→ソーボーヂーゴン）",
+     "steps": [
+      {
+       "from": "ヤンゴン（ピィ通り）",
+       "to": "ソーボーヂーゴン・バスステーション（空港近く）",
+       "mode": "市内バス51番",
+       "fare": null,
+       "time": null
+      },
+      {
+       "from": "ソーボーヂーゴン",
+       "to": "バゴー",
+       "mode": "バス",
+       "fare": "1,000チャット",
+       "time": "1〜2時間"
+      }
+     ],
+     "fare": "約1,000チャット",
+     "time": "1〜2時間",
+     "departure": null,
+     "notes": [
+      "アウンミンガラー発のバス（3,000チャット）より安い。ストランド通りとスーレーパゴダ通りの角からもバゴー行きが出る。",
+      "古い情報です（出典は数年前のもの）。今の料金・時刻とは違う可能性があります。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "Wikivoyage「Bago (Myanmar)」",
+       "url": "https://en.wikivoyage.org/wiki/Bago_(Myanmar)"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "古い情報",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": null,
+      "source": []
+     },
+     "boarding_stops": []
+    }
+   ],
+   "flag": "correction",
+   "region": "バゴー地域"
+  },
+  {
+   "from": "bago",
+   "to": "mawlamyine",
+   "both": true,
+   "options": [
+    {
+     "title": "エアコンバス",
+     "steps": [
+      {
+       "from": "バゴー",
+       "to": "モーラミャイン",
+       "mode": "バス",
+       "fare": "5,000〜10,000チャット",
+       "time": null,
+       "depart": "バゴー ハイウェイ・バスステーション",
+       "note": "7:00、8:00、9:00、12:30"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [
+      "古い情報です（出典は数年前のもの）。今の料金・時刻とは違う可能性があります。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "Wikivoyage「Bago (Myanmar)」",
+       "url": "https://en.wikivoyage.org/wiki/Bago_(Myanmar)"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "古い情報",
+     "ticket": {
+      "where_to_buy": "バゴー ハイウェイ・バスステーションの窓口",
+      "how": null,
+      "advance_needed": null,
+      "notes": "買い方の詳しい記載は出典になし。",
+      "source": [
+       {
+        "name": "Wikivoyage「Bago (Myanmar)」",
+        "url": "https://en.wikivoyage.org/wiki/Bago_(Myanmar)"
+       }
+      ]
+     },
+     "boarding_stops": []
+    },
+    {
+     "title": "列車",
+     "steps": [
+      {
+       "from": "バゴー",
+       "to": "モーラミャイン",
+       "mode": "列車",
+       "fare": "アッパー 3,150チャット",
+       "time": "約7時間15分"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [
+      "モーラミャイン発 8:00、19:30、20:55 の列車がチャイトーを通る。",
+      "古い情報です（出典は数年前のもの）。今の料金・時刻とは違う可能性があります。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "Wikivoyage「Bago (Myanmar)」",
+       "url": "https://en.wikivoyage.org/wiki/Bago_(Myanmar)"
+      },
+      {
+       "name": "The Man in Seat 61「Train travel in Myanmar」（2024年1月8日以降更新なし。2026年の注意書きあり）",
+       "url": "https://www.seat61.com/Burma.htm"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "古い情報",
+     "ticket": {
+      "where_to_buy": "出発する駅の窓口（ヤンゴンでは事前予約窓口＝ボージョーアウンサン通り、サクラタワー向かい）",
+      "how": "駅の窓口で事前に買う（Wikivoyage）。",
+      "advance_needed": null,
+      "notes": "外国人には安全上の理由で列車の切符を売っていないとの報告あり（Seat61、2026年）。要確認。",
+      "source": [
+       {
+        "name": "The Man in Seat 61「Train travel in Myanmar」（2024年1月8日以降更新なし。2026年の注意書きあり）",
+        "url": "https://www.seat61.com/Burma.htm"
+       }
+      ]
+     },
+     "boarding_stops": []
+    }
+   ],
+   "flag": "new",
+   "region": "バゴー地域"
+  },
+  {
+   "from": "bago",
+   "to": "hpa_an",
+   "both": true,
+   "options": [
+    {
+     "title": "バス",
+     "steps": [
+      {
+       "from": "バゴー",
+       "to": "パアン",
+       "mode": "バス",
+       "fare": "5,000〜7,000チャット",
+       "time": "4〜5時間",
+       "depart": "パアンの時計塔（帰り）"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [
+      "古い情報です（出典は数年前のもの）。今の料金・時刻とは違う可能性があります。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "Wikivoyage「Bago (Myanmar)」",
+       "url": "https://en.wikivoyage.org/wiki/Bago_(Myanmar)"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "古い情報",
+     "ticket": {
+      "where_to_buy": "バゴー ハイウェイ・バスステーションの窓口",
+      "how": null,
+      "advance_needed": null,
+      "notes": "買い方の詳しい記載は出典になし。",
+      "source": [
+       {
+        "name": "Wikivoyage「Bago (Myanmar)」",
+        "url": "https://en.wikivoyage.org/wiki/Bago_(Myanmar)"
+       }
+      ]
+     },
+     "boarding_stops": []
+    }
+   ],
+   "flag": "new",
+   "region": "バゴー地域"
+  },
+  {
+   "from": "bago",
+   "to": "nyaung_shwe",
+   "both": true,
+   "options": [
+    {
+     "title": "夜行バス",
+     "steps": [
+      {
+       "from": "バゴー",
+       "to": "ニャウンシュエ（インレー湖）",
+       "mode": "バス",
+       "fare": "10,000〜20,000チャット",
+       "time": "朝到着",
+       "note": "15:30、17:30、18:30発"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [
+      "古い情報です（出典は数年前のもの）。今の料金・時刻とは違う可能性があります。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "Wikivoyage「Bago (Myanmar)」",
+       "url": "https://en.wikivoyage.org/wiki/Bago_(Myanmar)"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "古い情報",
+     "ticket": {
+      "where_to_buy": "バゴー ハイウェイ・バスステーションの窓口",
+      "how": null,
+      "advance_needed": null,
+      "notes": "買い方の詳しい記載は出典になし。",
+      "source": [
+       {
+        "name": "Wikivoyage「Bago (Myanmar)」",
+        "url": "https://en.wikivoyage.org/wiki/Bago_(Myanmar)"
+       }
+      ]
+     },
+     "boarding_stops": []
+    }
+   ],
+   "flag": "new",
+   "region": "バゴー地域"
+  },
+  {
+   "from": "bago",
+   "to": "naypyidaw",
+   "both": true,
+   "options": [
+    {
+     "title": "バス",
+     "steps": [
+      {
+       "from": "バゴー",
+       "to": "ネピドー",
+       "mode": "バス",
+       "fare": "8,000チャット",
+       "time": "8時間"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [
+      "古い情報です（出典は数年前のもの）。今の料金・時刻とは違う可能性があります。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "Wikivoyage「Naypyidaw」",
+       "url": "https://en.wikivoyage.org/wiki/Naypyidaw"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "古い情報",
+     "ticket": {
+      "where_to_buy": "バゴー ハイウェイ・バスステーションの窓口",
+      "how": null,
+      "advance_needed": null,
+      "notes": "買い方の詳しい記載は出典になし。",
+      "source": [
+       {
+        "name": "Wikivoyage「Bago (Myanmar)」",
+        "url": "https://en.wikivoyage.org/wiki/Bago_(Myanmar)"
+       }
+      ]
+     },
+     "boarding_stops": []
+    },
+    {
+     "title": "列車",
+     "steps": [
+      {
+       "from": "バゴー",
+       "to": "ネピドー",
+       "mode": "列車",
+       "fare": "約5,000チャット（バゴーからのアッパー）",
+       "time": null
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [
+      "古い情報です（出典は数年前のもの）。今の料金・時刻とは違う可能性があります。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "Wikivoyage「Bago (Myanmar)」",
+       "url": "https://en.wikivoyage.org/wiki/Bago_(Myanmar)"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "古い情報",
+     "ticket": {
+      "where_to_buy": "出発する駅の窓口（ヤンゴンでは事前予約窓口＝ボージョーアウンサン通り、サクラタワー向かい）",
+      "how": "駅の窓口で事前に買う（Wikivoyage）。",
+      "advance_needed": null,
+      "notes": "外国人には安全上の理由で列車の切符を売っていないとの報告あり（Seat61、2026年）。要確認。",
+      "source": [
+       {
+        "name": "The Man in Seat 61「Train travel in Myanmar」（2024年1月8日以降更新なし。2026年の注意書きあり）",
+        "url": "https://www.seat61.com/Burma.htm"
+       }
+      ]
+     },
+     "boarding_stops": []
+    }
+   ],
+   "flag": "new",
+   "region": "バゴー地域"
+  },
+  {
+   "from": "yangon",
+   "to": "taungoo",
+   "both": true,
+   "options": [
+    {
+     "title": "列車（ヤンゴン〜マンダレー線の途中駅）",
+     "steps": [
+      {
+       "from": "ヤンゴン",
+       "to": "タウンングー",
+       "mode": "列車",
+       "fare": null,
+       "time": null
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [
+      "Seat61の時刻表（線路工事中の特別ダイヤ）ではヤンゴン5:00発の11列車がタウンングー13:31着。料金はSeat61の表にタウンングー単独の記載なし。道路なら新しい道で3〜4時間（Wikivoyage Taungoo）。",
+      "古い情報です（出典は数年前のもの）。今の料金・時刻とは違う可能性があります。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "The Man in Seat 61「Train travel in Myanmar」（2024年1月8日以降更新なし。2026年の注意書きあり）",
+       "url": "https://www.seat61.com/Burma.htm"
+      },
+      {
+       "name": "Wikivoyage「Taungoo」",
+       "url": "https://en.wikivoyage.org/wiki/Taungoo"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "古い情報",
+     "ticket": {
+      "where_to_buy": "出発する駅の窓口（ヤンゴンでは事前予約窓口＝ボージョーアウンサン通り、サクラタワー向かい）",
+      "how": "駅の窓口で事前に買う（Wikivoyage）。",
+      "advance_needed": null,
+      "notes": "外国人には安全上の理由で列車の切符を売っていないとの報告あり（Seat61、2026年）。要確認。",
+      "source": [
+       {
+        "name": "The Man in Seat 61「Train travel in Myanmar」（2024年1月8日以降更新なし。2026年の注意書きあり）",
+        "url": "https://www.seat61.com/Burma.htm"
+       }
+      ]
+     },
+     "boarding_stops": [
+      "stop_yangon_central_station"
+     ]
+    }
+   ],
+   "flag": "new",
+   "region": "バゴー地域"
+  },
+  {
+   "from": "ye",
+   "to": "mawlamyine",
+   "both": true,
+   "options": [
+    {
+     "title": "バス",
+     "steps": [
+      {
+       "from": "イェー",
+       "to": "モーラミャイン",
+       "mode": "バス",
+       "fare": null,
+       "time": null,
+       "depart": "イェー・バスステーション",
+       "note": "6:00、6:45、7:00、8:30、9:45、11:45、13:00、14:15"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [
+      "古い情報です（出典は数年前のもの）。今の料金・時刻とは違う可能性があります。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "Wikivoyage「Ye」",
+       "url": "https://en.wikivoyage.org/wiki/Ye"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "古い情報",
+     "ticket": {
+      "where_to_buy": "イェー バスステーションの窓口",
+      "how": null,
+      "advance_needed": null,
+      "notes": "買い方の詳しい記載は出典になし。",
+      "source": [
+       {
+        "name": "Wikivoyage「Ye」",
+        "url": "https://en.wikivoyage.org/wiki/Ye"
+       }
+      ]
+     },
+     "boarding_stops": [
+      "stop_ye_bus"
+     ]
+    }
+   ],
+   "flag": "correction",
+   "region": "モン州"
+  },
+  {
+   "from": "ye",
+   "to": "dawei",
+   "both": true,
+   "options": [
+    {
+     "title": "バス",
+     "steps": [
+      {
+       "from": "ダウェイ",
+       "to": "イェー",
+       "mode": "バス",
+       "fare": "9,000チャット",
+       "time": null,
+       "note": "ダウェイ発 10:00、17:00"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [
+      "古い情報です（出典は数年前のもの）。今の料金・時刻とは違う可能性があります。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "Wikivoyage「Ye」",
+       "url": "https://en.wikivoyage.org/wiki/Ye"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "古い情報",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": null,
+      "source": []
+     },
+     "boarding_stops": []
+    },
+    {
+     "title": "列車",
+     "steps": [
+      {
+       "from": "ダウェイ",
+       "to": "イェー",
+       "mode": "列車",
+       "fare": "オーディナリー 1,300チャット／アッパー 3,750チャット",
+       "time": "約12時間",
+       "note": "ダウェイ発 10:30（Dawei）／イェー発 5:30（Ye）"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [
+      "出発時刻が Wikivoyage の Dawei ページ（ダウェイ発10:30）と Ye ページ（イェー発5:30）で別方向。",
+      "古い情報です（出典は数年前のもの）。今の料金・時刻とは違う可能性があります。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "Wikivoyage「Dawei」",
+       "url": "https://en.wikivoyage.org/wiki/Dawei"
+      },
+      {
+       "name": "Wikivoyage「Ye」",
+       "url": "https://en.wikivoyage.org/wiki/Ye"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "古い情報",
+     "ticket": {
+      "where_to_buy": "出発する駅の窓口（ヤンゴンでは事前予約窓口＝ボージョーアウンサン通り、サクラタワー向かい）",
+      "how": "駅の窓口で事前に買う（Wikivoyage）。",
+      "advance_needed": null,
+      "notes": "外国人には安全上の理由で列車の切符を売っていないとの報告あり（Seat61、2026年）。要確認。",
+      "source": [
+       {
+        "name": "The Man in Seat 61「Train travel in Myanmar」（2024年1月8日以降更新なし。2026年の注意書きあり）",
+        "url": "https://www.seat61.com/Burma.htm"
+       }
+      ]
+     },
+     "boarding_stops": []
+    }
+   ],
+   "flag": "new",
+   "region": "モン州"
+  },
+  {
+   "from": "mawlamyine",
+   "to": "dawei",
+   "both": true,
+   "options": [
+    {
+     "title": "バス（補足）",
+     "steps": [
+      {
+       "from": "ダウェイ",
+       "to": "モーラミャイン",
+       "mode": "バス",
+       "fare": "12,000チャット",
+       "time": null,
+       "note": "ダウェイ発 10:00、17:00"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [
+      "古い情報です（出典は数年前のもの）。今の料金・時刻とは違う可能性があります。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "Wikivoyage「Mawlamyine」",
+       "url": "https://en.wikivoyage.org/wiki/Mawlamyine"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "古い情報",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": null,
+      "source": []
+     },
+     "boarding_stops": []
+    }
+   ],
+   "flag": "correction",
+   "region": "タニンダーリ地域"
+  },
+  {
+   "from": "dawei",
+   "to": "myeik",
+   "both": true,
+   "options": [
+    {
+     "title": "バス・ミニバン",
+     "steps": [
+      {
+       "from": "ダウェイ",
+       "to": "ミェイク",
+       "mode": "バス・ミニバン",
+       "fare": "12,000チャット",
+       "time": "8〜10時間（Daweiでは6〜8時間）",
+       "note": "ダウェイ発 10:00、17:00"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [
+      "古い情報です（出典は数年前のもの）。今の料金・時刻とは違う可能性があります。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "Wikivoyage「Myeik」",
+       "url": "https://en.wikivoyage.org/wiki/Myeik"
+      },
+      {
+       "name": "Wikivoyage「Dawei」",
+       "url": "https://en.wikivoyage.org/wiki/Dawei"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "古い情報",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": null,
+      "source": []
+     },
+     "boarding_stops": []
+    },
+    {
+     "title": "高速船",
+     "steps": [
+      {
+       "from": "ダウェイ",
+       "to": "ミェイク",
+       "mode": "高速船（フェリー）",
+       "fare": "外国人 20米ドル",
+       "time": "約4時間"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [
+      "古い情報です（出典は数年前のもの）。今の料金・時刻とは違う可能性があります。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "Wikivoyage「Myeik」",
+       "url": "https://en.wikivoyage.org/wiki/Myeik"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "古い情報",
+     "ticket": {
+      "where_to_buy": "船着き場の窓口（詳細は情報未確認）",
+      "how": null,
+      "advance_needed": null,
+      "notes": "情報未確認。",
+      "source": []
+     },
+     "boarding_stops": []
+    }
+   ],
+   "flag": "new",
+   "region": "タニンダーリ地域"
+  },
+  {
+   "from": "myeik",
+   "to": "kawthaung",
+   "both": true,
+   "options": [
+    {
+     "title": "ミニバン・バス（ボピィン経由）",
+     "steps": [
+      {
+       "from": "ミェイク",
+       "to": "コータウン",
+       "mode": "ミニバン・バス",
+       "fare": "25,000チャット",
+       "time": "10〜12時間",
+       "note": "12:00、15:00、17:00、たぶん朝も"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [
+      "Wikivoyage：この区間は外国人も乗れるようになった。",
+      "古い情報です（出典は数年前のもの）。今の料金・時刻とは違う可能性があります。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "Wikivoyage「Myeik」",
+       "url": "https://en.wikivoyage.org/wiki/Myeik"
+      },
+      {
+       "name": "Wikivoyage「Kawthaung」",
+       "url": "https://en.wikivoyage.org/wiki/Kawthaung"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "古い情報",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": null,
+      "source": []
+     },
+     "boarding_stops": []
+    },
+    {
+     "title": "飛行機",
+     "steps": [
+      {
+       "from": "ミェイク",
+       "to": "コータウン",
+       "mode": "飛行機",
+       "fare": "約55米ドル／95,000チャット（2022年4月）",
+       "time": "約50分"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [
+      "週6便（Wikivoyage Myeik）。2026年3月、燃料不足で国内線を止めた航空会社がある（Eleven 2026-03-21）。今の運航は未確認。",
+      "古い情報です（出典は数年前のもの）。今の料金・時刻とは違う可能性があります。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "Wikivoyage「Myeik」",
+       "url": "https://en.wikivoyage.org/wiki/Myeik"
+      },
+      {
+       "name": "Wikivoyage「Kawthaung」",
+       "url": "https://en.wikivoyage.org/wiki/Kawthaung"
+      },
+      {
+       "name": "Eleven Media「Some airlines suspend domestic flights due to jet fuel shortage（2026-03-21）」",
+       "url": "https://elevenmyanmar.com/news/some-airlines-suspend-domestic-flights-due-to-jet-fuel-shortage"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "古い情報",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": null,
+      "source": []
+     },
+     "boarding_stops": []
+    }
+   ],
+   "flag": "new",
+   "region": "タニンダーリ地域"
+  },
+  {
+   "from": "dawei",
+   "to": "kawthaung",
+   "both": true,
+   "options": [
+    {
+     "title": "バス（ミェイク経由）",
+     "steps": [
+      {
+       "from": "ダウェイ",
+       "to": "コータウン",
+       "mode": "バス",
+       "fare": "30,000チャット",
+       "time": "約20時間",
+       "note": "ダウェイ発 10:00、17:00"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [
+      "古い情報です（出典は数年前のもの）。今の料金・時刻とは違う可能性があります。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "Wikivoyage「Kawthaung」",
+       "url": "https://en.wikivoyage.org/wiki/Kawthaung"
+      },
+      {
+       "name": "Wikivoyage「Dawei」",
+       "url": "https://en.wikivoyage.org/wiki/Dawei"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "古い情報",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": null,
+      "source": []
+     },
+     "boarding_stops": []
+    }
+   ],
+   "flag": "new",
+   "region": "タニンダーリ地域"
+  },
+  {
+   "from": "myeik",
+   "to": "bokpyin",
+   "both": true,
+   "options": [
+    {
+     "title": "バス・ミニバン",
+     "steps": [
+      {
+       "from": "ミェイク",
+       "to": "ボピィン",
+       "mode": "バス・ミニバン",
+       "fare": null,
+       "time": null
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [
+      "ミェイク〜コータウンの便がボピィンを通る。料金・時間の記載なし。",
+      "古い情報です（出典は数年前のもの）。今の料金・時刻とは違う可能性があります。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "Wikivoyage「Myeik」",
+       "url": "https://en.wikivoyage.org/wiki/Myeik"
+      },
+      {
+       "name": "Wikivoyage「Kawthaung」",
+       "url": "https://en.wikivoyage.org/wiki/Kawthaung"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "古い情報",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": null,
+      "source": []
+     },
+     "boarding_stops": []
+    }
+   ],
+   "flag": "new",
+   "region": "タニンダーリ地域"
+  },
+  {
+   "from": "yangon",
+   "to": "myeik",
+   "both": true,
+   "options": [
+    {
+     "title": "飛行機",
+     "steps": [
+      {
+       "from": "ヤンゴン",
+       "to": "ミェイク",
+       "mode": "飛行機",
+       "fare": null,
+       "time": null
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [
+      "ミャンマー・ナショナル航空が金・土・日に運航（Wikivoyage Myeik、時期不明）。2026年3月、Air Thanlwin がヤンゴン〜ミェイク便の切符を売れない状態だった（Eleven）。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "Wikivoyage「Myeik」",
+       "url": "https://en.wikivoyage.org/wiki/Myeik"
+      },
+      {
+       "name": "Eleven Media「Eleven 2026-03-21」",
+       "url": "https://elevenmyanmar.com/news/some-airlines-suspend-domestic-flights-due-to-jet-fuel-shortage"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "不明",
+     "ticket": {
+      "where_to_buy": "航空会社、旅行会社、ネット予約",
+      "how": null,
+      "advance_needed": null,
+      "notes": "買い方の記載は出典になし。",
+      "source": []
+     },
+     "boarding_stops": []
+    }
+   ],
+   "flag": "new",
+   "region": "タニンダーリ地域"
+  },
+  {
+   "from": "yangon",
+   "to": "dawei",
+   "both": true,
+   "options": [
+    {
+     "title": "飛行機",
+     "steps": [
+      {
+       "from": "ヤンゴン",
+       "to": "ダウェイ",
+       "mode": "飛行機",
+       "fare": null,
+       "time": null
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [
+      "ミャンマー・ナショナル航空が毎日運航（Wikivoyage Dawei、時期不明）。予約なしで欠航することがある。",
+      "12Go（2026-12-29確認）にヤンゴン〜ダウェイの Myanmar Airways International 便（9:20発、約50分、143.04米ドル）が載っている。ただし12Goのページは表示に矛盾があり、日付のある運行情報ではないので「不明」のまま。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "Wikivoyage「Dawei」",
+       "url": "https://en.wikivoyage.org/wiki/Dawei"
+      },
+      {
+       "name": "12Go「yangon to dawei」（2026年12月29日確認。ページ内の表示に矛盾あり）",
+       "url": "https://12go.co/en/travel/yangon/dawei"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "不明",
+     "ticket": {
+      "where_to_buy": "航空会社、旅行会社、ネット予約",
+      "how": null,
+      "advance_needed": null,
+      "notes": "買い方の記載は出典になし。12Go でも販売あり。",
+      "source": [
+       {
+        "name": "12Go「yangon to dawei」（2026年12月29日確認。ページ内の表示に矛盾あり）",
+        "url": "https://12go.co/en/travel/yangon/dawei"
+       }
+      ]
+     },
+     "boarding_stops": []
+    }
+   ],
+   "flag": "new",
+   "region": "タニンダーリ地域"
+  },
+  {
+   "from": "yangon",
+   "to": "kawthaung",
+   "both": true,
+   "options": [
+    {
+     "title": "飛行機",
+     "steps": [
+      {
+       "from": "ヤンゴン",
+       "to": "コータウン",
+       "mode": "飛行機",
+       "fare": null,
+       "time": null
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [
+      "ミャンマー・ナショナル航空が毎日運航（Wikivoyage Kawthaung、時期不明）。",
+      "Eleven Media（2026-04-03）：運輸通信省によると、3月25日からコータウンなどへの国内線が再開。X（2026-10-19）：ミャンマー・ナショナル航空の便がコータウンに着いた写真の投稿あり。便数・料金は目安として要確認。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "Wikivoyage「Kawthaung」",
+       "url": "https://en.wikivoyage.org/wiki/Kawthaung"
+      },
+      {
+       "name": "Eleven Media「Domestic flights to Myitkyina and Putao to resume in early April（2026-04-03）」",
+       "url": "https://elevenmyanmar.com/news/domestic-flights-to-myitkyina-and-putao-to-resume-in-early-april"
+      },
+      {
+       "name": "X の投稿（2026-10-19）：ミャンマー・ナショナル航空 UB345便（ATR 72-600）がコータウンに到着した写真",
+       "url": "https://x.com/LinThuAung772/status/2112152200856400179"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "運行確認",
+     "ticket": {
+      "where_to_buy": "航空会社、旅行会社、ネット予約",
+      "how": null,
+      "advance_needed": null,
+      "notes": "買い方の記載は出典になし。",
+      "source": []
+     },
+     "boarding_stops": []
+    }
+   ],
+   "flag": "new",
+   "region": "タニンダーリ地域"
+  },
+  {
+   "from": "thaton",
+   "to": "hpa_an",
+   "both": true,
+   "options": [
+    {
+     "title": "ピックアップ・バス",
+     "steps": [
+      {
+       "from": "タトン（ゴールデン・パゴダ）",
+       "to": "パアン",
+       "mode": "ピックアップ／バス",
+       "fare": "ピックアップ 1,500チャット／バス 2,000チャット",
+       "time": null
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [
+      "バガン・ネピドー・マンダレーからのバスはタトンを通ってモーラミャインへ行くことが多い。列車はタトンに止まるがパアンには行かない。",
+      "古い情報です（出典は数年前のもの）。今の料金・時刻とは違う可能性があります。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "Wikivoyage「Hpa-an」",
+       "url": "https://en.wikivoyage.org/wiki/Hpa-an"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "古い情報",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": null,
+      "source": []
+     },
+     "boarding_stops": []
+    }
+   ],
+   "flag": "new",
+   "region": "カイン（カレン）州"
+  },
+  {
+   "from": "mawlamyine",
+   "to": "myawaddy",
+   "both": true,
+   "options": [
+    {
+     "title": "バス",
+     "steps": [
+      {
+       "from": "モーラミャイン",
+       "to": "ミヤワディ",
+       "mode": "バス",
+       "fare": "約5,000チャット",
+       "time": "3〜5時間"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [
+      "古い情報です（出典は数年前のもの）。今の料金・時刻とは違う可能性があります。"
+     ],
+     "caution": "ミヤワディ地区は外務省レベル3（渡航中止勧告）。",
+     "sources": [
+      {
+       "name": "Wikivoyage「Mawlamyine」",
+       "url": "https://en.wikivoyage.org/wiki/Mawlamyine"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "古い情報",
+     "ticket": {
+      "where_to_buy": "モーラミャインのバスステーション（マウン通り）、または市内アノックタッミェ通りの切符売り場（古いバスステーション）",
+      "how": "市内の切符売り場で買うと、パアン行きなどはバスステーションまで無料の送迎がある（Wikivoyage Mawlamyine）。",
+      "advance_needed": null,
+      "notes": "古い情報です。",
+      "source": [
+       {
+        "name": "Wikivoyage「Mawlamyine」",
+        "url": "https://en.wikivoyage.org/wiki/Mawlamyine"
+       }
+      ]
+     },
+     "boarding_stops": [
+      "stop_mawlamyine_bus"
+     ]
+    },
+    {
+     "title": "乗り合いタクシー",
+     "steps": [
+      {
+       "from": "モーラミャイン",
+       "to": "ミヤワディ",
+       "mode": "乗り合いタクシー",
+       "fare": "約12,000チャット",
+       "time": "3〜5時間"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [
+      "古い情報です（出典は数年前のもの）。今の料金・時刻とは違う可能性があります。"
+     ],
+     "caution": "ミヤワディ地区は外務省レベル3（渡航中止勧告）。",
+     "sources": [
+      {
+       "name": "Wikivoyage「Mawlamyine」",
+       "url": "https://en.wikivoyage.org/wiki/Mawlamyine"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "古い情報",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": null,
+      "source": []
+     },
+     "boarding_stops": []
+    }
+   ],
+   "flag": "new",
+   "region": "カイン（カレン）州"
+  },
+  {
+   "from": "yangon",
+   "to": "myawaddy",
+   "both": true,
+   "options": [
+    {
+     "title": "バス",
+     "steps": [
+      {
+       "from": "ヤンゴン",
+       "to": "ミヤワディ",
+       "mode": "バス",
+       "fare": null,
+       "time": "12時間"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [
+      "1日数便。",
+      "古い情報です（出典は数年前のもの）。今の料金・時刻とは違う可能性があります。"
+     ],
+     "caution": "ミヤワディ地区は外務省レベル3（渡航中止勧告）。日本人の特殊詐欺関与や行方不明の事案あり。",
+     "sources": [
+      {
+       "name": "Wikivoyage「Myawaddy」",
+       "url": "https://en.wikivoyage.org/wiki/Myawaddy"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "古い情報",
+     "ticket": {
+      "where_to_buy": "アウンミンガラー・ハイウェイ・バスステーションの各バス会社の窓口、またはヤンゴン中央駅の向かい（スタジアム前）にある各社の切符売り場",
+      "how": "中央駅向かいの売り場で買うと、バスステーションまでの送迎（ピックアップ 約1,000チャット）が付くことがある（Wikivoyage）。ホテルでも手配できることが多い。",
+      "advance_needed": null,
+      "notes": "古い情報です（Wikivoyage、数年前）。売り場の場所は変わっている可能性があります。",
+      "source": [
+       {
+        "name": "Wikivoyage「Yangon」",
+        "url": "https://en.wikivoyage.org/wiki/Yangon"
+       }
+      ]
+     },
+     "boarding_stops": [
+      "stop_yangon_aung_mingalar"
+     ]
+    }
+   ],
+   "flag": "new",
+   "region": "カイン（カレン）州"
+  },
+  {
+   "from": "hpa_an",
+   "to": "dawei",
+   "both": true,
+   "options": [
+    {
+     "title": "バス",
+     "steps": [
+      {
+       "from": "パアン",
+       "to": "ダウェイ",
+       "mode": "バス",
+       "fare": "14,000チャット",
+       "time": null,
+       "note": "5:00発"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [
+      "古い情報です（出典は数年前のもの）。今の料金・時刻とは違う可能性があります。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "Wikivoyage「Hpa-an」",
+       "url": "https://en.wikivoyage.org/wiki/Hpa-an"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "古い情報",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": null,
+      "source": []
+     },
+     "boarding_stops": []
+    }
+   ],
+   "flag": "new",
+   "region": "カイン（カレン）州"
+  },
+  {
+   "from": "kyaiktiyo",
+   "to": "mawlamyine",
+   "both": true,
+   "options": [
+    {
+     "title": "バス",
+     "steps": [
+      {
+       "from": "モーラミャイン",
+       "to": "キンプン",
+       "mode": "バス",
+       "fare": "7,000チャット",
+       "time": "4〜5時間",
+       "note": "モーラミャイン発 7:30、9:30"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [
+      "古い情報です（出典は数年前のもの）。今の料金・時刻とは違う可能性があります。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "Wikivoyage「Kyaiktiyo」",
+       "url": "https://en.wikivoyage.org/wiki/Kyaiktiyo"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "古い情報",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": null,
+      "source": []
+     },
+     "boarding_stops": []
+    }
+   ],
+   "flag": "new",
+   "region": "モン州"
+  },
+  {
+   "from": "magway",
+   "to": "bagan",
+   "both": true,
+   "options": [
+    {
+     "title": "バス",
+     "steps": [
+      {
+       "from": "マグウェ",
+       "to": "バガン",
+       "mode": "バス",
+       "fare": "4,000チャット",
+       "time": "6時間"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [
+      "古い情報です（出典は数年前のもの）。今の料金・時刻とは違う可能性があります。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "Wikivoyage「Bagan」",
+       "url": "https://en.wikivoyage.org/wiki/Bagan"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "古い情報",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": null,
+      "source": []
+     },
+     "boarding_stops": []
+    },
+    {
+     "title": "バス（バガン→マグウェ、ミャウー方面への乗り換え用）",
+     "steps": [
+      {
+       "from": "バガン（ニャウンウー南、空港近くのバスステーション）",
+       "to": "マグウェ",
+       "mode": "バス",
+       "fare": "4,000チャット",
+       "time": null,
+       "note": "10:00、12:30、23:30発"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [
+      "古い情報です（出典は数年前のもの）。今の料金・時刻とは違う可能性があります。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "Wikivoyage「Mrauk U」",
+       "url": "https://en.wikivoyage.org/wiki/Mrauk_U"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "古い情報",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": null,
+      "source": []
+     },
+     "boarding_stops": []
+    }
+   ],
+   "flag": "new",
+   "region": "マグウェ地域"
+  },
+  {
+   "from": "pyay",
+   "to": "bagan",
+   "both": true,
+   "options": [
+    {
+     "title": "バス",
+     "steps": [
+      {
+       "from": "ピィ",
+       "to": "バガン",
+       "mode": "バス",
+       "fare": "11,000チャットから",
+       "time": "約10時間",
+       "note": "ピィ発？バガン発13:30（Pyay）／ピィ行き17:00（Bagan）"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [
+      "ヤンゴン〜マンダレー高速道路ができたため、ピィからバガンへのバスは減った。マグウェ行きのバスに乗り、マグウェからバガンへ行く方法もある。",
+      "古い情報です（出典は数年前のもの）。今の料金・時刻とは違う可能性があります。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "Wikivoyage「Bagan」",
+       "url": "https://en.wikivoyage.org/wiki/Bagan"
+      },
+      {
+       "name": "Wikivoyage「Pyay」",
+       "url": "https://en.wikivoyage.org/wiki/Pyay"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "古い情報",
+     "ticket": {
+      "where_to_buy": "ピィ ハイウェイ・バスステーションの窓口",
+      "how": null,
+      "advance_needed": null,
+      "notes": "買い方の詳しい記載は出典になし。",
+      "source": [
+       {
+        "name": "Wikivoyage「Pyay」",
+        "url": "https://en.wikivoyage.org/wiki/Pyay"
+       }
+      ]
+     },
+     "boarding_stops": [
+      "stop_pyay_highway_bus"
+     ]
+    }
+   ],
+   "flag": "new",
+   "region": "マグウェ地域"
+  },
+  {
+   "from": "magway",
+   "to": "mount_popa",
+   "both": true,
+   "options": [
+    {
+     "title": "チャウパダウン経由",
+     "steps": [
+      {
+       "from": "マグウェ",
+       "to": "ポッパ山",
+       "mode": "バス等（チャウパダウン経由）",
+       "fare": null,
+       "time": "2〜3時間"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [
+      "古い情報です（出典は数年前のもの）。今の料金・時刻とは違う可能性があります。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "Wikivoyage「Mount Popa」",
+       "url": "https://en.wikivoyage.org/wiki/Mount_Popa"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "古い情報",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": null,
+      "source": []
+     },
+     "boarding_stops": []
+    }
+   ],
+   "flag": "new",
+   "region": "マグウェ地域"
+  },
+  {
+   "from": "mandalay",
+   "to": "mount_popa",
+   "both": true,
+   "options": [
+    {
+     "title": "メイクテーラ・チャウパダウン経由",
+     "steps": [
+      {
+       "from": "マンダレー",
+       "to": "ポッパ山",
+       "mode": "バス（メイクテーラ・チャウパダウン経由）",
+       "fare": "5,000〜6,000チャット",
+       "time": "4〜6時間"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [
+      "古い情報です（出典は数年前のもの）。今の料金・時刻とは違う可能性があります。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "Wikivoyage「Mount Popa」",
+       "url": "https://en.wikivoyage.org/wiki/Mount_Popa"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "古い情報",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": null,
+      "source": []
+     },
+     "boarding_stops": []
+    }
+   ],
+   "flag": "new",
+   "region": "マンダレー地域"
+  },
+  {
+   "from": "kyaukpadaung",
+   "to": "mount_popa",
+   "both": true,
+   "options": [
+    {
+     "title": "巡礼者のピックアップ",
+     "steps": [
+      {
+       "from": "チャウパダウン",
+       "to": "ポッパ山",
+       "mode": "ピックアップ",
+       "fare": "300〜500チャット",
+       "time": null
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [
+      "古い情報です（出典は数年前のもの）。今の料金・時刻とは違う可能性があります。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "Wikivoyage「Mount Popa」",
+       "url": "https://en.wikivoyage.org/wiki/Mount_Popa"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "古い情報",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": null,
+      "source": []
+     },
+     "boarding_stops": []
+    }
+   ],
+   "flag": "new",
+   "region": "マンダレー地域"
+  },
+  {
+   "from": "bagan",
+   "to": "nyaung_shwe",
+   "both": true,
+   "options": [
+    {
+     "title": "エアコンバス",
+     "steps": [
+      {
+       "from": "バガン",
+       "to": "ニャウンシュエ（インレー湖）",
+       "mode": "バス",
+       "fare": "約14,000チャット（Bagan）／11〜20米ドル（Inle Lake、JJ Express）",
+       "time": "9時間"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [
+      "古い情報です（出典は数年前のもの）。今の料金・時刻とは違う可能性があります。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "Wikivoyage「Bagan」",
+       "url": "https://en.wikivoyage.org/wiki/Bagan"
+      },
+      {
+       "name": "Wikivoyage「Inle Lake」",
+       "url": "https://en.wikivoyage.org/wiki/Inle_Lake"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "古い情報",
+     "ticket": {
+      "where_to_buy": "バガン シュエピィ・ハイウェイ・バスステーションの窓口、またはホテル・旅行会社",
+      "how": null,
+      "advance_needed": null,
+      "notes": "買い方の詳しい記載は出典になし。",
+      "source": [
+       {
+        "name": "Wikivoyage「Bagan」",
+        "url": "https://en.wikivoyage.org/wiki/Bagan"
+       }
+      ]
+     },
+     "boarding_stops": [
+      "stop_bagan_shwe_pyi_bus"
+     ]
+    }
+   ],
+   "flag": "correction",
+   "region": "マンダレー地域"
+  },
+  {
+   "from": "taunggyi",
+   "to": "bagan",
+   "both": true,
+   "options": [
+    {
+     "title": "バス（カロー経由）",
+     "steps": [
+      {
+       "from": "タウンジー",
+       "to": "バガン",
+       "mode": "バス",
+       "fare": null,
+       "time": "10時間",
+       "note": "タウンジー 6:00発"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [
+      "インレー湖（ニャウンシュエ）は通らず、北12kmの分岐を通る。カローは通る。",
+      "古い情報です（出典は数年前のもの）。今の料金・時刻とは違う可能性があります。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "Wikivoyage「Bagan」",
+       "url": "https://en.wikivoyage.org/wiki/Bagan"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "古い情報",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": null,
+      "source": []
+     },
+     "boarding_stops": []
+    }
+   ],
+   "flag": "new",
+   "region": "シャン州"
+  },
+  {
+   "from": "pyay",
+   "to": "bagan",
+   "both": true,
+   "options": [
+    {
+     "title": "フェリー（下り）",
+     "steps": [
+      {
+       "from": "バガン",
+       "to": "ピィ",
+       "mode": "フェリー（IWT）",
+       "fare": "20,000チャットから",
+       "time": "翌月曜 10:45着",
+       "note": "バガン発 日曜 17:30"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [],
+     "caution": null,
+     "sources": [
+      {
+       "name": "Wikivoyage「Pyay」",
+       "url": "https://en.wikivoyage.org/wiki/Pyay"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "不明",
+     "ticket": {
+      "where_to_buy": "IWTの船着き場の窓口（詳細は情報未確認）",
+      "how": null,
+      "advance_needed": null,
+      "notes": "情報未確認。",
+      "source": []
+     },
+     "boarding_stops": []
+    }
+   ],
+   "flag": "new",
+   "region": "マグウェ地域"
+  },
+  {
+   "from": "mandalay",
+   "to": "bagan",
+   "both": true,
+   "options": [
+    {
+     "title": "高速船（観光客向け）",
+     "steps": [
+      {
+       "from": "マンダレー（ゴーウェイン船着き場）",
+       "to": "バガン（ニャウンウー船着き場）",
+       "mode": "高速船",
+       "fare": "35〜45米ドル",
+       "time": "約9〜12時間",
+       "note": "7:00発、17:00〜17:30着"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [
+      "シュエキンナリー、MGRG（45米ドル）など。4〜6月の渇水期は運航できない（Wikivoyage）。雨季（6〜10月）は観光船が運休することがある（Seat61）。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "Wikivoyage「Bagan」",
+       "url": "https://en.wikivoyage.org/wiki/Bagan"
+      },
+      {
+       "name": "The Man in Seat 61「Train travel in Myanmar」（2024年1月8日以降更新なし。2026年の注意書きあり）",
+       "url": "https://www.seat61.com/Burma.htm"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "不明",
+     "ticket": {
+      "where_to_buy": "ホテル、旅行会社、マンダレー35丁目のIWT事務所、MTT",
+      "how": "前日までに買うのがよい。出発当日の朝、船でも買える（Seat61）",
+      "advance_needed": null,
+      "notes": null,
+      "source": [
+       {
+        "name": "The Man in Seat 61「Train travel in Myanmar」（2024年1月8日以降更新なし。2026年の注意書きあり）",
+        "url": "https://www.seat61.com/Burma.htm"
+       }
+      ]
+     },
+     "boarding_stops": [
+      "stop_mandalay_gawwein_jetty",
+      "stop_nyaung_u_jetty"
+     ]
+    },
+    {
+     "title": "普通のフェリー（地元の人向け）",
+     "steps": [
+      {
+       "from": "マンダレー",
+       "to": "バガン",
+       "mode": "フェリー（IWT）",
+       "fare": "18,000チャット",
+       "time": "14〜17時間",
+       "note": "5:00〜5:30発、日曜・水曜（情報により差あり）"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [],
+     "caution": null,
+     "sources": [
+      {
+       "name": "Wikivoyage「Bagan」",
+       "url": "https://en.wikivoyage.org/wiki/Bagan"
+      },
+      {
+       "name": "The Man in Seat 61「Train travel in Myanmar」（2024年1月8日以降更新なし。2026年の注意書きあり）",
+       "url": "https://www.seat61.com/Burma.htm"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "不明",
+     "ticket": {
+      "where_to_buy": "船上、またはIWTの窓口",
+      "how": null,
+      "advance_needed": null,
+      "notes": null,
+      "source": [
+       {
+        "name": "Wikivoyage「Bagan」",
+        "url": "https://en.wikivoyage.org/wiki/Bagan"
+       },
+       {
+        "name": "The Man in Seat 61「Train travel in Myanmar」（2024年1月8日以降更新なし。2026年の注意書きあり）",
+        "url": "https://www.seat61.com/Burma.htm"
+       }
+      ]
+     },
+     "boarding_stops": []
+    }
+   ],
+   "flag": "correction",
+   "region": "マンダレー地域"
+  },
+  {
+   "from": "mandalay",
+   "to": "tamu",
+   "both": true,
+   "options": [
+    {
+     "title": "ミニバン・バス",
+     "steps": [
+      {
+       "from": "タム",
+       "to": "マンダレー",
+       "mode": "ミニバン・バス",
+       "fare": "20,300〜30,000チャット（ミニバン）／普通 22,000チャット／VIP 28,000チャット",
+       "time": null,
+       "note": "タム発ミニバン 14:00、15:00、16:00ごろ、普通 11:00、VIP 12:30"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [
+      "カレーを経由。2019年5月時点の情報。",
+      "古い情報です（出典は数年前のもの）。今の料金・時刻とは違う可能性があります。"
+     ],
+     "caution": "ザガイン地域は戦闘が多い。外務省レベル2だが、州内の8地区はレベル3。",
+     "sources": [
+      {
+       "name": "Wikivoyage「Mandalay」",
+       "url": "https://en.wikivoyage.org/wiki/Mandalay"
+      },
+      {
+       "name": "Wikivoyage「Tamu」",
+       "url": "https://en.wikivoyage.org/wiki/Tamu"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "古い情報",
+     "ticket": {
+      "where_to_buy": "マンダレーのハイウェイ・バスステーション（チャンミャシュエピィ）の窓口",
+      "how": null,
+      "advance_needed": null,
+      "notes": "買い方の詳しい記載は出典になし。古い情報です。",
+      "source": [
+       {
+        "name": "Wikivoyage「Mandalay」",
+        "url": "https://en.wikivoyage.org/wiki/Mandalay"
+       }
+      ]
+     },
+     "boarding_stops": [
+      "stop_mandalay_kywe_se_kan"
+     ]
+    }
+   ],
+   "flag": "new",
+   "region": "ザガイン地域"
+  },
+  {
+   "from": "mandalay",
+   "to": "kalay",
+   "both": true,
+   "options": [
+    {
+     "title": "バス（タム発の便）",
+     "steps": [
+      {
+       "from": "カレー",
+       "to": "マンダレー",
+       "mode": "バス",
+       "fare": "普通・VIP（金額はタム発の料金のみ記載）",
+       "time": null,
+       "note": "カレー発 普通 15:00、VIP 16:00"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [
+      "古い情報です（出典は数年前のもの）。今の料金・時刻とは違う可能性があります。"
+     ],
+     "caution": "ザガイン地域は戦闘が多い。",
+     "sources": [
+      {
+       "name": "Wikivoyage「Mandalay」",
+       "url": "https://en.wikivoyage.org/wiki/Mandalay"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "古い情報",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": null,
+      "source": []
+     },
+     "boarding_stops": []
+    }
+   ],
+   "flag": "new",
+   "region": "ザガイン地域"
+  },
+  {
+   "from": "yangon",
+   "to": "tamu",
+   "both": true,
+   "options": [
+    {
+     "title": "バス",
+     "steps": [
+      {
+       "from": "ヤンゴン",
+       "to": "タム",
+       "mode": "バス",
+       "fare": null,
+       "time": null,
+       "depart": "アウンミンガラー",
+       "note": "普通 7:00、VIP 11:00"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [
+      "古い情報です（出典は数年前のもの）。今の料金・時刻とは違う可能性があります。"
+     ],
+     "caution": "ザガイン地域は戦闘が多い。",
+     "sources": [
+      {
+       "name": "Wikivoyage「Yangon」",
+       "url": "https://en.wikivoyage.org/wiki/Yangon"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "古い情報",
+     "ticket": {
+      "where_to_buy": "アウンミンガラー・ハイウェイ・バスステーションの各バス会社の窓口、またはヤンゴン中央駅の向かい（スタジアム前）にある各社の切符売り場",
+      "how": "中央駅向かいの売り場で買うと、バスステーションまでの送迎（ピックアップ 約1,000チャット）が付くことがある（Wikivoyage）。ホテルでも手配できることが多い。",
+      "advance_needed": null,
+      "notes": "古い情報です（Wikivoyage、数年前）。売り場の場所は変わっている可能性があります。",
+      "source": [
+       {
+        "name": "Wikivoyage「Yangon」",
+        "url": "https://en.wikivoyage.org/wiki/Yangon"
+       }
+      ]
+     },
+     "boarding_stops": [
+      "stop_yangon_aung_mingalar"
+     ]
+    }
+   ],
+   "flag": "new",
+   "region": "ザガイン地域"
+  },
+  {
+   "from": "monywa",
+   "to": "hkamti",
+   "both": true,
+   "options": [
+    {
+     "title": "急行船（現在運休）",
+     "steps": [
+      {
+       "from": "モンユワ",
+       "to": "カンティ",
+       "mode": "急行船（IWT）",
+       "fare": null,
+       "time": null
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [
+      "IWT公式：Monywa-Khamti (Express) は「Temporarily close」（ページ日付 2026-08-17）。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "ミャンマー内陸水運公社（IWT）公式「Chindwin Division（2026-08-17）」",
+       "url": "https://www.iwt.gov.mm/en/chindwin_division"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "運休/危険",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": null,
+      "source": []
+     },
+     "boarding_stops": []
+    }
+   ],
+   "flag": "new",
+   "region": "ザガイン地域"
+  },
+  {
+   "from": "monywa",
+   "to": "homalin",
+   "both": true,
+   "options": [
+    {
+     "title": "急行船（現在運休）",
+     "steps": [
+      {
+       "from": "モンユワ",
+       "to": "ホマリン",
+       "mode": "急行船（IWT）",
+       "fare": null,
+       "time": null
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [
+      "IWT公式：Temporarily close（2026-08-17）。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "ミャンマー内陸水運公社（IWT）公式「Chindwin Division（2026-08-17）」",
+       "url": "https://www.iwt.gov.mm/en/chindwin_division"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "運休/危険",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": null,
+      "source": []
+     },
+     "boarding_stops": []
+    }
+   ],
+   "flag": "new",
+   "region": "ザガイン地域"
+  },
+  {
+   "from": "monywa",
+   "to": "kalewa",
+   "both": true,
+   "options": [
+    {
+     "title": "急行船（現在運休）",
+     "steps": [
+      {
+       "from": "モンユワ",
+       "to": "カレーワ",
+       "mode": "急行船（IWT）",
+       "fare": null,
+       "time": null
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [
+      "IWT公式：Temporarily close（2026-08-17）。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "ミャンマー内陸水運公社（IWT）公式「Chindwin Division（2026-08-17）」",
+       "url": "https://www.iwt.gov.mm/en/chindwin_division"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "運休/危険",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": null,
+      "source": []
+     },
+     "boarding_stops": []
+    }
+   ],
+   "flag": "new",
+   "region": "ザガイン地域"
+  },
+  {
+   "from": "mandalay",
+   "to": "myitkyina",
+   "both": true,
+   "options": [
+    {
+     "title": "列車",
+     "steps": [
+      {
+       "from": "マンダレー",
+       "to": "ミッチーナー",
+       "mode": "列車",
+       "fare": "アッパー寝台 22,500／アッパー座席 8,250／オーディナリー 4,150チャット",
+       "time": "約24時間（Wikivoyageは24〜30時間）"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [
+      "2026年5月6日、軍がマンダレー〜ミッチーナーの道路を全線再開したと発表（Eleven、軍側の発表）。列車の運行状況は未確認。"
+     ],
+     "caution": "カチン州・ザガイン地域北部は戦闘が続いてきた地域。外務省レベル2、一部地区はレベル3。",
+     "sources": [
+      {
+       "name": "The Man in Seat 61「Train travel in Myanmar」（2024年1月8日以降更新なし。2026年の注意書きあり）",
+       "url": "https://www.seat61.com/Burma.htm"
+      },
+      {
+       "name": "Wikivoyage「Northern Myanmar」",
+       "url": "https://en.wikivoyage.org/wiki/Northern_Myanmar"
+      },
+      {
+       "name": "Eleven Media「Military Regains Full Control of Mandalay–Myitkyina Route（2026-05-06）」",
+       "url": "https://elevenmyanmar.com/news/military-regains-full-control-of-mandalay-myitkyina-route-reopens-key-transport-corridor"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "不明",
+     "ticket": {
+      "where_to_buy": "マンダレー中央駅の窓口（2階）",
+      "how": null,
+      "advance_needed": null,
+      "notes": "外国人には安全上の理由で列車の切符を売っていないとの報告あり（Seat61、2026年）。要確認。",
+      "source": [
+       {
+        "name": "Wikivoyage「Mandalay」",
+        "url": "https://en.wikivoyage.org/wiki/Mandalay"
+       },
+       {
+        "name": "The Man in Seat 61「Train travel in Myanmar」（2024年1月8日以降更新なし。2026年の注意書きあり）",
+        "url": "https://www.seat61.com/Burma.htm"
+       }
+      ]
+     },
+     "boarding_stops": []
+    }
+   ],
+   "flag": "new",
+   "region": "カチン州"
+  },
+  {
+   "from": "mandalay",
+   "to": "bhamo",
+   "both": true,
+   "options": [
+    {
+     "title": "船（現在運休）",
+     "steps": [
+      {
+       "from": "マンダレー（ゴーウェイン船着き場）",
+       "to": "バモー",
+       "mode": "特別急行船（IWT）",
+       "fare": null,
+       "time": null
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [
+      "IWT公式：Mandalay-Bamaw (Special Express) は「Temporarily close」（ページ日付 2026-08-17）。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "ミャンマー内陸水運公社（IWT）公式「Ayeyarwady Division（2026-08-17）」",
+       "url": "https://www.iwt.gov.mm/en/ayeyarwady_division"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "運休/危険",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": null,
+      "source": []
+     },
+     "boarding_stops": []
+    }
+   ],
+   "flag": "new",
+   "region": "カチン州"
+  },
+  {
+   "from": "mandalay",
+   "to": "katha",
+   "both": true,
+   "options": [
+    {
+     "title": "船",
+     "steps": [
+      {
+       "from": "マンダレー",
+       "to": "カタ",
+       "mode": "夜行フェリー",
+       "fare": "外国人 45米ドル（チャット不可、2018年時点）",
+       "time": "36時間"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [
+      "マンダレーから12時間の高速船もある（料金不明）。バスも毎日ある（料金不明）。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "Wikivoyage「Katha」",
+       "url": "https://en.wikivoyage.org/wiki/Katha"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "不明",
+     "ticket": {
+      "where_to_buy": "マンダレー ゴーウェイン船着き場のIWT窓口（詳細は情報未確認）",
+      "how": null,
+      "advance_needed": null,
+      "notes": "情報未確認。",
+      "source": []
+     },
+     "boarding_stops": [
+      "stop_mandalay_gawwein_jetty"
+     ]
+    }
+   ],
+   "flag": "new",
+   "region": "ザガイン地域"
+  },
+  {
+   "from": "naba",
+   "to": "katha",
+   "both": true,
+   "options": [
+    {
+     "title": "支線の列車・トゥクトゥク",
+     "steps": [
+      {
+       "from": "ナバ駅",
+       "to": "カタ",
+       "mode": "列車（支線）またはトゥクトゥク",
+       "fare": "トゥクトゥク 1,500チャット（2019年）",
+       "time": null
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [
+      "マンダレー〜ミッチーナー線のナバ駅がカタの最寄り駅。",
+      "古い情報です（出典は数年前のもの）。今の料金・時刻とは違う可能性があります。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "Wikivoyage「Katha」",
+       "url": "https://en.wikivoyage.org/wiki/Katha"
+      },
+      {
+       "name": "The Man in Seat 61「Train travel in Myanmar」（2024年1月8日以降更新なし。2026年の注意書きあり）",
+       "url": "https://www.seat61.com/Burma.htm"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "古い情報",
+     "ticket": {
+      "where_to_buy": "出発する駅の窓口（ヤンゴンでは事前予約窓口＝ボージョーアウンサン通り、サクラタワー向かい）",
+      "how": "駅の窓口で事前に買う（Wikivoyage）。",
+      "advance_needed": null,
+      "notes": "外国人には安全上の理由で列車の切符を売っていないとの報告あり（Seat61、2026年）。要確認。",
+      "source": [
+       {
+        "name": "The Man in Seat 61「Train travel in Myanmar」（2024年1月8日以降更新なし。2026年の注意書きあり）",
+        "url": "https://www.seat61.com/Burma.htm"
+       }
+      ]
+     },
+     "boarding_stops": []
+    }
+   ],
+   "flag": "new",
+   "region": "ザガイン地域"
+  },
+  {
+   "from": "katha",
+   "to": "bhamo",
+   "both": true,
+   "options": [
+    {
+     "title": "高速船",
+     "steps": [
+      {
+       "from": "カタ",
+       "to": "バモー",
+       "mode": "高速船",
+       "fare": "地元の人 8,000チャット／外国人 16,000チャット",
+       "time": "7〜9時間",
+       "note": "9:00発。水位が高い時期はアヨーワディ・ゲストハウス前、低い時期は刑務所近くの船着き場"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [
+      "古い情報です（出典は数年前のもの）。今の料金・時刻とは違う可能性があります。"
+     ],
+     "caution": "バモー周辺は戦闘の影響を受けてきた地域。",
+     "sources": [
+      {
+       "name": "Wikivoyage「Bhamo」",
+       "url": "https://en.wikivoyage.org/wiki/Bhamo"
+      },
+      {
+       "name": "Wikivoyage「Katha」",
+       "url": "https://en.wikivoyage.org/wiki/Katha"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "古い情報",
+     "ticket": {
+      "where_to_buy": "船着き場の窓口（詳細は情報未確認）",
+      "how": null,
+      "advance_needed": null,
+      "notes": "情報未確認。",
+      "source": []
+     },
+     "boarding_stops": []
+    }
+   ],
+   "flag": "new",
+   "region": "カチン州"
+  },
+  {
+   "from": "myitkyina",
+   "to": "bhamo",
+   "both": true,
+   "options": [
+    {
+     "title": "バス・バン（地元の人向け）",
+     "steps": [
+      {
+       "from": "ミッチーナー",
+       "to": "バモー",
+       "mode": "バス・バン",
+       "fare": "12,000チャット",
+       "time": "6〜7時間",
+       "note": "バスはミッチーナー 8:00発"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [
+      "Wikivoyage：2018年時点で外国人はミッチーナーからバモーへ船・バス・車で行けなかった。飛行機は週1便（月曜13:00、2018年86米ドル）。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "Wikivoyage「Bhamo」",
+       "url": "https://en.wikivoyage.org/wiki/Bhamo"
+      },
+      {
+       "name": "Wikivoyage「Myitkyina」",
+       "url": "https://en.wikivoyage.org/wiki/Myitkyina"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "不明",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": null,
+      "source": []
+     },
+     "boarding_stops": []
+    }
+   ],
+   "flag": "new",
+   "region": "カチン州"
+  },
+  {
+   "from": "hopin",
+   "to": "indawgyi",
+   "both": true,
+   "options": [
+    {
+     "title": "ピックアップ",
+     "steps": [
+      {
+       "from": "ホーピン駅",
+       "to": "ロントン（インドーチー湖）",
+       "mode": "ピックアップ",
+       "fare": "4,000チャット",
+       "time": "2〜5時間"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [
+      "ホーピンはマンダレー〜ミッチーナー線の駅。外国人はガイド同行が条件（Wikivoyage Myanmar）。",
+      "古い情報です（出典は数年前のもの）。今の料金・時刻とは違う可能性があります。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "The Man in Seat 61「Train travel in Myanmar」（2024年1月8日以降更新なし。2026年の注意書きあり）",
+       "url": "https://www.seat61.com/Burma.htm"
+      },
+      {
+       "name": "Wikivoyage「Myanmar」",
+       "url": "https://en.wikivoyage.org/wiki/Myanmar"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "古い情報",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": null,
+      "source": []
+     },
+     "boarding_stops": []
+    }
+   ],
+   "flag": "new",
+   "region": "カチン州"
+  },
+  {
+   "from": "myitkyina",
+   "to": "putao",
+   "both": true,
+   "options": [
+    {
+     "title": "飛行機（許可が必要）",
+     "steps": [
+      {
+       "from": "ミッチーナー",
+       "to": "プータオ",
+       "mode": "飛行機",
+       "fare": null,
+       "time": null
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [
+      "プータオは制限区域で、通常は許可を取って飛行機でのみ行ける。2012年11月時点で外国人への許可は出ていなかった。",
+      "Eleven Media（2026-04-03）：プータオへの定期国内線は2026年4月5日に再開予定と発表。許可が必要な点は変わらず。"
+     ],
+     "caution": "外国人は許可が必要。",
+     "sources": [
+      {
+       "name": "Wikivoyage「Putao」",
+       "url": "https://en.wikivoyage.org/wiki/Putao"
+      },
+      {
+       "name": "Eleven Media「Domestic flights to Myitkyina and Putao to resume in early April（2026-04-03）」",
+       "url": "https://elevenmyanmar.com/news/domestic-flights-to-myitkyina-and-putao-to-resume-in-early-april"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "不明",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": null,
+      "source": []
+     },
+     "boarding_stops": []
+    }
+   ],
+   "flag": "new",
+   "region": "カチン州"
+  },
+  {
+   "from": "hsipaw",
+   "to": "lashio",
+   "both": true,
+   "options": [
+    {
+     "title": "列車",
+     "steps": [
+      {
+       "from": "シーポー",
+       "to": "ラシオ",
+       "mode": "列車",
+       "fare": null,
+       "time": "約4時間"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [],
+     "caution": "ラシオ地区は2025年7月に戒厳令が解除されたが、シャン州北部は情勢が不安定。",
+     "sources": [
+      {
+       "name": "Wikivoyage「Hsipaw」",
+       "url": "https://en.wikivoyage.org/wiki/Hsipaw"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "不明",
+     "ticket": {
+      "where_to_buy": "出発する駅の窓口（ヤンゴンでは事前予約窓口＝ボージョーアウンサン通り、サクラタワー向かい）",
+      "how": "駅の窓口で事前に買う（Wikivoyage）。",
+      "advance_needed": null,
+      "notes": "外国人には安全上の理由で列車の切符を売っていないとの報告あり（Seat61、2026年）。要確認。",
+      "source": [
+       {
+        "name": "The Man in Seat 61「Train travel in Myanmar」（2024年1月8日以降更新なし。2026年の注意書きあり）",
+        "url": "https://www.seat61.com/Burma.htm"
+       }
+      ]
+     },
+     "boarding_stops": []
+    },
+    {
+     "title": "バス",
+     "steps": [
+      {
+       "from": "シーポー",
+       "to": "ラシオ",
+       "mode": "バス",
+       "fare": "800チャット",
+       "time": "2時間",
+       "note": "朝6:00ごろ"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [],
+     "caution": null,
+     "sources": [
+      {
+       "name": "Wikivoyage「Hsipaw」",
+       "url": "https://en.wikivoyage.org/wiki/Hsipaw"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "不明",
+     "ticket": {
+      "where_to_buy": "シーポー：ナムトゥ通り（Mr Food の向かい）のバス会社の切符売り場、急行バスはシャン・マーケットの売り場",
+      "how": "前日に買う（ホテルでも無料で手配してくれる）（Wikivoyage Hsipaw）。",
+      "advance_needed": true,
+      "notes": "古い情報です。",
+      "source": [
+       {
+        "name": "Wikivoyage「Hsipaw」",
+        "url": "https://en.wikivoyage.org/wiki/Hsipaw"
+       }
+      ]
+     },
+     "boarding_stops": []
+    }
+   ],
+   "flag": "new",
+   "region": "シャン州"
+  },
+  {
+   "from": "mandalay",
+   "to": "lashio",
+   "both": true,
+   "options": [
+    {
+     "title": "列車",
+     "steps": [
+      {
+       "from": "マンダレー",
+       "to": "ラシオ",
+       "mode": "列車",
+       "fare": "アッパー 5,550チャット（Seat61）／12米ドル（Wikivoyage Lashio）",
+       "time": "約13時間30分",
+       "note": "マンダレー発 4:45（Wikivoyage）"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [
+      "ゴテック鉄橋は2025年8月の戦闘で壊れ、まだ再開していないとWikivoyage（2026年10月更新）に記載。一方、2026年1月の報道ではピンウールィン〜ゴテックの観光列車が週末に運行。シーポー・ラシオまでの直通が動いているかは不明。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "The Man in Seat 61「Train travel in Myanmar」（2024年1月8日以降更新なし。2026年の注意書きあり）",
+       "url": "https://www.seat61.com/Burma.htm"
+      },
+      {
+       "name": "Wikivoyage「Lashio」",
+       "url": "https://en.wikivoyage.org/wiki/Lashio"
+      },
+      {
+       "name": "Wikivoyage「Mandalay」",
+       "url": "https://en.wikivoyage.org/wiki/Mandalay"
+      },
+      {
+       "name": "Eleven Media「High passenger demand for Pyin Oo Lwin–Gokteik Scenic Train Service（2026-01-31）」",
+       "url": "https://elevenmyanmar.com/news/high-passenger-demand-for-pyin-oo-lwin-gokteik-scenic-train-service"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "不明",
+     "ticket": {
+      "where_to_buy": "出発する駅の窓口（ヤンゴンでは事前予約窓口＝ボージョーアウンサン通り、サクラタワー向かい）",
+      "how": "駅の窓口で事前に買う（Wikivoyage）。",
+      "advance_needed": null,
+      "notes": "外国人には安全上の理由で列車の切符を売っていないとの報告あり（Seat61、2026年）。要確認。",
+      "source": [
+       {
+        "name": "The Man in Seat 61「Train travel in Myanmar」（2024年1月8日以降更新なし。2026年の注意書きあり）",
+        "url": "https://www.seat61.com/Burma.htm"
+       }
+      ]
+     },
+     "boarding_stops": []
+    }
+   ],
+   "flag": "new",
+   "region": "シャン州"
+  },
+  {
+   "from": "pyin_oo_lwin",
+   "to": "gokteik",
+   "both": true,
+   "options": [
+    {
+     "title": "観光列車（週末）",
+     "steps": [
+      {
+       "from": "ピンウールィン駅",
+       "to": "ゴテック駅",
+       "mode": "観光列車（Gokteik 1）",
+       "fare": null,
+       "time": "3時間30分",
+       "note": "土日・祝日、8:00発、11:30着"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [
+      "帰りはゴテック12:30発、ピンウールィン16:00着。ゴテック駅から鉄橋の見晴らし地点までは小型列車が1人5,000チャット。2025年12月19日運行開始。",
+      "X：Eleven Media（2026-01-15、2026-02-19）が観光列車の運行と人気を報道。2026-09-01 に運輸通信省の副大臣がピンウールィン〜ゴテック区間を視察（Myanmar ITV）。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "Eleven Media「Eleven 2026-01-31」",
+       "url": "https://elevenmyanmar.com/news/high-passenger-demand-for-pyin-oo-lwin-gokteik-scenic-train-service"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "運行確認",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": null,
+      "source": []
+     },
+     "boarding_stops": []
+    }
+   ],
+   "flag": "new",
+   "region": "シャン州"
+  },
+  {
+   "from": "nyaung_shwe",
+   "to": "lashio",
+   "both": true,
+   "options": [
+    {
+     "title": "バス",
+     "steps": [
+      {
+       "from": "インレー湖",
+       "to": "ラシオ",
+       "mode": "バス",
+       "fare": "15,000チャット",
+       "time": null
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [],
+     "caution": null,
+     "sources": [
+      {
+       "name": "Wikivoyage「Lashio」",
+       "url": "https://en.wikivoyage.org/wiki/Lashio"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "不明",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": null,
+      "source": []
+     },
+     "boarding_stops": []
+    }
+   ],
+   "flag": "new",
+   "region": "シャン州"
+  },
+  {
+   "from": "kalaw",
+   "to": "hsipaw",
+   "both": true,
+   "options": [
+    {
+     "title": "バス（チャウメ・ピンウールィン経由）",
+     "steps": [
+      {
+       "from": "シーポー",
+       "to": "カロー",
+       "mode": "バス",
+       "fare": "15,500チャット（2015年10月）",
+       "time": null,
+       "note": "午後発、カロー着 6:00ごろ"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [
+      "古い情報です（出典は数年前のもの）。今の料金・時刻とは違う可能性があります。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "Wikivoyage「Kalaw」",
+       "url": "https://en.wikivoyage.org/wiki/Kalaw"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "古い情報",
+     "ticket": {
+      "where_to_buy": "カロー中央バス乗り場の近く（シュエナンサン旅行会社など）",
+      "how": "中央バス乗り場の前（または近く）のシュエナンサン旅行会社で切符を聞ける（Wikivoyage Kalaw、2019年）。",
+      "advance_needed": null,
+      "notes": "古い情報です。",
+      "source": [
+       {
+        "name": "Wikivoyage「Kalaw」",
+        "url": "https://en.wikivoyage.org/wiki/Kalaw"
+       }
+      ]
+     },
+     "boarding_stops": [
+      "stop_kalaw_bus"
+     ]
+    }
+   ],
+   "flag": "new",
+   "region": "シャン州"
+  },
+  {
+   "from": "thazi",
+   "to": "kalaw",
+   "both": true,
+   "options": [
+    {
+     "title": "列車",
+     "steps": [
+      {
+       "from": "タジー",
+       "to": "カロー",
+       "mode": "列車",
+       "fare": "オーディナリー 800チャット／アッパー 1,300チャット（2015年10月）／Seat61：アッパー 1,850／オーディナリー 800",
+       "time": null,
+       "note": "タジー 7:00発"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [
+      "古い情報です（出典は数年前のもの）。今の料金・時刻とは違う可能性があります。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "Wikivoyage「Kalaw」",
+       "url": "https://en.wikivoyage.org/wiki/Kalaw"
+      },
+      {
+       "name": "The Man in Seat 61「Train travel in Myanmar」（2024年1月8日以降更新なし。2026年の注意書きあり）",
+       "url": "https://www.seat61.com/Burma.htm"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "古い情報",
+     "ticket": {
+      "where_to_buy": "出発する駅の窓口（ヤンゴンでは事前予約窓口＝ボージョーアウンサン通り、サクラタワー向かい）",
+      "how": "駅の窓口で事前に買う（Wikivoyage）。",
+      "advance_needed": null,
+      "notes": "外国人には安全上の理由で列車の切符を売っていないとの報告あり（Seat61、2026年）。要確認。",
+      "source": [
+       {
+        "name": "The Man in Seat 61「Train travel in Myanmar」（2024年1月8日以降更新なし。2026年の注意書きあり）",
+        "url": "https://www.seat61.com/Burma.htm"
+       }
+      ]
+     },
+     "boarding_stops": []
+    }
+   ],
+   "flag": "new",
+   "region": "シャン州"
+  },
+  {
+   "from": "kalaw",
+   "to": "shwenyaung",
+   "both": true,
+   "options": [
+    {
+     "title": "列車",
+     "steps": [
+      {
+       "from": "シュエニャウン",
+       "to": "カロー",
+       "mode": "列車",
+       "fare": "アッパー 1,200チャット（2017年10月）",
+       "time": null,
+       "note": "シュエニャウン 8:00発"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [
+      "シュエニャウン駅はニャウンシュエの北11km。",
+      "古い情報です（出典は数年前のもの）。今の料金・時刻とは違う可能性があります。",
+      "X の Eleven Media 投稿（2026-02-19）：カロー〜シュエニャウンの観光列車が2026年2月に多くの乗客を集めた。2026年2月時点の情報で、今も走っているかは未確認のため「古い情報」のまま。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "Wikivoyage「Kalaw」",
+       "url": "https://en.wikivoyage.org/wiki/Kalaw"
+      },
+      {
+       "name": "X：Eleven Media「ピンウールィン〜ゴテック、カロー〜シュエニャウン、タウンジー〜パウムーの観光列車が2月に多くの乗客」（2026-02-19）",
+       "url": "https://x.com/ElevenMyanmar/status/2024409091410731364"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "古い情報",
+     "ticket": {
+      "where_to_buy": "出発する駅の窓口（ヤンゴンでは事前予約窓口＝ボージョーアウンサン通り、サクラタワー向かい）",
+      "how": "駅の窓口で事前に買う（Wikivoyage）。",
+      "advance_needed": null,
+      "notes": "外国人には安全上の理由で列車の切符を売っていないとの報告あり（Seat61、2026年）。要確認。",
+      "source": [
+       {
+        "name": "The Man in Seat 61「Train travel in Myanmar」（2024年1月8日以降更新なし。2026年の注意書きあり）",
+        "url": "https://www.seat61.com/Burma.htm"
+       }
+      ]
+     },
+     "boarding_stops": []
+    }
+   ],
+   "flag": "new",
+   "region": "シャン州"
+  },
+  {
+   "from": "thazi",
+   "to": "shwenyaung",
+   "both": true,
+   "options": [
+    {
+     "title": "列車",
+     "steps": [
+      {
+       "from": "タジー",
+       "to": "シュエニャウン",
+       "mode": "列車",
+       "fare": "アッパー 3,000チャット／オーディナリー 1,300チャット",
+       "time": null
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [
+      "古い情報です（出典は数年前のもの）。今の料金・時刻とは違う可能性があります。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "The Man in Seat 61「Train travel in Myanmar」（2024年1月8日以降更新なし。2026年の注意書きあり）",
+       "url": "https://www.seat61.com/Burma.htm"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "古い情報",
+     "ticket": {
+      "where_to_buy": "出発する駅の窓口（ヤンゴンでは事前予約窓口＝ボージョーアウンサン通り、サクラタワー向かい）",
+      "how": "駅の窓口で事前に買う（Wikivoyage）。",
+      "advance_needed": null,
+      "notes": "外国人には安全上の理由で列車の切符を売っていないとの報告あり（Seat61、2026年）。要確認。",
+      "source": [
+       {
+        "name": "The Man in Seat 61「Train travel in Myanmar」（2024年1月8日以降更新なし。2026年の注意書きあり）",
+        "url": "https://www.seat61.com/Burma.htm"
+       }
+      ]
+     },
+     "boarding_stops": []
+    }
+   ],
+   "flag": "new",
+   "region": "シャン州"
+  },
+  {
+   "from": "kalaw",
+   "to": "loikaw",
+   "both": true,
+   "options": [
+    {
+     "title": "ミニバン",
+     "steps": [
+      {
+       "from": "カロー",
+       "to": "ロイコー",
+       "mode": "ミニバン",
+       "fare": "約5,000チャット（2015年10月）",
+       "time": "約7時間",
+       "note": "カロー 4:30発（Morning Star食堂前）"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [],
+     "caution": "カヤー州は戦闘が続いてきた地域。外務省レベル2、3地区はレベル3。",
+     "sources": [
+      {
+       "name": "Wikivoyage「Loikaw」",
+       "url": "https://en.wikivoyage.org/wiki/Loikaw"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "不明",
+     "ticket": {
+      "where_to_buy": "カロー中央バス乗り場の近く（シュエナンサン旅行会社など）",
+      "how": null,
+      "advance_needed": null,
+      "notes": "古い情報です。",
+      "source": [
+       {
+        "name": "Wikivoyage「Kalaw」",
+        "url": "https://en.wikivoyage.org/wiki/Kalaw"
+       }
+      ]
+     },
+     "boarding_stops": [
+      "stop_kalaw_bus"
+     ]
+    }
+   ],
+   "flag": "new",
+   "region": "カヤー州"
+  },
+  {
+   "from": "taunggyi",
+   "to": "loikaw",
+   "both": true,
+   "options": [
+    {
+     "title": "バス",
+     "steps": [
+      {
+       "from": "タウンジー",
+       "to": "ロイコー",
+       "mode": "バス",
+       "fare": "約3,500チャット（2018年11月）",
+       "time": "約5時間",
+       "note": "タウンジーのバスステーション 7:30発"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [],
+     "caution": "カヤー州は戦闘が続いてきた地域。",
+     "sources": [
+      {
+       "name": "Wikivoyage「Loikaw」",
+       "url": "https://en.wikivoyage.org/wiki/Loikaw"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "不明",
+     "ticket": {
+      "where_to_buy": "タウンジーの切符売り場（市場などにあることが多い）",
+      "how": "Wikivoyage Taunggyi：タウンジー行きの急行バスの切符は、市場などにある切符売り場で買える。",
+      "advance_needed": null,
+      "notes": "古い情報です。",
+      "source": [
+       {
+        "name": "Wikivoyage「Taunggyi」",
+        "url": "https://en.wikivoyage.org/wiki/Taunggyi"
+       }
+      ]
+     },
+     "boarding_stops": []
+    }
+   ],
+   "flag": "new",
+   "region": "カヤー州"
+  },
+  {
+   "from": "yangon",
+   "to": "loikaw",
+   "both": true,
+   "options": [
+    {
+     "title": "飛行機",
+     "steps": [
+      {
+       "from": "ヤンゴン",
+       "to": "ロイコー",
+       "mode": "飛行機",
+       "fare": null,
+       "time": null
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [
+      "ミャンマー・ナショナル航空が毎日、Air KBZが月・水・金（Wikivoyage Loikaw、2020年時点）。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "Wikivoyage「Loikaw」",
+       "url": "https://en.wikivoyage.org/wiki/Loikaw"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "不明",
+     "ticket": {
+      "where_to_buy": "航空会社、旅行会社、ネット予約",
+      "how": null,
+      "advance_needed": null,
+      "notes": "買い方の記載は出典になし。",
+      "source": []
+     },
+     "boarding_stops": []
+    }
+   ],
+   "flag": "new",
+   "region": "カヤー州"
+  },
+  {
+   "from": "tachileik",
+   "to": "kengtung",
+   "both": true,
+   "options": [
+    {
+     "title": "バス・乗り合いタクシー（許可が必要）",
+     "steps": [
+      {
+       "from": "タチレク",
+       "to": "ケンタン",
+       "mode": "バス／乗り合いタクシー",
+       "fare": "バス 350タイバーツ（Kengtung）／8米ドル（Tachileik）、乗り合いタクシー 450バーツ／12米ドル",
+       "time": "4〜5時間"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [
+      "許可が必要だが、バスやタクシーの運転手が手配してくれる。ケンタンへはヤンゴン・マンダレー・ヘーホーから飛行機もある。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "Wikivoyage「Kengtung」",
+       "url": "https://en.wikivoyage.org/wiki/Kengtung"
+      },
+      {
+       "name": "Wikivoyage「Tachileik」",
+       "url": "https://en.wikivoyage.org/wiki/Tachileik"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "不明",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": null,
+      "source": []
+     },
+     "boarding_stops": []
+    }
+   ],
+   "flag": "new",
+   "region": "シャン州"
+  },
+  {
+   "from": "heho",
+   "to": "nyaung_shwe",
+   "both": true,
+   "options": [
+    {
+     "title": "タクシー・ピックアップ",
+     "steps": [
+      {
+       "from": "ヘーホー空港",
+       "to": "ニャウンシュエ（インレー湖）",
+       "mode": "タクシー・ピックアップ",
+       "fare": "タクシー 約25,000チャット（事前予約で約15,000チャット）",
+       "time": "約45分"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [
+      "バスやピックアップに乗るには、空港から幹線道路まで右へ2km歩く。",
+      "古い情報です（出典は数年前のもの）。今の料金・時刻とは違う可能性があります。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "Wikivoyage「Inle Lake」",
+       "url": "https://en.wikivoyage.org/wiki/Inle_Lake"
+      },
+      {
+       "name": "Wikivoyage「Heho」",
+       "url": "https://en.wikivoyage.org/wiki/Heho"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "古い情報",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": null,
+      "source": []
+     },
+     "boarding_stops": []
+    }
+   ],
+   "flag": "correction",
+   "region": "シャン州"
+  },
+  {
+   "from": "sittwe",
+   "to": "mrauk_u",
+   "both": true,
+   "options": [
+    {
+     "title": "バス・ピックアップ",
+     "steps": [
+      {
+       "from": "シットウェ",
+       "to": "ミャウー",
+       "mode": "バス・ピックアップ・バン",
+       "fare": "2,000〜3,000チャット",
+       "time": "約1時間30分"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [],
+     "caution": "ラカイン州は戦闘地域。外務省はミャウー・タンドウェ・タングーなどの地区をレベル3（渡航中止勧告）としている。 Wikivoyage Sittwe：2024年初めからアラカン軍に囲まれ、2024年半ば以降は海路・陸路で入れない。",
+     "sources": [
+      {
+       "name": "Wikivoyage「Sittwe」",
+       "url": "https://en.wikivoyage.org/wiki/Sittwe"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "運休/危険",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": null,
+      "source": []
+     },
+     "boarding_stops": []
+    },
+    {
+     "title": "船",
+     "steps": [
+      {
+       "from": "ミャウー",
+       "to": "シットウェ",
+       "mode": "船",
+       "fare": "20,000チャット",
+       "time": "約3時間",
+       "note": "ミャウー発 14:00、毎日"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [],
+     "caution": "ラカイン州は戦闘地域。外務省はミャウー・タンドウェ・タングーなどの地区をレベル3（渡航中止勧告）としている。",
+     "sources": [
+      {
+       "name": "Wikivoyage「Sittwe」",
+       "url": "https://en.wikivoyage.org/wiki/Sittwe"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "運休/危険",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": null,
+      "source": []
+     },
+     "boarding_stops": []
+    }
+   ],
+   "flag": "correction",
+   "region": "ラカイン州"
+  },
+  {
+   "from": "sittwe",
+   "to": "kyaukpyu",
+   "both": true,
+   "options": [
+    {
+     "title": "船（現在運休）",
+     "steps": [
+      {
+       "from": "シットウェ",
+       "to": "チャウピュー",
+       "mode": "船（IWT）",
+       "fare": null,
+       "time": null
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [
+      "IWT公式：Sittwe-KyaukPhyu、Sittwe-Myaypon-KyaukPhyu ともに「Temporarily closed」（ページ日付 2026-12-04）。"
+     ],
+     "caution": "ラカイン州は戦闘地域。外務省はミャウー・タンドウェ・タングーなどの地区をレベル3（渡航中止勧告）としている。",
+     "sources": [
+      {
+       "name": "ミャンマー内陸水運公社（IWT）公式「Rakhine Division（2026-12-04）」",
+       "url": "https://www.iwt.gov.mm/en/rakhine_division"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "運休/危険",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": null,
+      "source": []
+     },
+     "boarding_stops": []
+    }
+   ],
+   "flag": "new",
+   "region": "ラカイン州"
+  },
+  {
+   "from": "sittwe",
+   "to": "butbidaung",
+   "both": true,
+   "options": [
+    {
+     "title": "船（現在運休）",
+     "steps": [
+      {
+       "from": "シットウェ",
+       "to": "ブーディータウン",
+       "mode": "船（IWT）",
+       "fare": null,
+       "time": null
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [
+      "IWT公式：Temporarily closed（2026-12-04）。"
+     ],
+     "caution": "ラカイン州は戦闘地域。外務省はミャウー・タンドウェ・タングーなどの地区をレベル3（渡航中止勧告）としている。",
+     "sources": [
+      {
+       "name": "ミャンマー内陸水運公社（IWT）公式「Rakhine Division（2026-12-04）」",
+       "url": "https://www.iwt.gov.mm/en/rakhine_division"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "運休/危険",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": null,
+      "source": []
+     },
+     "boarding_stops": []
+    }
+   ],
+   "flag": "new",
+   "region": "ラカイン州"
+  },
+  {
+   "from": "taungup",
+   "to": "sittwe",
+   "both": true,
+   "options": [
+    {
+     "title": "船",
+     "steps": [
+      {
+       "from": "タングー港",
+       "to": "シットウェ",
+       "mode": "船",
+       "fare": null,
+       "time": "約9時間",
+       "note": "タングー発 水・土曜 6:30、15:30着（Sittwe）／シットウェ発 月・木曜 6:00（Taungup）"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [
+      "船内での強盗の心配があるとの記載あり。切符はタングーのMalikha Transportation事務所。"
+     ],
+     "caution": "ラカイン州は戦闘地域。外務省はミャウー・タンドウェ・タングーなどの地区をレベル3（渡航中止勧告）としている。",
+     "sources": [
+      {
+       "name": "Wikivoyage「Sittwe」",
+       "url": "https://en.wikivoyage.org/wiki/Sittwe"
+      },
+      {
+       "name": "Wikivoyage「Taungup」",
+       "url": "https://en.wikivoyage.org/wiki/Taungup"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "運休/危険",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": null,
+      "source": []
+     },
+     "boarding_stops": []
+    }
+   ],
+   "flag": "new",
+   "region": "ラカイン州"
+  },
+  {
+   "from": "yangon",
+   "to": "sittwe",
+   "both": true,
+   "options": [
+    {
+     "title": "バス",
+     "steps": [
+      {
+       "from": "ヤンゴン",
+       "to": "シットウェ",
+       "mode": "バス",
+       "fare": "25,000〜35,000チャット",
+       "time": "約26時間"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [],
+     "caution": "ラカイン州は戦闘地域。外務省はミャウー・タンドウェ・タングーなどの地区をレベル3（渡航中止勧告）としている。",
+     "sources": [
+      {
+       "name": "Wikivoyage「Sittwe」",
+       "url": "https://en.wikivoyage.org/wiki/Sittwe"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "運休/危険",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": null,
+      "source": []
+     },
+     "boarding_stops": []
+    },
+    {
+     "title": "飛行機",
+     "steps": [
+      {
+       "from": "ヤンゴン",
+       "to": "シットウェ",
+       "mode": "飛行機",
+       "fare": "70〜140米ドル",
+       "time": null
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [
+      "Eleven Media（2026-04-03）：3月25日からシットウェへの国内線が運航。ただしシットウェ周辺は危険地域（外務省・Wikivoyage）なので、状態は「不明」のまま。"
+     ],
+     "caution": "ラカイン州は戦闘地域。外務省はミャウー・タンドウェ・タングーなどの地区をレベル3（渡航中止勧告）としている。",
+     "sources": [
+      {
+       "name": "Wikivoyage「Sittwe」",
+       "url": "https://en.wikivoyage.org/wiki/Sittwe"
+      },
+      {
+       "name": "Wikivoyage「Western Myanmar」",
+       "url": "https://en.wikivoyage.org/wiki/Western_Myanmar"
+      },
+      {
+       "name": "Eleven Media「Domestic flights to Myitkyina and Putao to resume in early April（2026-04-03）」",
+       "url": "https://elevenmyanmar.com/news/domestic-flights-to-myitkyina-and-putao-to-resume-in-early-april"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "不明",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": null,
+      "source": []
+     },
+     "boarding_stops": []
+    }
+   ],
+   "flag": "new",
+   "region": "ラカイン州"
+  },
+  {
+   "from": "pyay",
+   "to": "sittwe",
+   "both": true,
+   "options": [
+    {
+     "title": "バス",
+     "steps": [
+      {
+       "from": "ピィ",
+       "to": "シットウェ",
+       "mode": "バス",
+       "fare": "22,000チャット",
+       "time": "18時間"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [],
+     "caution": "ラカイン州は戦闘地域。外務省はミャウー・タンドウェ・タングーなどの地区をレベル3（渡航中止勧告）としている。",
+     "sources": [
+      {
+       "name": "Wikivoyage「Pyay」",
+       "url": "https://en.wikivoyage.org/wiki/Pyay"
+      },
+      {
+       "name": "Wikivoyage「Sittwe」",
+       "url": "https://en.wikivoyage.org/wiki/Sittwe"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "運休/危険",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": null,
+      "source": []
+     },
+     "boarding_stops": []
+    }
+   ],
+   "flag": "new",
+   "region": "ラカイン州"
+  },
+  {
+   "from": "magway",
+   "to": "mrauk_u",
+   "both": true,
+   "options": [
+    {
+     "title": "バス（マンダレー発の便）",
+     "steps": [
+      {
+       "from": "マグウェ（エーヤワディ川の橋の近く）",
+       "to": "ミャウー",
+       "mode": "バス",
+       "fare": "約25,000チャット",
+       "time": "約16時間"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [],
+     "caution": "ラカイン州は戦闘地域。外務省はミャウー・タンドウェ・タングーなどの地区をレベル3（渡航中止勧告）としている。",
+     "sources": [
+      {
+       "name": "Wikivoyage「Mrauk U」",
+       "url": "https://en.wikivoyage.org/wiki/Mrauk_U"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "運休/危険",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": null,
+      "source": []
+     },
+     "boarding_stops": []
+    }
+   ],
+   "flag": "new",
+   "region": "ラカイン州"
+  },
+  {
+   "from": "taungup",
+   "to": "mrauk_u",
+   "both": true,
+   "options": [
+    {
+     "title": "ミニバス",
+     "steps": [
+      {
+       "from": "タングー",
+       "to": "ミャウー",
+       "mode": "ミニバス",
+       "fare": "約15,000チャット",
+       "time": "12時間",
+       "note": "タングー 14:30、16:30"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [],
+     "caution": "ラカイン州は戦闘地域。外務省はミャウー・タンドウェ・タングーなどの地区をレベル3（渡航中止勧告）としている。",
+     "sources": [
+      {
+       "name": "Wikivoyage「Mrauk U」",
+       "url": "https://en.wikivoyage.org/wiki/Mrauk_U"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "運休/危険",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": null,
+      "source": []
+     },
+     "boarding_stops": []
+    }
+   ],
+   "flag": "new",
+   "region": "ラカイン州"
+  },
+  {
+   "from": "thandwe",
+   "to": "mrauk_u",
+   "both": true,
+   "options": [
+    {
+     "title": "船",
+     "steps": [
+      {
+       "from": "タンドウェ（ンガパリ）",
+       "to": "ミャウー",
+       "mode": "船",
+       "fare": "80米ドル（食事つき）",
+       "time": "7時間",
+       "note": "水・土曜"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [
+      "切符はBayview Beach Resortで売る。"
+     ],
+     "caution": "ラカイン州は戦闘地域。外務省はミャウー・タンドウェ・タングーなどの地区をレベル3（渡航中止勧告）としている。",
+     "sources": [
+      {
+       "name": "Wikivoyage「Thandwe」",
+       "url": "https://en.wikivoyage.org/wiki/Thandwe"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "運休/危険",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": null,
+      "source": []
+     },
+     "boarding_stops": []
+    }
+   ],
+   "flag": "correction",
+   "region": "ラカイン州"
+  },
+  {
+   "from": "yangon",
+   "to": "maubin",
+   "both": true,
+   "options": [
+    {
+     "title": "バス・乗り合いミニバス",
+     "steps": [
+      {
+       "from": "ヤンゴン（ラインタヤー・バスステーション周辺）",
+       "to": "マウビン",
+       "mode": "バス・乗り合いミニバス",
+       "fare": "3〜6米ドル",
+       "time": "3〜4時間",
+       "depart": "主に朝と昼過ぎ"
+      }
+     ],
+     "fare": "3〜6米ドル",
+     "time": "3〜4時間",
+     "departure": "ラインタヤー・バスステーション周辺",
+     "notes": [
+      "Take Your Backpack は内容があいまいな部分がある旅行サイト。料金はチャットではなく米ドルで書かれている。目安として扱い、現地で確認してください。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "Take Your Backpack「Backpacking in Maubin」（2026年12月14日更新）",
+       "url": "https://www.takeyourbackpack.com/backpacking-in-myanmar/visit-maubin/"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "不明",
+     "ticket": {
+      "where_to_buy": "ラインタヤー・バスステーション周辺の乗り場（詳細は情報未確認）",
+      "how": null,
+      "advance_needed": null,
+      "notes": null,
+      "source": [
+       {
+        "name": "Take Your Backpack「Backpacking in Maubin」（2026年12月14日更新）",
+        "url": "https://www.takeyourbackpack.com/backpacking-in-myanmar/visit-maubin/"
+       }
+      ]
+     },
+     "boarding_stops": [
+      "stop_yangon_hlaing_thar_yar"
+     ]
+    }
+   ],
+   "flag": "new",
+   "region": "エーヤワディ地域"
+  },
+  {
+   "from": "yangon",
+   "to": "pyapon",
+   "both": true,
+   "options": [
+    {
+     "title": "バス",
+     "steps": [
+      {
+       "from": "ヤンゴン",
+       "to": "ピャポン",
+       "mode": "バス",
+       "fare": null,
+       "time": "4〜6時間"
+      }
+     ],
+     "fare": null,
+     "time": "4〜6時間",
+     "departure": null,
+     "notes": [
+      "料金・乗り場は出典に書かれていない。",
+      "Take Your Backpack は内容があいまいな部分がある旅行サイト。料金はチャットではなく米ドルで書かれている。目安として扱い、現地で確認してください。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "Take Your Backpack「Backpacking in Pyapon」（2026年12月14日更新）",
+       "url": "https://www.takeyourbackpack.com/backpacking-in-myanmar/visit-pyapon/"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "不明",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": null,
+      "source": []
+     },
+     "boarding_stops": []
+    }
+   ],
+   "flag": "new",
+   "region": "エーヤワディ地域"
+  },
+  {
+   "from": "yangon",
+   "to": "bogale",
+   "both": true,
+   "options": [
+    {
+     "title": "道路と船（詳細不明）",
+     "steps": [
+      {
+       "from": "ヤンゴン",
+       "to": "ボガレ",
+       "mode": "道路と船",
+       "fare": "片道 およそ10〜20米ドル",
+       "time": "数時間"
+      }
+     ],
+     "fare": "片道 およそ10〜20米ドル",
+     "time": "数時間",
+     "departure": null,
+     "notes": [
+      "出典は「道路と船で数時間」とだけ書いていて、乗り換え場所は書かれていない。",
+      "船はヤンゴンやデルタの村と結ぶ主な手段で、およそ3〜8米ドル。多くは早朝に出る。",
+      "Take Your Backpack は内容があいまいな部分がある旅行サイト。料金はチャットではなく米ドルで書かれている。目安として扱い、現地で確認してください。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "Take Your Backpack「Backpacking in Bogale」（2026年12月14日更新）",
+       "url": "https://www.takeyourbackpack.com/backpacking-in-myanmar/visit-bogale/"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "不明",
+     "ticket": {
+      "where_to_buy": "船着き場（ジェッティ）",
+      "how": "船の切符は前日までに船着き場で買う（Take Your Backpack）。",
+      "advance_needed": true,
+      "notes": null,
+      "source": [
+       {
+        "name": "Take Your Backpack「Backpacking in Bogale」（2026年12月14日更新）",
+        "url": "https://www.takeyourbackpack.com/backpacking-in-myanmar/visit-bogale/"
+       }
+      ]
+     },
+     "boarding_stops": []
+    }
+   ],
+   "flag": "new",
+   "region": "エーヤワディ地域"
+  },
+  {
+   "from": "yangon",
+   "to": "labutta",
+   "both": true,
+   "options": [
+    {
+     "title": "長距離バス・ミニバス",
+     "steps": [
+      {
+       "from": "ヤンゴン",
+       "to": "ラプッタ",
+       "mode": "バス・ミニバス",
+       "fare": "およそ8〜15米ドル",
+       "time": "6〜9時間"
+      }
+     ],
+     "fare": "およそ8〜15米ドル",
+     "time": "6〜9時間",
+     "departure": null,
+     "notes": [
+      "パテイン経由かどうかは出典に書かれていない。雨季は道や船が遅れることがある。",
+      "Take Your Backpack は内容があいまいな部分がある旅行サイト。料金はチャットではなく米ドルで書かれている。目安として扱い、現地で確認してください。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "Take Your Backpack「Backpacking in Labutta」（2026年12月14日更新）",
+       "url": "https://www.takeyourbackpack.com/backpacking-in-myanmar/visit-labutta/"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "不明",
+     "ticket": {
+      "where_to_buy": "情報未確認",
+      "how": "前日までに切符を買う（Take Your Backpack）。",
+      "advance_needed": true,
+      "notes": null,
+      "source": [
+       {
+        "name": "Take Your Backpack「Backpacking in Labutta」（2026年12月14日更新）",
+        "url": "https://www.takeyourbackpack.com/backpacking-in-myanmar/visit-labutta/"
+       }
+      ]
+     },
+     "boarding_stops": []
+    }
+   ],
+   "flag": "new",
+   "region": "エーヤワディ地域"
+  },
+  {
+   "from": "bogale",
+   "to": "mawlamyinegyun",
+   "both": true,
+   "options": [
+    {
+     "title": "船と道路（詳細不明）",
+     "steps": [
+      {
+       "from": "ボガレ",
+       "to": "モーラミャインジュン",
+       "mode": "船と道路",
+       "fare": null,
+       "time": "日帰りできる程度の長い移動"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [
+      "出典は「船と道路で行ける長い日帰り」とだけ書いている。料金・時間は不明。",
+      "Take Your Backpack は内容があいまいな部分がある旅行サイト。料金はチャットではなく米ドルで書かれている。目安として扱い、現地で確認してください。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "Take Your Backpack「Backpacking in Bogale」（2026年12月14日更新）",
+       "url": "https://www.takeyourbackpack.com/backpacking-in-myanmar/visit-bogale/"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "不明",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": null,
+      "source": []
+     },
+     "boarding_stops": []
+    }
+   ],
+   "flag": "new",
+   "region": "エーヤワディ地域"
+  },
+  {
+   "from": "yangon",
+   "to": "hakha",
+   "both": true,
+   "options": [
+    {
+     "title": "長距離バス",
+     "steps": [
+      {
+       "from": "ヤンゴン",
+       "to": "ハッカ",
+       "mode": "バス",
+       "fare": null,
+       "time": null
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [
+      "バス会社：High Class Express、Hakha Mann Express。",
+      "バス会社と時刻は政府観光サイト「Travel Chin State」による。日付がなく古い情報の可能性が高い。料金は載っていない。",
+      "Wikivoyage「Western Myanmar」：2024年半ば時点で、チン州とラカイン州の大部分は武装勢力の支配下にあり、観光客は立ち入るべきでないとされている。",
+      "時刻表の記載：ヤンゴン 発 ヤンゴン発 10:00（High Class）、ハッカ 着 ハッカ着 6:00"
+     ],
+     "caution": "チン州は戦闘が続いている地域です。行く前に最新の安全情報を必ず確認してください。",
+     "sources": [
+      {
+       "name": "ミャンマー政府観光（Travel Chin State）「Buses」（日付なし。2020年ごろの情報と思われる）",
+       "url": "https://chin.tourism.gov.mm/travel-services/buses/"
+      },
+      {
+       "name": "Wikivoyage「Western Myanmar」",
+       "url": "https://en.wikivoyage.org/wiki/Western_Myanmar"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "運休/危険",
+     "ticket": {
+      "where_to_buy": "バス会社の窓口（電話番号は Travel Chin State に記載）",
+      "how": null,
+      "advance_needed": null,
+      "notes": "情報未確認。",
+      "source": [
+       {
+        "name": "ミャンマー政府観光（Travel Chin State）「Buses」（日付なし。2020年ごろの情報と思われる）",
+        "url": "https://chin.tourism.gov.mm/travel-services/buses/"
+       }
+      ]
+     },
+     "boarding_stops": []
+    }
+   ],
+   "flag": "new",
+   "region": "チン州"
+  },
+  {
+   "from": "mandalay",
+   "to": "hakha",
+   "both": true,
+   "options": [
+    {
+     "title": "長距離バス",
+     "steps": [
+      {
+       "from": "マンダレー",
+       "to": "ハッカ",
+       "mode": "バス",
+       "fare": null,
+       "time": null
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [
+      "バス会社：Hakha Man Express、Shwe Lwin Pyin Express、Taung Zalat Express、Kyaw Zayya Express、Aye Chian Express。",
+      "バス会社と時刻は政府観光サイト「Travel Chin State」による。日付がなく古い情報の可能性が高い。料金は載っていない。",
+      "Wikivoyage「Western Myanmar」：2024年半ば時点で、チン州とラカイン州の大部分は武装勢力の支配下にあり、観光客は立ち入るべきでないとされている。"
+     ],
+     "caution": "チン州は戦闘が続いている地域です。行く前に最新の安全情報を必ず確認してください。",
+     "sources": [
+      {
+       "name": "ミャンマー政府観光（Travel Chin State）「Buses」（日付なし。2020年ごろの情報と思われる）",
+       "url": "https://chin.tourism.gov.mm/travel-services/buses/"
+      },
+      {
+       "name": "Wikivoyage「Western Myanmar」",
+       "url": "https://en.wikivoyage.org/wiki/Western_Myanmar"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "運休/危険",
+     "ticket": {
+      "where_to_buy": "バス会社の窓口（電話番号は Travel Chin State に記載）",
+      "how": null,
+      "advance_needed": null,
+      "notes": "情報未確認。",
+      "source": [
+       {
+        "name": "ミャンマー政府観光（Travel Chin State）「Buses」（日付なし。2020年ごろの情報と思われる）",
+        "url": "https://chin.tourism.gov.mm/travel-services/buses/"
+       }
+      ]
+     },
+     "boarding_stops": []
+    }
+   ],
+   "flag": "new",
+   "region": "チン州"
+  },
+  {
+   "from": "kalay",
+   "to": "hakha",
+   "both": true,
+   "options": [
+    {
+     "title": "バス",
+     "steps": [
+      {
+       "from": "カレー",
+       "to": "ハッカ",
+       "mode": "バス",
+       "fare": null,
+       "time": null
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [
+      "バス会社：Shwe Lwin Pyin Express、Kyaw Zayya Express、Golden Lion Express、Taung Zalat Express など。",
+      "バス会社と時刻は政府観光サイト「Travel Chin State」による。日付がなく古い情報の可能性が高い。料金は載っていない。",
+      "Wikivoyage「Western Myanmar」：2024年半ば時点で、チン州とラカイン州の大部分は武装勢力の支配下にあり、観光客は立ち入るべきでないとされている。",
+      "Eleven Media（2026-10-02）：カレー〜ファラム〜ハッカ道路は土砂崩れのあと修復され、通行が再開した（道路の情報で、バスの運行確認ではない）。"
+     ],
+     "caution": "チン州は戦闘が続いている地域です。行く前に最新の安全情報を必ず確認してください。",
+     "sources": [
+      {
+       "name": "ミャンマー政府観光（Travel Chin State）「Buses」（日付なし。2020年ごろの情報と思われる）",
+       "url": "https://chin.tourism.gov.mm/travel-services/buses/"
+      },
+      {
+       "name": "Wikivoyage「Western Myanmar」",
+       "url": "https://en.wikivoyage.org/wiki/Western_Myanmar"
+      },
+      {
+       "name": "Eleven Media「Kalay-Falam-Hakha Road section repaired after landslide, traffic resumes」（2026-10-02）",
+       "url": "https://elevenmyanmar.com/news/kalay-falam-hakha-road-section-repaired-after-landslide-traffic-resumes"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "運休/危険",
+     "ticket": {
+      "where_to_buy": "バス会社の窓口（電話番号は Travel Chin State に記載）",
+      "how": null,
+      "advance_needed": null,
+      "notes": "情報未確認。",
+      "source": [
+       {
+        "name": "ミャンマー政府観光（Travel Chin State）「Buses」（日付なし。2020年ごろの情報と思われる）",
+        "url": "https://chin.tourism.gov.mm/travel-services/buses/"
+       }
+      ]
+     },
+     "boarding_stops": []
+    }
+   ],
+   "flag": "new",
+   "region": "チン州"
+  },
+  {
+   "from": "kalay",
+   "to": "falam",
+   "both": true,
+   "options": [
+    {
+     "title": "バス",
+     "steps": [
+      {
+       "from": "カレー",
+       "to": "ファラム",
+       "mode": "バス",
+       "fare": null,
+       "time": null
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [
+      "バス会社：Falam Thar Express、Golden Lion Express、Faizong Express。",
+      "バス会社と時刻は政府観光サイト「Travel Chin State」による。日付がなく古い情報の可能性が高い。料金は載っていない。",
+      "Wikivoyage「Western Myanmar」：2024年半ば時点で、チン州とラカイン州の大部分は武装勢力の支配下にあり、観光客は立ち入るべきでないとされている。"
+     ],
+     "caution": "チン州は戦闘が続いている地域です。行く前に最新の安全情報を必ず確認してください。",
+     "sources": [
+      {
+       "name": "ミャンマー政府観光（Travel Chin State）「Buses」（日付なし。2020年ごろの情報と思われる）",
+       "url": "https://chin.tourism.gov.mm/travel-services/buses/"
+      },
+      {
+       "name": "Wikivoyage「Western Myanmar」",
+       "url": "https://en.wikivoyage.org/wiki/Western_Myanmar"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "運休/危険",
+     "ticket": {
+      "where_to_buy": "バス会社の窓口（電話番号は Travel Chin State に記載）",
+      "how": null,
+      "advance_needed": null,
+      "notes": "情報未確認。",
+      "source": [
+       {
+        "name": "ミャンマー政府観光（Travel Chin State）「Buses」（日付なし。2020年ごろの情報と思われる）",
+        "url": "https://chin.tourism.gov.mm/travel-services/buses/"
+       }
+      ]
+     },
+     "boarding_stops": []
+    }
+   ],
+   "flag": "new",
+   "region": "チン州"
+  },
+  {
+   "from": "kalay",
+   "to": "tedim",
+   "both": true,
+   "options": [
+    {
+     "title": "バス",
+     "steps": [
+      {
+       "from": "カレー",
+       "to": "ティディム",
+       "mode": "バス",
+       "fare": null,
+       "time": null
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [
+      "バス会社：Golden Lion Express、Kar Taw Mee Express、Shwe Thazin Express など。",
+      "バス会社と時刻は政府観光サイト「Travel Chin State」による。日付がなく古い情報の可能性が高い。料金は載っていない。",
+      "Wikivoyage「Western Myanmar」：2024年半ば時点で、チン州とラカイン州の大部分は武装勢力の支配下にあり、観光客は立ち入るべきでないとされている。"
+     ],
+     "caution": "チン州は戦闘が続いている地域です。行く前に最新の安全情報を必ず確認してください。",
+     "sources": [
+      {
+       "name": "ミャンマー政府観光（Travel Chin State）「Buses」（日付なし。2020年ごろの情報と思われる）",
+       "url": "https://chin.tourism.gov.mm/travel-services/buses/"
+      },
+      {
+       "name": "Wikivoyage「Western Myanmar」",
+       "url": "https://en.wikivoyage.org/wiki/Western_Myanmar"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "運休/危険",
+     "ticket": {
+      "where_to_buy": "バス会社の窓口（電話番号は Travel Chin State に記載）",
+      "how": null,
+      "advance_needed": null,
+      "notes": "情報未確認。",
+      "source": [
+       {
+        "name": "ミャンマー政府観光（Travel Chin State）「Buses」（日付なし。2020年ごろの情報と思われる）",
+        "url": "https://chin.tourism.gov.mm/travel-services/buses/"
+       }
+      ]
+     },
+     "boarding_stops": []
+    }
+   ],
+   "flag": "new",
+   "region": "チン州"
+  },
+  {
+   "from": "hakha",
+   "to": "mindat",
+   "both": true,
+   "options": [
+    {
+     "title": "バス",
+     "steps": [
+      {
+       "from": "ハッカ",
+       "to": "ミンダッ",
+       "mode": "バス",
+       "fare": null,
+       "time": null
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [
+      "バス会社：Yaw Htate Tan Express、Pyit Taing Taung Express、Yaw Shwe Pyi Express。",
+      "バス会社と時刻は政府観光サイト「Travel Chin State」による。日付がなく古い情報の可能性が高い。料金は載っていない。",
+      "Wikivoyage「Western Myanmar」：2024年半ば時点で、チン州とラカイン州の大部分は武装勢力の支配下にあり、観光客は立ち入るべきでないとされている。",
+      "時刻表の記載：ハッカ 発 ハッカ発 8:00〜8:30、ミンダッ 着 ミンダッ着 6:00"
+     ],
+     "caution": "チン州は戦闘が続いている地域です。行く前に最新の安全情報を必ず確認してください。",
+     "sources": [
+      {
+       "name": "ミャンマー政府観光（Travel Chin State）「Buses」（日付なし。2020年ごろの情報と思われる）",
+       "url": "https://chin.tourism.gov.mm/travel-services/buses/"
+      },
+      {
+       "name": "Wikivoyage「Western Myanmar」",
+       "url": "https://en.wikivoyage.org/wiki/Western_Myanmar"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "運休/危険",
+     "ticket": {
+      "where_to_buy": "バス会社の窓口（電話番号は Travel Chin State に記載）",
+      "how": null,
+      "advance_needed": null,
+      "notes": "情報未確認。",
+      "source": [
+       {
+        "name": "ミャンマー政府観光（Travel Chin State）「Buses」（日付なし。2020年ごろの情報と思われる）",
+        "url": "https://chin.tourism.gov.mm/travel-services/buses/"
+       }
+      ]
+     },
+     "boarding_stops": []
+    }
+   ],
+   "flag": "new",
+   "region": "チン州"
+  },
+  {
+   "from": "mandalay",
+   "to": "mindat",
+   "both": true,
+   "options": [
+    {
+     "title": "バス",
+     "steps": [
+      {
+       "from": "マンダレー",
+       "to": "ミンダッ",
+       "mode": "バス",
+       "fare": null,
+       "time": null
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [
+      "バス会社：Kyar Min Express、Pyit Taing Taung Express、Yaw Shwe Pyi Express。",
+      "バス会社と時刻は政府観光サイト「Travel Chin State」による。日付がなく古い情報の可能性が高い。料金は載っていない。",
+      "Wikivoyage「Western Myanmar」：2024年半ば時点で、チン州とラカイン州の大部分は武装勢力の支配下にあり、観光客は立ち入るべきでないとされている。"
+     ],
+     "caution": "チン州は戦闘が続いている地域です。行く前に最新の安全情報を必ず確認してください。",
+     "sources": [
+      {
+       "name": "ミャンマー政府観光（Travel Chin State）「Buses」（日付なし。2020年ごろの情報と思われる）",
+       "url": "https://chin.tourism.gov.mm/travel-services/buses/"
+      },
+      {
+       "name": "Wikivoyage「Western Myanmar」",
+       "url": "https://en.wikivoyage.org/wiki/Western_Myanmar"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "運休/危険",
+     "ticket": {
+      "where_to_buy": "バス会社の窓口（電話番号は Travel Chin State に記載）",
+      "how": null,
+      "advance_needed": null,
+      "notes": "情報未確認。",
+      "source": [
+       {
+        "name": "ミャンマー政府観光（Travel Chin State）「Buses」（日付なし。2020年ごろの情報と思われる）",
+        "url": "https://chin.tourism.gov.mm/travel-services/buses/"
+       }
+      ]
+     },
+     "boarding_stops": []
+    }
+   ],
+   "flag": "new",
+   "region": "チン州"
+  },
+  {
+   "from": "yangon",
+   "to": "kanpetlet",
+   "both": true,
+   "options": [
+    {
+     "title": "長距離バス",
+     "steps": [
+      {
+       "from": "ヤンゴン",
+       "to": "カンペレッ",
+       "mode": "バス",
+       "fare": null,
+       "time": null
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [
+      "バス会社：Mandalar Min Express。",
+      "バス会社と時刻は政府観光サイト「Travel Chin State」による。日付がなく古い情報の可能性が高い。料金は載っていない。",
+      "Wikivoyage「Western Myanmar」：2024年半ば時点で、チン州とラカイン州の大部分は武装勢力の支配下にあり、観光客は立ち入るべきでないとされている。"
+     ],
+     "caution": "チン州は戦闘が続いている地域です。行く前に最新の安全情報を必ず確認してください。",
+     "sources": [
+      {
+       "name": "ミャンマー政府観光（Travel Chin State）「Buses」（日付なし。2020年ごろの情報と思われる）",
+       "url": "https://chin.tourism.gov.mm/travel-services/buses/"
+      },
+      {
+       "name": "Wikivoyage「Western Myanmar」",
+       "url": "https://en.wikivoyage.org/wiki/Western_Myanmar"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "運休/危険",
+     "ticket": {
+      "where_to_buy": "バス会社の窓口（電話番号は Travel Chin State に記載）",
+      "how": null,
+      "advance_needed": null,
+      "notes": "情報未確認。",
+      "source": [
+       {
+        "name": "ミャンマー政府観光（Travel Chin State）「Buses」（日付なし。2020年ごろの情報と思われる）",
+        "url": "https://chin.tourism.gov.mm/travel-services/buses/"
+       }
+      ]
+     },
+     "boarding_stops": []
+    }
+   ],
+   "flag": "new",
+   "region": "チン州"
+  },
+  {
+   "from": "mandalay",
+   "to": "kanpetlet",
+   "both": true,
+   "options": [
+    {
+     "title": "バス",
+     "steps": [
+      {
+       "from": "マンダレー",
+       "to": "カンペレッ",
+       "mode": "バス",
+       "fare": null,
+       "time": null
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [
+      "バス会社：Taw Win Tha Zin Express、Shwe Yaw Mann Express。",
+      "バス会社と時刻は政府観光サイト「Travel Chin State」による。日付がなく古い情報の可能性が高い。料金は載っていない。",
+      "Wikivoyage「Western Myanmar」：2024年半ば時点で、チン州とラカイン州の大部分は武装勢力の支配下にあり、観光客は立ち入るべきでないとされている。",
+      "時刻表の記載：マンダレー 発 マンダレー発 8:30 PM（Shwe Yaw Man）、カンペレッ 着 カンペレッ着 5:00 AM"
+     ],
+     "caution": "チン州は戦闘が続いている地域です。行く前に最新の安全情報を必ず確認してください。",
+     "sources": [
+      {
+       "name": "ミャンマー政府観光（Travel Chin State）「Buses」（日付なし。2020年ごろの情報と思われる）",
+       "url": "https://chin.tourism.gov.mm/travel-services/buses/"
+      },
+      {
+       "name": "Wikivoyage「Western Myanmar」",
+       "url": "https://en.wikivoyage.org/wiki/Western_Myanmar"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "運休/危険",
+     "ticket": {
+      "where_to_buy": "バス会社の窓口（電話番号は Travel Chin State に記載）",
+      "how": null,
+      "advance_needed": null,
+      "notes": "情報未確認。",
+      "source": [
+       {
+        "name": "ミャンマー政府観光（Travel Chin State）「Buses」（日付なし。2020年ごろの情報と思われる）",
+        "url": "https://chin.tourism.gov.mm/travel-services/buses/"
+       }
+      ]
+     },
+     "boarding_stops": []
+    }
+   ],
+   "flag": "new",
+   "region": "チン州"
+  }
+ ],
+ "corrections_to_existing": [
+  {
+   "route": "yangon -> bagan（列車）",
+   "flag": "correction",
+   "issue": "Seat61の2026年の注意書き：ヤンゴン〜バガン直通列車は走っていない。また外国人には安全上の理由で列車の切符を売っていないとの報告がある。",
+   "sources": [
+    {
+     "name": "The Man in Seat 61「Train travel in Myanmar」（2024年1月8日以降更新なし。2026年の注意書きあり）",
+     "url": "https://www.seat61.com/Burma.htm"
+    }
+   ],
+   "verification_status": "運休/危険"
+  },
+  {
+   "route": "mandalay -> hsipaw / pyin_oo_lwin -> hsipaw（列車）",
+   "flag": "correction",
+   "issue": "Wikivoyage Mandalay・Myanmar：ゴテック鉄橋は2025年8月の戦闘で損傷し、まだ再開していない。ただし2026年1月の報道でピンウールィン〜ゴテックの観光列車（週末）が運行。シーポーまでの直通は不明。",
+   "sources": [
+    {
+     "name": "Wikivoyage「Mandalay」",
+     "url": "https://en.wikivoyage.org/wiki/Mandalay"
+    },
+    {
+     "name": "Wikivoyage「Myanmar」",
+     "url": "https://en.wikivoyage.org/wiki/Myanmar"
+    },
+    {
+     "name": "Eleven Media「Eleven 2026-01-31」",
+     "url": "https://elevenmyanmar.com/news/high-passenger-demand-for-pyin-oo-lwin-gokteik-scenic-train-service"
+    }
+   ],
+   "verification_status": "不明"
+  },
+  {
+   "route": "yangon -> ngapali / yangon -> thandwe / pyay -> thandwe / thandwe -> taungup / pyay -> taungup / * -> mrauk_u",
+   "flag": "correction",
+   "issue": "タンドウェ地区・タングー地区・ミャウー地区は外務省レベル3（2026年10月18日発令の戒厳令地区）。タンドウェ空港は2024年半ばにアラカン軍が制圧し閉鎖（Wikivoyage）。",
+   "sources": [
+    {
+     "name": "外務省 危険情報（2026年12月24日）",
+     "url": "https://www.anzen.mofa.go.jp/info/pcinfectionspothazardinfo_018.html"
+    },
+    {
+     "name": "Wikivoyage「Ngapali」",
+     "url": "https://en.wikivoyage.org/wiki/Ngapali"
+    }
+   ],
+   "verification_status": "運休/危険"
+  },
+  {
+   "route": "hpa_an -> myawaddy",
+   "flag": "correction",
+   "issue": "ミヤワディ地区は外務省レベル3。",
+   "sources": [
+    {
+     "name": "外務省 危険情報（2026年12月24日）",
+     "url": "https://www.anzen.mofa.go.jp/info/pcinfectionspothazardinfo_018.html"
+    }
+   ],
+   "verification_status": "運休/危険"
+  },
+  {
+   "route": "yangon -> pyay（列車）",
+   "flag": "correction",
+   "issue": "既存の料金（アッパー3,900／オーディナリー1,950チャット、8時間30分〜11時間）は古い列車のもの。2026年7月31日から新型DEMU（アッパー20,000／ファースト15,000チャット、約6時間）が毎日運行。",
+   "sources": [
+    {
+     "name": "Eleven Media「Eleven 2026-08-01」",
+     "url": "https://elevenmyanmar.com/news/modern-air-conditioned-demu-train-begins-service-on-yangon-pyay-railway-line"
+    }
+   ],
+   "verification_status": "運行確認"
+  },
+  {
+   "route": "yangon -> twante",
+   "flag": "correction",
+   "issue": "Wikivoyage Twante：2016年2月、IWTがダラ〜トゥワンテのフェリーはもう走っていないと述べた。既存ルートはダラからピックアップなので影響は小さいが、船の選択肢として載せないよう注意。",
+   "sources": [
+    {
+     "name": "Wikivoyage「Twante」",
+     "url": "https://en.wikivoyage.org/wiki/Twante"
+    }
+   ],
+   "verification_status": "古い情報"
+  },
+  {
+   "route": "yangon -> chaung_tha（パテイン乗り換え）",
+   "flag": "correction",
+   "issue": "同じヤンゴン→パテインのバスが、yangon→pathein では約5時間、chaung_tha の乗り換え案では3〜4時間と書かれていて食い違う（出典が違う）。",
+   "sources": [
+    {
+     "name": "Wikivoyage「Chaung Tha」",
+     "url": "https://en.wikivoyage.org/wiki/Chaung_Tha"
+    },
+    {
+     "name": "Wikivoyage「Pathein」",
+     "url": "https://en.wikivoyage.org/wiki/Pathein"
+    }
+   ],
+   "verification_status": "古い情報"
+  },
+  {
+   "route": "yangon -> kinpun / yangon -> kyaiktiyo（バス）",
+   "flag": "correction",
+   "issue": "料金が既存データ 8,000チャット、Wikivoyage Kyaiktiyo 7,000チャット、Wikivoyage Yangon（Hlaing Thar Yar発）6,000チャットと食い違う。",
+   "sources": [
+    {
+     "name": "Wikivoyage「Kyaiktiyo」",
+     "url": "https://en.wikivoyage.org/wiki/Kyaiktiyo"
+    },
+    {
+     "name": "Wikivoyage「Yangon」",
+     "url": "https://en.wikivoyage.org/wiki/Yangon"
+    }
+   ],
+   "verification_status": "古い情報"
+  },
+  {
+   "route": "yangon -> mawlamyine（列車）",
+   "flag": "correction",
+   "issue": "2026年7月1日から、ヤンゴン〜モーラミャインにエアコン付きDEMU列車（83Up／84Down）が走り始めた（Myanmar ITV 2026-07-02 など）。2026-10-11 には83列車が約40分遅れたという投稿があり、その時点で運行していたとみられる。料金・時刻は今回確認できていない。外国人への切符販売制限の報告（Seat61）があるので要確認。",
+   "sources": [
+    {
+     "name": "X：Views of Myanmar「2026年7月1日からヤンゴン〜モーラミャインにDEMU（83Up/84Down）」（2026-06-25）",
+     "url": "https://x.com/ViewsofMM22/status/2070055524150976892"
+    },
+    {
+     "name": "X：Myanmar ITV「DEMU Train Service Launched: Yangon–Mawlamyine–Yangon」（2026-07-02）",
+     "url": "https://x.com/myanmaritv/status/2072534261597429770"
+    },
+    {
+     "name": "X：The Star「DEMU 83列車 ヤンゴン〜モーラミャインが約40分遅れ」（2026-10-11）",
+     "url": "https://x.com/staronline/status/2109236840918085849"
+    },
+    {
+     "name": "The Man in Seat 61「Train travel in Myanmar」（2024年1月8日以降更新なし。2026年の注意書きあり）",
+     "url": "https://www.seat61.com/Burma.htm"
+    }
+   ],
+   "verification_status": "運行確認"
+  },
+  {
+   "route": "mandalay -> hsipaw（列車）",
+   "flag": "correction",
+   "issue": "X の返信（2026-11-22）で「マンダレー〜シーポーの定期列車は今走っていないのか？ピンウールィン〜ゴテックの観光列車だけか？」という質問があった。質問であって確認ではないので「不明」のまま。",
+   "sources": [
+    {
+     "name": "X の返信（2026-11-22）：「マンダレー〜シーポーの定期列車は今走っていないのか？ピンウールィン〜ゴテックの観光列車だけか？」という質問",
+     "url": "https://x.com/AungThuka4/status/2124483387956302048"
+    }
+   ],
+   "verification_status": "不明"
+  },
+  {
+   "route": "yangon -> ngwe_saung / yangon -> chaung_tha / yangon -> pathein（バス）",
+   "flag": "correction",
+   "issue": "12Go（2026-12-29確認）に、JJ Express のヤンゴン→グエサウン（アウンミンガラー 6:00発、約7時間）、ヤンゴン→チャウター（約7時間、1日1便）、ヤンゴン→パテインのバスが載っている。表示価格はどれも「MMK 22,201」「USD 10.57」で同じなので、価格は信用しない。ページ下部には「Buses are not available」とも出ていて矛盾がある。X では、2026-09-23 の観光PRと 2026-09-30 の道路の倒木の投稿はあるが、バスの運行を直接示す投稿は見つからなかった。切符：直通バスはヤンゴン中央駅前のバス会社オフィスかホテルで予約（ぐちをぐろーぶ、2022年更新）。パテイン行きはダゴン・エーヤーのオフィスで買う。帰りはグエサウンのホテルかバス停近くのオフィスで予約。",
+   "sources": [
+    {
+     "name": "12Go「yangon to ngwe-saung」（2026年12月29日確認。ページ内の表示に矛盾あり）",
+     "url": "https://12go.co/en/travel/yangon/ngwe-saung"
+    },
+    {
+     "name": "12Go「yangon to chaung-tha」（2026年12月29日確認。ページ内の表示に矛盾あり）",
+     "url": "https://12go.co/en/travel/yangon/chaung-tha"
+    },
+    {
+     "name": "12Go「yangon to pathein」（2026年12月29日確認。ページ内の表示に矛盾あり）",
+     "url": "https://12go.co/en/travel/yangon/pathein"
+    },
+    {
+     "name": "ぐちをぐろーぶ@ミャンマー「ヤンゴンからグエサウン・ビーチへの行き方」（2019年1月、2022年7月更新）",
+     "url": "https://guchiwo-globe.com/myanmar/myanmar-yangon-ngwesaung-access/"
+    },
+    {
+     "name": "X：Visit Myanmar「Yangon - Ngwe Saung」観光PR（2026-09-23）",
+     "url": "https://x.com/VisitMyanmar_MM/status/2102563606172741699"
+    },
+    {
+     "name": "X：消防局「パテイン〜グエサウン〜チャウター道路に木が倒れた」（2026-09-30）",
+     "url": "https://x.com/fsd_gov_mm/status/2105214143410082266"
+    }
+   ],
+   "verification_status": "不明"
+  },
+  {
+   "route": "yangon -> hpa_an / yangon -> kinpun（バス）",
+   "flag": "correction",
+   "issue": "12Go（2026-12-29確認）：ヤンゴン→パアンは Mandalar Minn Express が1日1便、約7時間。ヤンゴン→キンプンは Asia Dragon のバス（22:00発の記載）と列車（ヤンゴン中央 6:30発の記載）が載っている。12Goの表示は矛盾があるので、運行の確認には使わない。",
+   "sources": [
+    {
+     "name": "12Go「yangon to hpa-an」（2026年12月29日確認。ページ内の表示に矛盾あり）",
+     "url": "https://12go.co/en/travel/yangon/hpa-an"
+    },
+    {
+     "name": "12Go「yangon to kinpun」（2026年12月29日確認。ページ内の表示に矛盾あり）",
+     "url": "https://12go.co/en/travel/yangon/kinpun"
+    }
+   ],
+   "verification_status": "不明"
+  },
+  {
+   "route": "列車全般（外国人の切符）",
+   "flag": "correction",
+   "issue": "Seat61 の2026年の注意書き「外国人には安全上の理由で列車の切符を売っていないとの報告」。X と Facebook の検索では、これを確かめる日付つきの投稿は見つからなかった。",
+   "sources": [
+    {
+     "name": "The Man in Seat 61「Train travel in Myanmar」（2024年1月8日以降更新なし。2026年の注意書きあり）",
+     "url": "https://www.seat61.com/Burma.htm"
+    }
+   ],
+   "verification_status": "不明"
+  }
+ ],
+ "verification_log": [
+  {
+   "route": "yangon -> kawthaung（飛行機）",
+   "before": "不明",
+   "after": "運行確認",
+   "evidence": [
+    {
+     "name": "Eleven Media「Domestic flights to Myitkyina and Putao to resume in early April（2026-04-03）」",
+     "url": "https://elevenmyanmar.com/news/domestic-flights-to-myitkyina-and-putao-to-resume-in-early-april"
+    },
+    {
+     "name": "X の投稿（2026-10-19）：ミャンマー・ナショナル航空 UB345便（ATR 72-600）がコータウンに到着した写真",
+     "url": "https://x.com/LinThuAung772/status/2112152200856400179"
+    }
+   ],
+   "checked": "2026-12-29"
+  },
+  {
+   "route": "yangon -> sittwe（飛行機）",
+   "before": "不明",
+   "after": "不明",
+   "evidence": [
+    {
+     "name": "Eleven Media「Domestic flights to Myitkyina and Putao to resume in early April（2026-04-03）」",
+     "url": "https://elevenmyanmar.com/news/domestic-flights-to-myitkyina-and-putao-to-resume-in-early-april"
+    }
+   ],
+   "checked": "2026-12-29"
+  },
+  {
+   "route": "yangon -> dawei（飛行機）",
+   "before": "不明",
+   "after": "不明",
+   "evidence": [
+    {
+     "name": "12Go「yangon to dawei」（2026年12月29日確認。ページ内の表示に矛盾あり）",
+     "url": "https://12go.co/en/travel/yangon/dawei"
+    }
+   ],
+   "checked": "2026-12-29"
+  },
+  {
+   "route": "yangon -> myeik（飛行機）",
+   "before": "不明",
+   "after": "不明",
+   "evidence": [
+    "X（2026-04-27）に「ミェイクを拠点とするMNA便の運航」という見出しのみ。路線の中身は確認できず。"
+   ],
+   "checked": "2026-12-29"
+  },
+  {
+   "route": "myitkyina -> putao（飛行機）",
+   "before": "不明",
+   "after": "不明",
+   "evidence": [
+    {
+     "name": "Eleven Media「Domestic flights to Myitkyina and Putao to resume in early April（2026-04-03）」",
+     "url": "https://elevenmyanmar.com/news/domestic-flights-to-myitkyina-and-putao-to-resume-in-early-april"
+    }
+   ],
+   "checked": "2026-12-29"
+  },
+  {
+   "route": "kalaw -> shwenyaung（列車）",
+   "before": "古い情報",
+   "after": "古い情報",
+   "evidence": [
+    {
+     "name": "X：Eleven Media「ピンウールィン〜ゴテック、カロー〜シュエニャウン、タウンジー〜パウムーの観光列車が2月に多くの乗客」（2026-02-19）",
+     "url": "https://x.com/ElevenMyanmar/status/2024409091410731364"
+    }
+   ],
+   "checked": "2026-12-29"
+  },
+  {
+   "route": "pyin_oo_lwin -> gokteik（観光列車）",
+   "before": "運行確認",
+   "after": "運行確認",
+   "evidence": [
+    "https://x.com/ElevenMyanmar/status/2011735837218865634",
+    "https://x.com/ElevenMyanmar/status/2024409091410731364",
+    "https://x.com/myanmaritv/status/2094636120894042477"
+   ],
+   "checked": "2026-12-29"
+  }
+ ]
+}

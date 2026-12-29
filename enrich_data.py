@@ -1,7 +1,9 @@
 # -*- coding: utf-8 -*-
 # routes.json に「乗り場（stop）」と「チケットの買い方（ticket）」を足す。build_data.py のあとに実行する。
 import json
-PATH = "/workspace/myanmar-route/data/routes.json"
+import os, subprocess, sys
+BASE = os.path.dirname(os.path.abspath(__file__))
+PATH = os.path.join(BASE, "data", "routes.json")
 d = json.load(open(PATH))
 
 OSM = "OpenStreetMap"
@@ -135,3 +137,7 @@ print("options", total, "with ticket", n_t, "with stops", n_s)
 for r in d["routes"]:
     for op in r["options"]:
         if op["stops"]: print(r["from"], "->", r["to"], "|", op["title"], op["stops"])
+
+# 追加調査データがあれば続けて統合する
+if __name__ == "__main__" and os.path.exists(os.path.join(BASE, "data", "research", "routes_new.json")):
+    subprocess.run([sys.executable, os.path.join(BASE, "merge_research.py")], check=True)

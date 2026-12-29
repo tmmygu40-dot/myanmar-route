@@ -568,7 +568,7 @@ data = {
   "places": P,
   "routes": R
 }
-json.dump(data, open("/workspace/myanmar-route/data/routes.json", "w"), ensure_ascii=False, indent=1)
+json.dump(data, open(__import__("os").path.join(__import__("os").path.dirname(__import__("os").path.abspath(__file__)), "data", "routes.json"), "w"), ensure_ascii=False, indent=1)
 ids = {p["id"] for p in P}
 bad = [(r["from"], r["to"]) for r in R if r["from"] not in ids or r["to"] not in ids]
 print("places", len(P), "routes", len(R), "bad", bad)
