@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "title": "ミャンマー路線 追加調査データ 第19弾（不明の確認その2）",
+    "checked": "2026-12-29",
+    "note": "新しい町は追加しない。運行確認への変更は apply_round19.py で行う。",
+    "preserve_direction": true
+  },
+  "places": [],
+  "stops": [],
+  "routes": [],
+  "corrections_to_existing": [],
+  "verification_log": [],
+  "common_problems": [],
+  "option_updates": [],
+  "route_phone_updates": []
+}

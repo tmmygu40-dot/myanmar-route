@@ -4561,7 +4561,8 @@
       "公式運賃表のヤンゴン〜バゴーは、アッパー 6,000チャット、ファースト 4,000チャットです。",
       "出典は公式サイトだけなので、不明として追加します。",
       "以前から載っている列車の古い料金は消していません。",
-      "料金・時刻は目安です。"
+      "料金・時刻は目安です。",
+      "GNLM（2026年12月26日）は、年末年始（2026年12月31日〜2027年1月5日）にヤンゴン〜モーラミャインの特別列車を走らせると報じています。公式時刻表（2026-12-29更新）にもこの方面の列車があります。2つの独立した日付つき情報なので、運行確認にしました。特別列車の記事は途中駅の名前までは書いていません。途中駅に止まることは公式時刻表によります。料金・時間は目安です。"
      ],
      "caution": null,
      "sources": [
@@ -4576,11 +4577,23 @@
        "url": "https://www.railways.gov.mm/fares?lang=en",
        "checked": "2026-12-29",
        "date": "2026-12-29"
+      },
+      {
+       "name": "Global New Light of Myanmar「MR to Operate Special Trains for New Year Holiday Rush」（2026年12月26日）",
+       "url": "https://www.gnlm.com.mm/mr-to-operate-special-trains-for-new-year-holiday-rush/",
+       "checked": "2026-12-29",
+       "date": "2026-12-26"
+      },
+      {
+       "name": "The Star / Eleven Media「Myanmar Railways to operate additional special trains during Tazaungdaing holiday period」（2026年11月13日）",
+       "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/13/myanmar-railways-to-operate-additional-special-trains-during-tazaungdaing-holiday-period",
+       "checked": "2026-12-29",
+       "date": "2026-11-13"
       }
      ],
      "status": "目安",
      "checked": "2026-12-29",
-     "verification_status": "不明",
+     "verification_status": "運行確認",
      "ticket": {
       "where_to_buy": "駅、または公式のオンライン切符（ORTP）",
       "how": null,
@@ -4608,6 +4621,18 @@
       {
        "name": "The Man in Seat 61「Train travel in Myanmar」（2024年1月8日以降更新なし。2026年の注意書きあり）",
        "url": "https://www.seat61.com/Burma.htm"
+      },
+      {
+       "name": "Global New Light of Myanmar「MR to Operate Special Trains for New Year Holiday Rush」（2026年12月26日）",
+       "url": "https://www.gnlm.com.mm/mr-to-operate-special-trains-for-new-year-holiday-rush/",
+       "checked": "2026-12-29",
+       "date": "2026-12-26"
+      },
+      {
+       "name": "The Star / Eleven Media「Myanmar Railways to operate additional special trains during Tazaungdaing holiday period」（2026年11月13日）",
+       "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/13/myanmar-railways-to-operate-additional-special-trains-during-tazaungdaing-holiday-period",
+       "checked": "2026-12-29",
+       "date": "2026-11-13"
       }
      ],
      "flag": "new",
@@ -4623,7 +4648,21 @@
       ],
       "verification_status": "不明",
       "checked": "2026-12-29"
-     }
+     },
+     "operator_phones": [
+      {
+       "operator": "Myanma Railways",
+       "label": "鉄道ホットライン",
+       "phone": "1188",
+       "tel": "1188",
+       "source": {
+        "name": "Global New Light of Myanmar「MR to Operate Special Trains for New Year Holiday Rush」（2026年12月26日）",
+        "url": "https://www.gnlm.com.mm/mr-to-operate-special-trains-for-new-year-holiday-rush/",
+        "checked": "2026-12-29"
+       },
+       "checked": "2026-12-29"
+      }
+     ]
     }
    ],
    "tips": [
@@ -6446,12 +6485,26 @@
      "fare": null,
      "time": "12時間",
      "departure": null,
-     "notes": [],
+     "notes": [
+      "GNLM（2026年12月26日）は、年末年始（2026年12月31日〜2027年1月5日）にヤンゴン〜モーラミャインの特別列車を走らせると報じています。公式時刻表（2026-12-29更新）にもこの方面の列車があります。2つの独立した日付つき情報なので、運行確認にしました。特別列車の記事は途中駅の名前までは書いていません。途中駅に止まることは公式時刻表によります。料金・時間は目安です。"
+     ],
      "caution": "Seat61（2024年更新）によると、治安上の理由で外国人には列車の切符が売られていないとの報告があります。運行状況は現地で確認してください。",
      "sources": [
       {
        "name": "Wikivoyage「Thanbyuzayat」",
        "url": "https://en.wikivoyage.org/wiki/Thanbyuzayat"
+      },
+      {
+       "name": "Global New Light of Myanmar「MR to Operate Special Trains for New Year Holiday Rush」（2026年12月26日）",
+       "url": "https://www.gnlm.com.mm/mr-to-operate-special-trains-for-new-year-holiday-rush/",
+       "checked": "2026-12-29",
+       "date": "2026-12-26"
+      },
+      {
+       "name": "The Star / Eleven Media「Myanmar Railways to operate additional special trains during Tazaungdaing holiday period」（2026年11月13日）",
+       "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/13/myanmar-railways-to-operate-additional-special-trains-during-tazaungdaing-holiday-period",
+       "checked": "2026-12-29",
+       "date": "2026-11-13"
       }
      ],
      "status": "目安",
@@ -6471,7 +6524,7 @@
       ]
      },
      "stops": [],
-     "verification_status": "不明",
+     "verification_status": "運行確認",
      "verification_evidence": [
       {
        "name": "Wikivoyage「Thanbyuzayat」",
@@ -6480,6 +6533,18 @@
       {
        "name": "The Man in Seat 61「Train travel in Myanmar」（2024年1月8日以降更新なし。2026年の注意書きあり）",
        "url": "https://www.seat61.com/Burma.htm"
+      },
+      {
+       "name": "Global New Light of Myanmar「MR to Operate Special Trains for New Year Holiday Rush」（2026年12月26日）",
+       "url": "https://www.gnlm.com.mm/mr-to-operate-special-trains-for-new-year-holiday-rush/",
+       "checked": "2026-12-29",
+       "date": "2026-12-26"
+      },
+      {
+       "name": "The Star / Eleven Media「Myanmar Railways to operate additional special trains during Tazaungdaing holiday period」（2026年11月13日）",
+       "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/13/myanmar-railways-to-operate-additional-special-trains-during-tazaungdaing-holiday-period",
+       "checked": "2026-12-29",
+       "date": "2026-11-13"
       }
      ],
      "foreigner_note": {
@@ -6492,7 +6557,21 @@
       ],
       "verification_status": "不明",
       "checked": "2026-12-29"
-     }
+     },
+     "operator_phones": [
+      {
+       "operator": "Myanma Railways",
+       "label": "鉄道ホットライン",
+       "phone": "1188",
+       "tel": "1188",
+       "source": {
+        "name": "Global New Light of Myanmar「MR to Operate Special Trains for New Year Holiday Rush」（2026年12月26日）",
+        "url": "https://www.gnlm.com.mm/mr-to-operate-special-trains-for-new-year-holiday-rush/",
+        "checked": "2026-12-29"
+       },
+       "checked": "2026-12-29"
+      }
+     ]
     },
     {
      "title": "高速バス（MMBusTicketの掲載・複数社）",
@@ -6945,7 +7024,8 @@
       "同じ公式時刻表に、DEMUの73列車 05:30発もあります。DEMUはすでに運行確認として載っています。",
       "71・72列車を別に確かめた2つ目の日付つき出典は、今回は見つかっていません。不明として追加します。",
       "以前の古い普通列車の料金は消していません。",
-      "料金・時刻は目安です。"
+      "料金・時刻は目安です。",
+      "GNLM（2026年12月26日）は、年末年始（2026年12月31日〜2027年1月5日）にヤンゴン〜ピィの特別列車を走らせると報じています。公式時刻表（2026-12-29更新）にもヤンゴン〜ピィ線の列車があります。2つの独立した日付つき情報なので、運行確認にしました。特別列車の記事は途中駅の名前までは書いていません。途中駅に止まることは公式時刻表によります。料金・時間は目安です。"
      ],
      "caution": null,
      "sources": [
@@ -6960,11 +7040,23 @@
        "url": "https://www.railways.gov.mm/fares?lang=en",
        "checked": "2026-12-29",
        "date": "2026-12-29"
+      },
+      {
+       "name": "Global New Light of Myanmar「MR to Operate Special Trains for New Year Holiday Rush」（2026年12月26日）",
+       "url": "https://www.gnlm.com.mm/mr-to-operate-special-trains-for-new-year-holiday-rush/",
+       "checked": "2026-12-29",
+       "date": "2026-12-26"
+      },
+      {
+       "name": "The Star / Eleven Media「Myanmar Railways to operate additional special trains during Tazaungdaing holiday period」（2026年11月13日）",
+       "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/13/myanmar-railways-to-operate-additional-special-trains-during-tazaungdaing-holiday-period",
+       "checked": "2026-12-29",
+       "date": "2026-11-13"
       }
      ],
      "status": "目安",
      "checked": "2026-12-29",
-     "verification_status": "不明",
+     "verification_status": "運行確認",
      "ticket": {
       "where_to_buy": "駅、または公式のオンライン切符（ORTP）",
       "how": null,
@@ -6992,6 +7084,18 @@
       {
        "name": "The Man in Seat 61「Train travel in Myanmar」（2024年1月8日以降更新なし。2026年の注意書きあり）",
        "url": "https://www.seat61.com/Burma.htm"
+      },
+      {
+       "name": "Global New Light of Myanmar「MR to Operate Special Trains for New Year Holiday Rush」（2026年12月26日）",
+       "url": "https://www.gnlm.com.mm/mr-to-operate-special-trains-for-new-year-holiday-rush/",
+       "checked": "2026-12-29",
+       "date": "2026-12-26"
+      },
+      {
+       "name": "The Star / Eleven Media「Myanmar Railways to operate additional special trains during Tazaungdaing holiday period」（2026年11月13日）",
+       "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/13/myanmar-railways-to-operate-additional-special-trains-during-tazaungdaing-holiday-period",
+       "checked": "2026-12-29",
+       "date": "2026-11-13"
       }
      ],
      "flag": "new",
@@ -7007,7 +7111,21 @@
       ],
       "verification_status": "不明",
       "checked": "2026-12-29"
-     }
+     },
+     "operator_phones": [
+      {
+       "operator": "Myanma Railways",
+       "label": "鉄道ホットライン",
+       "phone": "1188",
+       "tel": "1188",
+       "source": {
+        "name": "Global New Light of Myanmar「MR to Operate Special Trains for New Year Holiday Rush」（2026年12月26日）",
+        "url": "https://www.gnlm.com.mm/mr-to-operate-special-trains-for-new-year-holiday-rush/",
+        "checked": "2026-12-29"
+       },
+       "checked": "2026-12-29"
+      }
+     ]
     }
    ],
    "tips": [
@@ -7569,13 +7687,26 @@
      "time": "約9時間",
      "departure": null,
      "notes": [
-      "駅はバス乗り場より中心部から遠いです。"
+      "駅はバス乗り場より中心部から遠いです。",
+      "GNLM（2026年12月26日）は、年末年始（2026年12月31日〜2027年1月5日）にヤンゴン〜ネピドーの特別列車を走らせると報じています。公式時刻表（2026-12-29更新）にもこの方面の列車があります。2つの独立した日付つき情報なので、運行確認にしました。特別列車の記事は途中駅の名前までは書いていません。途中駅に止まることは公式時刻表によります。料金・時間は目安です。"
      ],
      "caution": "Seat61（2024年更新）によると、治安上の理由で外国人には列車の切符が売られていないとの報告があります。運行状況は現地で確認してください。",
      "sources": [
       {
        "name": "Wikivoyage「Naypyidaw」",
        "url": "https://en.wikivoyage.org/wiki/Naypyidaw"
+      },
+      {
+       "name": "Global New Light of Myanmar「MR to Operate Special Trains for New Year Holiday Rush」（2026年12月26日）",
+       "url": "https://www.gnlm.com.mm/mr-to-operate-special-trains-for-new-year-holiday-rush/",
+       "checked": "2026-12-29",
+       "date": "2026-12-26"
+      },
+      {
+       "name": "The Star / Eleven Media「Myanmar Railways to operate additional special trains during Tazaungdaing holiday period」（2026年11月13日）",
+       "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/13/myanmar-railways-to-operate-additional-special-trains-during-tazaungdaing-holiday-period",
+       "checked": "2026-12-29",
+       "date": "2026-11-13"
       }
      ],
      "status": "目安",
@@ -7595,7 +7726,7 @@
       ]
      },
      "stops": [],
-     "verification_status": "不明",
+     "verification_status": "運行確認",
      "verification_evidence": [
       {
        "name": "Wikivoyage「Naypyidaw」",
@@ -7604,6 +7735,18 @@
       {
        "name": "The Man in Seat 61「Train travel in Myanmar」（2024年1月8日以降更新なし。2026年の注意書きあり）",
        "url": "https://www.seat61.com/Burma.htm"
+      },
+      {
+       "name": "Global New Light of Myanmar「MR to Operate Special Trains for New Year Holiday Rush」（2026年12月26日）",
+       "url": "https://www.gnlm.com.mm/mr-to-operate-special-trains-for-new-year-holiday-rush/",
+       "checked": "2026-12-29",
+       "date": "2026-12-26"
+      },
+      {
+       "name": "The Star / Eleven Media「Myanmar Railways to operate additional special trains during Tazaungdaing holiday period」（2026年11月13日）",
+       "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/13/myanmar-railways-to-operate-additional-special-trains-during-tazaungdaing-holiday-period",
+       "checked": "2026-12-29",
+       "date": "2026-11-13"
       }
      ],
      "foreigner_note": {
@@ -7616,7 +7759,21 @@
       ],
       "verification_status": "不明",
       "checked": "2026-12-29"
-     }
+     },
+     "operator_phones": [
+      {
+       "operator": "Myanma Railways",
+       "label": "鉄道ホットライン",
+       "phone": "1188",
+       "tel": "1188",
+       "source": {
+        "name": "Global New Light of Myanmar「MR to Operate Special Trains for New Year Holiday Rush」（2026年12月26日）",
+        "url": "https://www.gnlm.com.mm/mr-to-operate-special-trains-for-new-year-holiday-rush/",
+        "checked": "2026-12-29"
+       },
+       "checked": "2026-12-29"
+      }
+     ]
     },
     {
      "title": "高速バス（MMBusTicketとShwe Mandalarの掲載）",
@@ -12662,7 +12819,8 @@
       "公式運賃表のヤンゴン〜タウンングーは、アッパー 20,000チャット、ファースト 14,000チャットです。",
       "出典は公式サイトだけなので、不明として追加します。",
       "以前から載っている列車の古い情報は消していません。",
-      "料金・時刻は目安です。"
+      "料金・時刻は目安です。",
+      "GNLM（2026年12月26日）は、年末年始（2026年12月31日〜2027年1月5日）にヤンゴン〜ネピドーの特別列車を走らせると報じています。公式時刻表（2026-12-29更新）にもこの方面の列車があります。2つの独立した日付つき情報なので、運行確認にしました。特別列車の記事は途中駅の名前までは書いていません。途中駅に止まることは公式時刻表によります。料金・時間は目安です。"
      ],
      "caution": null,
      "sources": [
@@ -12677,11 +12835,17 @@
        "url": "https://www.railways.gov.mm/fares?lang=en",
        "checked": "2026-12-29",
        "date": "2026-12-29"
+      },
+      {
+       "name": "Global New Light of Myanmar「MR to Operate Special Trains for New Year Holiday Rush」（2026年12月26日）",
+       "url": "https://www.gnlm.com.mm/mr-to-operate-special-trains-for-new-year-holiday-rush/",
+       "checked": "2026-12-29",
+       "date": "2026-12-26"
       }
      ],
      "status": "目安",
      "checked": "2026-12-29",
-     "verification_status": "不明",
+     "verification_status": "運行確認",
      "ticket": {
       "where_to_buy": "駅、または公式のオンライン切符（ORTP）",
       "how": null,
@@ -12709,6 +12873,12 @@
       {
        "name": "The Man in Seat 61「Train travel in Myanmar」（2024年1月8日以降更新なし。2026年の注意書きあり）",
        "url": "https://www.seat61.com/Burma.htm"
+      },
+      {
+       "name": "Global New Light of Myanmar「MR to Operate Special Trains for New Year Holiday Rush」（2026年12月26日）",
+       "url": "https://www.gnlm.com.mm/mr-to-operate-special-trains-for-new-year-holiday-rush/",
+       "checked": "2026-12-29",
+       "date": "2026-12-26"
       }
      ],
      "flag": "new",
@@ -12724,7 +12894,21 @@
       ],
       "verification_status": "不明",
       "checked": "2026-12-29"
-     }
+     },
+     "operator_phones": [
+      {
+       "operator": "Myanma Railways",
+       "label": "鉄道ホットライン",
+       "phone": "1188",
+       "tel": "1188",
+       "source": {
+        "name": "Global New Light of Myanmar「MR to Operate Special Trains for New Year Holiday Rush」（2026年12月26日）",
+        "url": "https://www.gnlm.com.mm/mr-to-operate-special-trains-for-new-year-holiday-rush/",
+        "checked": "2026-12-29"
+       },
+       "checked": "2026-12-29"
+      }
+     ]
     }
    ],
    "flag": "new",
@@ -26202,7 +26386,8 @@
      "notes": [
       "2026-12-30発：17:00 Lumbini Scania Standard 50,000チャット、約16時間。経路は Yangon-Kalaw-Pindaya-Lawksawk。",
       "原本の国民登録証（NRC）がないと乗れない、という表示があります。",
-      "以前から載っているElite Expressの便とは別の掲載です。"
+      "以前から載っているElite Expressの便とは別の掲載です。",
+      "Lumbini の予約サイト（2026-12-30発）にも、ヤンゴン→ピンダヤ 17:00発、50,000チャット、約16時間があります。経路は Yangon-Kalaw-Pindaya-Lawksawk です。MMBusTicketのLumbini掲載（50,000チャット、約16時間）と一致したので、運行確認にしました。料金・時間は目安です。"
      ],
      "caution": "原本の国民登録証（NRC）がないと乗れない、という表示があります。",
      "sources": [
@@ -26211,11 +26396,17 @@
        "url": "https://www.mmbusticket.com/main/search?sourceId=Yangon&destinationId=Pindaya&departureDate=2026-12-30&numberOfSeats=1&isForeigner=false&searchType=express",
        "checked": "2026-12-29",
        "date": "2026-12-29"
+      },
+      {
+       "name": "Lumbini 予約サイト Yangon→Pindaya（2026-12-30発）",
+       "url": "https://operator-shopfront-prod.herokuapp.com/operator/lumbini?nationality=local&sourceId=85&destinationId=111&departureDate=2026-12-30&numberOfTravellers=1&lang=en",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
       }
      ],
      "status": "目安",
      "checked": "2026-12-29",
-     "verification_status": "不明",
+     "verification_status": "運行確認",
      "ticket": {
       "where_to_buy": null,
       "how": null,
@@ -26230,6 +26421,12 @@
       {
        "name": "MMBusTicket「Yangon→Pindaya」（2026-12-30発の予約掲載）",
        "url": "https://www.mmbusticket.com/main/search?sourceId=Yangon&destinationId=Pindaya&departureDate=2026-12-30&numberOfSeats=1&isForeigner=false&searchType=express",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "Lumbini 予約サイト Yangon→Pindaya（2026-12-30発）",
+       "url": "https://operator-shopfront-prod.herokuapp.com/operator/lumbini?nationality=local&sourceId=85&destinationId=111&departureDate=2026-12-30&numberOfTravellers=1&lang=en",
        "checked": "2026-12-29",
        "date": "2026-12-29"
       }
@@ -28034,7 +28231,8 @@
       "2026-12-30発の掲載は2便。09:45 Akarit Express VIP 90,000チャット、掲載の所要は48時間。12:00 Doe Nyi Naung 70,000チャット、掲載の所要は25時間。",
       "どちらもタウンジー、ホーポンを通り、ロイレム方面へ続く便です。到着欄は「Hopong」ですが、所要時間が長いので、表示時間は終点までの目安の可能性があります。",
       "多くの便に「Foreigner Not Allowed（外国人不可）」や国民登録証（NRC）の表示があります。便ごとに確認してください。",
-      "料金・時間は目安です。出典は予約サイト1つなので、運行確認にはしていません。"
+      "料金・時間は目安です。出典は予約サイト1つなので、運行確認にはしていません。",
+      "Doe Nyi Naung Express の予約サイト（2026-12-30発）にも、ヤンゴン→ホポン 12:00発、70,000チャット、約25時間があります。MMBusTicketの掲載（70,000〜90,000チャット、約25時間〜48時間）の範囲に入るので、運行確認にしました。料金・時間は目安です。"
      ],
      "caution": "多くの便に「Foreigner Not Allowed（外国人不可）」や国民登録証（NRC）の表示があります。便ごとに確認してください。",
      "sources": [
@@ -28043,11 +28241,17 @@
        "url": "https://www.mmbusticket.com/main/search?sourceId=Yangon&destinationId=Hopong&departureDate=2026-12-30&numberOfSeats=1&isForeigner=false&searchType=express",
        "checked": "2026-12-29",
        "date": "2026-12-29"
+      },
+      {
+       "name": "Doe Nyi Naung Express 予約サイト Yangon→Hopong（2026-12-30発）",
+       "url": "https://operator-shopfront-prod.herokuapp.com/operator/doenyinaung?nationality=local&sourceId=1149&destinationId=1193&departureDate=2026-12-30&numberOfTravellers=1&lang=en",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
       }
      ],
      "status": "目安",
      "checked": "2026-12-29",
-     "verification_status": "不明",
+     "verification_status": "運行確認",
      "ticket": {
       "where_to_buy": null,
       "how": null,
@@ -28064,10 +28268,30 @@
        "url": "https://www.mmbusticket.com/main/search?sourceId=Yangon&destinationId=Hopong&departureDate=2026-12-30&numberOfSeats=1&isForeigner=false&searchType=express",
        "checked": "2026-12-29",
        "date": "2026-12-29"
+      },
+      {
+       "name": "Doe Nyi Naung Express 予約サイト Yangon→Hopong（2026-12-30発）",
+       "url": "https://operator-shopfront-prod.herokuapp.com/operator/doenyinaung?nationality=local&sourceId=1149&destinationId=1193&departureDate=2026-12-30&numberOfTravellers=1&lang=en",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
       }
      ],
      "flag": "new",
-     "stops": []
+     "stops": [],
+     "operator_phones": [
+      {
+       "operator": "Doe Nyi Naung Express",
+       "label": "予約サイトに載っている番号",
+       "phone": "09792652441",
+       "tel": "+959792652441",
+       "source": {
+        "name": "Doe Nyi Naung Express 予約サイト",
+        "url": "https://operator-shopfront-prod.herokuapp.com/operator/doenyinaung",
+        "checked": "2026-12-29"
+       },
+       "checked": "2026-12-29"
+      }
+     ]
     }
    ],
    "tips": []
@@ -29359,7 +29583,8 @@
       "公式時刻表（2026-12-29更新）に、ヤンゴン〜ピィ線の列車が載っています。",
       "出典は公式サイトだけなので、不明として追加します。",
       "以前の「料金は記事に記載なし」という記載は消していません。",
-      "料金は目安です。"
+      "料金は目安です。",
+      "GNLM（2026年11月13日）は、ヤンゴン〜バガンの寝台列車61列車が2026年11月20日から運行を始めると報じています。出発はヤンゴン16:15、バガン着は翌日12:00で、公式時刻表（2026-12-29更新）の61列車と一致します。公式時刻表では、この61列車がこの町に止まります。2つの独立した日付つき情報なので、運行確認にしました。料金・時間は目安です。"
      ],
      "caution": null,
      "sources": [
@@ -29374,11 +29599,17 @@
        "url": "https://www.railways.gov.mm/train-schedule?lang=en",
        "checked": "2026-12-29",
        "date": "2026-12-29"
+      },
+      {
+       "name": "Global New Light of Myanmar「Yangon - Bagan Sleeper Train to begin operating on 20 November」（2026年11月13日）",
+       "url": "https://www.gnlm.com.mm/yangon-bagan-sleeper-train-to-begin-operating-on-20-november/",
+       "checked": "2026-12-29",
+       "date": "2026-11-13"
       }
      ],
      "status": "目安",
      "checked": "2026-12-29",
-     "verification_status": "不明",
+     "verification_status": "運行確認",
      "ticket": {
       "where_to_buy": "駅、または公式のオンライン切符（ORTP）",
       "how": null,
@@ -29406,6 +29637,12 @@
       {
        "name": "The Man in Seat 61「Train travel in Myanmar」（2024年1月8日以降更新なし。2026年の注意書きあり）",
        "url": "https://www.seat61.com/Burma.htm"
+      },
+      {
+       "name": "Global New Light of Myanmar「Yangon - Bagan Sleeper Train to begin operating on 20 November」（2026年11月13日）",
+       "url": "https://www.gnlm.com.mm/yangon-bagan-sleeper-train-to-begin-operating-on-20-november/",
+       "checked": "2026-12-29",
+       "date": "2026-11-13"
       }
      ],
      "flag": "new",
@@ -29420,7 +29657,21 @@
       ],
       "verification_status": "不明",
       "checked": "2026-12-29"
-     }
+     },
+     "operator_phones": [
+      {
+       "operator": "Myanma Railways",
+       "label": "鉄道ホットライン",
+       "phone": "1188",
+       "tel": "1188",
+       "source": {
+        "name": "Global New Light of Myanmar「MR to Operate Special Trains for New Year Holiday Rush」（2026年12月26日）",
+        "url": "https://www.gnlm.com.mm/mr-to-operate-special-trains-for-new-year-holiday-rush/",
+        "checked": "2026-12-29"
+       },
+       "checked": "2026-12-29"
+      }
+     ]
     }
    ],
    "tips": []
@@ -29521,7 +29772,8 @@
       "公式時刻表（2026-12-29更新）に、ヤンゴン〜ピィ線の列車が載っています。",
       "出典は公式サイトだけなので、不明として追加します。",
       "以前の「料金は記事に記載なし」という記載は消していません。",
-      "料金は目安です。"
+      "料金は目安です。",
+      "GNLM（2026年11月13日）は、ヤンゴン〜バガンの寝台列車61列車が2026年11月20日から運行を始めると報じています。出発はヤンゴン16:15、バガン着は翌日12:00で、公式時刻表（2026-12-29更新）の61列車と一致します。公式時刻表では、この61列車がこの町に止まります。2つの独立した日付つき情報なので、運行確認にしました。料金・時間は目安です。"
      ],
      "caution": null,
      "sources": [
@@ -29536,11 +29788,17 @@
        "url": "https://www.railways.gov.mm/train-schedule?lang=en",
        "checked": "2026-12-29",
        "date": "2026-12-29"
+      },
+      {
+       "name": "Global New Light of Myanmar「Yangon - Bagan Sleeper Train to begin operating on 20 November」（2026年11月13日）",
+       "url": "https://www.gnlm.com.mm/yangon-bagan-sleeper-train-to-begin-operating-on-20-november/",
+       "checked": "2026-12-29",
+       "date": "2026-11-13"
       }
      ],
      "status": "目安",
      "checked": "2026-12-29",
-     "verification_status": "不明",
+     "verification_status": "運行確認",
      "ticket": {
       "where_to_buy": "駅、または公式のオンライン切符（ORTP）",
       "how": null,
@@ -29568,6 +29826,12 @@
       {
        "name": "The Man in Seat 61「Train travel in Myanmar」（2024年1月8日以降更新なし。2026年の注意書きあり）",
        "url": "https://www.seat61.com/Burma.htm"
+      },
+      {
+       "name": "Global New Light of Myanmar「Yangon - Bagan Sleeper Train to begin operating on 20 November」（2026年11月13日）",
+       "url": "https://www.gnlm.com.mm/yangon-bagan-sleeper-train-to-begin-operating-on-20-november/",
+       "checked": "2026-12-29",
+       "date": "2026-11-13"
       }
      ],
      "flag": "new",
@@ -29582,7 +29846,21 @@
       ],
       "verification_status": "不明",
       "checked": "2026-12-29"
-     }
+     },
+     "operator_phones": [
+      {
+       "operator": "Myanma Railways",
+       "label": "鉄道ホットライン",
+       "phone": "1188",
+       "tel": "1188",
+       "source": {
+        "name": "Global New Light of Myanmar「MR to Operate Special Trains for New Year Holiday Rush」（2026年12月26日）",
+        "url": "https://www.gnlm.com.mm/mr-to-operate-special-trains-for-new-year-holiday-rush/",
+        "checked": "2026-12-29"
+       },
+       "checked": "2026-12-29"
+      }
+     ]
     }
    ],
    "tips": []
@@ -31454,7 +31732,8 @@
       "公式時刻表（2026-12-29更新）：5列車 ヤンゴン07:00発、タッコン12:59着。11列車 05:30発、14:59着。",
       "公式時刻表と公式運賃表は同じミャンマー鉄道の情報です。確認日 2026-12-29。1つの発行元なので、運行確認にはしていません。",
       "外国人には安全上の理由で列車の切符を売っていないとの報告があります（Seat61）。買う前に駅で確認してください。",
-      "料金・時間は目安です。"
+      "料金・時間は目安です。",
+      "GNLM（2026年12月26日）は、年末年始（2026年12月31日〜2027年1月5日）にヤンゴン〜ネピドーの特別列車を走らせると報じています。公式時刻表（2026-12-29更新）にもこの方面の列車があります。2つの独立した日付つき情報なので、運行確認にしました。特別列車の記事は途中駅の名前までは書いていません。途中駅に止まることは公式時刻表によります。料金・時間は目安です。"
      ],
      "sources": [
       {
@@ -31468,11 +31747,17 @@
        "url": "https://www.railways.gov.mm/fares?lang=en",
        "checked": "2026-12-29",
        "date": "2026-12-29"
+      },
+      {
+       "name": "Global New Light of Myanmar「MR to Operate Special Trains for New Year Holiday Rush」（2026年12月26日）",
+       "url": "https://www.gnlm.com.mm/mr-to-operate-special-trains-for-new-year-holiday-rush/",
+       "checked": "2026-12-29",
+       "date": "2026-12-26"
       }
      ],
      "status": "目安",
      "checked": "2026-12-29",
-     "verification_status": "不明",
+     "verification_status": "運行確認",
      "flag": "new",
      "ticket": {
       "where_to_buy": null,
@@ -31495,6 +31780,12 @@
       {
        "name": "The Man in Seat 61「Train travel in Myanmar」（2024年1月8日以降更新なし。2026年の注意書きあり）",
        "url": "https://www.seat61.com/Burma.htm"
+      },
+      {
+       "name": "Global New Light of Myanmar「MR to Operate Special Trains for New Year Holiday Rush」（2026年12月26日）",
+       "url": "https://www.gnlm.com.mm/mr-to-operate-special-trains-for-new-year-holiday-rush/",
+       "checked": "2026-12-29",
+       "date": "2026-12-26"
       }
      ],
      "stops": [],
@@ -31509,7 +31800,21 @@
       ],
       "verification_status": "不明",
       "checked": "2026-12-29"
-     }
+     },
+     "operator_phones": [
+      {
+       "operator": "Myanma Railways",
+       "label": "鉄道ホットライン",
+       "phone": "1188",
+       "tel": "1188",
+       "source": {
+        "name": "Global New Light of Myanmar「MR to Operate Special Trains for New Year Holiday Rush」（2026年12月26日）",
+        "url": "https://www.gnlm.com.mm/mr-to-operate-special-trains-for-new-year-holiday-rush/",
+        "checked": "2026-12-29"
+       },
+       "checked": "2026-12-29"
+      }
+     ]
     }
    ]
   },
@@ -31836,7 +32141,8 @@
       "公式時刻表（2026-12-29更新）：61列車 ヤンゴン16:15発、ナトモウ翌07:18着。",
       "公式時刻表と公式運賃表は同じミャンマー鉄道の情報です。確認日 2026-12-29。1つの発行元なので、運行確認にはしていません。",
       "外国人には安全上の理由で列車の切符を売っていないとの報告があります（Seat61）。買う前に駅で確認してください。",
-      "料金・時間は目安です。"
+      "料金・時間は目安です。",
+      "GNLM（2026年11月13日）は、ヤンゴン〜バガンの寝台列車61列車が2026年11月20日から運行を始めると報じています。出発はヤンゴン16:15、バガン着は翌日12:00で、公式時刻表（2026-12-29更新）の61列車と一致します。公式時刻表では、この61列車がこの町に止まります。2つの独立した日付つき情報なので、運行確認にしました。料金・時間は目安です。"
      ],
      "sources": [
       {
@@ -31850,11 +32156,17 @@
        "url": "https://www.railways.gov.mm/fares?lang=en",
        "checked": "2026-12-29",
        "date": "2026-12-29"
+      },
+      {
+       "name": "Global New Light of Myanmar「Yangon - Bagan Sleeper Train to begin operating on 20 November」（2026年11月13日）",
+       "url": "https://www.gnlm.com.mm/yangon-bagan-sleeper-train-to-begin-operating-on-20-november/",
+       "checked": "2026-12-29",
+       "date": "2026-11-13"
       }
      ],
      "status": "目安",
      "checked": "2026-12-29",
-     "verification_status": "不明",
+     "verification_status": "運行確認",
      "flag": "new",
      "ticket": {
       "where_to_buy": null,
@@ -31877,6 +32189,12 @@
       {
        "name": "The Man in Seat 61「Train travel in Myanmar」（2024年1月8日以降更新なし。2026年の注意書きあり）",
        "url": "https://www.seat61.com/Burma.htm"
+      },
+      {
+       "name": "Global New Light of Myanmar「Yangon - Bagan Sleeper Train to begin operating on 20 November」（2026年11月13日）",
+       "url": "https://www.gnlm.com.mm/yangon-bagan-sleeper-train-to-begin-operating-on-20-november/",
+       "checked": "2026-12-29",
+       "date": "2026-11-13"
       }
      ],
      "stops": [],
@@ -31891,7 +32209,21 @@
       ],
       "verification_status": "不明",
       "checked": "2026-12-29"
-     }
+     },
+     "operator_phones": [
+      {
+       "operator": "Myanma Railways",
+       "label": "鉄道ホットライン",
+       "phone": "1188",
+       "tel": "1188",
+       "source": {
+        "name": "Global New Light of Myanmar「MR to Operate Special Trains for New Year Holiday Rush」（2026年12月26日）",
+        "url": "https://www.gnlm.com.mm/mr-to-operate-special-trains-for-new-year-holiday-rush/",
+        "checked": "2026-12-29"
+       },
+       "checked": "2026-12-29"
+      }
+     ]
     }
    ]
   },
@@ -32156,7 +32488,8 @@
      "notes": [
       "2026-12-30発のMMBusTicket掲載は1便。17:00発、50,000チャット、約16時間。経路はカロー、ピンダヤ、ローソクです。",
       "会社：Lumbini。",
-      "料金・時間は目安です。確認日 2026-12-29。掲載は1つの予約サイトだけなので、運行確認にはしていません。"
+      "料金・時間は目安です。確認日 2026-12-29。掲載は1つの予約サイトだけなので、運行確認にはしていません。",
+      "Lumbini の予約サイト（2026-12-30発）にも、ヤンゴン→ロークソー 17:00発、50,000チャット、約16時間があります。MMBusTicketの掲載（50,000チャット、約16時間）と一致したので、運行確認にしました。料金・時間は目安です。"
      ],
      "sources": [
       {
@@ -32164,11 +32497,17 @@
        "url": "https://www.mmbusticket.com/main/tripResultsFragment?sourceId=Yangon&destId=Lawksawk&date=2026-12-30&numSeats=1&isForeigner=false&vehicleType=express",
        "checked": "2026-12-29",
        "date": "2026-12-29"
+      },
+      {
+       "name": "Lumbini 予約サイト Yangon→Lawksawk（2026-12-30発）",
+       "url": "https://operator-shopfront-prod.herokuapp.com/operator/lumbini?nationality=local&sourceId=85&destinationId=110&departureDate=2026-12-30&numberOfTravellers=1&lang=en",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
       }
      ],
      "status": "目安",
      "checked": "2026-12-29",
-     "verification_status": "不明",
+     "verification_status": "運行確認",
      "flag": "new",
      "ticket": {
       "where_to_buy": null,
@@ -32181,6 +32520,12 @@
       {
        "name": "MMBusTicket「Yangon→Lawksawk」（2026-12-30発の予約掲載）",
        "url": "https://www.mmbusticket.com/main/tripResultsFragment?sourceId=Yangon&destId=Lawksawk&date=2026-12-30&numSeats=1&isForeigner=false&vehicleType=express"
+      },
+      {
+       "name": "Lumbini 予約サイト Yangon→Lawksawk（2026-12-30発）",
+       "url": "https://operator-shopfront-prod.herokuapp.com/operator/lumbini?nationality=local&sourceId=85&destinationId=110&departureDate=2026-12-30&numberOfTravellers=1&lang=en",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
       }
      ],
      "stops": [],
@@ -32465,7 +32810,8 @@
       "公式時刻表（2026-12-29更新）：61列車 ヤンゴン16:15発、ミンラ20:26着。73列車 05:30発、08:49着。71列車 11:00発、16:07着。駅名は မင်းလှ。バゴー地域サヤワディ郡のミンラです。",
       "公式時刻表と公式運賃表は同じミャンマー鉄道の情報です。確認日 2026-12-29。1つの発行元なので、運行確認にはしていません。",
       "外国人には安全上の理由で列車の切符を売っていないとの報告があります（Seat61）。買う前に駅で確認してください。",
-      "料金・時間は目安です。"
+      "料金・時間は目安です。",
+      "GNLM（2026年11月13日）は、ヤンゴン〜バガンの寝台列車61列車が2026年11月20日から運行を始めると報じています。出発はヤンゴン16:15、バガン着は翌日12:00で、公式時刻表（2026-12-29更新）の61列車と一致します。公式時刻表では、この61列車がこの町に止まります。2つの独立した日付つき情報なので、運行確認にしました。料金・時間は目安です。"
      ],
      "sources": [
       {
@@ -32479,11 +32825,17 @@
        "url": "https://www.railways.gov.mm/fares?lang=en",
        "checked": "2026-12-29",
        "date": "2026-12-29"
+      },
+      {
+       "name": "Global New Light of Myanmar「Yangon - Bagan Sleeper Train to begin operating on 20 November」（2026年11月13日）",
+       "url": "https://www.gnlm.com.mm/yangon-bagan-sleeper-train-to-begin-operating-on-20-november/",
+       "checked": "2026-12-29",
+       "date": "2026-11-13"
       }
      ],
      "status": "目安",
      "checked": "2026-12-29",
-     "verification_status": "不明",
+     "verification_status": "運行確認",
      "flag": "new",
      "ticket": {
       "where_to_buy": null,
@@ -32506,6 +32858,12 @@
       {
        "name": "The Man in Seat 61「Train travel in Myanmar」（2024年1月8日以降更新なし。2026年の注意書きあり）",
        "url": "https://www.seat61.com/Burma.htm"
+      },
+      {
+       "name": "Global New Light of Myanmar「Yangon - Bagan Sleeper Train to begin operating on 20 November」（2026年11月13日）",
+       "url": "https://www.gnlm.com.mm/yangon-bagan-sleeper-train-to-begin-operating-on-20-november/",
+       "checked": "2026-12-29",
+       "date": "2026-11-13"
       }
      ],
      "stops": [],
@@ -32520,7 +32878,21 @@
       ],
       "verification_status": "不明",
       "checked": "2026-12-29"
-     }
+     },
+     "operator_phones": [
+      {
+       "operator": "Myanma Railways",
+       "label": "鉄道ホットライン",
+       "phone": "1188",
+       "tel": "1188",
+       "source": {
+        "name": "Global New Light of Myanmar「MR to Operate Special Trains for New Year Holiday Rush」（2026年12月26日）",
+        "url": "https://www.gnlm.com.mm/mr-to-operate-special-trains-for-new-year-holiday-rush/",
+        "checked": "2026-12-29"
+       },
+       "checked": "2026-12-29"
+      }
+     ]
     }
    ]
   },
@@ -32549,7 +32921,8 @@
       "公式時刻表（2026-12-29更新）：61列車 ヤンゴン16:15発、オクポ20:57着。73列車 05:30発、09:14着。71列車 11:00発、16:36着。",
       "公式時刻表と公式運賃表は同じミャンマー鉄道の情報です。確認日 2026-12-29。1つの発行元なので、運行確認にはしていません。",
       "外国人には安全上の理由で列車の切符を売っていないとの報告があります（Seat61）。買う前に駅で確認してください。",
-      "料金・時間は目安です。"
+      "料金・時間は目安です。",
+      "GNLM（2026年11月13日）は、ヤンゴン〜バガンの寝台列車61列車が2026年11月20日から運行を始めると報じています。出発はヤンゴン16:15、バガン着は翌日12:00で、公式時刻表（2026-12-29更新）の61列車と一致します。公式時刻表では、この61列車がこの町に止まります。2つの独立した日付つき情報なので、運行確認にしました。料金・時間は目安です。"
      ],
      "sources": [
       {
@@ -32563,11 +32936,17 @@
        "url": "https://www.railways.gov.mm/fares?lang=en",
        "checked": "2026-12-29",
        "date": "2026-12-29"
+      },
+      {
+       "name": "Global New Light of Myanmar「Yangon - Bagan Sleeper Train to begin operating on 20 November」（2026年11月13日）",
+       "url": "https://www.gnlm.com.mm/yangon-bagan-sleeper-train-to-begin-operating-on-20-november/",
+       "checked": "2026-12-29",
+       "date": "2026-11-13"
       }
      ],
      "status": "目安",
      "checked": "2026-12-29",
-     "verification_status": "不明",
+     "verification_status": "運行確認",
      "flag": "new",
      "ticket": {
       "where_to_buy": null,
@@ -32590,6 +32969,12 @@
       {
        "name": "The Man in Seat 61「Train travel in Myanmar」（2024年1月8日以降更新なし。2026年の注意書きあり）",
        "url": "https://www.seat61.com/Burma.htm"
+      },
+      {
+       "name": "Global New Light of Myanmar「Yangon - Bagan Sleeper Train to begin operating on 20 November」（2026年11月13日）",
+       "url": "https://www.gnlm.com.mm/yangon-bagan-sleeper-train-to-begin-operating-on-20-november/",
+       "checked": "2026-12-29",
+       "date": "2026-11-13"
       }
      ],
      "stops": [],
@@ -32604,7 +32989,21 @@
       ],
       "verification_status": "不明",
       "checked": "2026-12-29"
-     }
+     },
+     "operator_phones": [
+      {
+       "operator": "Myanma Railways",
+       "label": "鉄道ホットライン",
+       "phone": "1188",
+       "tel": "1188",
+       "source": {
+        "name": "Global New Light of Myanmar「MR to Operate Special Trains for New Year Holiday Rush」（2026年12月26日）",
+        "url": "https://www.gnlm.com.mm/mr-to-operate-special-trains-for-new-year-holiday-rush/",
+        "checked": "2026-12-29"
+       },
+       "checked": "2026-12-29"
+      }
+     ]
     }
    ]
   },
@@ -32633,7 +33032,8 @@
       "公式時刻表（2026-12-29更新）：61列車 ヤンゴン16:15発、チョービンガウ21:19着。73列車 05:30発、09:33着。71列車 11:00発、16:56着。",
       "公式時刻表と公式運賃表は同じミャンマー鉄道の情報です。確認日 2026-12-29。1つの発行元なので、運行確認にはしていません。",
       "外国人には安全上の理由で列車の切符を売っていないとの報告があります（Seat61）。買う前に駅で確認してください。",
-      "料金・時間は目安です。"
+      "料金・時間は目安です。",
+      "GNLM（2026年11月13日）は、ヤンゴン〜バガンの寝台列車61列車が2026年11月20日から運行を始めると報じています。出発はヤンゴン16:15、バガン着は翌日12:00で、公式時刻表（2026-12-29更新）の61列車と一致します。公式時刻表では、この61列車がこの町に止まります。2つの独立した日付つき情報なので、運行確認にしました。料金・時間は目安です。"
      ],
      "sources": [
       {
@@ -32647,11 +33047,17 @@
        "url": "https://www.railways.gov.mm/fares?lang=en",
        "checked": "2026-12-29",
        "date": "2026-12-29"
+      },
+      {
+       "name": "Global New Light of Myanmar「Yangon - Bagan Sleeper Train to begin operating on 20 November」（2026年11月13日）",
+       "url": "https://www.gnlm.com.mm/yangon-bagan-sleeper-train-to-begin-operating-on-20-november/",
+       "checked": "2026-12-29",
+       "date": "2026-11-13"
       }
      ],
      "status": "目安",
      "checked": "2026-12-29",
-     "verification_status": "不明",
+     "verification_status": "運行確認",
      "flag": "new",
      "ticket": {
       "where_to_buy": null,
@@ -32674,6 +33080,12 @@
       {
        "name": "The Man in Seat 61「Train travel in Myanmar」（2024年1月8日以降更新なし。2026年の注意書きあり）",
        "url": "https://www.seat61.com/Burma.htm"
+      },
+      {
+       "name": "Global New Light of Myanmar「Yangon - Bagan Sleeper Train to begin operating on 20 November」（2026年11月13日）",
+       "url": "https://www.gnlm.com.mm/yangon-bagan-sleeper-train-to-begin-operating-on-20-november/",
+       "checked": "2026-12-29",
+       "date": "2026-11-13"
       }
      ],
      "stops": [],
@@ -32688,7 +33100,21 @@
       ],
       "verification_status": "不明",
       "checked": "2026-12-29"
-     }
+     },
+     "operator_phones": [
+      {
+       "operator": "Myanma Railways",
+       "label": "鉄道ホットライン",
+       "phone": "1188",
+       "tel": "1188",
+       "source": {
+        "name": "Global New Light of Myanmar「MR to Operate Special Trains for New Year Holiday Rush」（2026年12月26日）",
+        "url": "https://www.gnlm.com.mm/mr-to-operate-special-trains-for-new-year-holiday-rush/",
+        "checked": "2026-12-29"
+       },
+       "checked": "2026-12-29"
+      }
+     ]
     }
    ]
   },
@@ -32717,7 +33143,8 @@
       "公式時刻表（2026-12-29更新）：61列車 ヤンゴン16:15発、ジゴン21:41着。73列車 05:30発、09:51着。71列車 11:00発、17:15着。",
       "公式時刻表と公式運賃表は同じミャンマー鉄道の情報です。確認日 2026-12-29。1つの発行元なので、運行確認にはしていません。",
       "外国人には安全上の理由で列車の切符を売っていないとの報告があります（Seat61）。買う前に駅で確認してください。",
-      "料金・時間は目安です。"
+      "料金・時間は目安です。",
+      "GNLM（2026年11月13日）は、ヤンゴン〜バガンの寝台列車61列車が2026年11月20日から運行を始めると報じています。出発はヤンゴン16:15、バガン着は翌日12:00で、公式時刻表（2026-12-29更新）の61列車と一致します。公式時刻表では、この61列車がこの町に止まります。2つの独立した日付つき情報なので、運行確認にしました。料金・時間は目安です。"
      ],
      "sources": [
       {
@@ -32731,11 +33158,17 @@
        "url": "https://www.railways.gov.mm/fares?lang=en",
        "checked": "2026-12-29",
        "date": "2026-12-29"
+      },
+      {
+       "name": "Global New Light of Myanmar「Yangon - Bagan Sleeper Train to begin operating on 20 November」（2026年11月13日）",
+       "url": "https://www.gnlm.com.mm/yangon-bagan-sleeper-train-to-begin-operating-on-20-november/",
+       "checked": "2026-12-29",
+       "date": "2026-11-13"
       }
      ],
      "status": "目安",
      "checked": "2026-12-29",
-     "verification_status": "不明",
+     "verification_status": "運行確認",
      "flag": "new",
      "ticket": {
       "where_to_buy": null,
@@ -32758,6 +33191,12 @@
       {
        "name": "The Man in Seat 61「Train travel in Myanmar」（2024年1月8日以降更新なし。2026年の注意書きあり）",
        "url": "https://www.seat61.com/Burma.htm"
+      },
+      {
+       "name": "Global New Light of Myanmar「Yangon - Bagan Sleeper Train to begin operating on 20 November」（2026年11月13日）",
+       "url": "https://www.gnlm.com.mm/yangon-bagan-sleeper-train-to-begin-operating-on-20-november/",
+       "checked": "2026-12-29",
+       "date": "2026-11-13"
       }
      ],
      "stops": [],
@@ -32772,7 +33211,21 @@
       ],
       "verification_status": "不明",
       "checked": "2026-12-29"
-     }
+     },
+     "operator_phones": [
+      {
+       "operator": "Myanma Railways",
+       "label": "鉄道ホットライン",
+       "phone": "1188",
+       "tel": "1188",
+       "source": {
+        "name": "Global New Light of Myanmar「MR to Operate Special Trains for New Year Holiday Rush」（2026年12月26日）",
+        "url": "https://www.gnlm.com.mm/mr-to-operate-special-trains-for-new-year-holiday-rush/",
+        "checked": "2026-12-29"
+       },
+       "checked": "2026-12-29"
+      }
+     ]
     }
    ]
   },
@@ -32801,7 +33254,8 @@
       "公式時刻表（2026-12-29更新）：61列車 ヤンゴン16:15発、ナッタリン22:04着。73列車 05:30発、10:10着。71列車 11:00発、17:38着。",
       "公式時刻表と公式運賃表は同じミャンマー鉄道の情報です。確認日 2026-12-29。1つの発行元なので、運行確認にはしていません。",
       "外国人には安全上の理由で列車の切符を売っていないとの報告があります（Seat61）。買う前に駅で確認してください。",
-      "料金・時間は目安です。"
+      "料金・時間は目安です。",
+      "GNLM（2026年11月13日）は、ヤンゴン〜バガンの寝台列車61列車が2026年11月20日から運行を始めると報じています。出発はヤンゴン16:15、バガン着は翌日12:00で、公式時刻表（2026-12-29更新）の61列車と一致します。公式時刻表では、この61列車がこの町に止まります。2つの独立した日付つき情報なので、運行確認にしました。料金・時間は目安です。"
      ],
      "sources": [
       {
@@ -32815,11 +33269,17 @@
        "url": "https://www.railways.gov.mm/fares?lang=en",
        "checked": "2026-12-29",
        "date": "2026-12-29"
+      },
+      {
+       "name": "Global New Light of Myanmar「Yangon - Bagan Sleeper Train to begin operating on 20 November」（2026年11月13日）",
+       "url": "https://www.gnlm.com.mm/yangon-bagan-sleeper-train-to-begin-operating-on-20-november/",
+       "checked": "2026-12-29",
+       "date": "2026-11-13"
       }
      ],
      "status": "目安",
      "checked": "2026-12-29",
-     "verification_status": "不明",
+     "verification_status": "運行確認",
      "flag": "new",
      "ticket": {
       "where_to_buy": null,
@@ -32842,6 +33302,12 @@
       {
        "name": "The Man in Seat 61「Train travel in Myanmar」（2024年1月8日以降更新なし。2026年の注意書きあり）",
        "url": "https://www.seat61.com/Burma.htm"
+      },
+      {
+       "name": "Global New Light of Myanmar「Yangon - Bagan Sleeper Train to begin operating on 20 November」（2026年11月13日）",
+       "url": "https://www.gnlm.com.mm/yangon-bagan-sleeper-train-to-begin-operating-on-20-november/",
+       "checked": "2026-12-29",
+       "date": "2026-11-13"
       }
      ],
      "stops": [],
@@ -32856,7 +33322,21 @@
       ],
       "verification_status": "不明",
       "checked": "2026-12-29"
-     }
+     },
+     "operator_phones": [
+      {
+       "operator": "Myanma Railways",
+       "label": "鉄道ホットライン",
+       "phone": "1188",
+       "tel": "1188",
+       "source": {
+        "name": "Global New Light of Myanmar「MR to Operate Special Trains for New Year Holiday Rush」（2026年12月26日）",
+        "url": "https://www.gnlm.com.mm/mr-to-operate-special-trains-for-new-year-holiday-rush/",
+        "checked": "2026-12-29"
+       },
+       "checked": "2026-12-29"
+      }
+     ]
     }
    ]
   },
@@ -32885,7 +33365,8 @@
       "公式時刻表（2026-12-29更新）：61列車 ヤンゴン16:15発、テゴン（သဲကုန်း）23:13着。73列車 05:30発、10:53着。71列車 11:00発、18:29着。",
       "公式時刻表と公式運賃表は同じミャンマー鉄道の情報です。確認日 2026-12-29。1つの発行元なので、運行確認にはしていません。",
       "外国人には安全上の理由で列車の切符を売っていないとの報告があります（Seat61）。買う前に駅で確認してください。",
-      "料金・時間は目安です。"
+      "料金・時間は目安です。",
+      "GNLM（2026年11月13日）は、ヤンゴン〜バガンの寝台列車61列車が2026年11月20日から運行を始めると報じています。出発はヤンゴン16:15、バガン着は翌日12:00で、公式時刻表（2026-12-29更新）の61列車と一致します。公式時刻表では、この61列車がこの町に止まります。2つの独立した日付つき情報なので、運行確認にしました。料金・時間は目安です。"
      ],
      "sources": [
       {
@@ -32899,11 +33380,17 @@
        "url": "https://www.railways.gov.mm/fares?lang=en",
        "checked": "2026-12-29",
        "date": "2026-12-29"
+      },
+      {
+       "name": "Global New Light of Myanmar「Yangon - Bagan Sleeper Train to begin operating on 20 November」（2026年11月13日）",
+       "url": "https://www.gnlm.com.mm/yangon-bagan-sleeper-train-to-begin-operating-on-20-november/",
+       "checked": "2026-12-29",
+       "date": "2026-11-13"
       }
      ],
      "status": "目安",
      "checked": "2026-12-29",
-     "verification_status": "不明",
+     "verification_status": "運行確認",
      "flag": "new",
      "ticket": {
       "where_to_buy": null,
@@ -32926,6 +33413,12 @@
       {
        "name": "The Man in Seat 61「Train travel in Myanmar」（2024年1月8日以降更新なし。2026年の注意書きあり）",
        "url": "https://www.seat61.com/Burma.htm"
+      },
+      {
+       "name": "Global New Light of Myanmar「Yangon - Bagan Sleeper Train to begin operating on 20 November」（2026年11月13日）",
+       "url": "https://www.gnlm.com.mm/yangon-bagan-sleeper-train-to-begin-operating-on-20-november/",
+       "checked": "2026-12-29",
+       "date": "2026-11-13"
       }
      ],
      "stops": [],
@@ -32940,7 +33433,21 @@
       ],
       "verification_status": "不明",
       "checked": "2026-12-29"
-     }
+     },
+     "operator_phones": [
+      {
+       "operator": "Myanma Railways",
+       "label": "鉄道ホットライン",
+       "phone": "1188",
+       "tel": "1188",
+       "source": {
+        "name": "Global New Light of Myanmar「MR to Operate Special Trains for New Year Holiday Rush」（2026年12月26日）",
+        "url": "https://www.gnlm.com.mm/mr-to-operate-special-trains-for-new-year-holiday-rush/",
+        "checked": "2026-12-29"
+       },
+       "checked": "2026-12-29"
+      }
+     ]
     }
    ]
   },
@@ -32969,7 +33476,8 @@
       "公式時刻表（2026-12-29更新）：61列車 ヤンゴン16:15発、ミョーティッ翌06:52着。マグウェ地域のミョーティッです。",
       "公式時刻表と公式運賃表は同じミャンマー鉄道の情報です。確認日 2026-12-29。1つの発行元なので、運行確認にはしていません。",
       "外国人には安全上の理由で列車の切符を売っていないとの報告があります（Seat61）。買う前に駅で確認してください。",
-      "料金・時間は目安です。"
+      "料金・時間は目安です。",
+      "GNLM（2026年11月13日）は、ヤンゴン〜バガンの寝台列車61列車が2026年11月20日から運行を始めると報じています。出発はヤンゴン16:15、バガン着は翌日12:00で、公式時刻表（2026-12-29更新）の61列車と一致します。公式時刻表では、この61列車がこの町に止まります。2つの独立した日付つき情報なので、運行確認にしました。料金・時間は目安です。"
      ],
      "sources": [
       {
@@ -32983,11 +33491,17 @@
        "url": "https://www.railways.gov.mm/fares?lang=en",
        "checked": "2026-12-29",
        "date": "2026-12-29"
+      },
+      {
+       "name": "Global New Light of Myanmar「Yangon - Bagan Sleeper Train to begin operating on 20 November」（2026年11月13日）",
+       "url": "https://www.gnlm.com.mm/yangon-bagan-sleeper-train-to-begin-operating-on-20-november/",
+       "checked": "2026-12-29",
+       "date": "2026-11-13"
       }
      ],
      "status": "目安",
      "checked": "2026-12-29",
-     "verification_status": "不明",
+     "verification_status": "運行確認",
      "flag": "new",
      "ticket": {
       "where_to_buy": null,
@@ -33010,6 +33524,12 @@
       {
        "name": "The Man in Seat 61「Train travel in Myanmar」（2024年1月8日以降更新なし。2026年の注意書きあり）",
        "url": "https://www.seat61.com/Burma.htm"
+      },
+      {
+       "name": "Global New Light of Myanmar「Yangon - Bagan Sleeper Train to begin operating on 20 November」（2026年11月13日）",
+       "url": "https://www.gnlm.com.mm/yangon-bagan-sleeper-train-to-begin-operating-on-20-november/",
+       "checked": "2026-12-29",
+       "date": "2026-11-13"
       }
      ],
      "stops": [],
@@ -33024,7 +33544,21 @@
       ],
       "verification_status": "不明",
       "checked": "2026-12-29"
-     }
+     },
+     "operator_phones": [
+      {
+       "operator": "Myanma Railways",
+       "label": "鉄道ホットライン",
+       "phone": "1188",
+       "tel": "1188",
+       "source": {
+        "name": "Global New Light of Myanmar「MR to Operate Special Trains for New Year Holiday Rush」（2026年12月26日）",
+        "url": "https://www.gnlm.com.mm/mr-to-operate-special-trains-for-new-year-holiday-rush/",
+        "checked": "2026-12-29"
+       },
+       "checked": "2026-12-29"
+      }
+     ]
     }
    ]
   },
@@ -33053,7 +33587,8 @@
       "公式時刻表（2026-12-29更新）：81列車 ヤンゴン07:30発、ウォー09:43着。モーラミャイン方面の列車です。",
       "公式時刻表と公式運賃表は同じミャンマー鉄道の情報です。確認日 2026-12-29。1つの発行元なので、運行確認にはしていません。",
       "外国人には安全上の理由で列車の切符を売っていないとの報告があります（Seat61）。買う前に駅で確認してください。",
-      "料金・時間は目安です。"
+      "料金・時間は目安です。",
+      "GNLM（2026年12月26日）は、年末年始（2026年12月31日〜2027年1月5日）にヤンゴン〜モーラミャインの特別列車を走らせると報じています。公式時刻表（2026-12-29更新）にもこの方面の列車があります。2つの独立した日付つき情報なので、運行確認にしました。特別列車の記事は途中駅の名前までは書いていません。途中駅に止まることは公式時刻表によります。料金・時間は目安です。"
      ],
      "sources": [
       {
@@ -33067,11 +33602,23 @@
        "url": "https://www.railways.gov.mm/fares?lang=en",
        "checked": "2026-12-29",
        "date": "2026-12-29"
+      },
+      {
+       "name": "Global New Light of Myanmar「MR to Operate Special Trains for New Year Holiday Rush」（2026年12月26日）",
+       "url": "https://www.gnlm.com.mm/mr-to-operate-special-trains-for-new-year-holiday-rush/",
+       "checked": "2026-12-29",
+       "date": "2026-12-26"
+      },
+      {
+       "name": "The Star / Eleven Media「Myanmar Railways to operate additional special trains during Tazaungdaing holiday period」（2026年11月13日）",
+       "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/13/myanmar-railways-to-operate-additional-special-trains-during-tazaungdaing-holiday-period",
+       "checked": "2026-12-29",
+       "date": "2026-11-13"
       }
      ],
      "status": "目安",
      "checked": "2026-12-29",
-     "verification_status": "不明",
+     "verification_status": "運行確認",
      "flag": "new",
      "ticket": {
       "where_to_buy": null,
@@ -33094,6 +33641,18 @@
       {
        "name": "The Man in Seat 61「Train travel in Myanmar」（2024年1月8日以降更新なし。2026年の注意書きあり）",
        "url": "https://www.seat61.com/Burma.htm"
+      },
+      {
+       "name": "Global New Light of Myanmar「MR to Operate Special Trains for New Year Holiday Rush」（2026年12月26日）",
+       "url": "https://www.gnlm.com.mm/mr-to-operate-special-trains-for-new-year-holiday-rush/",
+       "checked": "2026-12-29",
+       "date": "2026-12-26"
+      },
+      {
+       "name": "The Star / Eleven Media「Myanmar Railways to operate additional special trains during Tazaungdaing holiday period」（2026年11月13日）",
+       "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/13/myanmar-railways-to-operate-additional-special-trains-during-tazaungdaing-holiday-period",
+       "checked": "2026-12-29",
+       "date": "2026-11-13"
       }
      ],
      "stops": [],
@@ -33108,7 +33667,21 @@
       ],
       "verification_status": "不明",
       "checked": "2026-12-29"
-     }
+     },
+     "operator_phones": [
+      {
+       "operator": "Myanma Railways",
+       "label": "鉄道ホットライン",
+       "phone": "1188",
+       "tel": "1188",
+       "source": {
+        "name": "Global New Light of Myanmar「MR to Operate Special Trains for New Year Holiday Rush」（2026年12月26日）",
+        "url": "https://www.gnlm.com.mm/mr-to-operate-special-trains-for-new-year-holiday-rush/",
+        "checked": "2026-12-29"
+       },
+       "checked": "2026-12-29"
+      }
+     ]
     }
    ]
   },
@@ -33137,7 +33710,8 @@
       "公式時刻表（2026-12-29更新）：3列車 ヤンゴン06:00発、ピンマナ10:53着。5列車 07:00発、11:53着。11列車 05:30発、13:51着。",
       "公式時刻表と公式運賃表は同じミャンマー鉄道の情報です。確認日 2026-12-29。1つの発行元なので、運行確認にはしていません。",
       "外国人には安全上の理由で列車の切符を売っていないとの報告があります（Seat61）。買う前に駅で確認してください。",
-      "料金・時間は目安です。"
+      "料金・時間は目安です。",
+      "GNLM（2026年12月26日）は、年末年始（2026年12月31日〜2027年1月5日）にヤンゴン〜ネピドーの特別列車を走らせると報じています。公式時刻表（2026-12-29更新）にもこの方面の列車があります。2つの独立した日付つき情報なので、運行確認にしました。特別列車の記事は途中駅の名前までは書いていません。途中駅に止まることは公式時刻表によります。料金・時間は目安です。"
      ],
      "sources": [
       {
@@ -33151,11 +33725,17 @@
        "url": "https://www.railways.gov.mm/fares?lang=en",
        "checked": "2026-12-29",
        "date": "2026-12-29"
+      },
+      {
+       "name": "Global New Light of Myanmar「MR to Operate Special Trains for New Year Holiday Rush」（2026年12月26日）",
+       "url": "https://www.gnlm.com.mm/mr-to-operate-special-trains-for-new-year-holiday-rush/",
+       "checked": "2026-12-29",
+       "date": "2026-12-26"
       }
      ],
      "status": "目安",
      "checked": "2026-12-29",
-     "verification_status": "不明",
+     "verification_status": "運行確認",
      "flag": "new",
      "ticket": {
       "where_to_buy": null,
@@ -33178,6 +33758,12 @@
       {
        "name": "The Man in Seat 61「Train travel in Myanmar」（2024年1月8日以降更新なし。2026年の注意書きあり）",
        "url": "https://www.seat61.com/Burma.htm"
+      },
+      {
+       "name": "Global New Light of Myanmar「MR to Operate Special Trains for New Year Holiday Rush」（2026年12月26日）",
+       "url": "https://www.gnlm.com.mm/mr-to-operate-special-trains-for-new-year-holiday-rush/",
+       "checked": "2026-12-29",
+       "date": "2026-12-26"
       }
      ],
      "stops": [],
@@ -33192,7 +33778,21 @@
       ],
       "verification_status": "不明",
       "checked": "2026-12-29"
-     }
+     },
+     "operator_phones": [
+      {
+       "operator": "Myanma Railways",
+       "label": "鉄道ホットライン",
+       "phone": "1188",
+       "tel": "1188",
+       "source": {
+        "name": "Global New Light of Myanmar「MR to Operate Special Trains for New Year Holiday Rush」（2026年12月26日）",
+        "url": "https://www.gnlm.com.mm/mr-to-operate-special-trains-for-new-year-holiday-rush/",
+        "checked": "2026-12-29"
+       },
+       "checked": "2026-12-29"
+      }
+     ]
     }
    ]
   },
@@ -33762,7 +34362,8 @@
       "公式運賃表：ヤンゴン→パウン 81列車 オーディナリー 7,000チャット、アッパー 11,000または12,000チャット。83列車 ファースト 14,000／アッパー 20,000チャット。",
       "公式時刻表と公式運賃表は同じミャンマー鉄道の情報です。1つの発行元なので、運行確認にはしていません。",
       "外国人には安全上の理由で列車の切符を売っていないとの報告があります（Seat61）。買う前に駅で確認してください。",
-      "料金・時間は目安です。"
+      "料金・時間は目安です。",
+      "GNLM（2026年12月26日）は、年末年始（2026年12月31日〜2027年1月5日）にヤンゴン〜モーラミャインの特別列車を走らせると報じています。公式時刻表（2026-12-29更新）にもこの方面の列車があります。2つの独立した日付つき情報なので、運行確認にしました。特別列車の記事は途中駅の名前までは書いていません。途中駅に止まることは公式時刻表によります。料金・時間は目安です。"
      ],
      "sources": [
       {
@@ -33776,11 +34377,23 @@
        "url": "https://www.railways.gov.mm/fares?lang=en",
        "checked": "2026-12-29",
        "date": "2026-12-29"
+      },
+      {
+       "name": "Global New Light of Myanmar「MR to Operate Special Trains for New Year Holiday Rush」（2026年12月26日）",
+       "url": "https://www.gnlm.com.mm/mr-to-operate-special-trains-for-new-year-holiday-rush/",
+       "checked": "2026-12-29",
+       "date": "2026-12-26"
+      },
+      {
+       "name": "The Star / Eleven Media「Myanmar Railways to operate additional special trains during Tazaungdaing holiday period」（2026年11月13日）",
+       "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/13/myanmar-railways-to-operate-additional-special-trains-during-tazaungdaing-holiday-period",
+       "checked": "2026-12-29",
+       "date": "2026-11-13"
       }
      ],
      "status": "目安",
      "checked": "2026-12-29",
-     "verification_status": "不明",
+     "verification_status": "運行確認",
      "flag": "new",
      "ticket": {
       "where_to_buy": null,
@@ -33803,6 +34416,18 @@
       {
        "name": "The Man in Seat 61「Train travel in Myanmar」（2024年1月8日以降更新なし。2026年の注意書きあり）",
        "url": "https://www.seat61.com/Burma.htm"
+      },
+      {
+       "name": "Global New Light of Myanmar「MR to Operate Special Trains for New Year Holiday Rush」（2026年12月26日）",
+       "url": "https://www.gnlm.com.mm/mr-to-operate-special-trains-for-new-year-holiday-rush/",
+       "checked": "2026-12-29",
+       "date": "2026-12-26"
+      },
+      {
+       "name": "The Star / Eleven Media「Myanmar Railways to operate additional special trains during Tazaungdaing holiday period」（2026年11月13日）",
+       "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/13/myanmar-railways-to-operate-additional-special-trains-during-tazaungdaing-holiday-period",
+       "checked": "2026-12-29",
+       "date": "2026-11-13"
       }
      ],
      "stops": [],
@@ -33817,7 +34442,21 @@
       ],
       "verification_status": "不明",
       "checked": "2026-12-29"
-     }
+     },
+     "operator_phones": [
+      {
+       "operator": "Myanma Railways",
+       "label": "鉄道ホットライン",
+       "phone": "1188",
+       "tel": "1188",
+       "source": {
+        "name": "Global New Light of Myanmar「MR to Operate Special Trains for New Year Holiday Rush」（2026年12月26日）",
+        "url": "https://www.gnlm.com.mm/mr-to-operate-special-trains-for-new-year-holiday-rush/",
+        "checked": "2026-12-29"
+       },
+       "checked": "2026-12-29"
+      }
+     ]
     }
    ]
   },
@@ -33846,7 +34485,8 @@
       "2026-12-30発のMMBusTicket掲載は1便。Doe Nyi Naung、12:00発、80,000チャット、約25時間。到着予定は翌日13:00。",
       "経路はピョーベ、カロー、アウンパン、ヘーホー、タウンジー、ホポン、モンパン、ロイレム、ピンロン、ナンサン方面です。",
       "外国人不可の表示があります。国民登録証と、区の推薦状、警察の推薦状が必要という表示があります。",
-      "料金・時間は目安です。確認日 2026-12-29。掲載は1つの予約サイトだけなので、運行確認にはしていません。"
+      "料金・時間は目安です。確認日 2026-12-29。掲載は1つの予約サイトだけなので、運行確認にはしていません。",
+      "Doe Nyi Naung Express の予約サイト（2026-12-30発）にも、ヤンゴン→モンパン 12:00発、80,000チャット、約25時間があります。MMBusTicketの掲載（80,000チャット、約25時間）と一致したので、運行確認にしました。料金・時間は目安です。"
      ],
      "sources": [
       {
@@ -33854,11 +34494,17 @@
        "url": "https://www.mmbusticket.com/main/tripResultsFragment?sourceId=Yangon&destId=Mong%20Pawn&date=2026-12-30&numSeats=1&isForeigner=false&vehicleType=local",
        "checked": "2026-12-29",
        "date": "2026-12-29"
+      },
+      {
+       "name": "Doe Nyi Naung Express 予約サイト Yangon→Mong Pawn（2026-12-30発）",
+       "url": "https://operator-shopfront-prod.herokuapp.com/operator/doenyinaung?nationality=local&sourceId=1149&destinationId=1192&departureDate=2026-12-30&numberOfTravellers=1&lang=en",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
       }
      ],
      "status": "目安",
      "checked": "2026-12-29",
-     "verification_status": "不明",
+     "verification_status": "運行確認",
      "flag": "new",
      "caution": "外国人不可の表示があります。出発前に会社へ確認してください。",
      "ticket": {
@@ -33872,10 +34518,30 @@
       {
        "name": "MMBusTicket「Yangon→Mong Pawn」（2026-12-30発の予約掲載）",
        "url": "https://www.mmbusticket.com/main/tripResultsFragment?sourceId=Yangon&destId=Mong%20Pawn&date=2026-12-30&numSeats=1&isForeigner=false&vehicleType=local"
+      },
+      {
+       "name": "Doe Nyi Naung Express 予約サイト Yangon→Mong Pawn（2026-12-30発）",
+       "url": "https://operator-shopfront-prod.herokuapp.com/operator/doenyinaung?nationality=local&sourceId=1149&destinationId=1192&departureDate=2026-12-30&numberOfTravellers=1&lang=en",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
       }
      ],
      "stops": [],
-     "boarding_stops": []
+     "boarding_stops": [],
+     "operator_phones": [
+      {
+       "operator": "Doe Nyi Naung Express",
+       "label": "予約サイトに載っている番号",
+       "phone": "09792652441",
+       "tel": "+959792652441",
+       "source": {
+        "name": "Doe Nyi Naung Express 予約サイト",
+        "url": "https://operator-shopfront-prod.herokuapp.com/operator/doenyinaung",
+        "checked": "2026-12-29"
+       },
+       "checked": "2026-12-29"
+      }
+     ]
     }
    ]
   }
