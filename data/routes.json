@@ -2134,7 +2134,8 @@
    ],
    "lat": 13.976059,
    "lng": 98.1193776,
-   "coord_source": "OpenStreetMap Nominatim: node 5043414974 「လောင်းလုံး」"
+   "coord_source": "OpenStreetMap Nominatim: node 5043414974 「လောင်းလုံး」",
+   "caution": "2026年9月26日ごろから、ラウンロン郡で洪水と土砂崩れがありました。Eleven Media（2026年9月27日）は、道路が水につかり救助が遅れたと報じています。MoeMaKa（2026年10月2日）は、10月1日時点でラウンロン郡の死者は31人、ダウェイから南へ続く主な道路の一部が土砂で埋まったと書いています。道路が10月7日までに直った、という点は、今回見た記事では確認できませんでした。出発前に道路の状況を確認してください。"
   },
   {
    "id": "maungmagan",
@@ -29104,6 +29105,329 @@
      "checked": "2026-12-29"
     }
    ]
+  },
+  {
+   "from": "mandalay",
+   "to": "mohnyin",
+   "both": false,
+   "flag": "new",
+   "options": [
+    {
+     "title": "小型車・ハイエース（Facebook投稿）",
+     "steps": [
+      {
+       "from": "マンダレー",
+       "to": "モーニン",
+       "mode": "小型車・ハイエース",
+       "fare": "料金・時刻は電話で確認",
+       "time": "料金・時刻は電話で確認",
+       "depart": null
+      }
+     ],
+     "fare": "料金・時刻は電話で確認",
+     "time": "料金・時刻は電話で確認",
+     "departure": null,
+     "notes": [
+      "マンダレーのティリマンダラ乗り場から、モーニンへ小型車・ハイエースが毎日出ている、というFacebook投稿です。投稿日は2026-12-26。ハットリくん確認・FB投稿。",
+      "投稿に料金と時刻は書かれていません。料金・時刻は電話で確認。",
+      "出典は1つなので、不明です。目安です。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "Facebookグループの投稿（2026-12-26）（ハットリくん確認）",
+       "url": "https://www.facebook.com/groups/1493219367918864/permalink/2327194081188051/",
+       "checked": "2026-12-29",
+       "date": "2026-12-26"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "不明",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [
+       "切符の買い方は未確認です。"
+      ],
+      "source": []
+     },
+     "boarding_stops": [],
+     "verification_evidence": [
+      {
+       "name": "Facebookグループの投稿（2026-12-26）（ハットリくん確認）",
+       "url": "https://www.facebook.com/groups/1493219367918864/permalink/2327194081188051/",
+       "checked": "2026-12-29",
+       "date": "2026-12-26"
+      }
+     ],
+     "agent_phones": [
+      {
+       "operator": "モーニン行きの切符販売所",
+       "type": "agent",
+       "label": "切符販売所",
+       "phone": "09-976 247 771",
+       "tel": "+959976247771",
+       "source": {
+        "name": "Facebookグループの投稿（2026-12-26）（ハットリくん確認）",
+        "url": "https://www.facebook.com/groups/1493219367918864/permalink/2327194081188051/",
+        "checked": "2026-12-29",
+        "date": "2026-12-26"
+       },
+       "post_date": "2026-12-26",
+       "checked": "2026-12-29",
+       "note": "Facebook投稿に書かれた切符販売所の番号です。バス会社の公式ページで確認した番号ではありません。ハットリくん確認・FB投稿。"
+      }
+     ],
+     "flag": "new",
+     "stops": []
+    }
+   ],
+   "tips": []
+  },
+  {
+   "from": "mongla",
+   "to": "mandalay",
+   "both": false,
+   "flag": "new",
+   "options": [
+    {
+     "title": "ハイエース（Facebook投稿・モンラー発）",
+     "steps": [
+      {
+       "from": "モンラー",
+       "to": "マンダレー",
+       "mode": "ハイエース",
+       "fare": "料金・時刻は電話で確認",
+       "time": "料金・時刻は電話で確認",
+       "depart": null
+      }
+     ],
+     "fare": "料金・時刻は電話で確認",
+     "time": "料金・時刻は電話で確認",
+     "departure": null,
+     "notes": [
+      "モンラーからマンダレーへ、ハイエースが毎日出ている、というFacebook投稿です。投稿はモンラー発で、ムセ、マンダレー、ラシオなど14の行き先があると書かれています。投稿日は2026-12-28。ハットリくん確認・FB投稿。",
+      "投稿に料金と時刻は書かれていません。料金・時刻は電話で確認。",
+      "出典は1つなので、不明です。目安です。",
+      "この向き（モンラー発）の情報です。反対向きの運行は、この投稿だけでは分かりません。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "Facebookグループの投稿（2026-12-28）（ハットリくん確認）",
+       "url": "https://www.facebook.com/groups/736814311237942/permalink/1751696179749745/",
+       "checked": "2026-12-29",
+       "date": "2026-12-28"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "不明",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [
+       "切符の買い方は未確認です。"
+      ],
+      "source": []
+     },
+     "boarding_stops": [],
+     "verification_evidence": [
+      {
+       "name": "Facebookグループの投稿（2026-12-28）（ハットリくん確認）",
+       "url": "https://www.facebook.com/groups/736814311237942/permalink/1751696179749745/",
+       "checked": "2026-12-29",
+       "date": "2026-12-28"
+      }
+     ],
+     "agent_phones": [
+      {
+       "operator": "モンラー発の切符販売所",
+       "type": "agent",
+       "label": "切符販売所",
+       "phone": "09-256724072",
+       "tel": "+959256724072",
+       "source": {
+        "name": "Facebookグループの投稿（2026-12-28）（ハットリくん確認）",
+        "url": "https://www.facebook.com/groups/736814311237942/permalink/1751696179749745/",
+        "checked": "2026-12-29",
+        "date": "2026-12-28"
+       },
+       "post_date": "2026-12-28",
+       "checked": "2026-12-29",
+       "note": "Facebook投稿に書かれた切符販売所の番号です。バス会社の公式ページで確認した番号ではありません。ハットリくん確認・FB投稿。"
+      }
+     ],
+     "flag": "new",
+     "stops": []
+    }
+   ],
+   "tips": []
+  },
+  {
+   "from": "mongla",
+   "to": "lashio",
+   "both": false,
+   "flag": "new",
+   "options": [
+    {
+     "title": "ハイエース（Facebook投稿・モンラー発）",
+     "steps": [
+      {
+       "from": "モンラー",
+       "to": "ラシオ",
+       "mode": "ハイエース",
+       "fare": "料金・時刻は電話で確認",
+       "time": "料金・時刻は電話で確認",
+       "depart": null
+      }
+     ],
+     "fare": "料金・時刻は電話で確認",
+     "time": "料金・時刻は電話で確認",
+     "departure": null,
+     "notes": [
+      "モンラーからラシオへ、ハイエースが毎日出ている、というFacebook投稿です。投稿はモンラー発で、ムセ、マンダレー、ラシオなど14の行き先があると書かれています。投稿日は2026-12-28。ハットリくん確認・FB投稿。",
+      "投稿に料金と時刻は書かれていません。料金・時刻は電話で確認。",
+      "出典は1つなので、不明です。目安です。",
+      "この向き（モンラー発）の情報です。反対向きの運行は、この投稿だけでは分かりません。"
+     ],
+     "caution": "シャン州北部は情勢が変わることがあります。出発前に現地の状況を確認してください。",
+     "sources": [
+      {
+       "name": "Facebookグループの投稿（2026-12-28）（ハットリくん確認）",
+       "url": "https://www.facebook.com/groups/736814311237942/permalink/1751696179749745/",
+       "checked": "2026-12-29",
+       "date": "2026-12-28"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "不明",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [
+       "切符の買い方は未確認です。"
+      ],
+      "source": []
+     },
+     "boarding_stops": [],
+     "verification_evidence": [
+      {
+       "name": "Facebookグループの投稿（2026-12-28）（ハットリくん確認）",
+       "url": "https://www.facebook.com/groups/736814311237942/permalink/1751696179749745/",
+       "checked": "2026-12-29",
+       "date": "2026-12-28"
+      }
+     ],
+     "agent_phones": [
+      {
+       "operator": "モンラー発の切符販売所",
+       "type": "agent",
+       "label": "切符販売所",
+       "phone": "09-256724072",
+       "tel": "+959256724072",
+       "source": {
+        "name": "Facebookグループの投稿（2026-12-28）（ハットリくん確認）",
+        "url": "https://www.facebook.com/groups/736814311237942/permalink/1751696179749745/",
+        "checked": "2026-12-29",
+        "date": "2026-12-28"
+       },
+       "post_date": "2026-12-28",
+       "checked": "2026-12-29",
+       "note": "Facebook投稿に書かれた切符販売所の番号です。バス会社の公式ページで確認した番号ではありません。ハットリくん確認・FB投稿。"
+      }
+     ],
+     "flag": "new",
+     "stops": []
+    }
+   ],
+   "tips": []
+  },
+  {
+   "from": "mongla",
+   "to": "muse",
+   "both": false,
+   "flag": "new",
+   "options": [
+    {
+     "title": "ハイエース（Facebook投稿・モンラー発）",
+     "steps": [
+      {
+       "from": "モンラー",
+       "to": "ムセ",
+       "mode": "ハイエース",
+       "fare": "料金・時刻は電話で確認",
+       "time": "料金・時刻は電話で確認",
+       "depart": null
+      }
+     ],
+     "fare": "料金・時刻は電話で確認",
+     "time": "料金・時刻は電話で確認",
+     "departure": null,
+     "notes": [
+      "モンラーからムセへ、ハイエースが毎日出ている、というFacebook投稿です。投稿はモンラー発で、ムセ、マンダレー、ラシオなど14の行き先があると書かれています。投稿日は2026-12-28。ハットリくん確認・FB投稿。",
+      "投稿に料金と時刻は書かれていません。料金・時刻は電話で確認。",
+      "出典は1つなので、不明です。目安です。",
+      "この向き（モンラー発）の情報です。反対向きの運行は、この投稿だけでは分かりません。"
+     ],
+     "caution": "シャン州北部は情勢が変わることがあります。出発前に現地の状況を確認してください。",
+     "sources": [
+      {
+       "name": "Facebookグループの投稿（2026-12-28）（ハットリくん確認）",
+       "url": "https://www.facebook.com/groups/736814311237942/permalink/1751696179749745/",
+       "checked": "2026-12-29",
+       "date": "2026-12-28"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "不明",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [
+       "切符の買い方は未確認です。"
+      ],
+      "source": []
+     },
+     "boarding_stops": [],
+     "verification_evidence": [
+      {
+       "name": "Facebookグループの投稿（2026-12-28）（ハットリくん確認）",
+       "url": "https://www.facebook.com/groups/736814311237942/permalink/1751696179749745/",
+       "checked": "2026-12-29",
+       "date": "2026-12-28"
+      }
+     ],
+     "agent_phones": [
+      {
+       "operator": "モンラー発の切符販売所",
+       "type": "agent",
+       "label": "切符販売所",
+       "phone": "09-256724072",
+       "tel": "+959256724072",
+       "source": {
+        "name": "Facebookグループの投稿（2026-12-28）（ハットリくん確認）",
+        "url": "https://www.facebook.com/groups/736814311237942/permalink/1751696179749745/",
+        "checked": "2026-12-29",
+        "date": "2026-12-28"
+       },
+       "post_date": "2026-12-28",
+       "checked": "2026-12-29",
+       "note": "Facebook投稿に書かれた切符販売所の番号です。バス会社の公式ページで確認した番号ではありません。ハットリくん確認・FB投稿。"
+      }
+     ],
+     "flag": "new",
+     "stops": []
+    }
+   ],
+   "tips": []
   }
  ],
  "stops": [
