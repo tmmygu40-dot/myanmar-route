@@ -1,0 +1,1188 @@
+{
+ "meta": {
+  "title": "ミャンマー路線 追加調査データ 第14弾（他社サイトで確認）",
+  "checked": "2026-12-29",
+  "note": "料金・時間はすべて目安。既存の運休・危険の表示は解除しない。古い行き方は消さない。",
+  "preserve_direction": true
+ },
+ "places": [],
+ "stops": [],
+ "routes": [
+  {
+   "from": "yangon",
+   "to": "mawlamyine",
+   "both": false,
+   "flag": "new",
+   "options": [
+    {
+     "title": "高速バス（MMBusTicketとMandalar Minnの掲載）",
+     "steps": [
+      {
+       "from": "ヤンゴン",
+       "to": "モーラミャイン",
+       "mode": "バス",
+       "fare": "28,000〜43,000チャット",
+       "time": "約7〜8時間30分",
+       "depart": null
+      }
+     ],
+     "fare": "28,000〜43,000チャット",
+     "time": "約7〜8時間30分",
+     "departure": "ヤンゴン（乗り場は便による）",
+     "notes": [
+      "2026-12-31発のMMBusTicket掲載は12便。料金は28,000〜43,000チャット。2026-12-30発も便がありました。",
+      "同じ日のMandalar Minn公式予約にも便があります。07:30 VIP 43,000チャット、約7時間。08:00 Standard 33,000チャット、約7時間30分。08:30 VIP 43,000チャット。",
+      "以前から載っているバス6,000〜12,000チャットは古い情報です。消していません。",
+      "列車の運行確認は、このバスとは別の行き方です。",
+      "多くの便に「Foreigner Not Allowed（外国人不可）」や国民登録証（NRC）の表示があります。便ごとに確認してください。",
+      "Mandalar Minnの表示は、国民登録証（NRC）と、外国人はImmigration Form Cが必要、です。便ごとに確認してください。"
+     ],
+     "caution": "多くの便に「Foreigner Not Allowed（外国人不可）」や国民登録証（NRC）の表示があります。便ごとに確認してください。",
+     "sources": [
+      {
+       "name": "MMBusTicket「Yangon→Mawlamyine」（2026-12-31発の予約掲載）",
+       "url": "https://www.mmbusticket.com/main/search?sourceId=Yangon&destinationId=Mawlamyine&departureDate=2026-12-31&numberOfSeats=1&isForeigner=false&searchType=express",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "Mandalar Minn Express 予約サイト Yangon→Mawlamyine（2026-12-31発）",
+       "url": "https://operator-shopfront-prod.herokuapp.com/operator/mandalarminn?nationality=local&sourceId=194&destinationId=220&departureDate=2026-12-31&numberOfTravellers=1&lang=en",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "運行確認",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [
+       "切符の買い方は未確認です。"
+      ],
+      "source": []
+     },
+     "boarding_stops": [],
+     "verification_evidence": [
+      {
+       "name": "MMBusTicket「Yangon→Mawlamyine」（2026-12-31発の予約掲載）",
+       "url": "https://www.mmbusticket.com/main/search?sourceId=Yangon&destinationId=Mawlamyine&departureDate=2026-12-31&numberOfSeats=1&isForeigner=false&searchType=express",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "Mandalar Minn Express 予約サイト Yangon→Mawlamyine（2026-12-31発）",
+       "url": "https://operator-shopfront-prod.herokuapp.com/operator/mandalarminn?nationality=local&sourceId=194&destinationId=220&departureDate=2026-12-31&numberOfTravellers=1&lang=en",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      }
+     ]
+    }
+   ],
+   "tips": []
+  },
+  {
+   "from": "mawlamyine",
+   "to": "yangon",
+   "both": false,
+   "flag": "new",
+   "options": [
+    {
+     "title": "高速バス（MMBusTicketとMandalar Minnの掲載）",
+     "steps": [
+      {
+       "from": "モーラミャイン",
+       "to": "ヤンゴン",
+       "mode": "バス",
+       "fare": "28,000〜43,000チャット",
+       "time": "約6時間30分〜7時間30分",
+       "depart": null
+      }
+     ],
+     "fare": "28,000〜43,000チャット",
+     "time": "約6時間30分〜7時間30分",
+     "departure": "モーラミャイン（乗り場は便による）",
+     "notes": [
+      "2026-12-31発のMMBusTicket掲載は11便。料金は28,000〜43,000チャット。",
+      "同じ日のMandalar Minn公式予約にも便があります。07:30 VIP 43,000チャット、08:00 Standard 33,000チャット。所要約6時間30分。",
+      "以前から載っている列車の古い情報は消していません。",
+      "多くの便に「Foreigner Not Allowed（外国人不可）」や国民登録証（NRC）の表示があります。便ごとに確認してください。",
+      "Mandalar Minnの表示は、国民登録証（NRC）と、外国人はImmigration Form Cが必要、です。便ごとに確認してください。"
+     ],
+     "caution": "多くの便に「Foreigner Not Allowed（外国人不可）」や国民登録証（NRC）の表示があります。便ごとに確認してください。",
+     "sources": [
+      {
+       "name": "MMBusTicket「Mawlamyine→Yangon」（2026-12-31発の予約掲載）",
+       "url": "https://www.mmbusticket.com/main/search?sourceId=Mawlamyine&destinationId=Yangon&departureDate=2026-12-31&numberOfSeats=1&isForeigner=false&searchType=express",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "Mandalar Minn Express 予約サイト Mawlamyine→Yangon（2026-12-31発）",
+       "url": "https://operator-shopfront-prod.herokuapp.com/operator/mandalarminn?nationality=local&sourceId=220&destinationId=194&departureDate=2026-12-31&numberOfTravellers=1&lang=en",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "運行確認",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [
+       "切符の買い方は未確認です。"
+      ],
+      "source": []
+     },
+     "boarding_stops": [],
+     "verification_evidence": [
+      {
+       "name": "MMBusTicket「Mawlamyine→Yangon」（2026-12-31発の予約掲載）",
+       "url": "https://www.mmbusticket.com/main/search?sourceId=Mawlamyine&destinationId=Yangon&departureDate=2026-12-31&numberOfSeats=1&isForeigner=false&searchType=express",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "Mandalar Minn Express 予約サイト Mawlamyine→Yangon（2026-12-31発）",
+       "url": "https://operator-shopfront-prod.herokuapp.com/operator/mandalarminn?nationality=local&sourceId=220&destinationId=194&departureDate=2026-12-31&numberOfTravellers=1&lang=en",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      }
+     ]
+    }
+   ],
+   "tips": []
+  },
+  {
+   "from": "mandalay",
+   "to": "bagan",
+   "both": false,
+   "flag": "new",
+   "options": [
+    {
+     "title": "バス・小型車（MMBusTicketとJJ Expressの掲載）",
+     "steps": [
+      {
+       "from": "マンダレー",
+       "to": "バガン（ニャウンウー）",
+       "mode": "バス",
+       "fare": "MMBusTicket 40,000〜50,000チャット、JJ Express 36,800チャット",
+       "time": "約5〜6時間",
+       "depart": null
+      }
+     ],
+     "fare": "MMBusTicket 40,000〜50,000チャット、JJ Express 36,800チャット",
+     "time": "約5〜6時間",
+     "departure": "マンダレー（乗り場は便による）",
+     "notes": [
+      "2026-12-31発のMMBusTicket掲載は6便。料金は40,000〜50,000チャット。例：06:00 Sein Nan Soe 小型車、約5時間。",
+      "同じ日のJJ Express公式予約は07:30と14:00、36,800チャット、約5時間。",
+      "料金は会社と車種で違います。目安です。",
+      "以前から載っている古いバス料金は消していません。",
+      "国民登録証（NRC）の表示があります。便ごとに確認してください。"
+     ],
+     "caution": "国民登録証（NRC）の表示があります。便ごとに確認してください。",
+     "sources": [
+      {
+       "name": "MMBusTicket「Mandalay→Bagan/Nyaung-U」（2026-12-31発の予約掲載）",
+       "url": "https://www.mmbusticket.com/main/search?sourceId=Mandalay&destinationId=Bagan/Nyaung-U&departureDate=2026-12-31&numberOfSeats=1&isForeigner=false&searchType=express",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "JJ Express 公式予約 Mandalay→Bagan（2026-12-31発）",
+       "url": "https://www.jjexpress.net/buses/Mandalay/Bagan?is_foreigner=false&passenger_type=male&departure_date=31-12-2026&adult=1&type=bus",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "運行確認",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [
+       "切符の買い方は未確認です。"
+      ],
+      "source": []
+     },
+     "boarding_stops": [],
+     "verification_evidence": [
+      {
+       "name": "MMBusTicket「Mandalay→Bagan/Nyaung-U」（2026-12-31発の予約掲載）",
+       "url": "https://www.mmbusticket.com/main/search?sourceId=Mandalay&destinationId=Bagan/Nyaung-U&departureDate=2026-12-31&numberOfSeats=1&isForeigner=false&searchType=express",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "JJ Express 公式予約 Mandalay→Bagan（2026-12-31発）",
+       "url": "https://www.jjexpress.net/buses/Mandalay/Bagan?is_foreigner=false&passenger_type=male&departure_date=31-12-2026&adult=1&type=bus",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      }
+     ]
+    }
+   ],
+   "tips": []
+  },
+  {
+   "from": "yangon",
+   "to": "chauk",
+   "both": false,
+   "flag": "new",
+   "options": [
+    {
+     "title": "高速バス（MMBusTicketとElite Expressの掲載）",
+     "steps": [
+      {
+       "from": "ヤンゴン",
+       "to": "チャウッ",
+       "mode": "バス",
+       "fare": "Elite Express 45,000チャット。2026-12-31発のMMBusTicket掲載は2便",
+       "time": "便による（目安）",
+       "depart": null
+      }
+     ],
+     "fare": "Elite Express 45,000チャット。2026-12-31発のMMBusTicket掲載は2便",
+     "time": "便による（目安）",
+     "departure": "ヤンゴン（乗り場は便による）",
+     "notes": [
+      "2026-12-31発のMMBusTicket掲載は2便。どちらも40,000チャット。17:00と18:00。",
+      "Elite Express公式の当日便一覧（2026-12-29確認）に、ヤンゴン→チャウッ 18:30発 Executive Class 45,000チャットがあります。",
+      "2つの日付つき掲載が同じ向きで一致したので、運行確認にしました。料金は目安です。",
+      "以前から載っている行き方は消していません。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "MMBusTicket「Yangon→Chauk」（2026-12-31発の予約掲載）",
+       "url": "https://www.mmbusticket.com/main/search?sourceId=Yangon&destinationId=Chauk&departureDate=2026-12-31&numberOfSeats=1&isForeigner=false&searchType=express",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "Elite Express 公式 Today Trips（2026-12-29の当日便一覧）",
+       "url": "https://www.eliteexpressmyanmar.com/en/today-trips/todaybus",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "運行確認",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [
+       "切符の買い方は未確認です。"
+      ],
+      "source": []
+     },
+     "boarding_stops": [],
+     "verification_evidence": [
+      {
+       "name": "MMBusTicket「Yangon→Chauk」（2026-12-31発の予約掲載）",
+       "url": "https://www.mmbusticket.com/main/search?sourceId=Yangon&destinationId=Chauk&departureDate=2026-12-31&numberOfSeats=1&isForeigner=false&searchType=express",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "Elite Express 公式 Today Trips（2026-12-29の当日便一覧）",
+       "url": "https://www.eliteexpressmyanmar.com/en/today-trips/todaybus",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      }
+     ]
+    }
+   ],
+   "tips": []
+  },
+  {
+   "from": "yangon",
+   "to": "magway",
+   "both": false,
+   "flag": "new",
+   "options": [
+    {
+     "title": "高速バス（MMBusTicketとElite Expressの掲載）",
+     "steps": [
+      {
+       "from": "ヤンゴン",
+       "to": "マグウェ",
+       "mode": "バス",
+       "fare": "Elite Express 40,000チャット。2026-12-31発のMMBusTicket掲載は16便",
+       "time": "便による（目安）",
+       "depart": null
+      }
+     ],
+     "fare": "Elite Express 40,000チャット。2026-12-31発のMMBusTicket掲載は16便",
+     "time": "便による（目安）",
+     "departure": "ヤンゴン（乗り場は便による）",
+     "notes": [
+      "2026-12-31発のMMBusTicket掲載は16便。料金は40,000〜60,000チャット。",
+      "Elite Express公式の当日便一覧（2026-12-29確認）に、ヤンゴン→マグウェ 19:00発 Economy Class 40,000チャットがあります。",
+      "2つの日付つき掲載が同じ向きで一致したので、運行確認にしました。料金は目安です。",
+      "以前から載っている行き方は消していません。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "MMBusTicket「Yangon→Magway」（2026-12-31発の予約掲載）",
+       "url": "https://www.mmbusticket.com/main/search?sourceId=Yangon&destinationId=Magway&departureDate=2026-12-31&numberOfSeats=1&isForeigner=false&searchType=express",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "Elite Express 公式 Today Trips（2026-12-29の当日便一覧）",
+       "url": "https://www.eliteexpressmyanmar.com/en/today-trips/todaybus",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "運行確認",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [
+       "切符の買い方は未確認です。"
+      ],
+      "source": []
+     },
+     "boarding_stops": [],
+     "verification_evidence": [
+      {
+       "name": "MMBusTicket「Yangon→Magway」（2026-12-31発の予約掲載）",
+       "url": "https://www.mmbusticket.com/main/search?sourceId=Yangon&destinationId=Magway&departureDate=2026-12-31&numberOfSeats=1&isForeigner=false&searchType=express",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "Elite Express 公式 Today Trips（2026-12-29の当日便一覧）",
+       "url": "https://www.eliteexpressmyanmar.com/en/today-trips/todaybus",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      }
+     ]
+    }
+   ],
+   "tips": []
+  },
+  {
+   "from": "yangon",
+   "to": "minbu",
+   "both": false,
+   "flag": "new",
+   "options": [
+    {
+     "title": "高速バス（MMBusTicketとElite Expressの掲載）",
+     "steps": [
+      {
+       "from": "ヤンゴン",
+       "to": "ミンブ",
+       "mode": "バス",
+       "fare": "Elite Express 40,000チャット。以前のMMBusTicket掲載（2026-12-30発）は45,000〜60,000チャット",
+       "time": "便による（目安）",
+       "depart": null
+      }
+     ],
+     "fare": "Elite Express 40,000チャット。以前のMMBusTicket掲載（2026-12-30発）は45,000〜60,000チャット",
+     "time": "便による（目安）",
+     "departure": "ヤンゴン（乗り場は便による）",
+     "notes": [
+      "以前のMMBusTicket掲載（2026-12-30発）は45,000〜60,000チャット。",
+      "Elite Express公式の当日便一覧（2026-12-29確認）に、ヤンゴン→ミンブ 19:00発 Economy Class 40,000チャットがあります。",
+      "2つの日付つき掲載が同じ向きで一致したので、運行確認にしました。料金は目安です。",
+      "以前から載っている行き方は消していません。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "MMBusTicket「Yangon→Minbu」（2026-12-30発の予約掲載）",
+       "url": "https://www.mmbusticket.com/main/search?sourceId=Yangon&destinationId=Minbu&departureDate=2026-12-30&numberOfSeats=1&isForeigner=false&searchType=express",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "Elite Express 公式 Today Trips（2026-12-29の当日便一覧）",
+       "url": "https://www.eliteexpressmyanmar.com/en/today-trips/todaybus",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "運行確認",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [
+       "切符の買い方は未確認です。"
+      ],
+      "source": []
+     },
+     "boarding_stops": [],
+     "verification_evidence": [
+      {
+       "name": "MMBusTicket「Yangon→Minbu」（2026-12-30発の予約掲載）",
+       "url": "https://www.mmbusticket.com/main/search?sourceId=Yangon&destinationId=Minbu&departureDate=2026-12-30&numberOfSeats=1&isForeigner=false&searchType=express",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "Elite Express 公式 Today Trips（2026-12-29の当日便一覧）",
+       "url": "https://www.eliteexpressmyanmar.com/en/today-trips/todaybus",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      }
+     ]
+    }
+   ],
+   "tips": []
+  },
+  {
+   "from": "yangon",
+   "to": "salin",
+   "both": false,
+   "flag": "new",
+   "options": [
+    {
+     "title": "高速バス（MMBusTicketとElite Expressの掲載）",
+     "steps": [
+      {
+       "from": "ヤンゴン",
+       "to": "サリン",
+       "mode": "バス",
+       "fare": "Elite Express 50,000チャット。以前のMMBusTicket掲載（2026-12-30発）は50,000〜60,000チャット",
+       "time": "便による（目安）",
+       "depart": null
+      }
+     ],
+     "fare": "Elite Express 50,000チャット。以前のMMBusTicket掲載（2026-12-30発）は50,000〜60,000チャット",
+     "time": "便による（目安）",
+     "departure": "ヤンゴン（乗り場は便による）",
+     "notes": [
+      "以前のMMBusTicket掲載（2026-12-30発）は50,000〜60,000チャット。",
+      "Elite Express公式の当日便一覧（2026-12-29確認）に、ヤンゴン→サリン 19:00発 Economy Class 50,000チャットがあります。",
+      "2つの日付つき掲載が同じ向きで一致したので、運行確認にしました。料金は目安です。",
+      "以前から載っている行き方は消していません。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "MMBusTicket「Yangon→Salin」（2026-12-30発の予約掲載）",
+       "url": "https://www.mmbusticket.com/main/search?sourceId=Yangon&destinationId=Salin&departureDate=2026-12-30&numberOfSeats=1&isForeigner=false&searchType=express",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "Elite Express 公式 Today Trips（2026-12-29の当日便一覧）",
+       "url": "https://www.eliteexpressmyanmar.com/en/today-trips/todaybus",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "運行確認",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [
+       "切符の買い方は未確認です。"
+      ],
+      "source": []
+     },
+     "boarding_stops": [],
+     "verification_evidence": [
+      {
+       "name": "MMBusTicket「Yangon→Salin」（2026-12-30発の予約掲載）",
+       "url": "https://www.mmbusticket.com/main/search?sourceId=Yangon&destinationId=Salin&departureDate=2026-12-30&numberOfSeats=1&isForeigner=false&searchType=express",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "Elite Express 公式 Today Trips（2026-12-29の当日便一覧）",
+       "url": "https://www.eliteexpressmyanmar.com/en/today-trips/todaybus",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      }
+     ]
+    }
+   ],
+   "tips": []
+  },
+  {
+   "from": "yangon",
+   "to": "taungdwingyi",
+   "both": false,
+   "flag": "new",
+   "options": [
+    {
+     "title": "高速バス（MMBusTicketとElite Expressの掲載）",
+     "steps": [
+      {
+       "from": "ヤンゴン",
+       "to": "タウンドウィンジー",
+       "mode": "バス",
+       "fare": "Elite Express 40,000チャット。2026-12-30発のMMBusTicket掲載は40,000〜45,000チャット",
+       "time": "便による（目安）",
+       "depart": null
+      }
+     ],
+     "fare": "Elite Express 40,000チャット。2026-12-30発のMMBusTicket掲載は40,000〜45,000チャット",
+     "time": "便による（目安）",
+     "departure": "ヤンゴン（乗り場は便による）",
+     "notes": [
+      "2026-12-30発のMMBusTicket掲載は40,000〜45,000チャット。Eliteの当日一覧にも、ヤンゴン→タウンドウィンジー 19:00発 40,000チャットがあります。",
+      "Elite Express公式の当日便一覧（2026-12-29確認）に、ヤンゴン→タウンドウィンジー 19:00発 Economy Class 40,000チャットがあります。",
+      "2つの日付つき掲載が同じ向きで一致したので、運行確認にしました。料金は目安です。",
+      "以前から載っている行き方は消していません。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "MMBusTicket「Yangon→Taungdwingyi」（2026-12-30発の予約掲載）",
+       "url": "https://www.mmbusticket.com/main/search?sourceId=Yangon&destinationId=Taungdwingyi&departureDate=2026-12-30&numberOfSeats=1&isForeigner=false&searchType=express",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "Elite Express 公式 Today Trips（2026-12-29の当日便一覧）",
+       "url": "https://www.eliteexpressmyanmar.com/en/today-trips/todaybus",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "運行確認",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [
+       "切符の買い方は未確認です。"
+      ],
+      "source": []
+     },
+     "boarding_stops": [],
+     "verification_evidence": [
+      {
+       "name": "MMBusTicket「Yangon→Taungdwingyi」（2026-12-30発の予約掲載）",
+       "url": "https://www.mmbusticket.com/main/search?sourceId=Yangon&destinationId=Taungdwingyi&departureDate=2026-12-30&numberOfSeats=1&isForeigner=false&searchType=express",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "Elite Express 公式 Today Trips（2026-12-29の当日便一覧）",
+       "url": "https://www.eliteexpressmyanmar.com/en/today-trips/todaybus",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      }
+     ]
+    }
+   ],
+   "tips": []
+  },
+  {
+   "from": "yangon",
+   "to": "nyaung_shwe",
+   "both": false,
+   "flag": "new",
+   "options": [
+    {
+     "title": "高速バス（Elite Expressの当日便一覧）",
+     "steps": [
+      {
+       "from": "ヤンゴン",
+       "to": "ニャウンシュエ（インレー湖）",
+       "mode": "バス",
+       "fare": "70,000チャット",
+       "time": "所要時間は一覧に表示なし",
+       "depart": null
+      }
+     ],
+     "fare": "70,000チャット",
+     "time": "所要時間は一覧に表示なし",
+     "departure": "ヤンゴン",
+     "notes": [
+      "Elite Express公式の当日便一覧（2026-12-29確認）に、ヤンゴン→ニャウンシュエ 18:00発と19:30発、Business Class 70,000チャットがあります。",
+      "MMBusTicketでは2026-12-30発も2026-12-31発も、ヤンゴン→ニャウンシュエの便は見つかりませんでした。",
+      "日付つきの出典はElite 1つなので、不明のままです。",
+      "以前から載っている夜行バスの古い情報は消していません。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "Elite Express 公式 Today Trips（2026-12-29の当日便一覧）",
+       "url": "https://www.eliteexpressmyanmar.com/en/today-trips/todaybus",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "不明",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [
+       "切符の買い方は未確認です。"
+      ],
+      "source": []
+     },
+     "boarding_stops": [],
+     "verification_evidence": [
+      {
+       "name": "Elite Express 公式 Today Trips（2026-12-29の当日便一覧）",
+       "url": "https://www.eliteexpressmyanmar.com/en/today-trips/todaybus",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      }
+     ]
+    }
+   ],
+   "tips": []
+  },
+  {
+   "from": "mandalay",
+   "to": "kalaw",
+   "both": false,
+   "flag": "new",
+   "options": [
+    {
+     "title": "高速バス（MMBusTicketの掲載）",
+     "steps": [
+      {
+       "from": "マンダレー",
+       "to": "カロー",
+       "mode": "バス",
+       "fare": "40,000〜60,000チャット",
+       "time": "約6〜12時間30分",
+       "depart": null
+      }
+     ],
+     "fare": "40,000〜60,000チャット",
+     "time": "約6〜12時間30分",
+     "departure": "マンダレー（乗り場は便による）",
+     "notes": [
+      "2026-12-31発のMMBusTicket掲載は10便。料金は40,000〜60,000チャット。",
+      "Mandalar Minn公式予約では、同じ日のマンダレー→カローの便は見つかりませんでした。",
+      "出典は予約サイト1つなので、不明のままです。",
+      "以前から載っている古い情報は消していません。",
+      "多くの便に「Foreigner Not Allowed（外国人不可）」や国民登録証（NRC）の表示があります。便ごとに確認してください。"
+     ],
+     "caution": "多くの便に「Foreigner Not Allowed（外国人不可）」や国民登録証（NRC）の表示があります。便ごとに確認してください。",
+     "sources": [
+      {
+       "name": "MMBusTicket「Mandalay→Kalaw」（2026-12-31発の予約掲載）",
+       "url": "https://www.mmbusticket.com/main/search?sourceId=Mandalay&destinationId=Kalaw&departureDate=2026-12-31&numberOfSeats=1&isForeigner=false&searchType=express",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "不明",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [
+       "切符の買い方は未確認です。"
+      ],
+      "source": []
+     },
+     "boarding_stops": [],
+     "verification_evidence": [
+      {
+       "name": "MMBusTicket「Mandalay→Kalaw」（2026-12-31発の予約掲載）",
+       "url": "https://www.mmbusticket.com/main/search?sourceId=Mandalay&destinationId=Kalaw&departureDate=2026-12-31&numberOfSeats=1&isForeigner=false&searchType=express",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      }
+     ]
+    }
+   ],
+   "tips": []
+  },
+  {
+   "from": "mawlamyine",
+   "to": "hpa_an",
+   "both": false,
+   "flag": "new",
+   "options": [
+    {
+     "title": "バス（MMBusTicketの掲載）",
+     "steps": [
+      {
+       "from": "モーラミャイン",
+       "to": "パアン",
+       "mode": "バス",
+       "fare": "8,000チャット",
+       "time": "約2時間30分",
+       "depart": null
+      }
+     ],
+     "fare": "8,000チャット",
+     "time": "約2時間30分",
+     "departure": "モーラミャイン（乗り場は便による）",
+     "notes": [
+      "2026-12-31発のMMBusTicket掲載は8便。料金はどれも8,000チャット。出発は06:00から15:30まで。所要約2時間30分。",
+      "出典は予約サイト1つなので、不明として追加しました。",
+      "以前から載っている古い情報は消していません。",
+      "多くの便に「Foreigner Not Allowed（外国人不可）」や国民登録証（NRC）の表示があります。便ごとに確認してください。"
+     ],
+     "caution": "多くの便に「Foreigner Not Allowed（外国人不可）」や国民登録証（NRC）の表示があります。便ごとに確認してください。",
+     "sources": [
+      {
+       "name": "MMBusTicket「Mawlamyine→Hpa-An」（2026-12-31発の予約掲載）",
+       "url": "https://www.mmbusticket.com/main/search?sourceId=Mawlamyine&destinationId=Hpa-An&departureDate=2026-12-31&numberOfSeats=1&isForeigner=false&searchType=express",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "不明",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [
+       "切符の買い方は未確認です。"
+      ],
+      "source": []
+     },
+     "boarding_stops": [],
+     "verification_evidence": [
+      {
+       "name": "MMBusTicket「Mawlamyine→Hpa-An」（2026-12-31発の予約掲載）",
+       "url": "https://www.mmbusticket.com/main/search?sourceId=Mawlamyine&destinationId=Hpa-An&departureDate=2026-12-31&numberOfSeats=1&isForeigner=false&searchType=express",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      }
+     ]
+    }
+   ],
+   "tips": []
+  },
+  {
+   "from": "mandalay",
+   "to": "taunggyi",
+   "both": false,
+   "flag": "new",
+   "options": [
+    {
+     "title": "高速バス（MMBusTicketとJJ Expressの掲載）",
+     "steps": [
+      {
+       "from": "マンダレー",
+       "to": "タウンジー",
+       "mode": "バス",
+       "fare": "MMBusTicket 40,000〜100,000チャット、JJ Express 39,800〜56,800チャット",
+       "time": "約6〜14時間",
+       "depart": null
+      }
+     ],
+     "fare": "MMBusTicket 40,000〜100,000チャット、JJ Express 39,800〜56,800チャット",
+     "time": "約6〜14時間",
+     "departure": "マンダレー（乗り場は便による）",
+     "notes": [
+      "2026-12-31発のMMBusTicket掲載は14便。料金は40,000〜100,000チャット。",
+      "同じ日のJJ Express公式予約は09:00 39,800チャット、17:00 56,800チャット。",
+      "この区間の路線は、これまでデータにありませんでした。新しく追加しました。",
+      "多くの便に「Foreigner Not Allowed（外国人不可）」や国民登録証（NRC）の表示があります。便ごとに確認してください。"
+     ],
+     "caution": "多くの便に「Foreigner Not Allowed（外国人不可）」や国民登録証（NRC）の表示があります。便ごとに確認してください。",
+     "sources": [
+      {
+       "name": "MMBusTicket「Mandalay→Taunggyi」（2026-12-31発の予約掲載）",
+       "url": "https://www.mmbusticket.com/main/search?sourceId=Mandalay&destinationId=Taunggyi&departureDate=2026-12-31&numberOfSeats=1&isForeigner=false&searchType=express",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "JJ Express 公式予約 Mandalay→Taunggyi（2026-12-31発）",
+       "url": "https://www.jjexpress.net/buses/Mandalay/Taunggyi?is_foreigner=false&passenger_type=male&departure_date=31-12-2026&adult=1&type=bus",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "運行確認",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [
+       "切符の買い方は未確認です。"
+      ],
+      "source": []
+     },
+     "boarding_stops": [],
+     "verification_evidence": [
+      {
+       "name": "MMBusTicket「Mandalay→Taunggyi」（2026-12-31発の予約掲載）",
+       "url": "https://www.mmbusticket.com/main/search?sourceId=Mandalay&destinationId=Taunggyi&departureDate=2026-12-31&numberOfSeats=1&isForeigner=false&searchType=express",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "JJ Express 公式予約 Mandalay→Taunggyi（2026-12-31発）",
+       "url": "https://www.jjexpress.net/buses/Mandalay/Taunggyi?is_foreigner=false&passenger_type=male&departure_date=31-12-2026&adult=1&type=bus",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      }
+     ]
+    }
+   ],
+   "tips": []
+  },
+  {
+   "from": "mandalay",
+   "to": "mawlamyine",
+   "both": false,
+   "flag": "new",
+   "options": [
+    {
+     "title": "高速バス（Mandalar MinnとShwe Mandalarの掲載）",
+     "steps": [
+      {
+       "from": "マンダレー",
+       "to": "モーラミャイン",
+       "mode": "バス",
+       "fare": "Shwe Mandalar 50,000〜55,000チャット、Mandalar Minn 95,000チャット",
+       "time": "Shwe Mandalarの表示は約17時間30分、Mandalar Minnは約17時間",
+       "depart": null
+      }
+     ],
+     "fare": "Shwe Mandalar 50,000〜55,000チャット、Mandalar Minn 95,000チャット",
+     "time": "Shwe Mandalarの表示は約17時間30分、Mandalar Minnは約17時間",
+     "departure": "マンダレー（乗り場は便による）",
+     "notes": [
+      "2026-12-31発のShwe Mandalar公式予約に、18:30発 50,000〜55,000チャットがあります。乗り場はChan Mya Shwe Pyi Highway Station。",
+      "同じ日のMandalar Minn公式予約に、18:00発 VIP 95,000チャット、約17時間があります。",
+      "料金は会社で大きく違います。どちらも目安です。",
+      "この区間の路線は、これまでデータにありませんでした。新しく追加しました。",
+      "Shwe Mandalarの表示に「Please bring your NRC」があります。Mandalar MinnはNRCと、外国人はImmigration Form Cが必要、と表示しています。"
+     ],
+     "caution": "国民登録証（NRC）の表示があります。便ごとに確認してください。",
+     "sources": [
+      {
+       "name": "Shwe Mandalar Express 予約サイト Mandalay→Mawlamyine（2026-12-31発）",
+       "url": "https://shwemandalarexpress.com.mm/buses/Mandalay/Mawlamyine?departureDate=2026-12-31&passenger=local&seat=1",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "Mandalar Minn Express 予約サイト Mandalay→Mawlamyine（2026-12-31発）",
+       "url": "https://operator-shopfront-prod.herokuapp.com/operator/mandalarminn?nationality=local&sourceId=195&destinationId=220&departureDate=2026-12-31&numberOfTravellers=1&lang=en",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "運行確認",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [
+       "切符の買い方は未確認です。"
+      ],
+      "source": []
+     },
+     "boarding_stops": [],
+     "verification_evidence": [
+      {
+       "name": "Shwe Mandalar Express 予約サイト Mandalay→Mawlamyine（2026-12-31発）",
+       "url": "https://shwemandalarexpress.com.mm/buses/Mandalay/Mawlamyine?departureDate=2026-12-31&passenger=local&seat=1",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "Mandalar Minn Express 予約サイト Mandalay→Mawlamyine（2026-12-31発）",
+       "url": "https://operator-shopfront-prod.herokuapp.com/operator/mandalarminn?nationality=local&sourceId=195&destinationId=220&departureDate=2026-12-31&numberOfTravellers=1&lang=en",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      }
+     ]
+    }
+   ],
+   "tips": []
+  }
+ ],
+ "corrections_to_existing": [],
+ "verification_log": [],
+ "common_problems": [],
+ "option_updates": [],
+ "route_phone_updates": [
+  {
+   "from": "yangon",
+   "to": "mawlamyine",
+   "phones": [
+    {
+     "operator": "Mandalar Minn Express",
+     "label": "公式予約サイトの連絡先",
+     "phone": "09772 889 998",
+     "tel": "+959772889998",
+     "source": {
+      "name": "Mandalar Minn Express 公式予約サイト",
+      "url": "https://operator-shopfront-prod.herokuapp.com/operator/mandalarminn",
+      "checked": "2026-12-29",
+      "date": "2026-12-29"
+     },
+     "checked": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "from": "mawlamyine",
+   "to": "yangon",
+   "phones": [
+    {
+     "operator": "Mandalar Minn Express",
+     "label": "公式予約サイトの連絡先",
+     "phone": "09772 889 998",
+     "tel": "+959772889998",
+     "source": {
+      "name": "Mandalar Minn Express 公式予約サイト",
+      "url": "https://operator-shopfront-prod.herokuapp.com/operator/mandalarminn",
+      "checked": "2026-12-29",
+      "date": "2026-12-29"
+     },
+     "checked": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "from": "mandalay",
+   "to": "bagan",
+   "phones": [
+    {
+     "operator": "JJ Express",
+     "label": "ホットライン",
+     "phone": "+95 9772823000",
+     "tel": "+959772823000",
+     "source": {
+      "name": "JJ Express 公式ページ",
+      "url": "https://www.jjexpress.net/contact_us",
+      "checked": "2026-12-29"
+     },
+     "checked": "2026-12-29"
+    },
+    {
+     "operator": "JJ Express",
+     "label": "ヤンゴン アウンミンガラー窓口",
+     "phone": "09-977181230",
+     "tel": "+959977181230",
+     "source": {
+      "name": "JJ Express 公式ページ",
+      "url": "https://www.jjexpress.net/contact_us",
+      "checked": "2026-12-29"
+     },
+     "checked": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "from": "mandalay",
+   "to": "taunggyi",
+   "phones": [
+    {
+     "operator": "JJ Express",
+     "label": "ホットライン",
+     "phone": "+95 9772823000",
+     "tel": "+959772823000",
+     "source": {
+      "name": "JJ Express 公式ページ",
+      "url": "https://www.jjexpress.net/contact_us",
+      "checked": "2026-12-29"
+     },
+     "checked": "2026-12-29"
+    },
+    {
+     "operator": "JJ Express",
+     "label": "ヤンゴン アウンミンガラー窓口",
+     "phone": "09-977181230",
+     "tel": "+959977181230",
+     "source": {
+      "name": "JJ Express 公式ページ",
+      "url": "https://www.jjexpress.net/contact_us",
+      "checked": "2026-12-29"
+     },
+     "checked": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "from": "mandalay",
+   "to": "mawlamyine",
+   "phones": [
+    {
+     "operator": "Mandalar Minn Express",
+     "label": "公式予約サイトの連絡先",
+     "phone": "09772 889 998",
+     "tel": "+959772889998",
+     "source": {
+      "name": "Mandalar Minn Express 公式予約サイト",
+      "url": "https://operator-shopfront-prod.herokuapp.com/operator/mandalarminn",
+      "checked": "2026-12-29",
+      "date": "2026-12-29"
+     },
+     "checked": "2026-12-29"
+    },
+    {
+     "operator": "Shwe Mandalar Express",
+     "label": "公式サイトの連絡先",
+     "phone": "09765461126",
+     "tel": "+959765461126",
+     "source": {
+      "name": "Shwe Mandalar Express 公式サイト",
+      "url": "https://shwemandalarexpress.com.mm/contact",
+      "checked": "2026-12-29",
+      "date": "2026-12-29"
+     },
+     "checked": "2026-12-29"
+    },
+    {
+     "operator": "Shwe Mandalar Express",
+     "label": "公式サイトの連絡先",
+     "phone": "09760410430",
+     "tel": "+959760410430",
+     "source": {
+      "name": "Shwe Mandalar Express 公式サイト",
+      "url": "https://shwemandalarexpress.com.mm/contact",
+      "checked": "2026-12-29",
+      "date": "2026-12-29"
+     },
+     "checked": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "from": "yangon",
+   "to": "chauk",
+   "phones": [
+    {
+     "operator": "Elite Express",
+     "label": "コールセンター",
+     "phone": "09 977 838 311",
+     "tel": "+959977838311",
+     "source": {
+      "name": "Elite Express 公式 Today Trips",
+      "url": "https://www.eliteexpressmyanmar.com/en/today-trips/todaybus",
+      "checked": "2026-12-29"
+     },
+     "checked": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "from": "yangon",
+   "to": "magway",
+   "phones": [
+    {
+     "operator": "Elite Express",
+     "label": "コールセンター",
+     "phone": "09 977 838 311",
+     "tel": "+959977838311",
+     "source": {
+      "name": "Elite Express 公式 Today Trips",
+      "url": "https://www.eliteexpressmyanmar.com/en/today-trips/todaybus",
+      "checked": "2026-12-29"
+     },
+     "checked": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "from": "yangon",
+   "to": "minbu",
+   "phones": [
+    {
+     "operator": "Elite Express",
+     "label": "コールセンター",
+     "phone": "09 977 838 311",
+     "tel": "+959977838311",
+     "source": {
+      "name": "Elite Express 公式 Today Trips",
+      "url": "https://www.eliteexpressmyanmar.com/en/today-trips/todaybus",
+      "checked": "2026-12-29"
+     },
+     "checked": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "from": "yangon",
+   "to": "salin",
+   "phones": [
+    {
+     "operator": "Elite Express",
+     "label": "コールセンター",
+     "phone": "09 977 838 311",
+     "tel": "+959977838311",
+     "source": {
+      "name": "Elite Express 公式 Today Trips",
+      "url": "https://www.eliteexpressmyanmar.com/en/today-trips/todaybus",
+      "checked": "2026-12-29"
+     },
+     "checked": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "from": "yangon",
+   "to": "taungdwingyi",
+   "phones": [
+    {
+     "operator": "Elite Express",
+     "label": "コールセンター",
+     "phone": "09 977 838 311",
+     "tel": "+959977838311",
+     "source": {
+      "name": "Elite Express 公式 Today Trips",
+      "url": "https://www.eliteexpressmyanmar.com/en/today-trips/todaybus",
+      "checked": "2026-12-29"
+     },
+     "checked": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "from": "yangon",
+   "to": "nyaung_shwe",
+   "phones": [
+    {
+     "operator": "Elite Express",
+     "label": "コールセンター",
+     "phone": "09 977 838 311",
+     "tel": "+959977838311",
+     "source": {
+      "name": "Elite Express 公式 Today Trips",
+      "url": "https://www.eliteexpressmyanmar.com/en/today-trips/todaybus",
+      "checked": "2026-12-29"
+     },
+     "checked": "2026-12-29"
+    }
+   ]
+  }
+ ]
+}
