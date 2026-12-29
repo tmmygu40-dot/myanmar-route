@@ -146,3 +146,8 @@ if __name__ == "__main__" and os.path.exists(os.path.join(BASE, "data", "researc
 _apply16 = os.path.join(BASE, "data", "research", "round16", "apply_round16.py")
 if __name__ == "__main__" and os.path.exists(_apply16):
     subprocess.run([sys.executable, _apply16], check=True)
+
+# 第18弾：独立した2つ目の出典が一致した不明を運行確認にする。第16弾のあとに当てる。
+_apply18 = os.path.join(BASE, "data", "research", "round18", "apply_round18.py")
+if __name__ == "__main__" and os.path.exists(_apply18):
+    subprocess.run([sys.executable, _apply18], check=True)

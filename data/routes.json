@@ -3001,6 +3001,24 @@
    "coord_source": "OpenStreetMap Nominatim: node 13461544395 「လှည်းကူးမြို့」",
    "coord_checked": "2026-12-29",
    "caution": "MMBusTicketのヤンゴン→レグー（2026-12-30発）では便が見つかりませんでした。同じ日のヤンゴン→シンガインの掲載経路には、Yangon-Hlegu-Inn Ta Kaw-Bago とレグーが入っています。レグーで降りられるか、料金は未確認です。近い大きな町はヤンゴンです。"
+  },
+  {
+   "id": "mongpan",
+   "ja": "モンパン",
+   "my": "မိုင်းပန်",
+   "en": "Mong Pan",
+   "kind": "town",
+   "region": "シャン州",
+   "aliases": [
+    "Mong Pan",
+    "Mongpan",
+    "Mong Pawn",
+    "モンパン"
+   ],
+   "lat": 20.3186811,
+   "lng": 98.361903,
+   "coord_source": "OpenStreetMap Overpass: node 1177393937 town 「မိုင်းပန်」 name:en Mongpan",
+   "coord_checked": "2026-12-29"
   }
  ],
  "routes": [
@@ -21700,7 +21718,8 @@
       "運行会社：Myat Mandalar Tun Express。MMBusTicketに2026-12-30発の便として掲載。",
       "マンダレー 18:00発 → ミャウンミャ 翌日09:00着（到着は予定）。時刻・料金は目安です。",
       "予約サイトに表示された経由地：マンダレー → ヤンゴン → ダゴン・エーヤー（ヤンゴン） → ミャウンミャ。",
-      "毎日運行しているかどうかは、この掲載だけでは確認できません。"
+      "毎日運行しているかどうかは、この掲載だけでは確認できません。",
+      "Myat Mandalar Tun Express の予約サイト（2026-12-30発）にも、マンダレー→ミャウンミャ 18:00発、65,000チャット、約15時間があります。MMBusTicketの掲載と一致したので、運行確認にしました。料金・時間は目安です。"
      ],
      "caution": "マンダレー→ミャウンミャのMyat Mandalar Tun Expressには、MMBusTicketで「外国人不可」（Foreigner Not Allow）と表示されています。外国人は別の行き方を用意するか、事前に確認してください。",
      "sources": [
@@ -21709,11 +21728,17 @@
        "url": "https://www.mmbusticket.com/main/search?sourceId=Mandalay&destinationId=Myaungmya&departureDate=2026-12-30&numberOfSeats=1&isForeigner=false&searchType=express",
        "checked": "2026-12-29",
        "date": "2026-12-29"
+      },
+      {
+       "name": "Myat Mandalar Tun Express 予約サイト Mandalay→Myaungmya（2026-12-30発）",
+       "url": "https://operator-shopfront-prod.herokuapp.com/operator/myatmandalartun?nationality=local&sourceId=151&destinationId=2305&departureDate=2026-12-30&numberOfTravellers=1&lang=en",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
       }
      ],
      "status": "目安",
      "checked": "2026-12-29",
-     "verification_status": "不明",
+     "verification_status": "運行確認",
      "ticket": {
       "where_to_buy": "MMBusTicket",
       "how": "オンラインで便と座席を選ぶ画面があります。",
@@ -21735,6 +21760,12 @@
       {
        "name": "MMBusTicket「マンダレー→ミャウンミャ」（2026-12-30発の予約掲載）",
        "url": "https://www.mmbusticket.com/main/search?sourceId=Mandalay&destinationId=Myaungmya&departureDate=2026-12-30&numberOfSeats=1&isForeigner=false&searchType=express",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "Myat Mandalar Tun Express 予約サイト Mandalay→Myaungmya（2026-12-30発）",
+       "url": "https://operator-shopfront-prod.herokuapp.com/operator/myatmandalartun?nationality=local&sourceId=151&destinationId=2305&departureDate=2026-12-30&numberOfTravellers=1&lang=en",
        "checked": "2026-12-29",
        "date": "2026-12-29"
       }
@@ -21788,7 +21819,8 @@
       "運行会社：Myat Mandalar Tun Express。MMBusTicketに2026-12-30発の便として掲載。",
       "ミャウンミャ 13:00発 → マンダレー 翌日02:30着（到着は予定）。時刻・料金は目安です。",
       "予約サイトに表示された経由地：ミャウンミャ → ヤンゴン → マンダレー。",
-      "毎日運行しているかどうかは、この掲載だけでは確認できません。"
+      "毎日運行しているかどうかは、この掲載だけでは確認できません。",
+      "Myat Mandalar Tun Express の予約サイト（2026-12-30発）にも、ミャウンミャ→マンダレー 13:00発、65,000チャット、約13時間30分があります。MMBusTicketの掲載と一致したので、運行確認にしました。料金・時間は目安です。"
      ],
      "caution": "ミャウンミャ→マンダレーのMyat Mandalar Tun Expressには、MMBusTicketで「外国人不可」（Foreigner Not Allow）と表示されています。外国人は別の行き方を用意するか、事前に確認してください。",
      "sources": [
@@ -21797,11 +21829,17 @@
        "url": "https://www.mmbusticket.com/main/search?sourceId=Myaungmya&destinationId=Mandalay&departureDate=2026-12-30&numberOfSeats=1&isForeigner=false&searchType=express",
        "checked": "2026-12-29",
        "date": "2026-12-29"
+      },
+      {
+       "name": "Myat Mandalar Tun Express 予約サイト Myaungmya→Mandalay（2026-12-30発）",
+       "url": "https://operator-shopfront-prod.herokuapp.com/operator/myatmandalartun?nationality=local&sourceId=2305&destinationId=151&departureDate=2026-12-30&numberOfTravellers=1&lang=en",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
       }
      ],
      "status": "目安",
      "checked": "2026-12-29",
-     "verification_status": "不明",
+     "verification_status": "運行確認",
      "ticket": {
       "where_to_buy": "MMBusTicket",
       "how": "オンラインで便と座席を選ぶ画面があります。",
@@ -21823,6 +21861,12 @@
       {
        "name": "MMBusTicket「ミャウンミャ→マンダレー」（2026-12-30発の予約掲載）",
        "url": "https://www.mmbusticket.com/main/search?sourceId=Myaungmya&destinationId=Mandalay&departureDate=2026-12-30&numberOfSeats=1&isForeigner=false&searchType=express",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "Myat Mandalar Tun Express 予約サイト Myaungmya→Mandalay（2026-12-30発）",
+       "url": "https://operator-shopfront-prod.herokuapp.com/operator/myatmandalartun?nationality=local&sourceId=2305&destinationId=151&departureDate=2026-12-30&numberOfTravellers=1&lang=en",
        "checked": "2026-12-29",
        "date": "2026-12-29"
       }
@@ -22266,7 +22310,8 @@
       "運行会社：Myat Mandalar Tun Express。MMBusTicketに2026-12-30発の便として掲載。",
       "マンダレー 18:00発 → ピャポン 翌日06:00着（到着は予定）。時刻・料金は目安です。",
       "予約サイトに表示された経由地：マンダレー → ヤンゴン → ダゴン・エーヤー（ヤンゴン） → ピャポン → ボガレ。",
-      "毎日運行しているかどうかは、この掲載だけでは確認できません。"
+      "毎日運行しているかどうかは、この掲載だけでは確認できません。",
+      "Myat Mandalar Tun Express の予約サイト（2026-12-30発）にも、マンダレー→ピャポン 18:00発、60,000チャット、約12時間があります。MMBusTicketの掲載と一致したので、運行確認にしました。料金・時間は目安です。"
      ],
      "caution": "マンダレー→ピャポンのMyat Mandalar Tun Expressには、MMBusTicketで「外国人不可」（Foreigner Not Allow）と表示されています。外国人は別の行き方を用意するか、事前に確認してください。",
      "sources": [
@@ -22275,11 +22320,17 @@
        "url": "https://www.mmbusticket.com/main/search?sourceId=Mandalay&destinationId=Pyapon&departureDate=2026-12-30&numberOfSeats=1&isForeigner=false&searchType=express",
        "checked": "2026-12-29",
        "date": "2026-12-29"
+      },
+      {
+       "name": "Myat Mandalar Tun Express 予約サイト Mandalay→Pyapon（2026-12-30発）",
+       "url": "https://operator-shopfront-prod.herokuapp.com/operator/myatmandalartun?nationality=local&sourceId=151&destinationId=6084&departureDate=2026-12-30&numberOfTravellers=1&lang=en",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
       }
      ],
      "status": "目安",
      "checked": "2026-12-29",
-     "verification_status": "不明",
+     "verification_status": "運行確認",
      "ticket": {
       "where_to_buy": "MMBusTicket",
       "how": "オンラインで便と座席を選ぶ画面があります。",
@@ -22301,6 +22352,12 @@
       {
        "name": "MMBusTicket「マンダレー→ピャポン」（2026-12-30発の予約掲載）",
        "url": "https://www.mmbusticket.com/main/search?sourceId=Mandalay&destinationId=Pyapon&departureDate=2026-12-30&numberOfSeats=1&isForeigner=false&searchType=express",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "Myat Mandalar Tun Express 予約サイト Mandalay→Pyapon（2026-12-30発）",
+       "url": "https://operator-shopfront-prod.herokuapp.com/operator/myatmandalartun?nationality=local&sourceId=151&destinationId=6084&departureDate=2026-12-30&numberOfTravellers=1&lang=en",
        "checked": "2026-12-29",
        "date": "2026-12-29"
       }
@@ -22540,7 +22597,8 @@
       "ピャポン 14:00発 → マンダレー 翌日01:00着（到着は予定）。時刻・料金は目安です。",
       "予約サイトに表示された経由地：ボガレ → ピャポン → ヤンゴン → マンダレー。",
       "毎日運行しているかどうかは、この掲載だけでは確認できません。",
-      "この方向の掲載には外国人不可の表示はありませんでしたが、外国人が利用できるという記載もありません。予約前に確認してください。"
+      "この方向の掲載には外国人不可の表示はありませんでしたが、外国人が利用できるという記載もありません。予約前に確認してください。",
+      "Myat Mandalar Tun Express の予約サイト（2026-12-30発）にも、ピャポン→マンダレー 14:00発、60,000チャット、約11時間があります。MMBusTicketの掲載と一致したので、運行確認にしました。料金・時間は目安です。"
      ],
      "caution": null,
      "sources": [
@@ -22549,11 +22607,17 @@
        "url": "https://www.mmbusticket.com/main/search?sourceId=Pyapon&destinationId=Mandalay&departureDate=2026-12-30&numberOfSeats=1&isForeigner=false&searchType=express",
        "checked": "2026-12-29",
        "date": "2026-12-29"
+      },
+      {
+       "name": "Myat Mandalar Tun Express 予約サイト Pyapon→Mandalay（2026-12-30発）",
+       "url": "https://operator-shopfront-prod.herokuapp.com/operator/myatmandalartun?nationality=local&sourceId=6084&destinationId=151&departureDate=2026-12-30&numberOfTravellers=1&lang=en",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
       }
      ],
      "status": "目安",
      "checked": "2026-12-29",
-     "verification_status": "不明",
+     "verification_status": "運行確認",
      "ticket": {
       "where_to_buy": "MMBusTicket",
       "how": "オンラインで便と座席を選ぶ画面があります。",
@@ -22573,6 +22637,12 @@
       {
        "name": "MMBusTicket「ピャポン→マンダレー」（2026-12-30発の予約掲載）",
        "url": "https://www.mmbusticket.com/main/search?sourceId=Pyapon&destinationId=Mandalay&departureDate=2026-12-30&numberOfSeats=1&isForeigner=false&searchType=express",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "Myat Mandalar Tun Express 予約サイト Pyapon→Mandalay（2026-12-30発）",
+       "url": "https://operator-shopfront-prod.herokuapp.com/operator/myatmandalartun?nationality=local&sourceId=6084&destinationId=151&departureDate=2026-12-30&numberOfTravellers=1&lang=en",
        "checked": "2026-12-29",
        "date": "2026-12-29"
       }
@@ -22755,7 +22825,8 @@
       "運行会社：Myat Mandalar Tun Express。MMBusTicketに2026-12-30発の便として掲載。",
       "マンダレー 18:00発 → ボガレ 翌日06:00着（到着は予定）。時刻・料金は目安です。",
       "予約サイトに表示された経由地：マンダレー → ヤンゴン → ダゴン・エーヤー（ヤンゴン） → ピャポン → ボガレ。",
-      "毎日運行しているかどうかは、この掲載だけでは確認できません。"
+      "毎日運行しているかどうかは、この掲載だけでは確認できません。",
+      "Myat Mandalar Tun Express の予約サイト（2026-12-30発）にも、マンダレー→ボガレ 18:00発、65,000チャット、約12時間があります。MMBusTicketの掲載と一致したので、運行確認にしました。料金・時間は目安です。"
      ],
      "caution": "マンダレー→ボガレのMyat Mandalar Tun Expressには、MMBusTicketで「外国人不可」（Foreigner Not Allow）と表示されています。外国人は別の行き方を用意するか、事前に確認してください。",
      "sources": [
@@ -22764,11 +22835,17 @@
        "url": "https://www.mmbusticket.com/main/search?sourceId=Mandalay&destinationId=Bogale&departureDate=2026-12-30&numberOfSeats=1&isForeigner=false&searchType=express",
        "checked": "2026-12-29",
        "date": "2026-12-29"
+      },
+      {
+       "name": "Myat Mandalar Tun Express 予約サイト Mandalay→Bogale（2026-12-30発）",
+       "url": "https://operator-shopfront-prod.herokuapp.com/operator/myatmandalartun?nationality=local&sourceId=151&destinationId=6085&departureDate=2026-12-30&numberOfTravellers=1&lang=en",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
       }
      ],
      "status": "目安",
      "checked": "2026-12-29",
-     "verification_status": "不明",
+     "verification_status": "運行確認",
      "ticket": {
       "where_to_buy": "MMBusTicket",
       "how": "オンラインで便と座席を選ぶ画面があります。",
@@ -22790,6 +22867,12 @@
       {
        "name": "MMBusTicket「マンダレー→ボガレ」（2026-12-30発の予約掲載）",
        "url": "https://www.mmbusticket.com/main/search?sourceId=Mandalay&destinationId=Bogale&departureDate=2026-12-30&numberOfSeats=1&isForeigner=false&searchType=express",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "Myat Mandalar Tun Express 予約サイト Mandalay→Bogale（2026-12-30発）",
+       "url": "https://operator-shopfront-prod.herokuapp.com/operator/myatmandalartun?nationality=local&sourceId=151&destinationId=6085&departureDate=2026-12-30&numberOfTravellers=1&lang=en",
        "checked": "2026-12-29",
        "date": "2026-12-29"
       }
@@ -22844,7 +22927,8 @@
       "ボガレ 13:00発 → マンダレー 翌日01:00着（到着は予定）。時刻・料金は目安です。",
       "予約サイトに表示された経由地：ボガレ → ピャポン → ヤンゴン → マンダレー。",
       "毎日運行しているかどうかは、この掲載だけでは確認できません。",
-      "この方向の掲載には外国人不可の表示はありませんでしたが、外国人が利用できるという記載もありません。予約前に確認してください。"
+      "この方向の掲載には外国人不可の表示はありませんでしたが、外国人が利用できるという記載もありません。予約前に確認してください。",
+      "Myat Mandalar Tun Express の予約サイト（2026-12-30発）にも、ボガレ→マンダレー 13:00発、65,000チャット、約12時間があります。MMBusTicketの掲載と一致したので、運行確認にしました。料金・時間は目安です。"
      ],
      "caution": null,
      "sources": [
@@ -22853,11 +22937,17 @@
        "url": "https://www.mmbusticket.com/main/search?sourceId=Bogale&destinationId=Mandalay&departureDate=2026-12-30&numberOfSeats=1&isForeigner=false&searchType=express",
        "checked": "2026-12-29",
        "date": "2026-12-29"
+      },
+      {
+       "name": "Myat Mandalar Tun Express 予約サイト Bogale→Mandalay（2026-12-30発）",
+       "url": "https://operator-shopfront-prod.herokuapp.com/operator/myatmandalartun?nationality=local&sourceId=6085&destinationId=151&departureDate=2026-12-30&numberOfTravellers=1&lang=en",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
       }
      ],
      "status": "目安",
      "checked": "2026-12-29",
-     "verification_status": "不明",
+     "verification_status": "運行確認",
      "ticket": {
       "where_to_buy": "MMBusTicket",
       "how": "オンラインで便と座席を選ぶ画面があります。",
@@ -22877,6 +22967,12 @@
       {
        "name": "MMBusTicket「ボガレ→マンダレー」（2026-12-30発の予約掲載）",
        "url": "https://www.mmbusticket.com/main/search?sourceId=Bogale&destinationId=Mandalay&departureDate=2026-12-30&numberOfSeats=1&isForeigner=false&searchType=express",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "Myat Mandalar Tun Express 予約サイト Bogale→Mandalay（2026-12-30発）",
+       "url": "https://operator-shopfront-prod.herokuapp.com/operator/myatmandalartun?nationality=local&sourceId=6085&destinationId=151&departureDate=2026-12-30&numberOfTravellers=1&lang=en",
        "checked": "2026-12-29",
        "date": "2026-12-29"
       }
@@ -27176,7 +27272,8 @@
       "2026-12-30発の掲載は10便。ザガインを通るモンユワ方面やイェーウー方面の便です。",
       "例：17:00 Myat Mandalar Tun Express 50,000チャット、経路はヤンゴン〜マンダレー〜ザガイン、約11時間。",
       "17:00 Tat Nay Won の普通45,000チャット、VIP 55,000チャット。経路はヤンゴン〜ザガイン〜モンユワ。",
-      "多くの便に「Foreigner Not Allowed（外国人不可）」や国民登録証（NRC）の表示があります。便ごとに確認してください。"
+      "多くの便に「Foreigner Not Allowed（外国人不可）」や国民登録証（NRC）の表示があります。便ごとに確認してください。",
+      "Myat Mandalar Tun Express の予約サイト（2026-12-30発）にも、ヤンゴン→ザガインがあります。17:00発 50,000チャット 約11時間、19:30発 70,000チャット 約11時間。MMBusTicketの掲載（45,000〜75,000チャット、約11時間〜21時間）の範囲に入るので、運行確認にしました。料金・時間は目安です。"
      ],
      "caution": "多くの便に「Foreigner Not Allowed（外国人不可）」や国民登録証（NRC）の表示があります。便ごとに確認してください。",
      "sources": [
@@ -27185,11 +27282,17 @@
        "url": "https://www.mmbusticket.com/main/search?sourceId=Yangon&destinationId=Sagaing&departureDate=2026-12-30&numberOfSeats=1&isForeigner=false&searchType=express",
        "checked": "2026-12-29",
        "date": "2026-12-29"
+      },
+      {
+       "name": "Myat Mandalar Tun Express 予約サイト Yangon→Sagaing（2026-12-30発）",
+       "url": "https://operator-shopfront-prod.herokuapp.com/operator/myatmandalartun?nationality=local&sourceId=150&destinationId=157&departureDate=2026-12-30&numberOfTravellers=1&lang=en",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
       }
      ],
      "status": "目安",
      "checked": "2026-12-29",
-     "verification_status": "不明",
+     "verification_status": "運行確認",
      "ticket": {
       "where_to_buy": null,
       "how": null,
@@ -27204,6 +27307,12 @@
       {
        "name": "MMBusTicket「Yangon→Sagaing」（2026-12-30発の予約掲載）",
        "url": "https://www.mmbusticket.com/main/search?sourceId=Yangon&destinationId=Sagaing&departureDate=2026-12-30&numberOfSeats=1&isForeigner=false&searchType=express",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "Myat Mandalar Tun Express 予約サイト Yangon→Sagaing（2026-12-30発）",
+       "url": "https://operator-shopfront-prod.herokuapp.com/operator/myatmandalartun?nationality=local&sourceId=150&destinationId=157&departureDate=2026-12-30&numberOfTravellers=1&lang=en",
        "checked": "2026-12-29",
        "date": "2026-12-29"
       }
@@ -31189,7 +31298,8 @@
      "notes": [
       "2026-12-30発のMMBusTicket掲載は3便。09:00発 42,000チャット 約7時間、17:30発 42,000チャット 約5時間、20:30発 33,000チャット 約7時間。経路はレウェのあとネピドー方面です。",
       "会社：Myat Mandalar Tun Express。",
-      "料金・時間は目安です。確認日 2026-12-29。掲載は1つの予約サイトだけなので、運行確認にはしていません。"
+      "料金・時間は目安です。確認日 2026-12-29。掲載は1つの予約サイトだけなので、運行確認にはしていません。",
+      "Myat Mandalar Tun Express の予約サイト（2026-12-30発）にも、ヤンゴン→レウェがあります。09:00発 42,000チャット 約7時間、17:30発 42,000チャット 約5時間。MMBusTicketの掲載（33,000〜42,000チャット、約5〜7時間）と料金・時間が一致したので、運行確認にしました。料金・時間は目安です。"
      ],
      "sources": [
       {
@@ -31197,11 +31307,17 @@
        "url": "https://www.mmbusticket.com/main/tripResultsFragment?sourceId=Yangon&destId=Lewe&date=2026-12-30&numSeats=1&isForeigner=false&vehicleType=express",
        "checked": "2026-12-29",
        "date": "2026-12-29"
+      },
+      {
+       "name": "Myat Mandalar Tun Express 予約サイト Yangon→Lewe（2026-12-30発）",
+       "url": "https://operator-shopfront-prod.herokuapp.com/operator/myatmandalartun?nationality=local&sourceId=150&destinationId=3307&departureDate=2026-12-30&numberOfTravellers=1&lang=en",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
       }
      ],
      "status": "目安",
      "checked": "2026-12-29",
-     "verification_status": "不明",
+     "verification_status": "運行確認",
      "flag": "new",
      "ticket": {
       "where_to_buy": null,
@@ -31214,6 +31330,12 @@
       {
        "name": "MMBusTicket「Yangon→Lewe」（2026-12-30発の予約掲載）",
        "url": "https://www.mmbusticket.com/main/tripResultsFragment?sourceId=Yangon&destId=Lewe&date=2026-12-30&numSeats=1&isForeigner=false&vehicleType=express"
+      },
+      {
+       "name": "Myat Mandalar Tun Express 予約サイト Yangon→Lewe（2026-12-30発）",
+       "url": "https://operator-shopfront-prod.herokuapp.com/operator/myatmandalartun?nationality=local&sourceId=150&destinationId=3307&departureDate=2026-12-30&numberOfTravellers=1&lang=en",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
       }
      ],
      "stops": [],
@@ -31234,19 +31356,20 @@
        "from": "ヤンゴン",
        "to": "タッコン",
        "mode": "バス",
-       "fare": "35,000〜45,000チャット",
+       "fare": "35,000〜47,000チャット",
        "time": "約8〜9時間（長い便は約12〜20時間）",
        "depart": "ヤンゴン（乗り場は便による）"
       }
      ],
-     "fare": "35,000〜45,000チャット",
+     "fare": "35,000〜47,000チャット",
      "time": "約8〜9時間（長い便は約12〜20時間）",
      "departure": "ヤンゴン（乗り場は便による）",
      "notes": [
       "2026-12-30発のMMBusTicket掲載は8便。料金は35,000〜45,000チャット。朝の便は約8〜9時間。夜の便には約12〜20時間の表示もあります。",
       "会社：Mandalar Minn Express、Nan Htike San Express、Shwe Kyun Thit Express、Shwe Mandalar Express。",
       "料金・時間は目安です。確認日 2026-12-29。掲載は1つの予約サイトだけなので、運行確認にはしていません。",
-      "払い戻し：Shwe Mandalar の公式FAQでは、買った切符は払い戻しも変更もできません。天候・不可抗力・自然災害でバス自体が運休したときだけ払い戻しです（確認日 2026-12-29）。"
+      "払い戻し：Shwe Mandalar の公式FAQでは、買った切符は払い戻しも変更もできません。天候・不可抗力・自然災害でバス自体が運休したときだけ払い戻しです（確認日 2026-12-29）。",
+      "独立した予約サイトでも、2026-12-30発または当日のヤンゴン→タッコンが出ています。Shwe Mandalar は08:00発と20:30発、約8時間、40,000〜45,000チャット。Mandalar Minn は07:00発 約9時間と11:00発 約8時間30分、37,000チャット。Elite Express の当日便一覧（2026-12-29）は19:00発 47,000チャットと20:00発 35,000チャット。料金はサイトにより違うので、35,000〜47,000チャットの幅で載せます。運行確認にしました。料金・時間は目安です。"
      ],
      "sources": [
       {
@@ -31254,11 +31377,29 @@
        "url": "https://www.mmbusticket.com/main/tripResultsFragment?sourceId=Yangon&destId=Tatkon&date=2026-12-30&numSeats=1&isForeigner=false&vehicleType=express",
        "checked": "2026-12-29",
        "date": "2026-12-29"
+      },
+      {
+       "name": "Shwe Mandalar Express 予約サイト Yangon→Tatkon（2026-12-30発）",
+       "url": "https://shwemandalarexpress.com.mm/buses/Yangon/Tatkon?departureDate=2026-12-30&passenger=local&seat=1",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "Mandalar Minn Express 予約サイト Yangon→Tatkon（2026-12-30発）",
+       "url": "https://operator-shopfront-prod.herokuapp.com/operator/mandalarminn?nationality=local&sourceId=194&destinationId=198&departureDate=2026-12-30&numberOfTravellers=1&lang=en",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "Elite Express 公式 Today Trips（2026-12-29の当日便一覧）",
+       "url": "https://www.eliteexpressmyanmar.com/en/today-trips/todaybus",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
       }
      ],
      "status": "目安",
      "checked": "2026-12-29",
-     "verification_status": "不明",
+     "verification_status": "運行確認",
      "flag": "new",
      "ticket": {
       "where_to_buy": null,
@@ -31271,6 +31412,24 @@
       {
        "name": "MMBusTicket「Yangon→Tatkon」（2026-12-30発の予約掲載）",
        "url": "https://www.mmbusticket.com/main/tripResultsFragment?sourceId=Yangon&destId=Tatkon&date=2026-12-30&numSeats=1&isForeigner=false&vehicleType=express"
+      },
+      {
+       "name": "Shwe Mandalar Express 予約サイト Yangon→Tatkon（2026-12-30発）",
+       "url": "https://shwemandalarexpress.com.mm/buses/Yangon/Tatkon?departureDate=2026-12-30&passenger=local&seat=1",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "Mandalar Minn Express 予約サイト Yangon→Tatkon（2026-12-30発）",
+       "url": "https://operator-shopfront-prod.herokuapp.com/operator/mandalarminn?nationality=local&sourceId=194&destinationId=198&departureDate=2026-12-30&numberOfTravellers=1&lang=en",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "Elite Express 公式 Today Trips（2026-12-29の当日便一覧）",
+       "url": "https://www.eliteexpressmyanmar.com/en/today-trips/todaybus",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
       }
      ],
      "stops": [],
@@ -31379,7 +31538,8 @@
       "2026-12-30発のMMBusTicket掲載は9便。料金は45,000〜60,000チャット。経路はメイクテーラ、タウンタではなく、メイクテーラ、ウンドウィン、チャウッセー、シンガイン、マンダレー方面です。",
       "会社：High Class、Lin Mandalar Express、Mandalar Minn Express、Shwe Kyun Thit Express、Shwe Mandalar Express。",
       "料金・時間は目安です。確認日 2026-12-29。掲載は1つの予約サイトだけなので、運行確認にはしていません。",
-      "払い戻し：Shwe Mandalar の公式FAQでは、買った切符は払い戻しも変更もできません。天候・不可抗力・自然災害でバス自体が運休したときだけ払い戻しです（確認日 2026-12-29）。"
+      "払い戻し：Shwe Mandalar の公式FAQでは、買った切符は払い戻しも変更もできません。天候・不可抗力・自然災害でバス自体が運休したときだけ払い戻しです（確認日 2026-12-29）。",
+      "独立した予約サイトでも、2026-12-30発のヤンゴン→シンガインが出ています。Mandalar Minn は08:00発と19:00発、45,000チャット、約9時間30分。Shwe Mandalar は13:30発、45,000〜50,000チャット、表示は約16時間。MMBusTicketの掲載は45,000〜60,000チャット、約9時間30分〜12時間（長い便は約16〜20時間）。料金は重なり、運行確認にしました。所要時間の表示はサイトにより違います。料金・時間は目安です。"
      ],
      "sources": [
       {
@@ -31387,11 +31547,23 @@
        "url": "https://www.mmbusticket.com/main/tripResultsFragment?sourceId=Yangon&destId=Sintgaing&date=2026-12-30&numSeats=1&isForeigner=false&vehicleType=express",
        "checked": "2026-12-29",
        "date": "2026-12-29"
+      },
+      {
+       "name": "Shwe Mandalar Express 予約サイト Yangon→Sintgaing（2026-12-30発）",
+       "url": "https://shwemandalarexpress.com.mm/buses/Yangon/Sintgaing?departureDate=2026-12-30&passenger=local&seat=1",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "Mandalar Minn Express 予約サイト Yangon→Sintgaing（2026-12-30発）",
+       "url": "https://operator-shopfront-prod.herokuapp.com/operator/mandalarminn?nationality=local&sourceId=194&destinationId=1964&departureDate=2026-12-30&numberOfTravellers=1&lang=en",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
       }
      ],
      "status": "目安",
      "checked": "2026-12-29",
-     "verification_status": "不明",
+     "verification_status": "運行確認",
      "flag": "new",
      "ticket": {
       "where_to_buy": null,
@@ -31404,6 +31576,18 @@
       {
        "name": "MMBusTicket「Yangon→Sintgaing」（2026-12-30発の予約掲載）",
        "url": "https://www.mmbusticket.com/main/tripResultsFragment?sourceId=Yangon&destId=Sintgaing&date=2026-12-30&numSeats=1&isForeigner=false&vehicleType=express"
+      },
+      {
+       "name": "Shwe Mandalar Express 予約サイト Yangon→Sintgaing（2026-12-30発）",
+       "url": "https://shwemandalarexpress.com.mm/buses/Yangon/Sintgaing?departureDate=2026-12-30&passenger=local&seat=1",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "Mandalar Minn Express 予約サイト Yangon→Sintgaing（2026-12-30発）",
+       "url": "https://operator-shopfront-prod.herokuapp.com/operator/mandalarminn?nationality=local&sourceId=194&destinationId=1964&departureDate=2026-12-30&numberOfTravellers=1&lang=en",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
       }
      ],
      "stops": [],
@@ -31735,7 +31919,8 @@
      "notes": [
       "2026-12-30発のMMBusTicket掲載は4便。夕方発。料金は50,000〜60,000チャット、約11〜13時間30分。経路はマグウェ、ミンブ、プウィンビュー、サリン方面です。",
       "会社：Nan Htike Taw Win、Shwe Pyi Hein。",
-      "料金・時間は目安です。確認日 2026-12-29。掲載は1つの予約サイトだけなので、運行確認にはしていません。"
+      "料金・時間は目安です。確認日 2026-12-29。掲載は1つの予約サイトだけなので、運行確認にはしていません。",
+      "Elite Express の公式当日便一覧（2026-12-29）に、ヤンゴン→プウィンビュー（Pwintphyu）19:00発、エコノミー 50,000チャットがあります。MMBusTicketの掲載（50,000〜60,000チャット）と料金が重なるので、運行確認にしました。料金・時間は目安です。"
      ],
      "sources": [
       {
@@ -31743,11 +31928,17 @@
        "url": "https://www.mmbusticket.com/main/tripResultsFragment?sourceId=Yangon&destId=Pwintbyu&date=2026-12-30&numSeats=1&isForeigner=false&vehicleType=express",
        "checked": "2026-12-29",
        "date": "2026-12-29"
+      },
+      {
+       "name": "Elite Express 公式 Today Trips（2026-12-29の当日便一覧）",
+       "url": "https://www.eliteexpressmyanmar.com/en/today-trips/todaybus",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
       }
      ],
      "status": "目安",
      "checked": "2026-12-29",
-     "verification_status": "不明",
+     "verification_status": "運行確認",
      "flag": "new",
      "ticket": {
       "where_to_buy": null,
@@ -31760,6 +31951,12 @@
       {
        "name": "MMBusTicket「Yangon→Pwintbyu」（2026-12-30発の予約掲載）",
        "url": "https://www.mmbusticket.com/main/tripResultsFragment?sourceId=Yangon&destId=Pwintbyu&date=2026-12-30&numSeats=1&isForeigner=false&vehicleType=express"
+      },
+      {
+       "name": "Elite Express 公式 Today Trips（2026-12-29の当日便一覧）",
+       "url": "https://www.eliteexpressmyanmar.com/en/today-trips/todaybus",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
       }
      ],
      "stops": [],
@@ -32015,7 +32212,8 @@
      "notes": [
       "2026-12-30発のMMBusTicket掲載は4便。料金は100,000〜140,000チャット。ナンサンまでの表示は約25時間の便があります。ケンタン、タチレク方面へ続く便は約48〜69時間と出ています。",
       "会社：Doe Nyi Naung、GI Express、High Class、Myat Mandalar Tun Express。",
-      "料金・時間は目安です。確認日 2026-12-29。掲載は1つの予約サイトだけなので、運行確認にはしていません。"
+      "料金・時間は目安です。確認日 2026-12-29。掲載は1つの予約サイトだけなので、運行確認にはしていません。",
+      "Myat Mandalar Tun Express の予約サイト（2026-12-30発）にも、ヤンゴン→ナンサン 11:00発、130,000チャットがあります。料金はMMBusTicketの掲載（100,000〜140,000チャット）の範囲に入ります。会社サイトの所要時間は約69時間で、ナンサンまでの約25時間ではなく、先へ続く便の表示の可能性があります。運行はあるので運行確認にしました。時間は目安です。"
      ],
      "sources": [
       {
@@ -32023,11 +32221,17 @@
        "url": "https://www.mmbusticket.com/main/tripResultsFragment?sourceId=Yangon&destId=Namsang&date=2026-12-30&numSeats=1&isForeigner=false&vehicleType=express",
        "checked": "2026-12-29",
        "date": "2026-12-29"
+      },
+      {
+       "name": "Myat Mandalar Tun Express 予約サイト Yangon→Namsang（2026-12-30発）",
+       "url": "https://operator-shopfront-prod.herokuapp.com/operator/myatmandalartun?nationality=local&sourceId=150&destinationId=3566&departureDate=2026-12-30&numberOfTravellers=1&lang=en",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
       }
      ],
      "status": "目安",
      "checked": "2026-12-29",
-     "verification_status": "不明",
+     "verification_status": "運行確認",
      "flag": "new",
      "caution": "掲載に、旅行制限があるので事前に問い合わせが必要、という表示があります。出発前に会社へ確認してください。",
      "ticket": {
@@ -32041,6 +32245,12 @@
       {
        "name": "MMBusTicket「Yangon→Namsang」（2026-12-30発の予約掲載）",
        "url": "https://www.mmbusticket.com/main/tripResultsFragment?sourceId=Yangon&destId=Namsang&date=2026-12-30&numSeats=1&isForeigner=false&vehicleType=express"
+      },
+      {
+       "name": "Myat Mandalar Tun Express 予約サイト Yangon→Namsang（2026-12-30発）",
+       "url": "https://operator-shopfront-prod.herokuapp.com/operator/myatmandalartun?nationality=local&sourceId=150&destinationId=3566&departureDate=2026-12-30&numberOfTravellers=1&lang=en",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
       }
      ],
      "stops": [],
@@ -32128,7 +32338,8 @@
      "notes": [
       "2026-12-30発のMMBusTicket掲載は4便。料金は100,000〜140,000チャット。所要時間の表示は約25時間から約52時間まであります。経路はタウンジー、ホポン、ロイレム方面です。",
       "会社：Doe Nyi Naung、GI Express、High Class、Myat Mandalar Tun Express。",
-      "料金・時間は目安です。確認日 2026-12-29。掲載は1つの予約サイトだけなので、運行確認にはしていません。"
+      "料金・時間は目安です。確認日 2026-12-29。掲載は1つの予約サイトだけなので、運行確認にはしていません。",
+      "Myat Mandalar Tun Express の予約サイト（2026-12-30発）にも、ヤンゴン→ロイレム 11:00発、130,000チャットがあります。料金はMMBusTicketの掲載（100,000〜140,000チャット）の範囲に入ります。所要時間は、会社サイトの表示が約67時間で、MMBusTicketの約25〜52時間より長く出ています。表示の到着は先の町までの可能性があります。運行はあるので運行確認にしましたが、時間は目安として幅を残します。"
      ],
      "sources": [
       {
@@ -32136,11 +32347,17 @@
        "url": "https://www.mmbusticket.com/main/tripResultsFragment?sourceId=Yangon&destId=Loilem&date=2026-12-30&numSeats=1&isForeigner=false&vehicleType=express",
        "checked": "2026-12-29",
        "date": "2026-12-29"
+      },
+      {
+       "name": "Myat Mandalar Tun Express 予約サイト Yangon→Loilem（2026-12-30発）",
+       "url": "https://operator-shopfront-prod.herokuapp.com/operator/myatmandalartun?nationality=local&sourceId=150&destinationId=3567&departureDate=2026-12-30&numberOfTravellers=1&lang=en",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
       }
      ],
      "status": "目安",
      "checked": "2026-12-29",
-     "verification_status": "不明",
+     "verification_status": "運行確認",
      "flag": "new",
      "caution": "掲載に、旅行制限があるので事前に問い合わせが必要、という表示があります。出発前に会社へ確認してください。",
      "ticket": {
@@ -32154,6 +32371,12 @@
       {
        "name": "MMBusTicket「Yangon→Loilem」（2026-12-30発の予約掲載）",
        "url": "https://www.mmbusticket.com/main/tripResultsFragment?sourceId=Yangon&destId=Loilem&date=2026-12-30&numSeats=1&isForeigner=false&vehicleType=express"
+      },
+      {
+       "name": "Myat Mandalar Tun Express 予約サイト Yangon→Loilem（2026-12-30発）",
+       "url": "https://operator-shopfront-prod.herokuapp.com/operator/myatmandalartun?nationality=local&sourceId=150&destinationId=3567&departureDate=2026-12-30&numberOfTravellers=1&lang=en",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
       }
      ],
      "stops": [],
@@ -33227,7 +33450,8 @@
      "notes": [
       "2026-12-30発のMMBusTicket掲載は3便。10:00発と11:00発。料金は115,000〜160,000チャット、約48〜52時間。経路はロイレム、ナンサン、クンヘン方面です。",
       "会社：GI Express、High Class、Myat Mandalar Tun Express。",
-      "料金・時間は目安です。確認日 2026-12-29。掲載は1つの予約サイトだけなので、運行確認にはしていません。"
+      "料金・時間は目安です。確認日 2026-12-29。掲載は1つの予約サイトだけなので、運行確認にはしていません。",
+      "Myat Mandalar Tun Express の予約サイト（2026-12-30発）にも、ヤンゴン→クンヘン 11:00発、130,000チャット、約48時間があります。MMBusTicketの掲載（115,000〜160,000チャット、約48〜52時間）の範囲に入るので、運行確認にしました。料金・時間は目安です。"
      ],
      "sources": [
       {
@@ -33235,11 +33459,17 @@
        "url": "https://www.mmbusticket.com/main/tripResultsFragment?sourceId=Yangon&destId=Kunhing&date=2026-12-30&numSeats=1&isForeigner=false&vehicleType=express",
        "checked": "2026-12-29",
        "date": "2026-12-29"
+      },
+      {
+       "name": "Myat Mandalar Tun Express 予約サイト Yangon→Kunhing（2026-12-30発）",
+       "url": "https://operator-shopfront-prod.herokuapp.com/operator/myatmandalartun?nationality=local&sourceId=150&destinationId=3564&departureDate=2026-12-30&numberOfTravellers=1&lang=en",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
       }
      ],
      "status": "目安",
      "checked": "2026-12-29",
-     "verification_status": "不明",
+     "verification_status": "運行確認",
      "flag": "new",
      "caution": "掲載に、国民登録証の種類を確認してから買う、旅行制限があるので事前に問い合わせる、という表示があります。出発前に会社へ確認してください。",
      "ticket": {
@@ -33253,6 +33483,12 @@
       {
        "name": "MMBusTicket「Yangon→Kunhing」（2026-12-30発の予約掲載）",
        "url": "https://www.mmbusticket.com/main/tripResultsFragment?sourceId=Yangon&destId=Kunhing&date=2026-12-30&numSeats=1&isForeigner=false&vehicleType=express"
+      },
+      {
+       "name": "Myat Mandalar Tun Express 予約サイト Yangon→Kunhing（2026-12-30発）",
+       "url": "https://operator-shopfront-prod.herokuapp.com/operator/myatmandalartun?nationality=local&sourceId=150&destinationId=3564&departureDate=2026-12-30&numberOfTravellers=1&lang=en",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
       }
      ],
      "stops": [],
@@ -33398,7 +33634,8 @@
      "notes": [
       "2026-12-30発のMMBusTicket掲載は3便。10:00発と11:00発。料金は175,000〜200,000チャット、約48〜52時間。経路はクンヘン、モンピン、ケンタン、モンパヤク、タチレク方面です。",
       "会社：GI Express、High Class、Myat Mandalar Tun Express。",
-      "料金・時間は目安です。確認日 2026-12-29。掲載は1つの予約サイトだけなので、運行確認にはしていません。"
+      "料金・時間は目安です。確認日 2026-12-29。掲載は1つの予約サイトだけなので、運行確認にはしていません。",
+      "Myat Mandalar Tun Express の予約サイト（2026-12-30発）にも、ヤンゴン→モンパヤク 11:00発、190,000チャット、約48時間があります。MMBusTicketの掲載（175,000〜200,000チャット、約48〜52時間）の範囲に入るので、運行確認にしました。料金・時間は目安です。"
      ],
      "sources": [
       {
@@ -33406,11 +33643,17 @@
        "url": "https://www.mmbusticket.com/main/tripResultsFragment?sourceId=Yangon&destId=Monghpyak&date=2026-12-30&numSeats=1&isForeigner=false&vehicleType=express",
        "checked": "2026-12-29",
        "date": "2026-12-29"
+      },
+      {
+       "name": "Myat Mandalar Tun Express 予約サイト Yangon→Monghpyak（2026-12-30発）",
+       "url": "https://operator-shopfront-prod.herokuapp.com/operator/myatmandalartun?nationality=local&sourceId=150&destinationId=3561&departureDate=2026-12-30&numberOfTravellers=1&lang=en",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
       }
      ],
      "status": "目安",
      "checked": "2026-12-29",
-     "verification_status": "不明",
+     "verification_status": "運行確認",
      "flag": "new",
      "caution": "掲載に、国民登録証の種類を確認してから買う、という表示があります。出発前に会社へ確認してください。",
      "ticket": {
@@ -33424,6 +33667,12 @@
       {
        "name": "MMBusTicket「Yangon→Monghpyak」（2026-12-30発の予約掲載）",
        "url": "https://www.mmbusticket.com/main/tripResultsFragment?sourceId=Yangon&destId=Monghpyak&date=2026-12-30&numSeats=1&isForeigner=false&vehicleType=express"
+      },
+      {
+       "name": "Myat Mandalar Tun Express 予約サイト Yangon→Monghpyak（2026-12-30発）",
+       "url": "https://operator-shopfront-prod.herokuapp.com/operator/myatmandalartun?nationality=local&sourceId=150&destinationId=3561&departureDate=2026-12-30&numberOfTravellers=1&lang=en",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
       }
      ],
      "stops": [],
@@ -33569,6 +33818,64 @@
       "verification_status": "不明",
       "checked": "2026-12-29"
      }
+    }
+   ]
+  },
+  {
+   "from": "yangon",
+   "to": "mongpan",
+   "both": false,
+   "flag": "new",
+   "options": [
+    {
+     "title": "バス（MMBusTicketの掲載）",
+     "steps": [
+      {
+       "from": "ヤンゴン",
+       "to": "モンパン",
+       "mode": "バス",
+       "fare": "80,000チャット",
+       "time": "約25時間",
+       "depart": "ヤンゴン 12:00"
+      }
+     ],
+     "fare": "80,000チャット",
+     "time": "約25時間",
+     "departure": "ヤンゴン 12:00",
+     "notes": [
+      "2026-12-30発のMMBusTicket掲載は1便。Doe Nyi Naung、12:00発、80,000チャット、約25時間。到着予定は翌日13:00。",
+      "経路はピョーベ、カロー、アウンパン、ヘーホー、タウンジー、ホポン、モンパン、ロイレム、ピンロン、ナンサン方面です。",
+      "外国人不可の表示があります。国民登録証と、区の推薦状、警察の推薦状が必要という表示があります。",
+      "料金・時間は目安です。確認日 2026-12-29。掲載は1つの予約サイトだけなので、運行確認にはしていません。"
+     ],
+     "sources": [
+      {
+       "name": "MMBusTicket「Yangon→Mong Pawn」（2026-12-30発の予約掲載）",
+       "url": "https://www.mmbusticket.com/main/tripResultsFragment?sourceId=Yangon&destId=Mong%20Pawn&date=2026-12-30&numSeats=1&isForeigner=false&vehicleType=local",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "不明",
+     "flag": "new",
+     "caution": "外国人不可の表示があります。出発前に会社へ確認してください。",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [],
+      "source": []
+     },
+     "verification_evidence": [
+      {
+       "name": "MMBusTicket「Yangon→Mong Pawn」（2026-12-30発の予約掲載）",
+       "url": "https://www.mmbusticket.com/main/tripResultsFragment?sourceId=Yangon&destId=Mong%20Pawn&date=2026-12-30&numSeats=1&isForeigner=false&vehicleType=local"
+      }
+     ],
+     "stops": [],
+     "boarding_stops": []
     }
    ]
   }

@@ -1,0 +1,79 @@
+{
+ "meta": {
+  "title": "ミャンマー路線 追加調査データ 第18弾（モンパン追加と運行確認）",
+  "checked": "2026-12-29",
+  "note": "モンパンを追加。不明の運行確認への変更は apply_round18.py で行う。",
+  "preserve_direction": true
+ },
+ "places": [
+  {
+   "id": "mongpan",
+   "ja": "モンパン",
+   "my": "မိုင်းပန်",
+   "en": "Mong Pan",
+   "kind": "town",
+   "region": "シャン州",
+   "aliases": [
+    "Mong Pan",
+    "Mongpan",
+    "Mong Pawn",
+    "モンパン"
+   ],
+   "lat": 20.3186811,
+   "lng": 98.361903,
+   "coord_source": "OpenStreetMap Overpass: node 1177393937 town 「မိုင်းပန်」 name:en Mongpan",
+   "coord_checked": "2026-12-29"
+  }
+ ],
+ "stops": [],
+ "routes": [
+  {
+   "from": "yangon",
+   "to": "mongpan",
+   "both": false,
+   "flag": "new",
+   "options": [
+    {
+     "title": "バス（MMBusTicketの掲載）",
+     "steps": [
+      {
+       "from": "ヤンゴン",
+       "to": "モンパン",
+       "mode": "バス",
+       "fare": "80,000チャット",
+       "time": "約25時間",
+       "depart": "ヤンゴン 12:00"
+      }
+     ],
+     "fare": "80,000チャット",
+     "time": "約25時間",
+     "departure": "ヤンゴン 12:00",
+     "notes": [
+      "2026-12-30発のMMBusTicket掲載は1便。Doe Nyi Naung、12:00発、80,000チャット、約25時間。到着予定は翌日13:00。",
+      "経路はピョーベ、カロー、アウンパン、ヘーホー、タウンジー、ホポン、モンパン、ロイレム、ピンロン、ナンサン方面です。",
+      "外国人不可の表示があります。国民登録証と、区の推薦状、警察の推薦状が必要という表示があります。",
+      "料金・時間は目安です。確認日 2026-12-29。掲載は1つの予約サイトだけなので、運行確認にはしていません。"
+     ],
+     "sources": [
+      {
+       "name": "MMBusTicket「Yangon→Mong Pawn」（2026-12-30発の予約掲載）",
+       "url": "https://www.mmbusticket.com/main/tripResultsFragment?sourceId=Yangon&destId=Mong%20Pawn&date=2026-12-30&numSeats=1&isForeigner=false&vehicleType=local",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "不明",
+     "flag": "new",
+     "caution": "外国人不可の表示があります。出発前に会社へ確認してください。"
+    }
+   ]
+  }
+ ],
+ "corrections_to_existing": [],
+ "verification_log": [],
+ "common_problems": [],
+ "option_updates": [],
+ "route_phone_updates": []
+}
