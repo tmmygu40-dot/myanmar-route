@@ -1,0 +1,1152 @@
+{
+  "meta": {
+    "title": "ミャンマー路線 追加調査データ 第13弾（古い情報の更新）",
+    "checked": "2026-12-29",
+    "note": "料金・時間はすべて目安。既存の運休・危険の表示は解除しない。古い行き方は消さない。",
+    "preserve_direction": true
+  },
+  "places": [],
+  "stops": [],
+  "routes": [
+    {
+      "from": "yangon",
+      "to": "mandalay",
+      "both": false,
+      "flag": "new",
+      "options": [
+        {
+          "title": "高速バス（MMBusTicketとShwe Mandalarの掲載）",
+          "steps": [
+            {
+              "from": "ヤンゴン",
+              "to": "マンダレー",
+              "mode": "バス",
+              "fare": "35,000〜70,000チャット（一部の上位席は119,000〜169,000チャット）",
+              "time": "約9〜14時間",
+              "depart": null
+            }
+          ],
+          "fare": "35,000〜70,000チャット（一部の上位席は119,000〜169,000チャット）",
+          "time": "約9〜14時間",
+          "departure": "乗り場は便による",
+          "notes": [
+            "2026-12-30発のMMBusTicket掲載は104便。料金は35,000〜70,000チャットが多く、119,000チャットと169,000チャットの表示もあります。",
+            "同じ日のShwe Mandalar Express公式予約にも複数便があります。例：07:30発 65,000〜70,000チャット、13:30発 45,000〜50,000チャット。",
+            "以前から載っている夜行バス15,000〜20,000チャット前後は古い情報です。消していません。",
+            "多くの便に「Foreigner Not Allowed（外国人不可）」や国民登録証（NRC）の表示があります。便ごとに確認してください。"
+          ],
+          "caution": "多くの便に「Foreigner Not Allowed（外国人不可）」や国民登録証（NRC）の表示があります。便ごとに確認してください。",
+          "sources": [
+            {
+              "name": "MMBusTicket「Yangon→Mandalay」（2026-12-30発の予約掲載）",
+              "url": "https://www.mmbusticket.com/main/search?sourceId=Yangon&destinationId=Mandalay&departureDate=2026-12-30&numberOfSeats=1&isForeigner=false&searchType=express",
+              "checked": "2026-12-29",
+              "date": "2026-12-29"
+            },
+            {
+              "name": "Shwe Mandalar Express 予約サイト Yangon→Mandalay（2026-12-30発）",
+              "url": "https://shwemandalarexpress.com.mm/buses/Yangon/Mandalay?departureDate=2026-12-30&passenger=local&seat=1",
+              "checked": "2026-12-29",
+              "date": "2026-12-29"
+            }
+          ],
+          "status": "目安",
+          "checked": "2026-12-29",
+          "verification_status": "運行確認",
+          "ticket": {
+            "where_to_buy": null,
+            "how": null,
+            "advance_needed": null,
+            "notes": [
+              "切符の買い方は未確認です。"
+            ],
+            "source": []
+          },
+          "boarding_stops": [],
+          "verification_evidence": [
+            {
+              "name": "MMBusTicket「Yangon→Mandalay」（2026-12-30発の予約掲載）",
+              "url": "https://www.mmbusticket.com/main/search?sourceId=Yangon&destinationId=Mandalay&departureDate=2026-12-30&numberOfSeats=1&isForeigner=false&searchType=express",
+              "checked": "2026-12-29",
+              "date": "2026-12-29"
+            },
+            {
+              "name": "Shwe Mandalar Express 予約サイト Yangon→Mandalay（2026-12-30発）",
+              "url": "https://shwemandalarexpress.com.mm/buses/Yangon/Mandalay?departureDate=2026-12-30&passenger=local&seat=1",
+              "checked": "2026-12-29",
+              "date": "2026-12-29"
+            }
+          ]
+        }
+      ],
+      "tips": []
+    },
+    {
+      "from": "yangon",
+      "to": "bagan",
+      "both": false,
+      "flag": "new",
+      "options": [
+        {
+          "title": "高速バス（MMBusTicketとShwe Mandalarの掲載）",
+          "steps": [
+            {
+              "from": "ヤンゴン",
+              "to": "バガン",
+              "mode": "バス",
+              "fare": "40,000〜68,000チャット",
+              "time": "約9時間30分〜13時間",
+              "depart": null
+            }
+          ],
+          "fare": "40,000〜68,000チャット",
+          "time": "約9時間30分〜13時間",
+          "departure": "乗り場は便による",
+          "notes": [
+            "2026-12-30発のMMBusTicket掲載は4便。07:00 VIP 68,000チャット、約10時間30分。夕方の便は40,000〜45,000チャット。会社は Doe Shwe Myo Taw、Shwe Mandalar Express、Shwe Sin Set Kyar 1、Ye Thu Aung。",
+            "同じ日のShwe Mandalar Express公式予約にも、07:00発 63,000〜68,000チャット、19:00発 46,000〜51,000チャットがあります。",
+            "ヤンゴン〜バガンの列車の運休表示は外していません。",
+            "多くの便に「Foreigner Not Allowed（外国人不可）」や国民登録証（NRC）の表示があります。便ごとに確認してください。"
+          ],
+          "caution": "多くの便に「Foreigner Not Allowed（外国人不可）」や国民登録証（NRC）の表示があります。便ごとに確認してください。",
+          "sources": [
+            {
+              "name": "MMBusTicket「Yangon→Bagan/Nyaung-U」（2026-12-30発の予約掲載）",
+              "url": "https://www.mmbusticket.com/main/search?sourceId=Yangon&destinationId=Bagan/Nyaung-U&departureDate=2026-12-30&numberOfSeats=1&isForeigner=false&searchType=express",
+              "checked": "2026-12-29",
+              "date": "2026-12-29"
+            },
+            {
+              "name": "Shwe Mandalar Express 予約サイト Yangon→Bagan~Nyaung-U（2026-12-30発）",
+              "url": "https://shwemandalarexpress.com.mm/buses/Yangon/Bagan~Nyaung-U?departureDate=2026-12-30&passenger=local&seat=1",
+              "checked": "2026-12-29",
+              "date": "2026-12-29"
+            }
+          ],
+          "status": "目安",
+          "checked": "2026-12-29",
+          "verification_status": "運行確認",
+          "ticket": {
+            "where_to_buy": null,
+            "how": null,
+            "advance_needed": null,
+            "notes": [
+              "切符の買い方は未確認です。"
+            ],
+            "source": []
+          },
+          "boarding_stops": [],
+          "verification_evidence": [
+            {
+              "name": "MMBusTicket「Yangon→Bagan/Nyaung-U」（2026-12-30発の予約掲載）",
+              "url": "https://www.mmbusticket.com/main/search?sourceId=Yangon&destinationId=Bagan/Nyaung-U&departureDate=2026-12-30&numberOfSeats=1&isForeigner=false&searchType=express",
+              "checked": "2026-12-29",
+              "date": "2026-12-29"
+            },
+            {
+              "name": "Shwe Mandalar Express 予約サイト Yangon→Bagan~Nyaung-U（2026-12-30発）",
+              "url": "https://shwemandalarexpress.com.mm/buses/Yangon/Bagan~Nyaung-U?departureDate=2026-12-30&passenger=local&seat=1",
+              "checked": "2026-12-29",
+              "date": "2026-12-29"
+            }
+          ]
+        }
+      ],
+      "tips": []
+    },
+    {
+      "from": "yangon",
+      "to": "pakokku",
+      "both": false,
+      "flag": "new",
+      "options": [
+        {
+          "title": "高速バス（MMBusTicketとShwe Mandalarの掲載）",
+          "steps": [
+            {
+              "from": "ヤンゴン",
+              "to": "パコック",
+              "mode": "バス",
+              "fare": "40,000〜70,000チャット",
+              "time": "約10時間30分〜15時間",
+              "depart": null
+            }
+          ],
+          "fare": "40,000〜70,000チャット",
+          "time": "約10時間30分〜15時間",
+          "departure": "乗り場は便による",
+          "notes": [
+            "2026-12-30発のMMBusTicket掲載は6便。料金40,000〜70,000チャット。",
+            "同じ日のShwe Mandalar Express公式予約にも、07:00発 65,000〜70,000チャット、19:00発 47,000〜52,000チャットがあります。",
+            "多くの便に「Foreigner Not Allowed（外国人不可）」や国民登録証（NRC）の表示があります。便ごとに確認してください。"
+          ],
+          "caution": "多くの便に「Foreigner Not Allowed（外国人不可）」や国民登録証（NRC）の表示があります。便ごとに確認してください。",
+          "sources": [
+            {
+              "name": "MMBusTicket「Yangon→Pakokku」（2026-12-30発の予約掲載）",
+              "url": "https://www.mmbusticket.com/main/search?sourceId=Yangon&destinationId=Pakokku&departureDate=2026-12-30&numberOfSeats=1&isForeigner=false&searchType=express",
+              "checked": "2026-12-29",
+              "date": "2026-12-29"
+            },
+            {
+              "name": "Shwe Mandalar Express 予約サイト Yangon→Pakokku（2026-12-30発）",
+              "url": "https://shwemandalarexpress.com.mm/buses/Yangon/Pakokku?departureDate=2026-12-30&passenger=local&seat=1",
+              "checked": "2026-12-29",
+              "date": "2026-12-29"
+            }
+          ],
+          "status": "目安",
+          "checked": "2026-12-29",
+          "verification_status": "運行確認",
+          "ticket": {
+            "where_to_buy": null,
+            "how": null,
+            "advance_needed": null,
+            "notes": [
+              "切符の買い方は未確認です。"
+            ],
+            "source": []
+          },
+          "boarding_stops": [],
+          "verification_evidence": [
+            {
+              "name": "MMBusTicket「Yangon→Pakokku」（2026-12-30発の予約掲載）",
+              "url": "https://www.mmbusticket.com/main/search?sourceId=Yangon&destinationId=Pakokku&departureDate=2026-12-30&numberOfSeats=1&isForeigner=false&searchType=express",
+              "checked": "2026-12-29",
+              "date": "2026-12-29"
+            },
+            {
+              "name": "Shwe Mandalar Express 予約サイト Yangon→Pakokku（2026-12-30発）",
+              "url": "https://shwemandalarexpress.com.mm/buses/Yangon/Pakokku?departureDate=2026-12-30&passenger=local&seat=1",
+              "checked": "2026-12-29",
+              "date": "2026-12-29"
+            }
+          ]
+        }
+      ],
+      "tips": []
+    },
+    {
+      "from": "yangon",
+      "to": "monywa",
+      "both": false,
+      "flag": "new",
+      "options": [
+        {
+          "title": "高速バス（MMBusTicketとShwe Mandalarの掲載）",
+          "steps": [
+            {
+              "from": "ヤンゴン",
+              "to": "モンユワ",
+              "mode": "バス",
+              "fare": "50,000〜75,000チャット",
+              "time": "約14〜17時間",
+              "depart": null
+            }
+          ],
+          "fare": "50,000〜75,000チャット",
+          "time": "約14〜17時間",
+          "departure": "乗り場は便による",
+          "notes": [
+            "2026-12-30発のMMBusTicket掲載は11便。料金55,000〜75,000チャット。",
+            "同じ日のShwe Mandalar Express公式予約にも、17:00発 50,000〜55,000チャットがあります。",
+            "多くの便に「Foreigner Not Allowed（外国人不可）」や国民登録証（NRC）の表示があります。便ごとに確認してください。"
+          ],
+          "caution": "多くの便に「Foreigner Not Allowed（外国人不可）」や国民登録証（NRC）の表示があります。便ごとに確認してください。",
+          "sources": [
+            {
+              "name": "MMBusTicket「Yangon→Monywa」（2026-12-30発の予約掲載）",
+              "url": "https://www.mmbusticket.com/main/search?sourceId=Yangon&destinationId=Monywa&departureDate=2026-12-30&numberOfSeats=1&isForeigner=false&searchType=express",
+              "checked": "2026-12-29",
+              "date": "2026-12-29"
+            },
+            {
+              "name": "Shwe Mandalar Express 予約サイト Yangon→Monywa（2026-12-30発）",
+              "url": "https://shwemandalarexpress.com.mm/buses/Yangon/Monywa?departureDate=2026-12-30&passenger=local&seat=1",
+              "checked": "2026-12-29",
+              "date": "2026-12-29"
+            }
+          ],
+          "status": "目安",
+          "checked": "2026-12-29",
+          "verification_status": "運行確認",
+          "ticket": {
+            "where_to_buy": null,
+            "how": null,
+            "advance_needed": null,
+            "notes": [
+              "切符の買い方は未確認です。"
+            ],
+            "source": []
+          },
+          "boarding_stops": [],
+          "verification_evidence": [
+            {
+              "name": "MMBusTicket「Yangon→Monywa」（2026-12-30発の予約掲載）",
+              "url": "https://www.mmbusticket.com/main/search?sourceId=Yangon&destinationId=Monywa&departureDate=2026-12-30&numberOfSeats=1&isForeigner=false&searchType=express",
+              "checked": "2026-12-29",
+              "date": "2026-12-29"
+            },
+            {
+              "name": "Shwe Mandalar Express 予約サイト Yangon→Monywa（2026-12-30発）",
+              "url": "https://shwemandalarexpress.com.mm/buses/Yangon/Monywa?departureDate=2026-12-30&passenger=local&seat=1",
+              "checked": "2026-12-29",
+              "date": "2026-12-29"
+            }
+          ]
+        }
+      ],
+      "tips": []
+    },
+    {
+      "from": "yangon",
+      "to": "naypyidaw",
+      "both": false,
+      "flag": "new",
+      "options": [
+        {
+          "title": "高速バス（MMBusTicketとShwe Mandalarの掲載）",
+          "steps": [
+            {
+              "from": "ヤンゴン",
+              "to": "ネピドー",
+              "mode": "バス",
+              "fare": "29,000〜45,000チャット（EVは80,000チャット以上）",
+              "time": "約5〜8時間（先へ続く便は長い）",
+              "depart": null
+            }
+          ],
+          "fare": "29,000〜45,000チャット（EVは80,000チャット以上）",
+          "time": "約5〜8時間（先へ続く便は長い）",
+          "departure": "乗り場は便による",
+          "notes": [
+            "2026-12-30発のMMBusTicket掲載は29便。行き先は Naypyitaw (Bawga)。料金は29,000〜45,000チャット、EVは80,000チャット以上。",
+            "同じ日のShwe Mandalar Express公式予約にも、08:00発と20:30発、40,000〜45,000チャットがあります。",
+            "以前のバス6,300チャット（2017年）は古い情報です。消していません。",
+            "多くの便に「Foreigner Not Allowed（外国人不可）」や国民登録証（NRC）の表示があります。便ごとに確認してください。"
+          ],
+          "caution": "多くの便に「Foreigner Not Allowed（外国人不可）」や国民登録証（NRC）の表示があります。便ごとに確認してください。",
+          "sources": [
+            {
+              "name": "MMBusTicket「Yangon→Naypyitaw (Bawga)」（2026-12-30発の予約掲載）",
+              "url": "https://www.mmbusticket.com/main/search?sourceId=Yangon&destinationId=Naypyitaw (Bawga)&departureDate=2026-12-30&numberOfSeats=1&isForeigner=false&searchType=express",
+              "checked": "2026-12-29",
+              "date": "2026-12-29"
+            },
+            {
+              "name": "Shwe Mandalar Express 予約サイト Yangon→Naypyitaw(Bawga)（2026-12-30発）",
+              "url": "https://shwemandalarexpress.com.mm/buses/Yangon/Naypyitaw(Bawga)?departureDate=2026-12-30&passenger=local&seat=1",
+              "checked": "2026-12-29",
+              "date": "2026-12-29"
+            }
+          ],
+          "status": "目安",
+          "checked": "2026-12-29",
+          "verification_status": "運行確認",
+          "ticket": {
+            "where_to_buy": null,
+            "how": null,
+            "advance_needed": null,
+            "notes": [
+              "切符の買い方は未確認です。"
+            ],
+            "source": []
+          },
+          "boarding_stops": [],
+          "verification_evidence": [
+            {
+              "name": "MMBusTicket「Yangon→Naypyitaw (Bawga)」（2026-12-30発の予約掲載）",
+              "url": "https://www.mmbusticket.com/main/search?sourceId=Yangon&destinationId=Naypyitaw (Bawga)&departureDate=2026-12-30&numberOfSeats=1&isForeigner=false&searchType=express",
+              "checked": "2026-12-29",
+              "date": "2026-12-29"
+            },
+            {
+              "name": "Shwe Mandalar Express 予約サイト Yangon→Naypyitaw(Bawga)（2026-12-30発）",
+              "url": "https://shwemandalarexpress.com.mm/buses/Yangon/Naypyitaw(Bawga)?departureDate=2026-12-30&passenger=local&seat=1",
+              "checked": "2026-12-29",
+              "date": "2026-12-29"
+            }
+          ]
+        }
+      ],
+      "tips": []
+    },
+    {
+      "from": "yangon",
+      "to": "kyaukpadaung",
+      "both": false,
+      "flag": "new",
+      "options": [
+        {
+          "title": "高速バス（MMBusTicketとShwe Mandalarの掲載）",
+          "steps": [
+            {
+              "from": "ヤンゴン",
+              "to": "チャウパダウン",
+              "mode": "バス",
+              "fare": "40,000〜66,000チャット",
+              "time": "約9時間30分〜15時間",
+              "depart": null
+            }
+          ],
+          "fare": "40,000〜66,000チャット",
+          "time": "約9時間30分〜15時間",
+          "departure": "乗り場は便による",
+          "notes": [
+            "2026-12-30発のMMBusTicket掲載は12便。料金40,000〜66,000チャット。バガンやイェナンジャウン方面へ続く便があります。",
+            "同じ日のShwe Mandalar Express公式予約にも、07:00発 61,000〜66,000チャット、19:00発 45,000〜50,000チャットがあります。",
+            "多くの便に「Foreigner Not Allowed（外国人不可）」や国民登録証（NRC）の表示があります。便ごとに確認してください。"
+          ],
+          "caution": "多くの便に「Foreigner Not Allowed（外国人不可）」や国民登録証（NRC）の表示があります。便ごとに確認してください。",
+          "sources": [
+            {
+              "name": "MMBusTicket「Yangon→Kyaukpadaung」（2026-12-30発の予約掲載）",
+              "url": "https://www.mmbusticket.com/main/search?sourceId=Yangon&destinationId=Kyaukpadaung&departureDate=2026-12-30&numberOfSeats=1&isForeigner=false&searchType=express",
+              "checked": "2026-12-29",
+              "date": "2026-12-29"
+            },
+            {
+              "name": "Shwe Mandalar Express 予約サイト Yangon→Kyaukpadaung（2026-12-30発）",
+              "url": "https://shwemandalarexpress.com.mm/buses/Yangon/Kyaukpadaung?departureDate=2026-12-30&passenger=local&seat=1",
+              "checked": "2026-12-29",
+              "date": "2026-12-29"
+            }
+          ],
+          "status": "目安",
+          "checked": "2026-12-29",
+          "verification_status": "運行確認",
+          "ticket": {
+            "where_to_buy": null,
+            "how": null,
+            "advance_needed": null,
+            "notes": [
+              "切符の買い方は未確認です。"
+            ],
+            "source": []
+          },
+          "boarding_stops": [],
+          "verification_evidence": [
+            {
+              "name": "MMBusTicket「Yangon→Kyaukpadaung」（2026-12-30発の予約掲載）",
+              "url": "https://www.mmbusticket.com/main/search?sourceId=Yangon&destinationId=Kyaukpadaung&departureDate=2026-12-30&numberOfSeats=1&isForeigner=false&searchType=express",
+              "checked": "2026-12-29",
+              "date": "2026-12-29"
+            },
+            {
+              "name": "Shwe Mandalar Express 予約サイト Yangon→Kyaukpadaung（2026-12-30発）",
+              "url": "https://shwemandalarexpress.com.mm/buses/Yangon/Kyaukpadaung?departureDate=2026-12-30&passenger=local&seat=1",
+              "checked": "2026-12-29",
+              "date": "2026-12-29"
+            }
+          ]
+        }
+      ],
+      "tips": []
+    },
+    {
+      "from": "yangon",
+      "to": "taunggyi",
+      "both": false,
+      "flag": "new",
+      "options": [
+        {
+          "title": "高速バス（MMBusTicketとShwe Mandalarの掲載）",
+          "steps": [
+            {
+              "from": "ヤンゴン",
+              "to": "タウンジー",
+              "mode": "バス",
+              "fare": "50,000〜55,000チャット（Shwe MandalarのVIPは70,000〜75,000チャット）",
+              "time": "約11時間30分〜16時間",
+              "depart": null
+            }
+          ],
+          "fare": "50,000〜55,000チャット（Shwe MandalarのVIPは70,000〜75,000チャット）",
+          "time": "約11時間30分〜16時間",
+          "departure": "乗り場は便による",
+          "notes": [
+            "2026-12-30発のMMBusTicket掲載は7便。多くは50,000チャット。カロー、アウンバン、ヘーホー経由です。",
+            "同じ日のShwe Mandalar Express公式予約にも、19:00発VIP 70,000〜75,000チャットがあります（満席表示）。",
+            "多くの便に「Foreigner Not Allowed（外国人不可）」や国民登録証（NRC）の表示があります。便ごとに確認してください。"
+          ],
+          "caution": "多くの便に「Foreigner Not Allowed（外国人不可）」や国民登録証（NRC）の表示があります。便ごとに確認してください。",
+          "sources": [
+            {
+              "name": "MMBusTicket「Yangon→Taunggyi」（2026-12-30発の予約掲載）",
+              "url": "https://www.mmbusticket.com/main/search?sourceId=Yangon&destinationId=Taunggyi&departureDate=2026-12-30&numberOfSeats=1&isForeigner=false&searchType=express",
+              "checked": "2026-12-29",
+              "date": "2026-12-29"
+            },
+            {
+              "name": "Shwe Mandalar Express 予約サイト Yangon→Taunggyi（2026-12-30発）",
+              "url": "https://shwemandalarexpress.com.mm/buses/Yangon/Taunggyi?departureDate=2026-12-30&passenger=local&seat=1",
+              "checked": "2026-12-29",
+              "date": "2026-12-29"
+            }
+          ],
+          "status": "目安",
+          "checked": "2026-12-29",
+          "verification_status": "運行確認",
+          "ticket": {
+            "where_to_buy": null,
+            "how": null,
+            "advance_needed": null,
+            "notes": [
+              "切符の買い方は未確認です。"
+            ],
+            "source": []
+          },
+          "boarding_stops": [],
+          "verification_evidence": [
+            {
+              "name": "MMBusTicket「Yangon→Taunggyi」（2026-12-30発の予約掲載）",
+              "url": "https://www.mmbusticket.com/main/search?sourceId=Yangon&destinationId=Taunggyi&departureDate=2026-12-30&numberOfSeats=1&isForeigner=false&searchType=express",
+              "checked": "2026-12-29",
+              "date": "2026-12-29"
+            },
+            {
+              "name": "Shwe Mandalar Express 予約サイト Yangon→Taunggyi（2026-12-30発）",
+              "url": "https://shwemandalarexpress.com.mm/buses/Yangon/Taunggyi?departureDate=2026-12-30&passenger=local&seat=1",
+              "checked": "2026-12-29",
+              "date": "2026-12-29"
+            }
+          ]
+        }
+      ],
+      "tips": []
+    },
+    {
+      "from": "yangon",
+      "to": "pyin_oo_lwin",
+      "both": false,
+      "flag": "new",
+      "options": [
+        {
+          "title": "高速バス（MMBusTicketとShwe Mandalarの掲載）",
+          "steps": [
+            {
+              "from": "ヤンゴン",
+              "to": "ピンウールィン",
+              "mode": "バス",
+              "fare": "45,000〜80,000チャット",
+              "time": "掲載により異なる",
+              "depart": null
+            }
+          ],
+          "fare": "45,000〜80,000チャット",
+          "time": "掲載により異なる",
+          "departure": "乗り場は便による",
+          "notes": [
+            "2026-12-30発のMMBusTicketにピンウールィン行きの掲載があります。",
+            "同じ日のShwe Mandalar Express公式予約にも、07:30発 75,000〜80,000チャット、18:00発 50,000〜55,000チャットがあります。",
+            "多くの便に「Foreigner Not Allowed（外国人不可）」や国民登録証（NRC）の表示があります。便ごとに確認してください。"
+          ],
+          "caution": "多くの便に「Foreigner Not Allowed（外国人不可）」や国民登録証（NRC）の表示があります。便ごとに確認してください。",
+          "sources": [
+            {
+              "name": "MMBusTicket「Yangon→Pyin Oo Lwin」（2026-12-30発の予約掲載）",
+              "url": "https://www.mmbusticket.com/main/search?sourceId=Yangon&destinationId=Pyin Oo Lwin&departureDate=2026-12-30&numberOfSeats=1&isForeigner=false&searchType=express",
+              "checked": "2026-12-29",
+              "date": "2026-12-29"
+            },
+            {
+              "name": "Shwe Mandalar Express 予約サイト Yangon→PyinOoLwin（2026-12-30発）",
+              "url": "https://shwemandalarexpress.com.mm/buses/Yangon/PyinOoLwin?departureDate=2026-12-30&passenger=local&seat=1",
+              "checked": "2026-12-29",
+              "date": "2026-12-29"
+            }
+          ],
+          "status": "目安",
+          "checked": "2026-12-29",
+          "verification_status": "運行確認",
+          "ticket": {
+            "where_to_buy": null,
+            "how": null,
+            "advance_needed": null,
+            "notes": [
+              "切符の買い方は未確認です。"
+            ],
+            "source": []
+          },
+          "boarding_stops": [],
+          "verification_evidence": [
+            {
+              "name": "MMBusTicket「Yangon→Pyin Oo Lwin」（2026-12-30発の予約掲載）",
+              "url": "https://www.mmbusticket.com/main/search?sourceId=Yangon&destinationId=Pyin Oo Lwin&departureDate=2026-12-30&numberOfSeats=1&isForeigner=false&searchType=express",
+              "checked": "2026-12-29",
+              "date": "2026-12-29"
+            },
+            {
+              "name": "Shwe Mandalar Express 予約サイト Yangon→PyinOoLwin（2026-12-30発）",
+              "url": "https://shwemandalarexpress.com.mm/buses/Yangon/PyinOoLwin?departureDate=2026-12-30&passenger=local&seat=1",
+              "checked": "2026-12-29",
+              "date": "2026-12-29"
+            }
+          ]
+        }
+      ],
+      "tips": []
+    },
+    {
+      "from": "yangon",
+      "to": "mawlamyine",
+      "both": false,
+      "flag": "new",
+      "options": [
+        {
+          "title": "高速バス（MMBusTicketの掲載・複数社）",
+          "steps": [
+            {
+              "from": "ヤンゴン",
+              "to": "モーラミャイン",
+              "mode": "バス",
+              "fare": "28,000〜43,000チャット",
+              "time": "約6時間30分〜8時間30分（長い表示の便あり）",
+              "depart": null
+            }
+          ],
+          "fare": "28,000〜43,000チャット",
+          "time": "約6時間30分〜8時間30分（長い表示の便あり）",
+          "departure": "乗り場は便による",
+          "notes": [
+            "2026-12-30発のMMBusTicket掲載は13便。料金28,000〜43,000チャット。会社は Golden Mandalay、Mandalar Minn、New Way、Shwe Ohe、Shwe Sin Set Kyar 1、Shwe Thanlwin、Yar Zar Min。",
+            "Shwe Mandalar公式のモーラミャイン検索はトップページへ戻り、便は確認できませんでした。出典は1つなので不明です。",
+            "新しいエアコン列車の運行確認は、そのまま残しています。"
+          ],
+          "caution": null,
+          "sources": [
+            {
+              "name": "MMBusTicket「Yangon→Mawlamyine」（2026-12-30発の予約掲載）",
+              "url": "https://www.mmbusticket.com/main/search?sourceId=Yangon&destinationId=Mawlamyine&departureDate=2026-12-30&numberOfSeats=1&isForeigner=false&searchType=express",
+              "checked": "2026-12-29",
+              "date": "2026-12-29"
+            }
+          ],
+          "status": "目安",
+          "checked": "2026-12-29",
+          "verification_status": "不明",
+          "ticket": {
+            "where_to_buy": null,
+            "how": null,
+            "advance_needed": null,
+            "notes": [
+              "切符の買い方は未確認です。"
+            ],
+            "source": []
+          },
+          "boarding_stops": [],
+          "verification_evidence": [
+            {
+              "name": "MMBusTicket「Yangon→Mawlamyine」（2026-12-30発の予約掲載）",
+              "url": "https://www.mmbusticket.com/main/search?sourceId=Yangon&destinationId=Mawlamyine&departureDate=2026-12-30&numberOfSeats=1&isForeigner=false&searchType=express",
+              "checked": "2026-12-29",
+              "date": "2026-12-29"
+            }
+          ]
+        }
+      ],
+      "tips": []
+    },
+    {
+      "from": "yangon",
+      "to": "myanaung",
+      "both": false,
+      "flag": "new",
+      "options": [
+        {
+          "title": "高速バス（MMBusTicketの掲載・Ayar Thitsar）",
+          "steps": [
+            {
+              "from": "ヤンゴン",
+              "to": "ミャナウン",
+              "mode": "バス",
+              "fare": "40,000チャット",
+              "time": "約10時間（16:00発は約15時間30分）",
+              "depart": null
+            }
+          ],
+          "fare": "40,000チャット",
+          "time": "約10時間（16:00発は約15時間30分）",
+          "departure": "乗り場は便による",
+          "notes": [
+            "2026-12-30発の掲載は6便、Ayar Thitsar、40,000チャット。",
+            "出典は1つなので不明です。"
+          ],
+          "caution": null,
+          "sources": [
+            {
+              "name": "MMBusTicket「Yangon→Myanaung」（2026-12-30発の予約掲載）",
+              "url": "https://www.mmbusticket.com/main/search?sourceId=Yangon&destinationId=Myanaung&departureDate=2026-12-30&numberOfSeats=1&isForeigner=false&searchType=express",
+              "checked": "2026-12-29",
+              "date": "2026-12-29"
+            }
+          ],
+          "status": "目安",
+          "checked": "2026-12-29",
+          "verification_status": "不明",
+          "ticket": {
+            "where_to_buy": null,
+            "how": null,
+            "advance_needed": null,
+            "notes": [
+              "切符の買い方は未確認です。"
+            ],
+            "source": []
+          },
+          "boarding_stops": [],
+          "verification_evidence": [
+            {
+              "name": "MMBusTicket「Yangon→Myanaung」（2026-12-30発の予約掲載）",
+              "url": "https://www.mmbusticket.com/main/search?sourceId=Yangon&destinationId=Myanaung&departureDate=2026-12-30&numberOfSeats=1&isForeigner=false&searchType=express",
+              "checked": "2026-12-29",
+              "date": "2026-12-29"
+            }
+          ]
+        }
+      ],
+      "tips": []
+    },
+    {
+      "from": "yangon",
+      "to": "pathein",
+      "both": false,
+      "flag": "new",
+      "options": [
+        {
+          "title": "EV相乗り（MMBusTicketの掲載）",
+          "steps": [
+            {
+              "from": "ヤンゴン",
+              "to": "パテイン",
+              "mode": "バス",
+              "fare": "100,000チャット",
+              "time": "約6時間",
+              "depart": null
+            }
+          ],
+          "fare": "100,000チャット",
+          "time": "約6時間",
+          "departure": "乗り場は便による",
+          "notes": [
+            "2026-12-30発の掲載は2便。05:00 MMBusTicket Official Partner の EV Ride Share、100,000チャット、約6時間。",
+            "普通のバス料金ではありません。以前のバス約6,000チャットとは別です。",
+            "出典は1つなので不明です。"
+          ],
+          "caution": null,
+          "sources": [
+            {
+              "name": "MMBusTicket「Yangon→Pathein」（2026-12-30発の予約掲載）",
+              "url": "https://www.mmbusticket.com/main/search?sourceId=Yangon&destinationId=Pathein&departureDate=2026-12-30&numberOfSeats=1&isForeigner=false&searchType=express",
+              "checked": "2026-12-29",
+              "date": "2026-12-29"
+            }
+          ],
+          "status": "目安",
+          "checked": "2026-12-29",
+          "verification_status": "不明",
+          "ticket": {
+            "where_to_buy": null,
+            "how": null,
+            "advance_needed": null,
+            "notes": [
+              "切符の買い方は未確認です。"
+            ],
+            "source": []
+          },
+          "boarding_stops": [],
+          "verification_evidence": [
+            {
+              "name": "MMBusTicket「Yangon→Pathein」（2026-12-30発の予約掲載）",
+              "url": "https://www.mmbusticket.com/main/search?sourceId=Yangon&destinationId=Pathein&departureDate=2026-12-30&numberOfSeats=1&isForeigner=false&searchType=express",
+              "checked": "2026-12-29",
+              "date": "2026-12-29"
+            }
+          ]
+        }
+      ],
+      "tips": []
+    },
+    {
+      "from": "yangon",
+      "to": "ngwe_saung",
+      "both": false,
+      "flag": "new",
+      "options": [
+        {
+          "title": "EV相乗り（MMBusTicketの掲載）",
+          "steps": [
+            {
+              "from": "ヤンゴン",
+              "to": "グエサウンビーチ",
+              "mode": "バス",
+              "fare": "100,000チャット",
+              "time": "約6時間",
+              "depart": null
+            }
+          ],
+          "fare": "100,000チャット",
+          "time": "約6時間",
+          "departure": "乗り場は便による",
+          "notes": [
+            "2026-12-30発の掲載は1便。05:00 EV Ride Share、100,000チャット、約6時間。",
+            "以前の直通バス10,000〜12,000チャットとは料金が大きく違います。",
+            "出典は1つなので不明です。"
+          ],
+          "caution": null,
+          "sources": [
+            {
+              "name": "MMBusTicket「Yangon→Ngwe Saung」（2026-12-30発の予約掲載）",
+              "url": "https://www.mmbusticket.com/main/search?sourceId=Yangon&destinationId=Ngwe Saung&departureDate=2026-12-30&numberOfSeats=1&isForeigner=false&searchType=express",
+              "checked": "2026-12-29",
+              "date": "2026-12-29"
+            }
+          ],
+          "status": "目安",
+          "checked": "2026-12-29",
+          "verification_status": "不明",
+          "ticket": {
+            "where_to_buy": null,
+            "how": null,
+            "advance_needed": null,
+            "notes": [
+              "切符の買い方は未確認です。"
+            ],
+            "source": []
+          },
+          "boarding_stops": [],
+          "verification_evidence": [
+            {
+              "name": "MMBusTicket「Yangon→Ngwe Saung」（2026-12-30発の予約掲載）",
+              "url": "https://www.mmbusticket.com/main/search?sourceId=Yangon&destinationId=Ngwe Saung&departureDate=2026-12-30&numberOfSeats=1&isForeigner=false&searchType=express",
+              "checked": "2026-12-29",
+              "date": "2026-12-29"
+            }
+          ]
+        }
+      ],
+      "tips": []
+    },
+    {
+      "from": "yangon",
+      "to": "chaung_tha",
+      "both": false,
+      "flag": "new",
+      "options": [
+        {
+          "title": "EV相乗り（MMBusTicketの掲載）",
+          "steps": [
+            {
+              "from": "ヤンゴン",
+              "to": "チャウタービーチ",
+              "mode": "バス",
+              "fare": "100,000チャット",
+              "time": "約6時間30分",
+              "depart": null
+            }
+          ],
+          "fare": "100,000チャット",
+          "time": "約6時間30分",
+          "departure": "乗り場は便による",
+          "notes": [
+            "2026-12-30発の掲載は1便。05:00 EV Ride Share、100,000チャット、約6時間30分。経路はパテイン経由。",
+            "以前の直通バス約8,000チャットとは料金が大きく違います。",
+            "出典は1つなので不明です。"
+          ],
+          "caution": null,
+          "sources": [
+            {
+              "name": "MMBusTicket「Yangon→Chaung Thar」（2026-12-30発の予約掲載）",
+              "url": "https://www.mmbusticket.com/main/search?sourceId=Yangon&destinationId=Chaung Thar&departureDate=2026-12-30&numberOfSeats=1&isForeigner=false&searchType=express",
+              "checked": "2026-12-29",
+              "date": "2026-12-29"
+            }
+          ],
+          "status": "目安",
+          "checked": "2026-12-29",
+          "verification_status": "不明",
+          "ticket": {
+            "where_to_buy": null,
+            "how": null,
+            "advance_needed": null,
+            "notes": [
+              "切符の買い方は未確認です。"
+            ],
+            "source": []
+          },
+          "boarding_stops": [],
+          "verification_evidence": [
+            {
+              "name": "MMBusTicket「Yangon→Chaung Thar」（2026-12-30発の予約掲載）",
+              "url": "https://www.mmbusticket.com/main/search?sourceId=Yangon&destinationId=Chaung Thar&departureDate=2026-12-30&numberOfSeats=1&isForeigner=false&searchType=express",
+              "checked": "2026-12-29",
+              "date": "2026-12-29"
+            }
+          ]
+        }
+      ],
+      "tips": []
+    }
+  ],
+  "corrections_to_existing": [],
+  "verification_log": [],
+  "common_problems": [],
+  "option_updates": [],
+  "route_phone_updates": [
+    {
+      "from": "yangon",
+      "to": "mandalay",
+      "phones": [
+        {
+          "operator": "Shwe Mandalar Express",
+          "label": "公式サイトの連絡先",
+          "phone": "09765461126",
+          "tel": "+959765461126",
+          "source": {
+            "name": "Shwe Mandalar Express 公式サイト",
+            "url": "https://shwemandalarexpress.com.mm/",
+            "checked": "2026-12-29",
+            "date": "2026-12-29"
+          },
+          "checked": "2026-12-29"
+        },
+        {
+          "operator": "Shwe Mandalar Express",
+          "label": "公式サイトの連絡先",
+          "phone": "09760410430",
+          "tel": "+959760410430",
+          "source": {
+            "name": "Shwe Mandalar Express 公式サイト",
+            "url": "https://shwemandalarexpress.com.mm/",
+            "checked": "2026-12-29",
+            "date": "2026-12-29"
+          },
+          "checked": "2026-12-29"
+        }
+      ]
+    },
+    {
+      "from": "yangon",
+      "to": "bagan",
+      "phones": [
+        {
+          "operator": "Shwe Mandalar Express",
+          "label": "公式サイトの連絡先",
+          "phone": "09765461126",
+          "tel": "+959765461126",
+          "source": {
+            "name": "Shwe Mandalar Express 公式サイト",
+            "url": "https://shwemandalarexpress.com.mm/",
+            "checked": "2026-12-29",
+            "date": "2026-12-29"
+          },
+          "checked": "2026-12-29"
+        },
+        {
+          "operator": "Shwe Mandalar Express",
+          "label": "公式サイトの連絡先",
+          "phone": "09760410430",
+          "tel": "+959760410430",
+          "source": {
+            "name": "Shwe Mandalar Express 公式サイト",
+            "url": "https://shwemandalarexpress.com.mm/",
+            "checked": "2026-12-29",
+            "date": "2026-12-29"
+          },
+          "checked": "2026-12-29"
+        }
+      ]
+    },
+    {
+      "from": "yangon",
+      "to": "pakokku",
+      "phones": [
+        {
+          "operator": "Shwe Mandalar Express",
+          "label": "公式サイトの連絡先",
+          "phone": "09765461126",
+          "tel": "+959765461126",
+          "source": {
+            "name": "Shwe Mandalar Express 公式サイト",
+            "url": "https://shwemandalarexpress.com.mm/",
+            "checked": "2026-12-29",
+            "date": "2026-12-29"
+          },
+          "checked": "2026-12-29"
+        },
+        {
+          "operator": "Shwe Mandalar Express",
+          "label": "公式サイトの連絡先",
+          "phone": "09760410430",
+          "tel": "+959760410430",
+          "source": {
+            "name": "Shwe Mandalar Express 公式サイト",
+            "url": "https://shwemandalarexpress.com.mm/",
+            "checked": "2026-12-29",
+            "date": "2026-12-29"
+          },
+          "checked": "2026-12-29"
+        }
+      ]
+    },
+    {
+      "from": "yangon",
+      "to": "monywa",
+      "phones": [
+        {
+          "operator": "Shwe Mandalar Express",
+          "label": "公式サイトの連絡先",
+          "phone": "09765461126",
+          "tel": "+959765461126",
+          "source": {
+            "name": "Shwe Mandalar Express 公式サイト",
+            "url": "https://shwemandalarexpress.com.mm/",
+            "checked": "2026-12-29",
+            "date": "2026-12-29"
+          },
+          "checked": "2026-12-29"
+        },
+        {
+          "operator": "Shwe Mandalar Express",
+          "label": "公式サイトの連絡先",
+          "phone": "09760410430",
+          "tel": "+959760410430",
+          "source": {
+            "name": "Shwe Mandalar Express 公式サイト",
+            "url": "https://shwemandalarexpress.com.mm/",
+            "checked": "2026-12-29",
+            "date": "2026-12-29"
+          },
+          "checked": "2026-12-29"
+        }
+      ]
+    },
+    {
+      "from": "yangon",
+      "to": "naypyidaw",
+      "phones": [
+        {
+          "operator": "Shwe Mandalar Express",
+          "label": "公式サイトの連絡先",
+          "phone": "09765461126",
+          "tel": "+959765461126",
+          "source": {
+            "name": "Shwe Mandalar Express 公式サイト",
+            "url": "https://shwemandalarexpress.com.mm/",
+            "checked": "2026-12-29",
+            "date": "2026-12-29"
+          },
+          "checked": "2026-12-29"
+        },
+        {
+          "operator": "Shwe Mandalar Express",
+          "label": "公式サイトの連絡先",
+          "phone": "09760410430",
+          "tel": "+959760410430",
+          "source": {
+            "name": "Shwe Mandalar Express 公式サイト",
+            "url": "https://shwemandalarexpress.com.mm/",
+            "checked": "2026-12-29",
+            "date": "2026-12-29"
+          },
+          "checked": "2026-12-29"
+        }
+      ]
+    },
+    {
+      "from": "yangon",
+      "to": "kyaukpadaung",
+      "phones": [
+        {
+          "operator": "Shwe Mandalar Express",
+          "label": "公式サイトの連絡先",
+          "phone": "09765461126",
+          "tel": "+959765461126",
+          "source": {
+            "name": "Shwe Mandalar Express 公式サイト",
+            "url": "https://shwemandalarexpress.com.mm/",
+            "checked": "2026-12-29",
+            "date": "2026-12-29"
+          },
+          "checked": "2026-12-29"
+        },
+        {
+          "operator": "Shwe Mandalar Express",
+          "label": "公式サイトの連絡先",
+          "phone": "09760410430",
+          "tel": "+959760410430",
+          "source": {
+            "name": "Shwe Mandalar Express 公式サイト",
+            "url": "https://shwemandalarexpress.com.mm/",
+            "checked": "2026-12-29",
+            "date": "2026-12-29"
+          },
+          "checked": "2026-12-29"
+        }
+      ]
+    },
+    {
+      "from": "yangon",
+      "to": "taunggyi",
+      "phones": [
+        {
+          "operator": "Shwe Mandalar Express",
+          "label": "公式サイトの連絡先",
+          "phone": "09765461126",
+          "tel": "+959765461126",
+          "source": {
+            "name": "Shwe Mandalar Express 公式サイト",
+            "url": "https://shwemandalarexpress.com.mm/",
+            "checked": "2026-12-29",
+            "date": "2026-12-29"
+          },
+          "checked": "2026-12-29"
+        },
+        {
+          "operator": "Shwe Mandalar Express",
+          "label": "公式サイトの連絡先",
+          "phone": "09760410430",
+          "tel": "+959760410430",
+          "source": {
+            "name": "Shwe Mandalar Express 公式サイト",
+            "url": "https://shwemandalarexpress.com.mm/",
+            "checked": "2026-12-29",
+            "date": "2026-12-29"
+          },
+          "checked": "2026-12-29"
+        }
+      ]
+    },
+    {
+      "from": "yangon",
+      "to": "pyin_oo_lwin",
+      "phones": [
+        {
+          "operator": "Shwe Mandalar Express",
+          "label": "公式サイトの連絡先",
+          "phone": "09765461126",
+          "tel": "+959765461126",
+          "source": {
+            "name": "Shwe Mandalar Express 公式サイト",
+            "url": "https://shwemandalarexpress.com.mm/",
+            "checked": "2026-12-29",
+            "date": "2026-12-29"
+          },
+          "checked": "2026-12-29"
+        },
+        {
+          "operator": "Shwe Mandalar Express",
+          "label": "公式サイトの連絡先",
+          "phone": "09760410430",
+          "tel": "+959760410430",
+          "source": {
+            "name": "Shwe Mandalar Express 公式サイト",
+            "url": "https://shwemandalarexpress.com.mm/",
+            "checked": "2026-12-29",
+            "date": "2026-12-29"
+          },
+          "checked": "2026-12-29"
+        }
+      ]
+    }
+  ]
+}
