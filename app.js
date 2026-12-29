@@ -132,7 +132,7 @@
       var st = x.stop;
       var m = L.marker([st.lat, st.lng], {
         title: st.name,
-        icon: L.divIcon({ className: "", html: '<div class="stop-pin">🚏</div>', iconSize: [26, 26], iconAnchor: [13, 13] })
+        icon: L.divIcon({ className: "", html: '<div class="stop-pin">🚏</div>', iconSize: [36, 36], iconAnchor: [18, 18] })
       }).addTo(map);
       m.bindPopup("<b>" + esc(st.name) + "</b><br>" + esc(nameOf(x.leg[0])) + " → " + esc(nameOf(x.leg[1])) + "（" + esc(x.title) + "）<br><a href=\"" + esc(gmapsDir(null, null, st)) + "\" target=\"_blank\" rel=\"noopener\">Googleマップで見る</a>");
       stopMarkers.push(m);
@@ -150,7 +150,7 @@
   function nearestHtml(id) {
     var list = routeStops(id);
     if (!list.length) return "";
-    return '<div class="nearest"><button type="button" class="btn" id="nearBtn" data-dest="' + esc(id) + '">📍 今いる場所から近い乗り場</button><div id="nearOut"></div></div>';
+    return '<div class="nearest"><button type="button" class="btn" id="nearBtn" data-dest="' + esc(id) + '">📍 今いる場所から近い乗り場</button><p class="small">押すと、スマホが現在地を使ってよいか聞いてきます。「許可」すると今いる場所から近い順に乗り場を出します。許可しない場合や使えない場合は、出発地（' + esc(nameOf(originId)) + '）から近い順に出します。</p><div id="nearOut"></div></div>';
   }
   function showNearest(dest, lat, lng, label, fromLatLng) {
     var list = routeStops(dest).map(function (x) {
@@ -179,6 +179,26 @@
     }, function () {
       fallback("現在地が使えなかったため、");
     }, { enableHighAccuracy: true, timeout: 10000, maximumAge: 60000 });
+  }
+
+
+  function overviewHtml(path) {
+    var rows = [];
+    path.legs.forEach(function (l) {
+      edges[l[0]][l[1]].forEach(function (e) {
+        e.route.options.forEach(function (op) {
+          rows.push({ leg: l, op: op });
+        });
+      });
+    });
+    if (rows.length < 1) return "";
+    var h = '<div class="overview"><div class="meta">行き方の一覧（くわしくは下にあります）</div><table><thead><tr><th>行き方</th><th>料金（目安）</th><th>時間（目安）</th></tr></thead><tbody>';
+    rows.forEach(function (r) {
+      var label = (path.legs.length > 1 ? esc(nameOf(r.leg[0])) + "→" + esc(nameOf(r.leg[1])) + "：" : "") + esc(r.op.title);
+      h += "<tr><td>" + label + "</td><td>" + (r.op.fare ? esc(r.op.fare) : "情報未確認") + "</td><td>" + (r.op.time ? esc(r.op.time) : "情報未確認") + "</td></tr>";
+    });
+    h += "</tbody></table></div>";
+    return h;
   }
 
   /* ---------- 表示 ---------- */
@@ -264,6 +284,7 @@
     var rc = reachableFrom(originId);
     var h = "<h2>" + esc(o.ja) + "から、どこへ行きますか？</h2>";
     h += '<p class="meta">地図の丸い印を押すか、上の検索で地名を入れてください。</p>';
+    h += '<p class="checked-line">📅 情報の確認日：' + esc(DATA.meta.checked) + "（料金・時間は目安です）</p>";
     var feat = ["ngwe_saung", "chaung_tha", "pathein", "bago", "kyaiktiyo", "hpa_an", "mawlamyine", "nyaung_shwe", "kalaw", "bagan", "mandalay", "pyay"].filter(function (id) {
       return id !== originId && findPaths(originId, id);
     });
@@ -291,6 +312,7 @@
     } else {
       var path = findPaths(originId, id);
       h += '<p class="route-head"><b>' + esc(nameOf(originId)) + "</b> から <b>" + esc(p.ja) + "</b> への行き方</p>";
+      h += '<p class="checked-line">📅 情報の確認日：' + esc(DATA.meta.checked) + "（料金・時間は目安です）</p>";
       if (!path) {
         h += '<div class="unknown-box"><span class="badge unknown">情報未確認</span><br>' + esc(DATA.meta.unknownNote) + "<br>わかっている情報が見つかりしだい追加します。</div>";
       } else {
@@ -298,6 +320,7 @@
           var viaNames = path.legs.slice(0, -1).map(function (l) { return nameOf(l[1]); });
           h += '<p class="meta">乗り換え：' + esc([nameOf(originId)].concat(viaNames).concat([p.ja]).join(" → ")) + "</p>";
         }
+        h += overviewHtml(path);
         path.legs.forEach(function (l, i) { h += renderLeg(l[0], l[1], i, path.legs.length); });
         if (path.kind === "transfer") h += '<p class="small">※ 乗り換えの待ち時間は含みません。区間ごとの目安です。</p>';
       }
@@ -382,7 +405,11 @@
   }
 
   /* ---------- 検索 ---------- */
-  function norm(s) { return String(s || "").toLowerCase().replace(/[\s　・（）()]/g, ""); }
+  function norm(s) {
+    return String(s || "").toLowerCase()
+      .replace(/[ァ-ヶ]/g, function (c) { return String.fromCharCode(c.charCodeAt(0) - 0x60); })
+      .replace(/[\s　・（）()\-]/g, "");
+  }
   function searchPlaces(q) {
     q = norm(q);
     if (!q) return [];
@@ -398,7 +425,7 @@
       if (!inp.value.trim()) { ul.hidden = true; return; }
       ul.innerHTML = res.length ? res.map(function (p) {
         return '<li data-id="' + esc(p.id) + '">' + esc(p.ja) + "<small>" + esc(p.en) + "　" + esc(p.region) + "</small></li>";
-      }).join("") : '<li>見つかりませんでした</li>';
+      }).join("") : '<li>見つかりませんでした。<br><small>ひらがな・カタカナ・英語でも探せます（例：ぐえさうん、Ngwe Saung）。下の一覧から選ぶこともできます。</small></li>';
       ul.hidden = false;
     }
     inp.addEventListener("input", update);
