@@ -103,3 +103,9 @@
 - サレー、ガンゴー、カンバル、イェーウー、カレーワ：確かな数字なし（不明のまま）
 - ワケマ：会社候補 Aung Chan Thar など、ヤンゴン発最終13時頃。船情報なし
 - 5〜8（マンダレー近距離、チン・カヤー、FBグループ、電話番号）はハットリくん再調査中
+
+## ハットリくん1〜4 出典（2026-12-29 19:53受領・次のGOでリンク確認）
+- ピンダヤ開始日：FBページ「The Best Traveling Myanmar」2026-08-25投稿（URLなし）。17:30発70,000：Elite Express公式 Today Trips（ハットリ確認2026-12-29） https://www.eliteexpressmyanmar.com/mm/today-trips-mm?start=40
+- シュエボー ヤンゴン直行16:00/65,000：FBグループ「အောင်မဂ်လာအဝေးပြေး ကားလက်မှတ်အရောင်းဌာန」2026-12-26 https://www.facebook.com/groups/1279509466301626/permalink/2264120934507136/
+  マンダレー道閉鎖：m.CDM Domestic News 12/29号（DVB 12/28転載） https://moemaka.net/eng/2026/12/december-29-2026-m-cdm-domestic-news/
+- ワケマ 会社名：FBコメント欄2026-04-22（非公式）。最終13時頃：FBグループ「ဝါးခယ်မသူ ဝါးခယ်မသားများ ဆုံဆည်းရာ」2026-10-21 https://www.facebook.com/groups/1234137970401520/permalink/2566197803862190/
