@@ -2133,6 +2133,32 @@
        ],
        "checked": "2026-12-29"
       }
+     ],
+     "operator_phones": [
+      {
+       "operator": "JJ Express",
+       "label": "ホットライン",
+       "phone": "+95 9772823000",
+       "tel": "+959772823000",
+       "source": {
+        "name": "JJ Express 公式ページ",
+        "url": "https://www.jjexpress.net/contact_us",
+        "checked": "2026-12-29"
+       },
+       "checked": "2026-12-29"
+      },
+      {
+       "operator": "JJ Express",
+       "label": "ヤンゴン アウンミンガラー窓口",
+       "phone": "09-977181230",
+       "tel": "+959977181230",
+       "source": {
+        "name": "JJ Express 公式ページ",
+        "url": "https://www.jjexpress.net/contact_us",
+        "checked": "2026-12-29"
+       },
+       "checked": "2026-12-29"
+      }
      ]
     },
     {
@@ -2500,6 +2526,32 @@
          "url": "https://x.com/fsd_gov_mm/status/2105214143410082266"
         }
        ],
+       "checked": "2026-12-29"
+      }
+     ],
+     "operator_phones": [
+      {
+       "operator": "JJ Express",
+       "label": "ホットライン",
+       "phone": "+95 9772823000",
+       "tel": "+959772823000",
+       "source": {
+        "name": "JJ Express 公式ページ",
+        "url": "https://www.jjexpress.net/contact_us",
+        "checked": "2026-12-29"
+       },
+       "checked": "2026-12-29"
+      },
+      {
+       "operator": "JJ Express",
+       "label": "ヤンゴン アウンミンガラー窓口",
+       "phone": "09-977181230",
+       "tel": "+959977181230",
+       "source": {
+        "name": "JJ Express 公式ページ",
+        "url": "https://www.jjexpress.net/contact_us",
+        "checked": "2026-12-29"
+       },
        "checked": "2026-12-29"
       }
      ]
@@ -2931,6 +2983,32 @@
          "url": "https://x.com/fsd_gov_mm/status/2105214143410082266"
         }
        ],
+       "checked": "2026-12-29"
+      }
+     ],
+     "operator_phones": [
+      {
+       "operator": "JJ Express",
+       "label": "ホットライン",
+       "phone": "+95 9772823000",
+       "tel": "+959772823000",
+       "source": {
+        "name": "JJ Express 公式ページ",
+        "url": "https://www.jjexpress.net/contact_us",
+        "checked": "2026-12-29"
+       },
+       "checked": "2026-12-29"
+      },
+      {
+       "operator": "JJ Express",
+       "label": "ヤンゴン アウンミンガラー窓口",
+       "phone": "09-977181230",
+       "tel": "+959977181230",
+       "source": {
+        "name": "JJ Express 公式ページ",
+        "url": "https://www.jjexpress.net/contact_us",
+        "checked": "2026-12-29"
+       },
        "checked": "2026-12-29"
       }
      ]
@@ -3742,7 +3820,119 @@
        ],
        "checked": "2026-12-29"
       }
+     ],
+     "operator_phones": [
+      {
+       "operator": "Mandalar Minn Express",
+       "label": "コールセンター",
+       "phone": "09 772 889 998",
+       "tel": "+959772889998",
+       "source": {
+        "name": "Mandalar Minn Express 公式ページ",
+        "url": "https://www.mandalarminn.com.mm/",
+        "checked": "2026-12-29"
+       },
+       "checked": "2026-12-29"
+      }
      ]
+    },
+    {
+     "title": "朝のバス（Shwe Mandalar Express・外国人不可）",
+     "steps": [
+      {
+       "from": "ヤンゴン",
+       "to": "パアン",
+       "mode": "バス",
+       "fare": "17,000〜20,000チャット",
+       "time": "8時間",
+       "depart": "09:00"
+      }
+     ],
+     "fare": "17,000〜20,000チャット",
+     "time": "8時間",
+     "departure": "ヤンゴン アウンミンガラー・ハイウェイ・バスステーション",
+     "notes": [
+      "2026-12-30発の検索で表示されたのは09:00発の1便（20,000チャット、表示範囲17,000〜20,000チャット）。確認時は売り切れでした。チャイトー、タトン経由。",
+      "この便には「Foreigner Not Allow（外国人不可）」と、国民登録証（NRC）持参の表示があります。"
+     ],
+     "caution": "外国人不可の表示がある便です（2026-12-29確認）。国民登録証（NRC）も必要です。",
+     "sources": [
+      {
+       "name": "Shwe Mandalar Express 予約サイト Yangon→Hpa-An（2026-12-30発）",
+       "url": "https://shwemandalarexpress.com.mm/buses/Yangon/Hpa-An?departureDate=2026-12-30&passenger=local&seat=1",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "不明",
+     "ticket": {
+      "where_to_buy": "バス会社の予約サイト",
+      "how": "オンラインの予約サイトに便が表示されています。",
+      "advance_needed": null,
+      "notes": [
+       "出発前に会社へ確認してください。"
+      ],
+      "source": [
+       {
+        "name": "Shwe Mandalar Express 予約サイト Yangon→Hpa-An（2026-12-30発）",
+        "url": "https://shwemandalarexpress.com.mm/buses/Yangon/Hpa-An?departureDate=2026-12-30&passenger=local&seat=1",
+        "checked": "2026-12-29",
+        "date": "2026-12-29"
+       }
+      ]
+     },
+     "boarding_stops": [],
+     "verification_evidence": [
+      {
+       "name": "Shwe Mandalar Express 予約サイト Yangon→Hpa-An（2026-12-30発）",
+       "url": "https://shwemandalarexpress.com.mm/buses/Yangon/Hpa-An?departureDate=2026-12-30&passenger=local&seat=1",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      }
+     ],
+     "operator_phones": [
+      {
+       "operator": "Shwe Mandalar Express",
+       "label": "公式サイトの連絡先",
+       "phone": "09765461126",
+       "tel": "+959765461126",
+       "source": {
+        "name": "Shwe Mandalar Express 公式サイト（shwemandalarexpress.com.mm）",
+        "url": "https://shwemandalarexpress.com.mm/",
+        "checked": "2026-12-29"
+       },
+       "checked": "2026-12-29"
+      },
+      {
+       "operator": "Shwe Mandalar Express",
+       "label": "公式サイトの連絡先",
+       "phone": "09760410430",
+       "tel": "+959760410430",
+       "source": {
+        "name": "Shwe Mandalar Express 公式サイト（shwemandalarexpress.com.mm）",
+        "url": "https://shwemandalarexpress.com.mm/",
+        "checked": "2026-12-29"
+       },
+       "checked": "2026-12-29"
+      }
+     ],
+     "flag": "new",
+     "stops": []
+    }
+   ],
+   "tips": [
+    {
+     "text_ja": "HS ExpressのFacebook投稿：ヤンゴン〜パアン、07:30発 VIP 30,000チャット、11:30発 普通20,000チャット（目安）。パアン行きが1日7便という話は元の投稿が分からず確認中です。投稿日2026-12-06はハットリくん確認です。",
+     "source": {
+      "name": "Facebookグループの投稿（2026-12-06）（ハットリくん確認）",
+      "url": "https://www.facebook.com/groups/243659690352713/permalink/2003168331068498/",
+      "checked": "2026-12-29",
+      "date": "2026-12-06"
+     },
+     "checked": "2026-12-29",
+     "date": "2026-12-06"
     }
    ]
   },
@@ -4644,6 +4834,20 @@
        "name": "Wikivoyage「Thanbyuzayat」",
        "url": "https://en.wikivoyage.org/wiki/Thanbyuzayat"
       }
+     ],
+     "operator_phones": [
+      {
+       "operator": "Mandalar Minn Express",
+       "label": "コールセンター",
+       "phone": "09 772 889 998",
+       "tel": "+959772889998",
+       "source": {
+        "name": "Mandalar Minn Express 公式ページ",
+        "url": "https://www.mandalarminn.com.mm/",
+        "checked": "2026-12-29"
+       },
+       "checked": "2026-12-29"
+      }
      ]
     },
     {
@@ -5031,6 +5235,19 @@
       "checked": "2026-12-29"
      }
     }
+   ],
+   "tips": [
+    {
+     "text_ja": "GNLM（2026年7月25日）：73列車はヤンゴン05:30発→ピィ11:30着。帰りは74列車、ピィ13:00発→ヤンゴン19:00着。全区間はファースト15,000チャット、アッパー20,000チャット（目安）。鉄道のオンライン予約（ORTP）で購入できると報じられました。",
+     "source": {
+      "name": "GNLM「Yangon-Pyay DEMU train service to kick off on 31 July」（2026-07-25）",
+      "url": "https://www.gnlm.com.mm/yangon-pyay-demu-train-service-to-kick-off-on-31-july/",
+      "checked": "2026-12-29",
+      "date": "2026-07-25"
+     },
+     "checked": "2026-12-29",
+     "date": "2026-07-25"
+    }
    ]
   },
   {
@@ -5261,6 +5478,59 @@
      },
      "date": "2026-03-30",
      "checked": "2026-12-29"
+    }
+   ],
+   "operator_phones": [
+    {
+     "operator": "JJ Express",
+     "label": "ホットライン",
+     "phone": "+95 9772823000",
+     "tel": "+959772823000",
+     "source": {
+      "name": "JJ Express 公式ページ",
+      "url": "https://www.jjexpress.net/contact_us",
+      "checked": "2026-12-29"
+     },
+     "checked": "2026-12-29",
+     "route_source": {
+      "name": "JJ Express 公式 お問い合わせページ（主な路線一覧）",
+      "url": "https://www.jjexpress.net/contact_us",
+      "checked": "2026-12-29"
+     }
+    },
+    {
+     "operator": "JJ Express",
+     "label": "ヤンゴン アウンミンガラー窓口",
+     "phone": "09-977181230",
+     "tel": "+959977181230",
+     "source": {
+      "name": "JJ Express 公式ページ",
+      "url": "https://www.jjexpress.net/contact_us",
+      "checked": "2026-12-29"
+     },
+     "checked": "2026-12-29",
+     "route_source": {
+      "name": "JJ Express 公式 お問い合わせページ（主な路線一覧）",
+      "url": "https://www.jjexpress.net/contact_us",
+      "checked": "2026-12-29"
+     }
+    },
+    {
+     "operator": "Famous Traveller Express",
+     "label": "窓口",
+     "phone": "09-9788113366",
+     "tel": "+9599788113366",
+     "source": {
+      "name": "Famous Traveller Express 公式ページ",
+      "url": "https://famoustravellerinternational.com/contact",
+      "checked": "2026-12-29"
+     },
+     "checked": "2026-12-29",
+     "route_source": {
+      "name": "Famous Traveller Express 公式 お問い合わせページ（主な路線一覧）",
+      "url": "https://famoustravellerinternational.com/contact",
+      "checked": "2026-12-29"
+     }
     }
    ]
   },
@@ -5649,6 +5919,42 @@
      },
      "date": "2026-11-01",
      "checked": "2026-12-29"
+    }
+   ],
+   "operator_phones": [
+    {
+     "operator": "JJ Express",
+     "label": "ホットライン",
+     "phone": "+95 9772823000",
+     "tel": "+959772823000",
+     "source": {
+      "name": "JJ Express 公式ページ",
+      "url": "https://www.jjexpress.net/contact_us",
+      "checked": "2026-12-29"
+     },
+     "checked": "2026-12-29",
+     "route_source": {
+      "name": "JJ Express 公式 お問い合わせページ（主な路線一覧）",
+      "url": "https://www.jjexpress.net/contact_us",
+      "checked": "2026-12-29"
+     }
+    },
+    {
+     "operator": "JJ Express",
+     "label": "ヤンゴン アウンミンガラー窓口",
+     "phone": "09-977181230",
+     "tel": "+959977181230",
+     "source": {
+      "name": "JJ Express 公式ページ",
+      "url": "https://www.jjexpress.net/contact_us",
+      "checked": "2026-12-29"
+     },
+     "checked": "2026-12-29",
+     "route_source": {
+      "name": "JJ Express 公式 お問い合わせページ（主な路線一覧）",
+      "url": "https://www.jjexpress.net/contact_us",
+      "checked": "2026-12-29"
+     }
     }
    ]
   },
@@ -6440,6 +6746,93 @@
       }
      ],
      "stops": []
+    },
+    {
+     "title": "高速バス（Shwe Kinnari Express・確認中）",
+     "steps": [
+      {
+       "from": "ヤンゴン",
+       "to": "ロイコー",
+       "mode": "バス",
+       "fare": "65,000チャット",
+       "time": null,
+       "depart": "16:00"
+      }
+     ],
+     "fare": "65,000チャット",
+     "time": null,
+     "departure": "ヤンゴン（乗り場は不明）",
+     "notes": [
+      "カロー、ティキット、ナウンタヤー、ピンローン経由のロイコー行き。16:00発、65,000チャット。",
+      "Facebookの公開プレビューでは会社名と経路を確認しました。出発時刻・料金・投稿日2026-12-29はハットリくんが確認したものです。ハットリくん確認・FB投稿。",
+      "バスの広告があっても、カヤー州が安全になったという意味ではありません。"
+     ],
+     "caution": "カヤー州は戦闘が続いてきた危険な地域です。外務省の安全情報を確認し、出かける前に最新情報を確認してください。",
+     "sources": [
+      {
+       "name": "Facebookグループの投稿（2026-12-29）（ハットリくん確認）",
+       "url": "https://www.facebook.com/groups/829391174360310/permalink/2181405929158821/",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "外務省 海外安全情報「ミャンマーの危険情報」（2026年12月24日）",
+       "url": "https://www.anzen.mofa.go.jp/m/mbhazardinfo1_018.html",
+       "checked": "2026-12-29",
+       "date": "2026-12-24"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "運休/危険",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [
+       "切符の買い方は未確認です。"
+      ],
+      "source": []
+     },
+     "boarding_stops": [],
+     "verification_evidence": [
+      {
+       "name": "Facebookグループの投稿（2026-12-29）（ハットリくん確認）",
+       "url": "https://www.facebook.com/groups/829391174360310/permalink/2181405929158821/",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "外務省 海外安全情報「ミャンマーの危険情報」（2026年12月24日）",
+       "url": "https://www.anzen.mofa.go.jp/m/mbhazardinfo1_018.html",
+       "checked": "2026-12-29",
+       "date": "2026-12-24"
+      }
+     ],
+     "warning_reasons": [
+      "カヤー州は戦闘が続いてきた危険な地域です。外務省の安全情報を確認し、出かける前に最新情報を確認してください。"
+     ],
+     "agent_phones": [
+      {
+       "operator": "Shwe Kinnari の切符販売所",
+       "type": "agent",
+       "label": "切符販売所",
+       "phone": "09 421 744 523",
+       "tel": "+959421744523",
+       "source": {
+        "name": "Facebookグループの投稿（2026-12-29）（ハットリくん確認）",
+        "url": "https://www.facebook.com/groups/829391174360310/permalink/2181405929158821/",
+        "checked": "2026-12-29",
+        "date": "2026-12-29"
+       },
+       "post_date": "2026-12-29",
+       "checked": "2026-12-29",
+       "note": "Facebook投稿に書かれた切符販売所の番号です。バス会社の公式ページで確認した番号ではありません。ハットリくん確認・FB投稿。"
+      }
+     ],
+     "flag": "new",
+     "stops": [],
+     "forward_only": true
     }
    ]
   },
@@ -7130,6 +7523,25 @@
      },
      "date": "2026-02-11",
      "checked": "2026-12-29"
+    }
+   ],
+   "operator_phones": [
+    {
+     "operator": "Famous Traveller Express",
+     "label": "窓口",
+     "phone": "09-9788113366",
+     "tel": "+9599788113366",
+     "source": {
+      "name": "Famous Traveller Express 公式ページ",
+      "url": "https://famoustravellerinternational.com/contact",
+      "checked": "2026-12-29"
+     },
+     "checked": "2026-12-29",
+     "route_source": {
+      "name": "Famous Traveller Express 公式 お問い合わせページ（主な路線一覧）",
+      "url": "https://famoustravellerinternational.com/contact",
+      "checked": "2026-12-29"
+     }
     }
    ]
   },
@@ -11044,6 +11456,32 @@
      ],
      "stops": [
       "stop_bagan_shwe_pyi_bus"
+     ],
+     "operator_phones": [
+      {
+       "operator": "JJ Express",
+       "label": "ホットライン",
+       "phone": "+95 9772823000",
+       "tel": "+959772823000",
+       "source": {
+        "name": "JJ Express 公式ページ",
+        "url": "https://www.jjexpress.net/contact_us",
+        "checked": "2026-12-29"
+       },
+       "checked": "2026-12-29"
+      },
+      {
+       "operator": "JJ Express",
+       "label": "ヤンゴン アウンミンガラー窓口",
+       "phone": "09-977181230",
+       "tel": "+959977181230",
+       "source": {
+        "name": "JJ Express 公式ページ",
+        "url": "https://www.jjexpress.net/contact_us",
+        "checked": "2026-12-29"
+       },
+       "checked": "2026-12-29"
+      }
      ]
     }
    ],
@@ -15664,11 +16102,23 @@
       "出典は「ティリマンダラ・バスステーションがモンユワ・シュエボ・パコック方面」とだけ記載。料金・時間・本数は記載なし。",
       "古い情報です（出典は数年前のもの）。今の料金・時刻とは違う可能性があります。"
      ],
-     "caution": null,
+     "caution": "シュエボ〜マンダレー道路は2026年12月10日から軍事状況により一時閉鎖され、12月28日にも再開していないとの警告が出ています。12月16日の報道では迂回路も封鎖されたとされています。料金や所要時間が大きく変わる可能性があります。出発前に道路の状況を確認してください。",
      "sources": [
       {
        "name": "Travelfish「How to get to Mandalay」（日付なし・古い情報）",
        "url": "https://www.travelfish.org/transport/burma_myanmar/central_burma_myanmar/mandalay_region/mandalay/all"
+      },
+      {
+       "name": "Moe Maka「December 29, 2026 (m.CDM Domestic News)」",
+       "url": "https://moemaka.net/eng/2026/12/december-29-2026-m-cdm-domestic-news/",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "The Irrawaddy「Thousands Flee as Myanmar Regime Burns Villages in Push for Key Sagaing Road」（2026-12-16）",
+       "url": "https://www.irrawaddy.com/news/burma/thousands-flee-as-myanmar-regime-burns-villages-in-push-for-key-sagaing-road.html",
+       "checked": "2026-12-29",
+       "date": "2026-12-16"
       }
      ],
      "status": "目安",
@@ -15710,6 +16160,28 @@
      },
      "date": "2026-02-11",
      "checked": "2026-12-29"
+    },
+    {
+     "text_ja": "シュエボ〜マンダレー道路は2026年12月10日から軍事状況により一時閉鎖され、12月28日にも再開していないとの警告が出ています。12月16日の報道では迂回路も封鎖されたとされています。料金や所要時間が大きく変わる可能性があります。出発前に道路の状況を確認してください。",
+     "source": {
+      "name": "Moe Maka「December 29, 2026 (m.CDM Domestic News)」",
+      "url": "https://moemaka.net/eng/2026/12/december-29-2026-m-cdm-domestic-news/",
+      "checked": "2026-12-29",
+      "date": "2026-12-29"
+     },
+     "checked": "2026-12-29",
+     "date": "2026-12-29"
+    },
+    {
+     "text_ja": "2026年12月16日のイラワジ報道：ザガイン〜シュエボの道路をめぐってウェッレッ郡で戦闘があり、シュエボ〜マンダレー道路の迂回路も封鎖されたとされています。",
+     "source": {
+      "name": "The Irrawaddy「Thousands Flee as Myanmar Regime Burns Villages in Push for Key Sagaing Road」（2026-12-16）",
+      "url": "https://www.irrawaddy.com/news/burma/thousands-flee-as-myanmar-regime-burns-villages-in-push-for-key-sagaing-road.html",
+      "checked": "2026-12-29",
+      "date": "2026-12-16"
+     },
+     "checked": "2026-12-29",
+     "date": "2026-12-16"
     }
    ]
   },
@@ -17032,7 +17504,33 @@
       }
      ],
      "flag": "new",
-     "stops": []
+     "stops": [],
+     "operator_phones": [
+      {
+       "operator": "Shwe Mandalar Express",
+       "label": "公式サイトの連絡先",
+       "phone": "09765461126",
+       "tel": "+959765461126",
+       "source": {
+        "name": "Shwe Mandalar Express 公式サイト（shwemandalarexpress.com.mm）",
+        "url": "https://shwemandalarexpress.com.mm/",
+        "checked": "2026-12-29"
+       },
+       "checked": "2026-12-29"
+      },
+      {
+       "operator": "Shwe Mandalar Express",
+       "label": "公式サイトの連絡先",
+       "phone": "09760410430",
+       "tel": "+959760410430",
+       "source": {
+        "name": "Shwe Mandalar Express 公式サイト（shwemandalarexpress.com.mm）",
+        "url": "https://shwemandalarexpress.com.mm/",
+        "checked": "2026-12-29"
+       },
+       "checked": "2026-12-29"
+      }
+     ]
     }
    ],
    "tips": []
@@ -17103,7 +17601,33 @@
       }
      ],
      "flag": "new",
-     "stops": []
+     "stops": [],
+     "operator_phones": [
+      {
+       "operator": "Shwe Mandalar Express",
+       "label": "公式サイトの連絡先",
+       "phone": "09765461126",
+       "tel": "+959765461126",
+       "source": {
+        "name": "Shwe Mandalar Express 公式サイト（shwemandalarexpress.com.mm）",
+        "url": "https://shwemandalarexpress.com.mm/",
+        "checked": "2026-12-29"
+       },
+       "checked": "2026-12-29"
+      },
+      {
+       "operator": "Shwe Mandalar Express",
+       "label": "公式サイトの連絡先",
+       "phone": "09760410430",
+       "tel": "+959760410430",
+       "source": {
+        "name": "Shwe Mandalar Express 公式サイト（shwemandalarexpress.com.mm）",
+        "url": "https://shwemandalarexpress.com.mm/",
+        "checked": "2026-12-29"
+       },
+       "checked": "2026-12-29"
+      }
+     ]
     }
    ],
    "tips": []
@@ -17174,7 +17698,33 @@
       }
      ],
      "flag": "new",
-     "stops": []
+     "stops": [],
+     "operator_phones": [
+      {
+       "operator": "Shwe Mandalar Express",
+       "label": "公式サイトの連絡先",
+       "phone": "09765461126",
+       "tel": "+959765461126",
+       "source": {
+        "name": "Shwe Mandalar Express 公式サイト（shwemandalarexpress.com.mm）",
+        "url": "https://shwemandalarexpress.com.mm/",
+        "checked": "2026-12-29"
+       },
+       "checked": "2026-12-29"
+      },
+      {
+       "operator": "Shwe Mandalar Express",
+       "label": "公式サイトの連絡先",
+       "phone": "09760410430",
+       "tel": "+959760410430",
+       "source": {
+        "name": "Shwe Mandalar Express 公式サイト（shwemandalarexpress.com.mm）",
+        "url": "https://shwemandalarexpress.com.mm/",
+        "checked": "2026-12-29"
+       },
+       "checked": "2026-12-29"
+      }
+     ]
     }
    ],
    "tips": []
@@ -17245,7 +17795,33 @@
       }
      ],
      "flag": "new",
-     "stops": []
+     "stops": [],
+     "operator_phones": [
+      {
+       "operator": "Shwe Mandalar Express",
+       "label": "公式サイトの連絡先",
+       "phone": "09765461126",
+       "tel": "+959765461126",
+       "source": {
+        "name": "Shwe Mandalar Express 公式サイト（shwemandalarexpress.com.mm）",
+        "url": "https://shwemandalarexpress.com.mm/",
+        "checked": "2026-12-29"
+       },
+       "checked": "2026-12-29"
+      },
+      {
+       "operator": "Shwe Mandalar Express",
+       "label": "公式サイトの連絡先",
+       "phone": "09760410430",
+       "tel": "+959760410430",
+       "source": {
+        "name": "Shwe Mandalar Express 公式サイト（shwemandalarexpress.com.mm）",
+        "url": "https://shwemandalarexpress.com.mm/",
+        "checked": "2026-12-29"
+       },
+       "checked": "2026-12-29"
+      }
+     ]
     }
    ],
    "tips": []
@@ -17316,7 +17892,33 @@
       }
      ],
      "flag": "new",
-     "stops": []
+     "stops": [],
+     "operator_phones": [
+      {
+       "operator": "Shwe Mandalar Express",
+       "label": "公式サイトの連絡先",
+       "phone": "09765461126",
+       "tel": "+959765461126",
+       "source": {
+        "name": "Shwe Mandalar Express 公式サイト（shwemandalarexpress.com.mm）",
+        "url": "https://shwemandalarexpress.com.mm/",
+        "checked": "2026-12-29"
+       },
+       "checked": "2026-12-29"
+      },
+      {
+       "operator": "Shwe Mandalar Express",
+       "label": "公式サイトの連絡先",
+       "phone": "09760410430",
+       "tel": "+959760410430",
+       "source": {
+        "name": "Shwe Mandalar Express 公式サイト（shwemandalarexpress.com.mm）",
+        "url": "https://shwemandalarexpress.com.mm/",
+        "checked": "2026-12-29"
+       },
+       "checked": "2026-12-29"
+      }
+     ]
     }
    ],
    "tips": []
@@ -17449,7 +18051,19 @@
      "stops": []
     }
    ],
-   "tips": []
+   "tips": [
+    {
+     "text_ja": "確認中：ヤンゴン発ワケーマ行きは、最終便が13時頃という情報があります（FB投稿・ハットリくん確認、2026年10月21日の投稿とのこと）。こちらで確認できたのは、ヤンゴンからワケーマへ何時までバスがあるかという質問だけで、13時という回答は確認できていません。",
+     "source": {
+      "name": "Facebookグループの投稿（2026-10-21）（ハットリくん確認）",
+      "url": "https://www.facebook.com/groups/1234137970401520/permalink/2566197803862190/",
+      "checked": "2026-12-29",
+      "date": "2026-10-21"
+     },
+     "checked": "2026-12-29",
+     "date": "2026-10-21"
+    }
+   ]
   },
   {
    "from": "yangon",
@@ -17686,7 +18300,33 @@
      ],
      "flag": "new",
      "stops": [],
-     "forward_only": true
+     "forward_only": true,
+     "operator_phones": [
+      {
+       "operator": "Myat Mandalar Tun Express",
+       "label": "ヤンゴン窓口",
+       "phone": "09 2050907",
+       "tel": "+9592050907",
+       "source": {
+        "name": "Myat Mandalar Tun Express 公式ページ",
+        "url": "https://www.myatmandalartun.com/form/contact.html",
+        "checked": "2026-12-29"
+       },
+       "checked": "2026-12-29"
+      },
+      {
+       "operator": "Myat Mandalar Tun Express",
+       "label": "ヤンゴン窓口",
+       "phone": "09 2050919",
+       "tel": "+9592050919",
+       "source": {
+        "name": "Myat Mandalar Tun Express 公式ページ",
+        "url": "https://www.myatmandalartun.com/form/contact.html",
+        "checked": "2026-12-29"
+       },
+       "checked": "2026-12-29"
+      }
+     ]
     },
     {
      "title": "長距離バス（Myat Mandalar Tun Express）",
@@ -17807,9 +18447,115 @@
        }
       ],
       "flag": "new",
-      "stops": []
+      "stops": [],
+      "operator_phones": [
+       {
+        "operator": "Myat Mandalar Tun Express",
+        "label": "ヤンゴン窓口",
+        "phone": "09 2050907",
+        "tel": "+9592050907",
+        "source": {
+         "name": "Myat Mandalar Tun Express 公式ページ",
+         "url": "https://www.myatmandalartun.com/form/contact.html",
+         "checked": "2026-12-29"
+        },
+        "checked": "2026-12-29"
+       },
+       {
+        "operator": "Myat Mandalar Tun Express",
+        "label": "ヤンゴン窓口",
+        "phone": "09 2050919",
+        "tel": "+9592050919",
+        "source": {
+         "name": "Myat Mandalar Tun Express 公式ページ",
+         "url": "https://www.myatmandalartun.com/form/contact.html",
+         "checked": "2026-12-29"
+        },
+        "checked": "2026-12-29"
+       }
+      ]
      },
-     "reverse_only": true
+     "reverse_only": true,
+     "operator_phones": [
+      {
+       "operator": "Myat Mandalar Tun Express",
+       "label": "ヤンゴン窓口",
+       "phone": "09 2050907",
+       "tel": "+9592050907",
+       "source": {
+        "name": "Myat Mandalar Tun Express 公式ページ",
+        "url": "https://www.myatmandalartun.com/form/contact.html",
+        "checked": "2026-12-29"
+       },
+       "checked": "2026-12-29"
+      },
+      {
+       "operator": "Myat Mandalar Tun Express",
+       "label": "ヤンゴン窓口",
+       "phone": "09 2050919",
+       "tel": "+9592050919",
+       "source": {
+        "name": "Myat Mandalar Tun Express 公式ページ",
+        "url": "https://www.myatmandalartun.com/form/contact.html",
+        "checked": "2026-12-29"
+       },
+       "checked": "2026-12-29"
+      }
+     ]
+    },
+    {
+     "title": "高速バス（Myat Mandalar Tun・17:30発・確認中）",
+     "steps": [
+      {
+       "from": "マンダレー",
+       "to": "ミャウンミャ",
+       "mode": "バス",
+       "fare": "60,000チャット",
+       "time": null,
+       "depart": "17:30"
+      }
+     ],
+     "fare": "60,000チャット",
+     "time": null,
+     "departure": "マンダレー",
+     "notes": [
+      "マンダレー17:30発→ミャウンミャ、60,000チャット。",
+      "Facebookの公開プレビューでは会社名を確認しました。ミャウンミャ行きの時刻・料金・投稿日2026-12-29はハットリくんが確認したものです。ハットリくん確認・FB投稿。",
+      "MMBusTicketの同じ会社の便（18:00発、65,000チャット）とは時刻と料金が違います。予約前に確認してください。Facebook投稿の電話番号は載せていません。"
+     ],
+     "caution": "MMBusTicketでは、マンダレー→ミャウンミャのMyat Mandalar Tun Expressに「外国人不可」（Foreigner Not Allow）と表示されています。この便に外国人が乗れるかは不明です。",
+     "sources": [
+      {
+       "name": "Facebookグループの投稿（2026-12-29）（ハットリくん確認）",
+       "url": "https://www.facebook.com/groups/1694186790735573/permalink/3794879983999566/",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "不明",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [
+       "切符の買い方は未確認です。"
+      ],
+      "source": []
+     },
+     "boarding_stops": [],
+     "verification_evidence": [
+      {
+       "name": "Facebookグループの投稿（2026-12-29）（ハットリくん確認）",
+       "url": "https://www.facebook.com/groups/1694186790735573/permalink/3794879983999566/",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      }
+     ],
+     "flag": "new",
+     "stops": [],
+     "forward_only": true
     }
    ],
    "tips": [
@@ -18120,7 +18866,33 @@
      ],
      "flag": "new",
      "stops": [],
-     "forward_only": true
+     "forward_only": true,
+     "operator_phones": [
+      {
+       "operator": "Myat Mandalar Tun Express",
+       "label": "ヤンゴン窓口",
+       "phone": "09 2050907",
+       "tel": "+9592050907",
+       "source": {
+        "name": "Myat Mandalar Tun Express 公式ページ",
+        "url": "https://www.myatmandalartun.com/form/contact.html",
+        "checked": "2026-12-29"
+       },
+       "checked": "2026-12-29"
+      },
+      {
+       "operator": "Myat Mandalar Tun Express",
+       "label": "ヤンゴン窓口",
+       "phone": "09 2050919",
+       "tel": "+9592050919",
+       "source": {
+        "name": "Myat Mandalar Tun Express 公式ページ",
+        "url": "https://www.myatmandalartun.com/form/contact.html",
+        "checked": "2026-12-29"
+       },
+       "checked": "2026-12-29"
+      }
+     ]
     },
     {
      "title": "長距離バス（Golden Mandalay Express）",
@@ -18424,9 +19196,61 @@
        }
       ],
       "flag": "new",
-      "stops": []
+      "stops": [],
+      "operator_phones": [
+       {
+        "operator": "Myat Mandalar Tun Express",
+        "label": "ヤンゴン窓口",
+        "phone": "09 2050907",
+        "tel": "+9592050907",
+        "source": {
+         "name": "Myat Mandalar Tun Express 公式ページ",
+         "url": "https://www.myatmandalartun.com/form/contact.html",
+         "checked": "2026-12-29"
+        },
+        "checked": "2026-12-29"
+       },
+       {
+        "operator": "Myat Mandalar Tun Express",
+        "label": "ヤンゴン窓口",
+        "phone": "09 2050919",
+        "tel": "+9592050919",
+        "source": {
+         "name": "Myat Mandalar Tun Express 公式ページ",
+         "url": "https://www.myatmandalartun.com/form/contact.html",
+         "checked": "2026-12-29"
+        },
+        "checked": "2026-12-29"
+       }
+      ]
      },
-     "reverse_only": true
+     "reverse_only": true,
+     "operator_phones": [
+      {
+       "operator": "Myat Mandalar Tun Express",
+       "label": "ヤンゴン窓口",
+       "phone": "09 2050907",
+       "tel": "+9592050907",
+       "source": {
+        "name": "Myat Mandalar Tun Express 公式ページ",
+        "url": "https://www.myatmandalartun.com/form/contact.html",
+        "checked": "2026-12-29"
+       },
+       "checked": "2026-12-29"
+      },
+      {
+       "operator": "Myat Mandalar Tun Express",
+       "label": "ヤンゴン窓口",
+       "phone": "09 2050919",
+       "tel": "+9592050919",
+       "source": {
+        "name": "Myat Mandalar Tun Express 公式ページ",
+        "url": "https://www.myatmandalartun.com/form/contact.html",
+        "checked": "2026-12-29"
+       },
+       "checked": "2026-12-29"
+      }
+     ]
     }
    ],
    "tips": [
@@ -18531,7 +19355,33 @@
      ],
      "flag": "new",
      "stops": [],
-     "forward_only": true
+     "forward_only": true,
+     "operator_phones": [
+      {
+       "operator": "Myat Mandalar Tun Express",
+       "label": "ヤンゴン窓口",
+       "phone": "09 2050907",
+       "tel": "+9592050907",
+       "source": {
+        "name": "Myat Mandalar Tun Express 公式ページ",
+        "url": "https://www.myatmandalartun.com/form/contact.html",
+        "checked": "2026-12-29"
+       },
+       "checked": "2026-12-29"
+      },
+      {
+       "operator": "Myat Mandalar Tun Express",
+       "label": "ヤンゴン窓口",
+       "phone": "09 2050919",
+       "tel": "+9592050919",
+       "source": {
+        "name": "Myat Mandalar Tun Express 公式ページ",
+        "url": "https://www.myatmandalartun.com/form/contact.html",
+        "checked": "2026-12-29"
+       },
+       "checked": "2026-12-29"
+      }
+     ]
     },
     {
      "title": "長距離バス（Myat Mandalar Tun Express）",
@@ -18650,9 +19500,61 @@
        }
       ],
       "flag": "new",
-      "stops": []
+      "stops": [],
+      "operator_phones": [
+       {
+        "operator": "Myat Mandalar Tun Express",
+        "label": "ヤンゴン窓口",
+        "phone": "09 2050907",
+        "tel": "+9592050907",
+        "source": {
+         "name": "Myat Mandalar Tun Express 公式ページ",
+         "url": "https://www.myatmandalartun.com/form/contact.html",
+         "checked": "2026-12-29"
+        },
+        "checked": "2026-12-29"
+       },
+       {
+        "operator": "Myat Mandalar Tun Express",
+        "label": "ヤンゴン窓口",
+        "phone": "09 2050919",
+        "tel": "+9592050919",
+        "source": {
+         "name": "Myat Mandalar Tun Express 公式ページ",
+         "url": "https://www.myatmandalartun.com/form/contact.html",
+         "checked": "2026-12-29"
+        },
+        "checked": "2026-12-29"
+       }
+      ]
      },
-     "reverse_only": true
+     "reverse_only": true,
+     "operator_phones": [
+      {
+       "operator": "Myat Mandalar Tun Express",
+       "label": "ヤンゴン窓口",
+       "phone": "09 2050907",
+       "tel": "+9592050907",
+       "source": {
+        "name": "Myat Mandalar Tun Express 公式ページ",
+        "url": "https://www.myatmandalartun.com/form/contact.html",
+        "checked": "2026-12-29"
+       },
+       "checked": "2026-12-29"
+      },
+      {
+       "operator": "Myat Mandalar Tun Express",
+       "label": "ヤンゴン窓口",
+       "phone": "09 2050919",
+       "tel": "+9592050919",
+       "source": {
+        "name": "Myat Mandalar Tun Express 公式ページ",
+        "url": "https://www.myatmandalartun.com/form/contact.html",
+        "checked": "2026-12-29"
+       },
+       "checked": "2026-12-29"
+      }
+     ]
     }
    ],
    "tips": [
@@ -18734,7 +19636,33 @@
       }
      ],
      "flag": "new",
-     "stops": []
+     "stops": [],
+     "operator_phones": [
+      {
+       "operator": "Shwe Mandalar Express",
+       "label": "公式サイトの連絡先",
+       "phone": "09765461126",
+       "tel": "+959765461126",
+       "source": {
+        "name": "Shwe Mandalar Express 公式サイト（shwemandalarexpress.com.mm）",
+        "url": "https://shwemandalarexpress.com.mm/",
+        "checked": "2026-12-29"
+       },
+       "checked": "2026-12-29"
+      },
+      {
+       "operator": "Shwe Mandalar Express",
+       "label": "公式サイトの連絡先",
+       "phone": "09760410430",
+       "tel": "+959760410430",
+       "source": {
+        "name": "Shwe Mandalar Express 公式サイト（shwemandalarexpress.com.mm）",
+        "url": "https://shwemandalarexpress.com.mm/",
+        "checked": "2026-12-29"
+       },
+       "checked": "2026-12-29"
+      }
+     ]
     },
     {
      "title": "高速バス（Mandalar Minn Express）",
@@ -18812,7 +19740,21 @@
       }
      ],
      "flag": "new",
-     "stops": []
+     "stops": [],
+     "operator_phones": [
+      {
+       "operator": "Mandalar Minn Express",
+       "label": "コールセンター",
+       "phone": "09 772 889 998",
+       "tel": "+959772889998",
+       "source": {
+        "name": "Mandalar Minn Express 公式ページ",
+        "url": "https://www.mandalarminn.com.mm/",
+        "checked": "2026-12-29"
+       },
+       "checked": "2026-12-29"
+      }
+     ]
     }
    ],
    "tips": []
@@ -18898,6 +19840,82 @@
      ],
      "flag": "new",
      "stops": []
+    },
+    {
+     "title": "列車（ネピドー行き・チャウッセー停車）",
+     "steps": [
+      {
+       "from": "マンダレー",
+       "to": "チャウッセー",
+       "mode": "列車",
+       "fare": null,
+       "time": null,
+       "depart": "06:00"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": "マンダレー中央駅",
+     "notes": [
+      "2025年11月22日開始と発表されたネピドー〜マンダレーのエアコン列車。マンダレー06:00発、ネピドー11:00着（全体で5時間）。途中停車はチャウッセー、タジー、ピョーベ、タッコンです。",
+      "全区間の料金は普通15,000チャット、上等20,000チャット。チャウッセーまでの料金と到着時刻は確認できていません。",
+      "古い情報です。今も同じ時刻で走っているかは確認してください。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "GNLM「MR rolls out battery-powered, air-con service on NPT-MDY line」（2025-11-19）",
+       "url": "https://www.gnlm.com.mm/mr-rolls-out-battery-powered-air-con-service-on-npt-mdy-line/",
+       "checked": "2026-12-29",
+       "date": "2025-11-19"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "古い情報",
+     "ticket": {
+      "where_to_buy": "オンラインのMMQR決済、または駅",
+      "how": "2025年11月の発表では、オンラインで5日前から購入できました。",
+      "advance_needed": "駅では上等は3日前、普通は1日前までの予約が必要とされていました（2025年11月）。",
+      "notes": [
+       "外国人には安全上の理由で列車の切符を売っていないとの報告があります（Seat61）。買う前に確認してください。"
+      ],
+      "source": [
+       {
+        "name": "GNLM「MR rolls out battery-powered, air-con service on NPT-MDY line」（2025-11-19）",
+        "url": "https://www.gnlm.com.mm/mr-rolls-out-battery-powered-air-con-service-on-npt-mdy-line/",
+        "checked": "2026-12-29",
+        "date": "2025-11-19"
+       }
+      ]
+     },
+     "boarding_stops": [],
+     "verification_evidence": [
+      {
+       "name": "GNLM「MR rolls out battery-powered, air-con service on NPT-MDY line」（2025-11-19）",
+       "url": "https://www.gnlm.com.mm/mr-rolls-out-battery-powered-air-con-service-on-npt-mdy-line/",
+       "checked": "2026-12-29",
+       "date": "2025-11-19"
+      },
+      {
+       "name": "The Man in Seat 61「Train travel in Myanmar」（2024年1月8日以降更新なし。2026年の注意書きあり）",
+       "url": "https://www.seat61.com/Burma.htm"
+      }
+     ],
+     "flag": "new",
+     "stops": [],
+     "forward_only": true,
+     "foreigner_note": {
+      "text": "外国人には安全上の理由で列車の切符を売っていないとの報告があります（Seat61）。買う前に確認してください。",
+      "sources": [
+       {
+        "name": "The Man in Seat 61「Train travel in Myanmar」（2024年1月8日以降更新なし。2026年の注意書きあり）",
+        "url": "https://www.seat61.com/Burma.htm"
+       }
+      ],
+      "verification_status": "不明",
+      "checked": "2026-12-29"
+     }
     }
    ],
    "tips": []
@@ -18966,7 +19984,33 @@
       }
      ],
      "flag": "new",
-     "stops": []
+     "stops": [],
+     "operator_phones": [
+      {
+       "operator": "Shwe Mandalar Express",
+       "label": "公式サイトの連絡先",
+       "phone": "09765461126",
+       "tel": "+959765461126",
+       "source": {
+        "name": "Shwe Mandalar Express 公式サイト（shwemandalarexpress.com.mm）",
+        "url": "https://shwemandalarexpress.com.mm/",
+        "checked": "2026-12-29"
+       },
+       "checked": "2026-12-29"
+      },
+      {
+       "operator": "Shwe Mandalar Express",
+       "label": "公式サイトの連絡先",
+       "phone": "09760410430",
+       "tel": "+959760410430",
+       "source": {
+        "name": "Shwe Mandalar Express 公式サイト（shwemandalarexpress.com.mm）",
+        "url": "https://shwemandalarexpress.com.mm/",
+        "checked": "2026-12-29"
+       },
+       "checked": "2026-12-29"
+      }
+     ]
     },
     {
      "title": "高速バス（Mandalar Minn Express）",
@@ -19043,7 +20087,21 @@
       }
      ],
      "flag": "new",
-     "stops": []
+     "stops": [],
+     "operator_phones": [
+      {
+       "operator": "Mandalar Minn Express",
+       "label": "コールセンター",
+       "phone": "09 772 889 998",
+       "tel": "+959772889998",
+       "source": {
+        "name": "Mandalar Minn Express 公式ページ",
+        "url": "https://www.mandalarminn.com.mm/",
+        "checked": "2026-12-29"
+       },
+       "checked": "2026-12-29"
+      }
+     ]
     }
    ],
    "tips": []
@@ -19131,7 +20189,21 @@
       }
      ],
      "flag": "new",
-     "stops": []
+     "stops": [],
+     "operator_phones": [
+      {
+       "operator": "Mandalar Minn Express",
+       "label": "コールセンター",
+       "phone": "09 772 889 998",
+       "tel": "+959772889998",
+       "source": {
+        "name": "Mandalar Minn Express 公式ページ",
+        "url": "https://www.mandalarminn.com.mm/",
+        "checked": "2026-12-29"
+       },
+       "checked": "2026-12-29"
+      }
+     ]
     },
     {
      "title": "高速バス（Shwe Mandalar Express、タウンジー方面の便）",
@@ -19190,7 +20262,33 @@
       }
      ],
      "flag": "new",
-     "stops": []
+     "stops": [],
+     "operator_phones": [
+      {
+       "operator": "Shwe Mandalar Express",
+       "label": "公式サイトの連絡先",
+       "phone": "09765461126",
+       "tel": "+959765461126",
+       "source": {
+        "name": "Shwe Mandalar Express 公式サイト（shwemandalarexpress.com.mm）",
+        "url": "https://shwemandalarexpress.com.mm/",
+        "checked": "2026-12-29"
+       },
+       "checked": "2026-12-29"
+      },
+      {
+       "operator": "Shwe Mandalar Express",
+       "label": "公式サイトの連絡先",
+       "phone": "09760410430",
+       "tel": "+959760410430",
+       "source": {
+        "name": "Shwe Mandalar Express 公式サイト（shwemandalarexpress.com.mm）",
+        "url": "https://shwemandalarexpress.com.mm/",
+        "checked": "2026-12-29"
+       },
+       "checked": "2026-12-29"
+      }
+     ]
     }
    ],
    "tips": []
@@ -19278,7 +20376,21 @@
       }
      ],
      "flag": "new",
-     "stops": []
+     "stops": [],
+     "operator_phones": [
+      {
+       "operator": "Mandalar Minn Express",
+       "label": "コールセンター",
+       "phone": "09 772 889 998",
+       "tel": "+959772889998",
+       "source": {
+        "name": "Mandalar Minn Express 公式ページ",
+        "url": "https://www.mandalarminn.com.mm/",
+        "checked": "2026-12-29"
+       },
+       "checked": "2026-12-29"
+      }
+     ]
     },
     {
      "title": "鉄道（ヤンゴン〜マンダレー線）",
@@ -19458,7 +20570,45 @@
       }
      ],
      "flag": "correction",
-     "stops": []
+     "stops": [],
+     "operator_phones": [
+      {
+       "operator": "Shwe Mandalar Express",
+       "label": "公式サイトの連絡先",
+       "phone": "09765461126",
+       "tel": "+959765461126",
+       "source": {
+        "name": "Shwe Mandalar Express 公式サイト（shwemandalarexpress.com.mm）",
+        "url": "https://shwemandalarexpress.com.mm/",
+        "checked": "2026-12-29"
+       },
+       "checked": "2026-12-29"
+      },
+      {
+       "operator": "Shwe Mandalar Express",
+       "label": "公式サイトの連絡先",
+       "phone": "09760410430",
+       "tel": "+959760410430",
+       "source": {
+        "name": "Shwe Mandalar Express 公式サイト（shwemandalarexpress.com.mm）",
+        "url": "https://shwemandalarexpress.com.mm/",
+        "checked": "2026-12-29"
+       },
+       "checked": "2026-12-29"
+      },
+      {
+       "operator": "Mandalar Minn Express",
+       "label": "コールセンター",
+       "phone": "09 772 889 998",
+       "tel": "+959772889998",
+       "source": {
+        "name": "Mandalar Minn Express 公式ページ",
+        "url": "https://www.mandalarminn.com.mm/",
+        "checked": "2026-12-29"
+       },
+       "checked": "2026-12-29"
+      }
+     ]
     }
    ],
    "tips": []
@@ -19545,7 +20695,33 @@
       }
      ],
      "flag": "new",
-     "stops": []
+     "stops": [],
+     "operator_phones": [
+      {
+       "operator": "Shwe Mandalar Express",
+       "label": "公式サイトの連絡先",
+       "phone": "09765461126",
+       "tel": "+959765461126",
+       "source": {
+        "name": "Shwe Mandalar Express 公式サイト（shwemandalarexpress.com.mm）",
+        "url": "https://shwemandalarexpress.com.mm/",
+        "checked": "2026-12-29"
+       },
+       "checked": "2026-12-29"
+      },
+      {
+       "operator": "Shwe Mandalar Express",
+       "label": "公式サイトの連絡先",
+       "phone": "09760410430",
+       "tel": "+959760410430",
+       "source": {
+        "name": "Shwe Mandalar Express 公式サイト（shwemandalarexpress.com.mm）",
+        "url": "https://shwemandalarexpress.com.mm/",
+        "checked": "2026-12-29"
+       },
+       "checked": "2026-12-29"
+      }
+     ]
     }
    ],
    "tips": []
@@ -19631,7 +20807,33 @@
       }
      ],
      "flag": "new",
-     "stops": []
+     "stops": [],
+     "operator_phones": [
+      {
+       "operator": "Shwe Mandalar Express",
+       "label": "公式サイトの連絡先",
+       "phone": "09765461126",
+       "tel": "+959765461126",
+       "source": {
+        "name": "Shwe Mandalar Express 公式サイト（shwemandalarexpress.com.mm）",
+        "url": "https://shwemandalarexpress.com.mm/",
+        "checked": "2026-12-29"
+       },
+       "checked": "2026-12-29"
+      },
+      {
+       "operator": "Shwe Mandalar Express",
+       "label": "公式サイトの連絡先",
+       "phone": "09760410430",
+       "tel": "+959760410430",
+       "source": {
+        "name": "Shwe Mandalar Express 公式サイト（shwemandalarexpress.com.mm）",
+        "url": "https://shwemandalarexpress.com.mm/",
+        "checked": "2026-12-29"
+       },
+       "checked": "2026-12-29"
+      }
+     ]
     }
    ],
    "tips": []
@@ -19696,7 +20898,21 @@
       }
      ],
      "flag": "new",
-     "stops": []
+     "stops": [],
+     "operator_phones": [
+      {
+       "operator": "Mandalar Minn Express",
+       "label": "コールセンター",
+       "phone": "09 772 889 998",
+       "tel": "+959772889998",
+       "source": {
+        "name": "Mandalar Minn Express 公式ページ",
+        "url": "https://www.mandalarminn.com.mm/",
+        "checked": "2026-12-29"
+       },
+       "checked": "2026-12-29"
+      }
+     ]
     }
    ],
    "tips": []
@@ -19953,7 +21169,19 @@
      "stops": []
     }
    ],
-   "tips": []
+   "tips": [
+    {
+     "text_ja": "GNLM（2026年8月13日）：マンダレー〜マダヤの列車は2019年8月以降止まっており、当時は祭りの期間（8月19日〜9月1日）だけテェゼー〜マダヤ間を運行する計画でした。現在の運行と、マダヤ行き1,000チャットという料金は確認中です。",
+     "source": {
+      "name": "GNLM「Thayezay-Madaya train to resume during Taungpyone Festival」（2026-08-13）",
+      "url": "https://www.gnlm.com.mm/thayezay-madaya-train-to-resume-during-taungpyone-festival/",
+      "checked": "2026-12-29",
+      "date": "2026-08-13"
+     },
+     "checked": "2026-12-29",
+     "date": "2026-08-13"
+    }
+   ]
   },
   {
    "from": "mandalay",
@@ -20353,7 +21581,19 @@
      "stops": []
     }
    ],
-   "tips": []
+   "tips": [
+    {
+     "text_ja": "2026年12月、シュエボ〜マンダレー道路が一時閉鎖され、12月28日時点でも再開していないとの警告が出ています。シュエボを通ってマンダレー方面へ向かう場合も、出発前に道路の状況を確認してください。",
+     "source": {
+      "name": "Moe Maka「December 29, 2026 (m.CDM Domestic News)」",
+      "url": "https://moemaka.net/eng/2026/12/december-29-2026-m-cdm-domestic-news/",
+      "checked": "2026-12-29",
+      "date": "2026-12-29"
+     },
+     "checked": "2026-12-29",
+     "date": "2026-12-29"
+    }
+   ]
   },
   {
    "from": "shwebo",
@@ -20562,6 +21802,677 @@
        "name": "ミャンマー語版ウィキペディア「ချောက်မြို့」（日付なし）",
        "url": "https://my.wikipedia.org/wiki/ချောက်မြို့",
        "checked": "2026-12-29"
+      }
+     ],
+     "flag": "new",
+     "stops": []
+    }
+   ],
+   "tips": []
+  },
+  {
+   "from": "yangon",
+   "to": "taunggyi",
+   "both": false,
+   "flag": "new",
+   "options": [
+    {
+     "title": "高速バス（Shwe Mandalar Express・VIP）",
+     "steps": [
+      {
+       "from": "ヤンゴン",
+       "to": "タウンジー",
+       "mode": "バス",
+       "fare": "70,000〜75,000チャット",
+       "time": "15時間",
+       "depart": "19:00"
+      }
+     ],
+     "fare": "70,000〜75,000チャット",
+     "time": "15時間",
+     "departure": "ヤンゴン アウンミンガラー・ハイウェイ・バスステーション",
+     "notes": [
+      "19:00発のVIP。2026-12-30発の表示は75,000チャット（表示範囲70,000〜75,000チャット）で、確認時は売り切れでした。",
+      "2026-04-24の日付の詳細ページも、19:00発・75,000チャット、乗り場はアウンミンガラー、降車地はタウンジー・ハイウェイ・バスステーションです。",
+      "ピョーベ、カロー、アウンバン、ヘーホー、シュエニャウンを通ります。",
+      "予約サイトに、国民登録証（NRC）を持参するよう表示されています。"
+     ],
+     "caution": "予約サイトに、国民登録証（NRC）を持参するよう表示されています。",
+     "sources": [
+      {
+       "name": "Shwe Mandalar Express 予約サイト Yangon→Taunggyi（2026-12-30発）",
+       "url": "https://shwemandalarexpress.com.mm/buses/Yangon/Taunggyi?departureDate=2026-12-30&passenger=local&seat=1",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "Shwe Mandalar Express ヤンゴン→タウンジー 路線詳細（URLの日付は2026-04-24）",
+       "url": "https://shwemandalarexpress.com.mm/bus/route-details/247/6370/Yangon/Taunggyi?departureDate=2026-04-24&passenger=local&seat=1&tabKey=sector_ypO3OKWn0zrw",
+       "checked": "2026-12-29",
+       "date": "2026-04-24"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "不明",
+     "ticket": {
+      "where_to_buy": "バス会社の予約サイト",
+      "how": "オンラインの予約サイトに便が表示されています。",
+      "advance_needed": null,
+      "notes": [
+       "出発前に会社へ確認してください。"
+      ],
+      "source": [
+       {
+        "name": "Shwe Mandalar Express 予約サイト Yangon→Taunggyi（2026-12-30発）",
+        "url": "https://shwemandalarexpress.com.mm/buses/Yangon/Taunggyi?departureDate=2026-12-30&passenger=local&seat=1",
+        "checked": "2026-12-29",
+        "date": "2026-12-29"
+       }
+      ]
+     },
+     "boarding_stops": [],
+     "verification_evidence": [
+      {
+       "name": "Shwe Mandalar Express 予約サイト Yangon→Taunggyi（2026-12-30発）",
+       "url": "https://shwemandalarexpress.com.mm/buses/Yangon/Taunggyi?departureDate=2026-12-30&passenger=local&seat=1",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "Shwe Mandalar Express ヤンゴン→タウンジー 路線詳細（URLの日付は2026-04-24）",
+       "url": "https://shwemandalarexpress.com.mm/bus/route-details/247/6370/Yangon/Taunggyi?departureDate=2026-04-24&passenger=local&seat=1&tabKey=sector_ypO3OKWn0zrw",
+       "checked": "2026-12-29",
+       "date": "2026-04-24"
+      }
+     ],
+     "operator_phones": [
+      {
+       "operator": "Shwe Mandalar Express",
+       "label": "公式サイトの連絡先",
+       "phone": "09765461126",
+       "tel": "+959765461126",
+       "source": {
+        "name": "Shwe Mandalar Express 公式サイト（shwemandalarexpress.com.mm）",
+        "url": "https://shwemandalarexpress.com.mm/",
+        "checked": "2026-12-29"
+       },
+       "checked": "2026-12-29"
+      },
+      {
+       "operator": "Shwe Mandalar Express",
+       "label": "公式サイトの連絡先",
+       "phone": "09760410430",
+       "tel": "+959760410430",
+       "source": {
+        "name": "Shwe Mandalar Express 公式サイト（shwemandalarexpress.com.mm）",
+        "url": "https://shwemandalarexpress.com.mm/",
+        "checked": "2026-12-29"
+       },
+       "checked": "2026-12-29"
+      }
+     ],
+     "flag": "new",
+     "stops": []
+    }
+   ],
+   "tips": []
+  },
+  {
+   "from": "yangon",
+   "to": "kalaw",
+   "both": false,
+   "flag": "new",
+   "options": [
+    {
+     "title": "高速バス（Shwe Mandalar Express・タウンジー行き）",
+     "steps": [
+      {
+       "from": "ヤンゴン",
+       "to": "カロー",
+       "mode": "バス",
+       "fare": "70,000〜75,000チャット",
+       "time": "15時間（タウンジーまでの表示）",
+       "depart": "19:00"
+      }
+     ],
+     "fare": "70,000〜75,000チャット",
+     "time": "15時間（タウンジーまでの表示）",
+     "departure": "ヤンゴン アウンミンガラー・ハイウェイ・バスステーション",
+     "notes": [
+      "19:00発のVIP。カローも降車地になっていますが、表示の時間は終点タウンジーまでのものと考えられます。2026-12-30発は確認時に売り切れでした。",
+      "予約サイトに、国民登録証（NRC）を持参するよう表示されています。"
+     ],
+     "caution": "予約サイトに、国民登録証（NRC）を持参するよう表示されています。",
+     "sources": [
+      {
+       "name": "Shwe Mandalar Express 予約サイト Yangon→Kalaw（2026-12-30発）",
+       "url": "https://shwemandalarexpress.com.mm/buses/Yangon/Kalaw?departureDate=2026-12-30&passenger=local&seat=1",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "Shwe Mandalar Express ヤンゴン→タウンジー 路線詳細（URLの日付は2026-04-24）",
+       "url": "https://shwemandalarexpress.com.mm/bus/route-details/247/6370/Yangon/Taunggyi?departureDate=2026-04-24&passenger=local&seat=1&tabKey=sector_ypO3OKWn0zrw",
+       "checked": "2026-12-29",
+       "date": "2026-04-24"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "不明",
+     "ticket": {
+      "where_to_buy": "バス会社の予約サイト",
+      "how": "オンラインの予約サイトに便が表示されています。",
+      "advance_needed": null,
+      "notes": [
+       "出発前に会社へ確認してください。"
+      ],
+      "source": [
+       {
+        "name": "Shwe Mandalar Express 予約サイト Yangon→Kalaw（2026-12-30発）",
+        "url": "https://shwemandalarexpress.com.mm/buses/Yangon/Kalaw?departureDate=2026-12-30&passenger=local&seat=1",
+        "checked": "2026-12-29",
+        "date": "2026-12-29"
+       }
+      ]
+     },
+     "boarding_stops": [],
+     "verification_evidence": [
+      {
+       "name": "Shwe Mandalar Express 予約サイト Yangon→Kalaw（2026-12-30発）",
+       "url": "https://shwemandalarexpress.com.mm/buses/Yangon/Kalaw?departureDate=2026-12-30&passenger=local&seat=1",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "Shwe Mandalar Express ヤンゴン→タウンジー 路線詳細（URLの日付は2026-04-24）",
+       "url": "https://shwemandalarexpress.com.mm/bus/route-details/247/6370/Yangon/Taunggyi?departureDate=2026-04-24&passenger=local&seat=1&tabKey=sector_ypO3OKWn0zrw",
+       "checked": "2026-12-29",
+       "date": "2026-04-24"
+      }
+     ],
+     "operator_phones": [
+      {
+       "operator": "Shwe Mandalar Express",
+       "label": "公式サイトの連絡先",
+       "phone": "09765461126",
+       "tel": "+959765461126",
+       "source": {
+        "name": "Shwe Mandalar Express 公式サイト（shwemandalarexpress.com.mm）",
+        "url": "https://shwemandalarexpress.com.mm/",
+        "checked": "2026-12-29"
+       },
+       "checked": "2026-12-29"
+      },
+      {
+       "operator": "Shwe Mandalar Express",
+       "label": "公式サイトの連絡先",
+       "phone": "09760410430",
+       "tel": "+959760410430",
+       "source": {
+        "name": "Shwe Mandalar Express 公式サイト（shwemandalarexpress.com.mm）",
+        "url": "https://shwemandalarexpress.com.mm/",
+        "checked": "2026-12-29"
+       },
+       "checked": "2026-12-29"
+      }
+     ],
+     "flag": "new",
+     "stops": []
+    }
+   ],
+   "tips": []
+  },
+  {
+   "from": "yangon",
+   "to": "pindaya",
+   "both": false,
+   "flag": "new",
+   "options": [
+    {
+     "title": "高速バス（Elite Express・ビジネス）",
+     "steps": [
+      {
+       "from": "ヤンゴン",
+       "to": "ピンダヤ",
+       "mode": "バス",
+       "fare": "70,000チャット",
+       "time": null,
+       "depart": "17:30"
+      }
+     ],
+     "fare": "70,000チャット",
+     "time": null,
+     "departure": "ヤンゴン（乗り場は不明）",
+     "notes": [
+      "Elite Express公式の「今日の便」に、ヤンゴン17:30発→ピンダヤ、ビジネスクラス70,000チャットの表示がありました。確認時は満席でした。",
+      "ヤンゴンでの乗り場と、2026年8月に運行を始めたという情報は確認できていません。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "Elite Express 公式 Today Trips（2026-12-29確認）",
+       "url": "https://www.eliteexpressmyanmar.com/mm/today-trips-mm?start=0",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "不明",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [
+       "切符の買い方は未確認です。"
+      ],
+      "source": []
+     },
+     "boarding_stops": [],
+     "verification_evidence": [
+      {
+       "name": "Elite Express 公式 Today Trips（2026-12-29確認）",
+       "url": "https://www.eliteexpressmyanmar.com/mm/today-trips-mm?start=0",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      }
+     ],
+     "operator_phones": [
+      {
+       "operator": "Elite Express",
+       "label": "コールセンター",
+       "phone": "09 977 838 311",
+       "tel": "+959977838311",
+       "source": {
+        "name": "Elite Express 公式ページ",
+        "url": "https://www.eliteexpressmyanmar.com/",
+        "checked": "2026-12-29"
+       },
+       "checked": "2026-12-29"
+      }
+     ],
+     "flag": "new",
+     "stops": []
+    }
+   ],
+   "tips": []
+  },
+  {
+   "from": "yangon",
+   "to": "minbu",
+   "both": false,
+   "flag": "new",
+   "options": [
+    {
+     "title": "高速バス（Shwe Mandalay Express／ရွှေမန္တလေး Express）",
+     "steps": [
+      {
+       "from": "ヤンゴン",
+       "to": "ミンブ",
+       "mode": "バス",
+       "fare": "65,000〜70,000チャット",
+       "time": null,
+       "depart": "07:35"
+      }
+     ],
+     "fare": "65,000〜70,000チャット",
+     "time": null,
+     "departure": "ヤンゴン（乗り場は不明）",
+     "notes": [
+      "投稿の会社名は「ရွှေမန္တလေး Express」（Shwe Mandalay Express）。Shwe Mandalar Expressと同じ会社かは確認できていないため、別の名前のまま載せています。",
+      "ヤンゴン〜マグウェ〜ミンブ。07:35発 VIP 70,000チャット、18:30発 普通65,000チャット。",
+      "Facebookの公開プレビューで上記の料金と時刻を確認しました。投稿日2026-12-28はハットリくんの報告によるものです。ハットリくん確認・FB投稿。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "Facebookグループの投稿（2026-12-28）（ハットリくん確認）",
+       "url": "https://www.facebook.com/groups/829391174360310/permalink/2180091299290284/",
+       "checked": "2026-12-29",
+       "date": "2026-12-28"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "不明",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [
+       "切符の買い方は未確認です。"
+      ],
+      "source": []
+     },
+     "boarding_stops": [],
+     "verification_evidence": [
+      {
+       "name": "Facebookグループの投稿（2026-12-28）（ハットリくん確認）",
+       "url": "https://www.facebook.com/groups/829391174360310/permalink/2180091299290284/",
+       "checked": "2026-12-29",
+       "date": "2026-12-28"
+      }
+     ],
+     "agent_phones": [
+      {
+       "operator": "Shwe Mandalay Express の切符販売所",
+       "type": "agent",
+       "label": "切符販売所",
+       "phone": "09-666625788",
+       "tel": "+959666625788",
+       "source": {
+        "name": "Facebookグループの投稿（2026-12-28）（ハットリくん確認）",
+        "url": "https://www.facebook.com/groups/829391174360310/permalink/2180091299290284/",
+        "checked": "2026-12-29",
+        "date": "2026-12-28"
+       },
+       "post_date": "2026-12-28",
+       "checked": "2026-12-29",
+       "note": "Facebook投稿に書かれた切符販売所の番号です。バス会社の公式ページで確認した番号ではありません。ハットリくん確認・FB投稿。"
+      },
+      {
+       "operator": "Shwe Mandalay Express の切符販売所",
+       "type": "agent",
+       "label": "切符販売所",
+       "phone": "09-666625688",
+       "tel": "+959666625688",
+       "source": {
+        "name": "Facebookグループの投稿（2026-12-28）（ハットリくん確認）",
+        "url": "https://www.facebook.com/groups/829391174360310/permalink/2180091299290284/",
+        "checked": "2026-12-29",
+        "date": "2026-12-28"
+       },
+       "post_date": "2026-12-28",
+       "checked": "2026-12-29",
+       "note": "Facebook投稿に書かれた切符販売所の番号です。バス会社の公式ページで確認した番号ではありません。ハットリくん確認・FB投稿。"
+      }
+     ],
+     "flag": "new",
+     "stops": []
+    }
+   ],
+   "tips": []
+  },
+  {
+   "from": "yangon",
+   "to": "yenangyaung",
+   "both": false,
+   "flag": "new",
+   "options": [
+    {
+     "title": "高速バス（Lin Htet Kyal Express）",
+     "steps": [
+      {
+       "from": "ヤンゴン",
+       "to": "イェナンジャウン",
+       "mode": "バス",
+       "fare": "50,000チャット",
+       "time": null,
+       "depart": "18:00"
+      }
+     ],
+     "fare": "50,000チャット",
+     "time": null,
+     "departure": "ヤンゴン（乗り場は不明）",
+     "notes": [
+      "18:00発、普通席50,000チャット。ヤンゴンからチャウパダウン、グエピィンを通り、イェナンジャウンなどへ向かう便です。",
+      "Facebookの公開プレビューで確認しました。投稿によって料金などが少し違うとのことです。投稿日は不明。ハットリくん確認・FB投稿。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "Facebookグループの投稿（ハットリくん確認）",
+       "url": "https://www.facebook.com/groups/829391174360310/permalink/2179048579394556/",
+       "checked": "2026-12-29"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "不明",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [
+       "切符の買い方は未確認です。"
+      ],
+      "source": []
+     },
+     "boarding_stops": [],
+     "verification_evidence": [
+      {
+       "name": "Facebookグループの投稿（ハットリくん確認）",
+       "url": "https://www.facebook.com/groups/829391174360310/permalink/2179048579394556/",
+       "checked": "2026-12-29"
+      }
+     ],
+     "agent_phones": [
+      {
+       "operator": "Lin Htet Kyal Express の切符販売所",
+       "type": "agent",
+       "label": "切符販売所",
+       "phone": "09-666625788",
+       "tel": "+959666625788",
+       "source": {
+        "name": "Facebookグループの投稿（ハットリくん確認）",
+        "url": "https://www.facebook.com/groups/829391174360310/permalink/2179048579394556/",
+        "checked": "2026-12-29"
+       },
+       "post_date": null,
+       "checked": "2026-12-29",
+       "note": "Facebook投稿に書かれた切符販売所の番号です。バス会社の公式ページで確認した番号ではありません。ハットリくん確認・FB投稿。"
+      },
+      {
+       "operator": "Lin Htet Kyal Express の切符販売所",
+       "type": "agent",
+       "label": "切符販売所",
+       "phone": "09-666625688",
+       "tel": "+959666625688",
+       "source": {
+        "name": "Facebookグループの投稿（ハットリくん確認）",
+        "url": "https://www.facebook.com/groups/829391174360310/permalink/2179048579394556/",
+        "checked": "2026-12-29"
+       },
+       "post_date": null,
+       "checked": "2026-12-29",
+       "note": "Facebook投稿に書かれた切符販売所の番号です。バス会社の公式ページで確認した番号ではありません。ハットリくん確認・FB投稿。"
+      }
+     ],
+     "flag": "new",
+     "stops": []
+    }
+   ],
+   "tips": []
+  },
+  {
+   "from": "yangon",
+   "to": "gangaw",
+   "both": false,
+   "flag": "new",
+   "options": [
+    {
+     "title": "高速バス（High Class Express・確認中）",
+     "steps": [
+      {
+       "from": "ヤンゴン",
+       "to": "ガンゴー",
+       "mode": "バス",
+       "fare": "180,000チャット",
+       "time": null,
+       "depart": "15:00"
+      }
+     ],
+     "fare": "180,000チャット",
+     "time": null,
+     "departure": "ヤンゴン アウンミンガラー・ハイウェイ・バスステーション",
+     "notes": [
+      "アウンミンガラー発、15:00、180,000チャット。Facebookの公開プレビューでは会社名しか確認できず、ガンゴー行きの時刻と料金は確認中です。",
+      "投稿日2026-12-27はハットリくんの報告によるものです。ハットリくん確認・FB投稿。出発前に必ず確認してください。"
+     ],
+     "caution": "マグウェ地域では戦闘の影響で道路の状況が変わることがあります。",
+     "sources": [
+      {
+       "name": "Facebookグループの投稿（2026-12-27）（ハットリくん確認）",
+       "url": "https://www.facebook.com/groups/829391174360310/permalink/2179175869381827/",
+       "checked": "2026-12-29",
+       "date": "2026-12-27"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "不明",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [
+       "切符の買い方は未確認です。"
+      ],
+      "source": []
+     },
+     "boarding_stops": [],
+     "verification_evidence": [
+      {
+       "name": "Facebookグループの投稿（2026-12-27）（ハットリくん確認）",
+       "url": "https://www.facebook.com/groups/829391174360310/permalink/2179175869381827/",
+       "checked": "2026-12-29",
+       "date": "2026-12-27"
+      }
+     ],
+     "agent_phones": [
+      {
+       "operator": "High Class Express の切符販売所",
+       "type": "agent",
+       "label": "切符販売所",
+       "phone": "09 796832545",
+       "tel": "+959796832545",
+       "source": {
+        "name": "Facebookグループの投稿（2026-12-27）（ハットリくん確認）",
+        "url": "https://www.facebook.com/groups/829391174360310/permalink/2179175869381827/",
+        "checked": "2026-12-29",
+        "date": "2026-12-27"
+       },
+       "post_date": "2026-12-27",
+       "checked": "2026-12-29",
+       "note": "Facebook投稿に書かれた切符販売所の番号です。バス会社の公式ページで確認した番号ではありません。ハットリくん確認・FB投稿。"
+      },
+      {
+       "operator": "High Class Express の切符販売所",
+       "type": "agent",
+       "label": "切符販売所",
+       "phone": "09 979355600",
+       "tel": "+959979355600",
+       "source": {
+        "name": "Facebookグループの投稿（2026-12-27）（ハットリくん確認）",
+        "url": "https://www.facebook.com/groups/829391174360310/permalink/2179175869381827/",
+        "checked": "2026-12-29",
+        "date": "2026-12-27"
+       },
+       "post_date": "2026-12-27",
+       "checked": "2026-12-29",
+       "note": "Facebook投稿に書かれた切符販売所の番号です。バス会社の公式ページで確認した番号ではありません。ハットリくん確認・FB投稿。"
+      },
+      {
+       "operator": "High Class Express の切符販売所",
+       "type": "agent",
+       "label": "切符販売所",
+       "phone": "09 788574074",
+       "tel": "+959788574074",
+       "source": {
+        "name": "Facebookグループの投稿（2026-12-27）（ハットリくん確認）",
+        "url": "https://www.facebook.com/groups/829391174360310/permalink/2179175869381827/",
+        "checked": "2026-12-29",
+        "date": "2026-12-27"
+       },
+       "post_date": "2026-12-27",
+       "checked": "2026-12-29",
+       "note": "Facebook投稿に書かれた切符販売所の番号です。バス会社の公式ページで確認した番号ではありません。ハットリくん確認・FB投稿。"
+      }
+     ],
+     "flag": "new",
+     "stops": []
+    }
+   ],
+   "tips": []
+  },
+  {
+   "from": "yangon",
+   "to": "shwebo",
+   "both": false,
+   "flag": "new",
+   "options": [
+    {
+     "title": "高速バス（Shwe Thitsar Express／ရွှေသစ္စာ Express）",
+     "steps": [
+      {
+       "from": "ヤンゴン",
+       "to": "シュエボ",
+       "mode": "バス",
+       "fare": "65,000チャット",
+       "time": null,
+       "depart": "16:00"
+      }
+     ],
+     "fare": "65,000チャット",
+     "time": null,
+     "departure": "ヤンゴン（乗り場は不明）",
+     "notes": [
+      "16:00発、65,000チャット。Facebookの公開プレビューで確認しました。投稿日2026-12-26はハットリくんの報告によるものです。ハットリくん確認・FB投稿。"
+     ],
+     "caution": "シュエボ〜マンダレー道路は2026年12月10日から軍事状況により一時閉鎖され、12月28日にも再開していないとの警告が出ています。12月16日の報道では迂回路も封鎖されたとされています。料金や所要時間が大きく変わる可能性があります。出発前に道路の状況を確認してください。",
+     "sources": [
+      {
+       "name": "Facebookグループの投稿（2026-12-26）（ハットリくん確認）",
+       "url": "https://www.facebook.com/groups/1279509466301626/permalink/2264120934507136/",
+       "checked": "2026-12-29",
+       "date": "2026-12-26"
+      },
+      {
+       "name": "Moe Maka「December 29, 2026 (m.CDM Domestic News)」",
+       "url": "https://moemaka.net/eng/2026/12/december-29-2026-m-cdm-domestic-news/",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "The Irrawaddy「Thousands Flee as Myanmar Regime Burns Villages in Push for Key Sagaing Road」（2026-12-16）",
+       "url": "https://www.irrawaddy.com/news/burma/thousands-flee-as-myanmar-regime-burns-villages-in-push-for-key-sagaing-road.html",
+       "checked": "2026-12-29",
+       "date": "2026-12-16"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "不明",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [
+       "切符の買い方は未確認です。"
+      ],
+      "source": []
+     },
+     "boarding_stops": [],
+     "verification_evidence": [
+      {
+       "name": "Facebookグループの投稿（2026-12-26）（ハットリくん確認）",
+       "url": "https://www.facebook.com/groups/1279509466301626/permalink/2264120934507136/",
+       "checked": "2026-12-29",
+       "date": "2026-12-26"
+      },
+      {
+       "name": "Moe Maka「December 29, 2026 (m.CDM Domestic News)」",
+       "url": "https://moemaka.net/eng/2026/12/december-29-2026-m-cdm-domestic-news/",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "The Irrawaddy「Thousands Flee as Myanmar Regime Burns Villages in Push for Key Sagaing Road」（2026-12-16）",
+       "url": "https://www.irrawaddy.com/news/burma/thousands-flee-as-myanmar-regime-burns-villages-in-push-for-key-sagaing-road.html",
+       "checked": "2026-12-29",
+       "date": "2026-12-16"
       }
      ],
      "flag": "new",
@@ -21273,6 +23184,20 @@
    },
    "date": "2026-12-29",
    "checked": "2026-12-29"
+  },
+  {
+   "id": "foreigner_nrc_round7",
+   "title_ja": "外国人は乗れない高速バスや、国民登録証が必要な高速バスがある",
+   "text_ja": "Shwe Mandalar の予約サイトでは、ヤンゴン→パアンの09:00便（2026-12-30発）に「Foreigner Not Allow（外国人不可）」と国民登録証（NRC）持参の表示がありました。そのほかの便にもNRC持参の表示があります。買う前に便ごとの表示を確認してください。",
+   "source": {
+    "name": "Shwe Mandalar Express 予約サイト Yangon→Hpa-An（2026-12-30発）",
+    "url": "https://shwemandalarexpress.com.mm/buses/Yangon/Hpa-An?departureDate=2026-12-30&passenger=local&seat=1",
+    "checked": "2026-12-29",
+    "date": "2026-12-29"
+   },
+   "date": "2026-12-29",
+   "checked": "2026-12-29",
+   "applies_to": "高速バス"
   }
  ],
  "delta_notice": {

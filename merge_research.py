@@ -698,6 +698,49 @@ def main():
                 for t in items:
                     if t not in cur:
                         cur.append(t)
+    # 第7弾：既存の行き方への補足と、バス会社の電話番号
+    import glob as _glob
+    if len(sys.argv) <= 1:
+        for _p7 in sorted(_glob.glob(os.path.join(BASE, "data", "research", "round*", "routes_new.json"))):
+            _r7 = load(_p7)
+            for _u in _r7.get("option_updates", []) + [dict(x, type="route_phones") for x in _r7.get("route_phone_updates", [])]:
+                _hit = [r for r in d["routes"] if (r["from"], r["to"]) == (_u["from"], _u["to"])]
+                if not _hit:
+                    _hit = [r for r in d["routes"] if (r["from"], r["to"]) == (_u["to"], _u["from"])]
+                if not _hit:
+                    raise SystemExit("補足の対象が見つかりません: " + _u["from"] + " -> " + _u["to"])
+                for _r in _hit:
+                    if _u["type"] == "tip":
+                        add_unique(_r.setdefault("tips", []), [copy.deepcopy(_u["tip"])])
+                    elif _u["type"] == "route_phones":
+                        add_unique(_r.setdefault("operator_phones", []), copy.deepcopy(_u["phones"]))
+                    elif _u["type"] in ("phones", "shwebo"):
+                        _found = 0
+                        for _o in _r["options"]:
+                            if _u["type"] == "phones":
+                                if _u.get("titles") and _o.get("title") not in _u["titles"]:
+                                    continue
+                                _targets = [_o]
+                            else:
+                                _targets = [_o]
+                            for _t in _targets:
+                                _found += 1
+                                if _u["type"] == "phones":
+                                    add_unique(_t.setdefault("operator_phones", []), copy.deepcopy(_u["phones"]))
+                                else:
+                                    _old = _t.get("caution")
+                                    _t["caution"] = (_old + " " if _old and _u["caution"] not in _old else "") + (_u["caution"] if not _old or _u["caution"] not in _old else "")
+                                    for _s in _u["sources"]:
+                                        if not any((x.get("url") if isinstance(x, dict) else x) == _s["url"] for x in _t.setdefault("sources", [])):
+                                            _t["sources"].append(copy.deepcopy(_s))
+                        if not _found:
+                            raise SystemExit("補足する行き方が見つかりません: " + str(_u.get("titles")))
+        # 行き方自身の補足と前後の向きをそろえる（重複は表示側でも防ぐ）
+    for _r in d["routes"]:
+        for _o in _r["options"]:
+            if _o.get("original_direction") and _o.get("operator_phones"):
+                _o["original_direction"]["operator_phones"] = copy.deepcopy(_o["operator_phones"])
+
     d["meta"]["reportEmail"] = "info@nekopoke.jp"
     d["meta"]["version"] = "1.3"
     d["meta"]["research_merged"] = True

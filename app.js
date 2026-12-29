@@ -110,6 +110,35 @@
 
   /* ---------- チケットの買い方 ---------- */
   // ticket の形：{ where_to_buy, how, advance_needed, notes:[], source:[{name,url}] }
+  function renderPhones(list, agent) {
+    if (!list || !list.length) return "";
+    var groups = [];
+    list.forEach(function (p) {
+      var key = p.operator + "|" + (p.source && p.source.url);
+      var g = groups.filter(function (x) { return x.key === key; })[0];
+      if (!g) { g = { key: key, operator: p.operator, items: [] }; groups.push(g); }
+      g.items.push(p);
+    });
+    var h = '<div class="ticket operator-phones' + (agent ? " agent-phones" : "") + '"><h4>' + (agent ? "販売所の番号（FB投稿・目安）" : "電話（目安・出典）") + "</h4>";
+    groups.forEach(function (g) {
+      var first = g.items[0];
+      h += '<div class="phone-group"><b>' + esc(g.operator) + "</b><ul>";
+      g.items.forEach(function (p) {
+        var tel = String(p.tel || "").replace(/[^0-9+]/g, "");
+        h += "<li>" + (p.label ? esc(p.label) + "：" : "");
+        h += tel ? '<a href="tel:' + esc(tel) + '">' + esc(p.phone) + "</a>" : esc(p.phone);
+        h += "</li>";
+      });
+      h += "</ul>";
+      if (first.note) h += '<div class="small">' + esc(first.note) + "</div>";
+      h += '<div class="sources">' + (first.source ? '出典：<a href="' + esc(safeUrl(first.source.url)) + '" target="_blank" rel="noopener">' + esc(first.source.name) + "</a>" : "");
+      if (first.route_source) h += "、路線：<a href=\"" + esc(safeUrl(first.route_source.url)) + "\" target=\"_blank\" rel=\"noopener\">" + esc(first.route_source.name) + "</a>";
+      if (agent) h += "　投稿日：" + esc(first.post_date || "不明");
+      h += "　私たちが調べた日：" + esc(first.checked || "") + "</div></div>";
+    });
+    return h + "</div>";
+  }
+
   function renderTicket(tk) {
     var unk = '<span class="badge unknown">情報未確認</span>';
     var h = '<div class="ticket"><h4>チケットの買い方</h4><dl class="summary small-sum">';
@@ -782,6 +811,8 @@
     if (op.reversedNote) h += '<p class="note">※ 反対向きの情報をもとに表示しています。乗り場は反対向きと違う場合があります。</p>';
     h += renderStops(op);
     h += renderTicket(op.ticket);
+    h += renderPhones(op.operator_phones);
+    h += renderPhones(op.agent_phones, true);
     if (op.caution && !(op.verification_status === "運休/危険" && (op.warning_reasons || []).indexOf(op.caution) >= 0)) h += '<div class="caution">⚠ ' + esc(op.caution) + "</div>";
     if (op.notes && op.notes.length) {
       h += '<ul class="notes">' + op.notes.map(function (n) { return "<li>" + esc(n) + "</li>"; }).join("") + "</ul>";
@@ -843,6 +874,7 @@
       });
       if (seenRoutes.indexOf(e.route) < 0) {
         seenRoutes.push(e.route);
+        h += renderPhones(e.route.operator_phones);
         h += renderTips(e.route);
       }
     });
@@ -933,6 +965,7 @@
     } else {
       var path = findPaths(originId, id);
       h += '<p class="route-head"><b>' + esc(nameOf(originId)) + "</b> から <b>" + esc(p.ja) + "</b> への行き方</p>";
+      h += '<p class="report-actions route-report-top"><button type="button" class="btn secondary report-open route-report">この路線の間違いを報告</button></p>';
       h += checkedLine();
       if (!path) {
         h += '<div class="unknown-box"><span class="badge unknown">情報未確認</span><br>' + esc(DATA.meta.unknownNote) + "<br>わかっている情報が見つかりしだい追加します。</div>";
@@ -974,7 +1007,7 @@
     }
     var fb = DATA.meta.feedbackUrl + "?title=" + encodeURIComponent("情報の修正：" + nameOf(originId) + " → " + p.ja) +
       "&body=" + encodeURIComponent("場所：" + p.ja + "\n出発地：" + nameOf(originId) + "\n違っているところ：\n正しい情報：\n");
-    h += '<p class="report-actions"><button type="button" class="btn report-open">不具合・まちがいを報告</button> <button type="button" class="btn secondary" id="backBtn">一覧にもどる' + myLabel("ပြန်ရန်") + '</button></p>';
+    h += '<p class="report-actions"><button type="button" class="btn report-open' + (id !== originId ? ' route-report">この路線の間違いを報告' : '">不具合・まちがいを報告') + '</button> <button type="button" class="btn secondary" id="backBtn">一覧にもどる' + myLabel("ပြန်ရန်") + '</button></p>';
     currentFeedback = fb;
     $("panelBody").innerHTML = h;
     $("panel").classList.add("expanded");
@@ -1220,11 +1253,27 @@
     var gh = DATA && DATA.meta ? DATA.meta.feedbackUrl : "https://github.com/tmmygu40-dot/myanmar-route/issues/new";
     $("reportGithub").href = gh + "?title=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(reportText());
   }
+  var autoReportText = "";
   function setupReport() {
     document.addEventListener("click", function (e) {
       var b = e.target.closest(".report-open");
       if (!b) return;
       if ($("about").open) $("about").close();
+      var box = $("reportText");
+      if (box.value === autoReportText) box.value = "";
+      autoReportText = "";
+      if (b.classList.contains("route-report") && DATA && selectedId) {
+        $("reportKind").selectedIndex = 0;
+        if (!box.value.trim()) {
+          var prefix = "路線：" + nameOf(originId) + " → " + nameOf(selectedId);
+          var path = findPaths(originId, selectedId);
+          if (path && path.kind === "transfer") {
+            prefix += "（" + [nameOf(originId)].concat(path.legs.map(function (l) { return nameOf(l[1]); })).join(" → ") + "）";
+          }
+          autoReportText = prefix + "\n";
+          box.value = autoReportText;
+        }
+      }
       updateReport();
       $("reportCopyMsg").textContent = "";
       if (!$("reportDialog").open) $("reportDialog").showModal();
