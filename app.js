@@ -29,7 +29,17 @@
   function buildGraph() {
     edges = {};
     DATA.routes.forEach(function (r) {
-      addEdge(r.from, r.to, r, false);
+      if (r.options.some(function (op) { return op.reverse_only; })) {
+        var fw = r.options.filter(function (op) { return !op.reverse_only; });
+        if (fw.length) {
+          var fr = {};
+          for (var fk in r) fr[fk] = r[fk];
+          fr.options = fw;
+          addEdge(r.from, r.to, fr, false);
+        }
+      } else {
+        addEdge(r.from, r.to, r, false);
+      }
       if (r.both) {
         var rev = r.options.filter(function (op) { return !op.forward_only; });
         if (rev.length === r.options.length) addEdge(r.to, r.from, r, true);
@@ -85,6 +95,7 @@
   }
 
   function reverseOption(op) {
+    if (op.reverse_only && op.original_direction) return op.original_direction;
     var steps = op.steps.slice().reverse().map(function (s) {
       return { from: s.to, to: s.from, mode: s.mode, fare: s.fare, time: s.time, note: s.note };
     });

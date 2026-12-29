@@ -1,0 +1,961 @@
+{
+ "meta": {
+  "title": "ミャンマー路線 追加調査データ 第5b弾（デルタ6町の情報確認）",
+  "checked": "2026-12-29",
+  "note": "第5弾と同じ形。料金・時間はすべて目安。方向が出典で片方向だけ確認できたものは both=false。",
+  "merge_reverse_routes": true,
+  "preserve_direction": true
+ },
+ "places": [],
+ "stops": [],
+ "routes": [
+  {
+   "from": "yangon",
+   "to": "myaungmya",
+   "both": false,
+   "flag": "new",
+   "options": [
+    {
+     "title": "旅客バス（ဧရာဝတီသား／Ayeyarwady Thar）",
+     "steps": [
+      {
+       "from": "ダゴン・エーヤー・ハイウェイ・バスステーション（ラインタヤー）",
+       "to": "ミャウンミャ",
+       "mode": "長距離バス",
+       "fare": null,
+       "time": null,
+       "depart": null
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": "ダゴン・エーヤー・ハイウェイ・バスステーション（ラインタヤー）",
+     "notes": [
+      "2025年5月のKIC News：ヤンゴン〜ミャウンミャを走るဧရာဝတီသား（Ayeyarwady Thar）のバス窓口が、ラインタヤーのダゴン・エーヤー長距離バスターミナルにあった。",
+      "料金・出発時刻・所要時間は記事にない。",
+      "古い情報です。今の運行・料金とは違う可能性があります。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "KIC News「ダゴン・エーヤーのバスターミナルで仲買人などが規定より高い料金を要求」（2025-05-30）",
+       "url": "https://kicnews.org/2025/05/%E1%80%9B%E1%80%94%E1%80%BA%E1%80%80%E1%80%AF%E1%80%94%E1%80%BA%E1%80%99%E1%80%BC%E1%80%AD%E1%80%AF%E1%80%B7-%E1%80%92%E1%80%82%E1%80%AF%E1%80%B6%E1%80%A7%E1%80%9B%E1%80%AC%E1%80%A1%E1%80%9D%E1%80%B1/",
+       "checked": "2026-12-29",
+       "date": "2025-05-30"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "古い情報",
+     "ticket": {
+      "where_to_buy": "ဧရာဝတီသား（Ayeyarwady Thar）のバス窓口",
+      "how": null,
+      "advance_needed": null,
+      "notes": [
+       "2025年5月の記事の情報。"
+      ],
+      "source": [
+       {
+        "name": "KIC News「ダゴン・エーヤーのバスターミナルで仲買人などが規定より高い料金を要求」（2025-05-30）",
+        "url": "https://kicnews.org/2025/05/%E1%80%9B%E1%80%94%E1%80%BA%E1%80%80%E1%80%AF%E1%80%94%E1%80%BA%E1%80%99%E1%80%BC%E1%80%AD%E1%80%AF%E1%80%B7-%E1%80%92%E1%80%82%E1%80%AF%E1%80%B6%E1%80%A7%E1%80%9B%E1%80%AC%E1%80%A1%E1%80%9D%E1%80%B1/",
+        "checked": "2026-12-29",
+        "date": "2025-05-30"
+       }
+      ]
+     },
+     "boarding_stops": [
+      "stop_dagon_ayar"
+     ],
+     "verification_evidence": [
+      {
+       "name": "KIC News「ダゴン・エーヤーのバスターミナルで仲買人などが規定より高い料金を要求」（2025-05-30）",
+       "url": "https://kicnews.org/2025/05/%E1%80%9B%E1%80%94%E1%80%BA%E1%80%80%E1%80%AF%E1%80%94%E1%80%BA%E1%80%99%E1%80%BC%E1%80%AD%E1%80%AF%E1%80%B7-%E1%80%92%E1%80%82%E1%80%AF%E1%80%B6%E1%80%A7%E1%80%9B%E1%80%AC%E1%80%A1%E1%80%9D%E1%80%B1/",
+       "checked": "2026-12-29",
+       "date": "2025-05-30"
+      }
+     ]
+    }
+   ],
+   "tips": [
+    {
+     "text_ja": "2025年5月のKIC Newsは、ダゴン・エーヤーのターミナルで仲買人などが規定より高い金額を求めたと報じました。記事によると、事前にバスの窓口へ電話しておけば通常の運賃で買えると、ターミナルの職員が乗客に話していました。",
+     "source": {
+      "name": "KIC News「ダゴン・エーヤーのバスターミナルで仲買人などが規定より高い料金を要求」（2025-05-30）",
+      "url": "https://kicnews.org/2025/05/%E1%80%9B%E1%80%94%E1%80%BA%E1%80%80%E1%80%AF%E1%80%94%E1%80%BA%E1%80%99%E1%80%BC%E1%80%AD%E1%80%AF%E1%80%B7-%E1%80%92%E1%80%82%E1%80%AF%E1%80%B6%E1%80%A7%E1%80%9B%E1%80%AC%E1%80%A1%E1%80%9D%E1%80%B1/",
+      "checked": "2026-12-29",
+      "date": "2025-05-30"
+     },
+     "checked": "2026-12-29",
+     "date": "2025-05-30"
+    }
+   ]
+  },
+  {
+   "from": "mandalay",
+   "to": "myaungmya",
+   "both": false,
+   "flag": "new",
+   "options": [
+    {
+     "title": "長距離バス（Myat Mandalar Tun Express）",
+     "steps": [
+      {
+       "from": "マンダレー",
+       "to": "ミャウンミャ",
+       "mode": "長距離バス",
+       "fare": "65,000チャット（2026-12-30発）",
+       "time": "15時間",
+       "depart": null
+      }
+     ],
+     "fare": "65,000チャット（2026-12-30発）",
+     "time": "15時間",
+     "departure": "マンダレー",
+     "notes": [
+      "運行会社：Myat Mandalar Tun Express。MMBusTicketに2026-12-30発の便として掲載。",
+      "マンダレー 18:00発 → ミャウンミャ 翌日09:00着（到着は予定）。時刻・料金は目安です。",
+      "予約サイトに表示された経由地：マンダレー → ヤンゴン → ダゴン・エーヤー（ヤンゴン） → ミャウンミャ。",
+      "毎日運行しているかどうかは、この掲載だけでは確認できません。"
+     ],
+     "caution": "マンダレー→ミャウンミャのMyat Mandalar Tun Expressには、MMBusTicketで「外国人不可」（Foreigner Not Allow）と表示されています。外国人は別の行き方を用意するか、事前に確認してください。",
+     "sources": [
+      {
+       "name": "MMBusTicket「マンダレー→ミャウンミャ」（2026-12-30発の予約掲載）",
+       "url": "https://www.mmbusticket.com/main/search?sourceId=Mandalay&destinationId=Myaungmya&departureDate=2026-12-30&numberOfSeats=1&isForeigner=false&searchType=express",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "不明",
+     "ticket": {
+      "where_to_buy": "MMBusTicket",
+      "how": "オンラインで便と座席を選ぶ画面があります。",
+      "advance_needed": null,
+      "notes": [
+       "マンダレー→ミャウンミャのMyat Mandalar Tun Expressには、MMBusTicketで「外国人不可」（Foreigner Not Allow）と表示されています。外国人は別の行き方を用意するか、事前に確認してください。"
+      ],
+      "source": [
+       {
+        "name": "MMBusTicket「マンダレー→ミャウンミャ」（2026-12-30発の予約掲載）",
+        "url": "https://www.mmbusticket.com/main/search?sourceId=Mandalay&destinationId=Myaungmya&departureDate=2026-12-30&numberOfSeats=1&isForeigner=false&searchType=express",
+        "checked": "2026-12-29",
+        "date": "2026-12-29"
+       }
+      ]
+     },
+     "boarding_stops": [],
+     "verification_evidence": [
+      {
+       "name": "MMBusTicket「マンダレー→ミャウンミャ」（2026-12-30発の予約掲載）",
+       "url": "https://www.mmbusticket.com/main/search?sourceId=Mandalay&destinationId=Myaungmya&departureDate=2026-12-30&numberOfSeats=1&isForeigner=false&searchType=express",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      }
+     ]
+    }
+   ],
+   "tips": [
+    {
+     "text_ja": "マンダレー→ミャウンミャのMyat Mandalar Tun Expressには、MMBusTicketで「外国人不可」（Foreigner Not Allow）と表示されています。外国人は別の行き方を用意するか、事前に確認してください。",
+     "source": {
+      "name": "MMBusTicket「マンダレー→ミャウンミャ」（2026-12-30発の予約掲載）",
+      "url": "https://www.mmbusticket.com/main/search?sourceId=Mandalay&destinationId=Myaungmya&departureDate=2026-12-30&numberOfSeats=1&isForeigner=false&searchType=express",
+      "checked": "2026-12-29",
+      "date": "2026-12-29"
+     },
+     "checked": "2026-12-29",
+     "date": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "from": "myaungmya",
+   "to": "mandalay",
+   "both": false,
+   "flag": "new",
+   "options": [
+    {
+     "title": "長距離バス（Myat Mandalar Tun Express）",
+     "steps": [
+      {
+       "from": "ミャウンミャ",
+       "to": "マンダレー",
+       "mode": "長距離バス",
+       "fare": "65,000チャット（2026-12-30発）",
+       "time": "13時間30分",
+       "depart": null
+      }
+     ],
+     "fare": "65,000チャット（2026-12-30発）",
+     "time": "13時間30分",
+     "departure": "ミャウンミャ",
+     "notes": [
+      "運行会社：Myat Mandalar Tun Express。MMBusTicketに2026-12-30発の便として掲載。",
+      "ミャウンミャ 13:00発 → マンダレー 翌日02:30着（到着は予定）。時刻・料金は目安です。",
+      "予約サイトに表示された経由地：ミャウンミャ → ヤンゴン → マンダレー。",
+      "毎日運行しているかどうかは、この掲載だけでは確認できません。"
+     ],
+     "caution": "ミャウンミャ→マンダレーのMyat Mandalar Tun Expressには、MMBusTicketで「外国人不可」（Foreigner Not Allow）と表示されています。外国人は別の行き方を用意するか、事前に確認してください。",
+     "sources": [
+      {
+       "name": "MMBusTicket「ミャウンミャ→マンダレー」（2026-12-30発の予約掲載）",
+       "url": "https://www.mmbusticket.com/main/search?sourceId=Myaungmya&destinationId=Mandalay&departureDate=2026-12-30&numberOfSeats=1&isForeigner=false&searchType=express",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "不明",
+     "ticket": {
+      "where_to_buy": "MMBusTicket",
+      "how": "オンラインで便と座席を選ぶ画面があります。",
+      "advance_needed": null,
+      "notes": [
+       "ミャウンミャ→マンダレーのMyat Mandalar Tun Expressには、MMBusTicketで「外国人不可」（Foreigner Not Allow）と表示されています。外国人は別の行き方を用意するか、事前に確認してください。"
+      ],
+      "source": [
+       {
+        "name": "MMBusTicket「ミャウンミャ→マンダレー」（2026-12-30発の予約掲載）",
+        "url": "https://www.mmbusticket.com/main/search?sourceId=Myaungmya&destinationId=Mandalay&departureDate=2026-12-30&numberOfSeats=1&isForeigner=false&searchType=express",
+        "checked": "2026-12-29",
+        "date": "2026-12-29"
+       }
+      ]
+     },
+     "boarding_stops": [],
+     "verification_evidence": [
+      {
+       "name": "MMBusTicket「ミャウンミャ→マンダレー」（2026-12-30発の予約掲載）",
+       "url": "https://www.mmbusticket.com/main/search?sourceId=Myaungmya&destinationId=Mandalay&departureDate=2026-12-30&numberOfSeats=1&isForeigner=false&searchType=express",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      }
+     ]
+    }
+   ],
+   "tips": [
+    {
+     "text_ja": "ミャウンミャ→マンダレーのMyat Mandalar Tun Expressには、MMBusTicketで「外国人不可」（Foreigner Not Allow）と表示されています。外国人は別の行き方を用意するか、事前に確認してください。",
+     "source": {
+      "name": "MMBusTicket「ミャウンミャ→マンダレー」（2026-12-30発の予約掲載）",
+      "url": "https://www.mmbusticket.com/main/search?sourceId=Myaungmya&destinationId=Mandalay&departureDate=2026-12-30&numberOfSeats=1&isForeigner=false&searchType=express",
+      "checked": "2026-12-29",
+      "date": "2026-12-29"
+     },
+     "checked": "2026-12-29",
+     "date": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "from": "mandalay",
+   "to": "maubin",
+   "both": false,
+   "flag": "new",
+   "options": [
+    {
+     "title": "長距離バス（Golden Mandalay Express）",
+     "steps": [
+      {
+       "from": "マンダレー",
+       "to": "マウビン",
+       "mode": "長距離バス",
+       "fare": "55,000チャット（2026-12-30発）",
+       "time": "15時間30分",
+       "depart": null
+      }
+     ],
+     "fare": "55,000チャット（2026-12-30発）",
+     "time": "15時間30分",
+     "departure": "マンダレー",
+     "notes": [
+      "運行会社：Golden Mandalay Express。MMBusTicketに2026-12-30発の便として掲載。",
+      "マンダレー 18:30発 → マウビン 翌日10:00着（到着は予定）。時刻・料金は目安です。",
+      "予約サイトに表示された経由地：マンダレー → ヤンゴン → ダゴン・エーヤー（ヤンゴン） → マウビン → チャイクラッ → ピャポン。",
+      "毎日運行しているかどうかは、この掲載だけでは確認できません。"
+     ],
+     "caution": "マンダレー→マウビンのGolden Mandalay Expressには、MMBusTicketで「外国人不可」（Foreign not allowed）と表示されています。外国人は別の行き方を用意するか、事前に確認してください。",
+     "sources": [
+      {
+       "name": "MMBusTicket「マンダレー→マウビン」（2026-12-30発の予約掲載）",
+       "url": "https://www.mmbusticket.com/main/search?sourceId=Mandalay&destinationId=Maubin&departureDate=2026-12-30&numberOfSeats=1&isForeigner=false&searchType=express",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "不明",
+     "ticket": {
+      "where_to_buy": "MMBusTicket",
+      "how": "オンラインで便と座席を選ぶ画面があります。",
+      "advance_needed": null,
+      "notes": [
+       "マンダレー→マウビンのGolden Mandalay Expressには、MMBusTicketで「外国人不可」（Foreign not allowed）と表示されています。外国人は別の行き方を用意するか、事前に確認してください。"
+      ],
+      "source": [
+       {
+        "name": "MMBusTicket「マンダレー→マウビン」（2026-12-30発の予約掲載）",
+        "url": "https://www.mmbusticket.com/main/search?sourceId=Mandalay&destinationId=Maubin&departureDate=2026-12-30&numberOfSeats=1&isForeigner=false&searchType=express",
+        "checked": "2026-12-29",
+        "date": "2026-12-29"
+       }
+      ]
+     },
+     "boarding_stops": [],
+     "verification_evidence": [
+      {
+       "name": "MMBusTicket「マンダレー→マウビン」（2026-12-30発の予約掲載）",
+       "url": "https://www.mmbusticket.com/main/search?sourceId=Mandalay&destinationId=Maubin&departureDate=2026-12-30&numberOfSeats=1&isForeigner=false&searchType=express",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      }
+     ]
+    }
+   ],
+   "tips": [
+    {
+     "text_ja": "マンダレー→マウビンのGolden Mandalay Expressには、MMBusTicketで「外国人不可」（Foreign not allowed）と表示されています。外国人は別の行き方を用意するか、事前に確認してください。",
+     "source": {
+      "name": "MMBusTicket「マンダレー→マウビン」（2026-12-30発の予約掲載）",
+      "url": "https://www.mmbusticket.com/main/search?sourceId=Mandalay&destinationId=Maubin&departureDate=2026-12-30&numberOfSeats=1&isForeigner=false&searchType=express",
+      "checked": "2026-12-29",
+      "date": "2026-12-29"
+     },
+     "checked": "2026-12-29",
+     "date": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "from": "maubin",
+   "to": "mandalay",
+   "both": false,
+   "flag": "new",
+   "options": [
+    {
+     "title": "長距離バス（Golden Mandalay Express）",
+     "steps": [
+      {
+       "from": "マウビン",
+       "to": "マンダレー",
+       "mode": "長距離バス",
+       "fare": "55,000チャット（2026-12-30発）",
+       "time": "15時間30分",
+       "depart": null
+      }
+     ],
+     "fare": "55,000チャット（2026-12-30発）",
+     "time": "15時間30分",
+     "departure": "マウビン",
+     "notes": [
+      "運行会社：Golden Mandalay Express。MMBusTicketに2026-12-30発の便として掲載。",
+      "マウビン 14:30発 → マンダレー 翌日06:00着（到着は予定）。時刻・料金は目安です。",
+      "予約サイトに表示された経由地：ピャポン → チャイクラッ → マウビン → ダゴン・エーヤー（ヤンゴン） → ヤンゴン → マンダレー。",
+      "毎日運行しているかどうかは、この掲載だけでは確認できません。"
+     ],
+     "caution": "マウビン→マンダレーのGolden Mandalay Expressには、MMBusTicketで「外国人不可」（Foreign not allowed）と表示されています。外国人は別の行き方を用意するか、事前に確認してください。",
+     "sources": [
+      {
+       "name": "MMBusTicket「マウビン→マンダレー」（2026-12-30発の予約掲載）",
+       "url": "https://www.mmbusticket.com/main/search?sourceId=Maubin&destinationId=Mandalay&departureDate=2026-12-30&numberOfSeats=1&isForeigner=false&searchType=express",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "不明",
+     "ticket": {
+      "where_to_buy": "MMBusTicket",
+      "how": "オンラインで便と座席を選ぶ画面があります。",
+      "advance_needed": null,
+      "notes": [
+       "マウビン→マンダレーのGolden Mandalay Expressには、MMBusTicketで「外国人不可」（Foreign not allowed）と表示されています。外国人は別の行き方を用意するか、事前に確認してください。"
+      ],
+      "source": [
+       {
+        "name": "MMBusTicket「マウビン→マンダレー」（2026-12-30発の予約掲載）",
+        "url": "https://www.mmbusticket.com/main/search?sourceId=Maubin&destinationId=Mandalay&departureDate=2026-12-30&numberOfSeats=1&isForeigner=false&searchType=express",
+        "checked": "2026-12-29",
+        "date": "2026-12-29"
+       }
+      ]
+     },
+     "boarding_stops": [],
+     "verification_evidence": [
+      {
+       "name": "MMBusTicket「マウビン→マンダレー」（2026-12-30発の予約掲載）",
+       "url": "https://www.mmbusticket.com/main/search?sourceId=Maubin&destinationId=Mandalay&departureDate=2026-12-30&numberOfSeats=1&isForeigner=false&searchType=express",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      }
+     ]
+    }
+   ],
+   "tips": [
+    {
+     "text_ja": "マウビン→マンダレーのGolden Mandalay Expressには、MMBusTicketで「外国人不可」（Foreign not allowed）と表示されています。外国人は別の行き方を用意するか、事前に確認してください。",
+     "source": {
+      "name": "MMBusTicket「マウビン→マンダレー」（2026-12-30発の予約掲載）",
+      "url": "https://www.mmbusticket.com/main/search?sourceId=Maubin&destinationId=Mandalay&departureDate=2026-12-30&numberOfSeats=1&isForeigner=false&searchType=express",
+      "checked": "2026-12-29",
+      "date": "2026-12-29"
+     },
+     "checked": "2026-12-29",
+     "date": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "from": "mandalay",
+   "to": "pyapon",
+   "both": false,
+   "flag": "new",
+   "options": [
+    {
+     "title": "長距離バス（Myat Mandalar Tun Express）",
+     "steps": [
+      {
+       "from": "マンダレー",
+       "to": "ピャポン",
+       "mode": "長距離バス",
+       "fare": "60,000チャット（2026-12-30発）",
+       "time": "12時間",
+       "depart": null
+      }
+     ],
+     "fare": "60,000チャット（2026-12-30発）",
+     "time": "12時間",
+     "departure": "マンダレー",
+     "notes": [
+      "運行会社：Myat Mandalar Tun Express。MMBusTicketに2026-12-30発の便として掲載。",
+      "マンダレー 18:00発 → ピャポン 翌日06:00着（到着は予定）。時刻・料金は目安です。",
+      "予約サイトに表示された経由地：マンダレー → ヤンゴン → ダゴン・エーヤー（ヤンゴン） → ピャポン → ボガレ。",
+      "毎日運行しているかどうかは、この掲載だけでは確認できません。"
+     ],
+     "caution": "マンダレー→ピャポンのMyat Mandalar Tun Expressには、MMBusTicketで「外国人不可」（Foreigner Not Allow）と表示されています。外国人は別の行き方を用意するか、事前に確認してください。",
+     "sources": [
+      {
+       "name": "MMBusTicket「マンダレー→ピャポン」（2026-12-30発の予約掲載）",
+       "url": "https://www.mmbusticket.com/main/search?sourceId=Mandalay&destinationId=Pyapon&departureDate=2026-12-30&numberOfSeats=1&isForeigner=false&searchType=express",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "不明",
+     "ticket": {
+      "where_to_buy": "MMBusTicket",
+      "how": "オンラインで便と座席を選ぶ画面があります。",
+      "advance_needed": null,
+      "notes": [
+       "マンダレー→ピャポンのMyat Mandalar Tun Expressには、MMBusTicketで「外国人不可」（Foreigner Not Allow）と表示されています。外国人は別の行き方を用意するか、事前に確認してください。"
+      ],
+      "source": [
+       {
+        "name": "MMBusTicket「マンダレー→ピャポン」（2026-12-30発の予約掲載）",
+        "url": "https://www.mmbusticket.com/main/search?sourceId=Mandalay&destinationId=Pyapon&departureDate=2026-12-30&numberOfSeats=1&isForeigner=false&searchType=express",
+        "checked": "2026-12-29",
+        "date": "2026-12-29"
+       }
+      ]
+     },
+     "boarding_stops": [],
+     "verification_evidence": [
+      {
+       "name": "MMBusTicket「マンダレー→ピャポン」（2026-12-30発の予約掲載）",
+       "url": "https://www.mmbusticket.com/main/search?sourceId=Mandalay&destinationId=Pyapon&departureDate=2026-12-30&numberOfSeats=1&isForeigner=false&searchType=express",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      }
+     ]
+    },
+    {
+     "title": "長距離バス（Golden Mandalay Express）",
+     "steps": [
+      {
+       "from": "マンダレー",
+       "to": "ピャポン",
+       "mode": "長距離バス",
+       "fare": "55,000チャット（2026-12-30発）",
+       "time": "15時間30分",
+       "depart": null
+      }
+     ],
+     "fare": "55,000チャット（2026-12-30発）",
+     "time": "15時間30分",
+     "departure": "マンダレー",
+     "notes": [
+      "運行会社：Golden Mandalay Express。MMBusTicketに2026-12-30発の便として掲載。",
+      "マンダレー 18:30発 → ピャポン 翌日10:00着（到着は予定）。時刻・料金は目安です。",
+      "予約サイトに表示された経由地：マンダレー → ヤンゴン → ダゴン・エーヤー（ヤンゴン） → マウビン → チャイクラッ → ピャポン。",
+      "毎日運行しているかどうかは、この掲載だけでは確認できません。"
+     ],
+     "caution": "マンダレー→ピャポンのGolden Mandalay Expressには、MMBusTicketで「外国人不可」（Foreign not allowed）と表示されています。外国人は別の行き方を用意するか、事前に確認してください。",
+     "sources": [
+      {
+       "name": "MMBusTicket「マンダレー→ピャポン」（2026-12-30発の予約掲載）",
+       "url": "https://www.mmbusticket.com/main/search?sourceId=Mandalay&destinationId=Pyapon&departureDate=2026-12-30&numberOfSeats=1&isForeigner=false&searchType=express",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "不明",
+     "ticket": {
+      "where_to_buy": "MMBusTicket",
+      "how": "オンラインで便と座席を選ぶ画面があります。",
+      "advance_needed": null,
+      "notes": [
+       "マンダレー→ピャポンのGolden Mandalay Expressには、MMBusTicketで「外国人不可」（Foreign not allowed）と表示されています。外国人は別の行き方を用意するか、事前に確認してください。"
+      ],
+      "source": [
+       {
+        "name": "MMBusTicket「マンダレー→ピャポン」（2026-12-30発の予約掲載）",
+        "url": "https://www.mmbusticket.com/main/search?sourceId=Mandalay&destinationId=Pyapon&departureDate=2026-12-30&numberOfSeats=1&isForeigner=false&searchType=express",
+        "checked": "2026-12-29",
+        "date": "2026-12-29"
+       }
+      ]
+     },
+     "boarding_stops": [],
+     "verification_evidence": [
+      {
+       "name": "MMBusTicket「マンダレー→ピャポン」（2026-12-30発の予約掲載）",
+       "url": "https://www.mmbusticket.com/main/search?sourceId=Mandalay&destinationId=Pyapon&departureDate=2026-12-30&numberOfSeats=1&isForeigner=false&searchType=express",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      }
+     ]
+    }
+   ],
+   "tips": [
+    {
+     "text_ja": "マンダレー→ピャポンのMyat Mandalar Tun Expressには、MMBusTicketで「外国人不可」（Foreigner Not Allow）と表示されています。外国人は別の行き方を用意するか、事前に確認してください。",
+     "source": {
+      "name": "MMBusTicket「マンダレー→ピャポン」（2026-12-30発の予約掲載）",
+      "url": "https://www.mmbusticket.com/main/search?sourceId=Mandalay&destinationId=Pyapon&departureDate=2026-12-30&numberOfSeats=1&isForeigner=false&searchType=express",
+      "checked": "2026-12-29",
+      "date": "2026-12-29"
+     },
+     "checked": "2026-12-29",
+     "date": "2026-12-29"
+    },
+    {
+     "text_ja": "マンダレー→ピャポンのGolden Mandalay Expressには、MMBusTicketで「外国人不可」（Foreign not allowed）と表示されています。外国人は別の行き方を用意するか、事前に確認してください。",
+     "source": {
+      "name": "MMBusTicket「マンダレー→ピャポン」（2026-12-30発の予約掲載）",
+      "url": "https://www.mmbusticket.com/main/search?sourceId=Mandalay&destinationId=Pyapon&departureDate=2026-12-30&numberOfSeats=1&isForeigner=false&searchType=express",
+      "checked": "2026-12-29",
+      "date": "2026-12-29"
+     },
+     "checked": "2026-12-29",
+     "date": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "from": "pyapon",
+   "to": "mandalay",
+   "both": false,
+   "flag": "new",
+   "options": [
+    {
+     "title": "長距離バス（Golden Mandalay Express）",
+     "steps": [
+      {
+       "from": "ピャポン",
+       "to": "マンダレー",
+       "mode": "長距離バス",
+       "fare": "55,000チャット（2026-12-30発）",
+       "time": "16時間30分",
+       "depart": null
+      }
+     ],
+     "fare": "55,000チャット（2026-12-30発）",
+     "time": "16時間30分",
+     "departure": "ピャポン",
+     "notes": [
+      "運行会社：Golden Mandalay Express。MMBusTicketに2026-12-30発の便として掲載。",
+      "ピャポン 13:30発 → マンダレー 翌日06:00着（到着は予定）。時刻・料金は目安です。",
+      "予約サイトに表示された経由地：ピャポン → チャイクラッ → マウビン → ダゴン・エーヤー（ヤンゴン） → ヤンゴン → マンダレー。",
+      "毎日運行しているかどうかは、この掲載だけでは確認できません。"
+     ],
+     "caution": "ピャポン→マンダレーのGolden Mandalay Expressには、MMBusTicketで「外国人不可」（Foreign not allowed）と表示されています。外国人は別の行き方を用意するか、事前に確認してください。",
+     "sources": [
+      {
+       "name": "MMBusTicket「ピャポン→マンダレー」（2026-12-30発の予約掲載）",
+       "url": "https://www.mmbusticket.com/main/search?sourceId=Pyapon&destinationId=Mandalay&departureDate=2026-12-30&numberOfSeats=1&isForeigner=false&searchType=express",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "不明",
+     "ticket": {
+      "where_to_buy": "MMBusTicket",
+      "how": "オンラインで便と座席を選ぶ画面があります。",
+      "advance_needed": null,
+      "notes": [
+       "ピャポン→マンダレーのGolden Mandalay Expressには、MMBusTicketで「外国人不可」（Foreign not allowed）と表示されています。外国人は別の行き方を用意するか、事前に確認してください。"
+      ],
+      "source": [
+       {
+        "name": "MMBusTicket「ピャポン→マンダレー」（2026-12-30発の予約掲載）",
+        "url": "https://www.mmbusticket.com/main/search?sourceId=Pyapon&destinationId=Mandalay&departureDate=2026-12-30&numberOfSeats=1&isForeigner=false&searchType=express",
+        "checked": "2026-12-29",
+        "date": "2026-12-29"
+       }
+      ]
+     },
+     "boarding_stops": [],
+     "verification_evidence": [
+      {
+       "name": "MMBusTicket「ピャポン→マンダレー」（2026-12-30発の予約掲載）",
+       "url": "https://www.mmbusticket.com/main/search?sourceId=Pyapon&destinationId=Mandalay&departureDate=2026-12-30&numberOfSeats=1&isForeigner=false&searchType=express",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      }
+     ]
+    },
+    {
+     "title": "長距離バス（Myat Mandalar Tun Express）",
+     "steps": [
+      {
+       "from": "ピャポン",
+       "to": "マンダレー",
+       "mode": "長距離バス",
+       "fare": "60,000チャット（2026-12-30発）",
+       "time": "11時間",
+       "depart": null
+      }
+     ],
+     "fare": "60,000チャット（2026-12-30発）",
+     "time": "11時間",
+     "departure": "ピャポン",
+     "notes": [
+      "運行会社：Myat Mandalar Tun Express。MMBusTicketに2026-12-30発の便として掲載。",
+      "ピャポン 14:00発 → マンダレー 翌日01:00着（到着は予定）。時刻・料金は目安です。",
+      "予約サイトに表示された経由地：ボガレ → ピャポン → ヤンゴン → マンダレー。",
+      "毎日運行しているかどうかは、この掲載だけでは確認できません。",
+      "この方向の掲載には外国人不可の表示はありませんでしたが、外国人が利用できるという記載もありません。予約前に確認してください。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "MMBusTicket「ピャポン→マンダレー」（2026-12-30発の予約掲載）",
+       "url": "https://www.mmbusticket.com/main/search?sourceId=Pyapon&destinationId=Mandalay&departureDate=2026-12-30&numberOfSeats=1&isForeigner=false&searchType=express",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "不明",
+     "ticket": {
+      "where_to_buy": "MMBusTicket",
+      "how": "オンラインで便と座席を選ぶ画面があります。",
+      "advance_needed": null,
+      "notes": [],
+      "source": [
+       {
+        "name": "MMBusTicket「ピャポン→マンダレー」（2026-12-30発の予約掲載）",
+        "url": "https://www.mmbusticket.com/main/search?sourceId=Pyapon&destinationId=Mandalay&departureDate=2026-12-30&numberOfSeats=1&isForeigner=false&searchType=express",
+        "checked": "2026-12-29",
+        "date": "2026-12-29"
+       }
+      ]
+     },
+     "boarding_stops": [],
+     "verification_evidence": [
+      {
+       "name": "MMBusTicket「ピャポン→マンダレー」（2026-12-30発の予約掲載）",
+       "url": "https://www.mmbusticket.com/main/search?sourceId=Pyapon&destinationId=Mandalay&departureDate=2026-12-30&numberOfSeats=1&isForeigner=false&searchType=express",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      }
+     ]
+    }
+   ],
+   "tips": [
+    {
+     "text_ja": "ピャポン→マンダレーのGolden Mandalay Expressには、MMBusTicketで「外国人不可」（Foreign not allowed）と表示されています。外国人は別の行き方を用意するか、事前に確認してください。",
+     "source": {
+      "name": "MMBusTicket「ピャポン→マンダレー」（2026-12-30発の予約掲載）",
+      "url": "https://www.mmbusticket.com/main/search?sourceId=Pyapon&destinationId=Mandalay&departureDate=2026-12-30&numberOfSeats=1&isForeigner=false&searchType=express",
+      "checked": "2026-12-29",
+      "date": "2026-12-29"
+     },
+     "checked": "2026-12-29",
+     "date": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "from": "mandalay",
+   "to": "bogale",
+   "both": false,
+   "flag": "new",
+   "options": [
+    {
+     "title": "長距離バス（Myat Mandalar Tun Express）",
+     "steps": [
+      {
+       "from": "マンダレー",
+       "to": "ボガレ",
+       "mode": "長距離バス",
+       "fare": "65,000チャット（2026-12-30発）",
+       "time": "12時間",
+       "depart": null
+      }
+     ],
+     "fare": "65,000チャット（2026-12-30発）",
+     "time": "12時間",
+     "departure": "マンダレー",
+     "notes": [
+      "運行会社：Myat Mandalar Tun Express。MMBusTicketに2026-12-30発の便として掲載。",
+      "マンダレー 18:00発 → ボガレ 翌日06:00着（到着は予定）。時刻・料金は目安です。",
+      "予約サイトに表示された経由地：マンダレー → ヤンゴン → ダゴン・エーヤー（ヤンゴン） → ピャポン → ボガレ。",
+      "毎日運行しているかどうかは、この掲載だけでは確認できません。"
+     ],
+     "caution": "マンダレー→ボガレのMyat Mandalar Tun Expressには、MMBusTicketで「外国人不可」（Foreigner Not Allow）と表示されています。外国人は別の行き方を用意するか、事前に確認してください。",
+     "sources": [
+      {
+       "name": "MMBusTicket「マンダレー→ボガレ」（2026-12-30発の予約掲載）",
+       "url": "https://www.mmbusticket.com/main/search?sourceId=Mandalay&destinationId=Bogale&departureDate=2026-12-30&numberOfSeats=1&isForeigner=false&searchType=express",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "不明",
+     "ticket": {
+      "where_to_buy": "MMBusTicket",
+      "how": "オンラインで便と座席を選ぶ画面があります。",
+      "advance_needed": null,
+      "notes": [
+       "マンダレー→ボガレのMyat Mandalar Tun Expressには、MMBusTicketで「外国人不可」（Foreigner Not Allow）と表示されています。外国人は別の行き方を用意するか、事前に確認してください。"
+      ],
+      "source": [
+       {
+        "name": "MMBusTicket「マンダレー→ボガレ」（2026-12-30発の予約掲載）",
+        "url": "https://www.mmbusticket.com/main/search?sourceId=Mandalay&destinationId=Bogale&departureDate=2026-12-30&numberOfSeats=1&isForeigner=false&searchType=express",
+        "checked": "2026-12-29",
+        "date": "2026-12-29"
+       }
+      ]
+     },
+     "boarding_stops": [],
+     "verification_evidence": [
+      {
+       "name": "MMBusTicket「マンダレー→ボガレ」（2026-12-30発の予約掲載）",
+       "url": "https://www.mmbusticket.com/main/search?sourceId=Mandalay&destinationId=Bogale&departureDate=2026-12-30&numberOfSeats=1&isForeigner=false&searchType=express",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      }
+     ]
+    }
+   ],
+   "tips": [
+    {
+     "text_ja": "マンダレー→ボガレのMyat Mandalar Tun Expressには、MMBusTicketで「外国人不可」（Foreigner Not Allow）と表示されています。外国人は別の行き方を用意するか、事前に確認してください。",
+     "source": {
+      "name": "MMBusTicket「マンダレー→ボガレ」（2026-12-30発の予約掲載）",
+      "url": "https://www.mmbusticket.com/main/search?sourceId=Mandalay&destinationId=Bogale&departureDate=2026-12-30&numberOfSeats=1&isForeigner=false&searchType=express",
+      "checked": "2026-12-29",
+      "date": "2026-12-29"
+     },
+     "checked": "2026-12-29",
+     "date": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "from": "bogale",
+   "to": "mandalay",
+   "both": false,
+   "flag": "new",
+   "options": [
+    {
+     "title": "長距離バス（Myat Mandalar Tun Express）",
+     "steps": [
+      {
+       "from": "ボガレ",
+       "to": "マンダレー",
+       "mode": "長距離バス",
+       "fare": "65,000チャット（2026-12-30発）",
+       "time": "12時間",
+       "depart": null
+      }
+     ],
+     "fare": "65,000チャット（2026-12-30発）",
+     "time": "12時間",
+     "departure": "ボガレ",
+     "notes": [
+      "運行会社：Myat Mandalar Tun Express。MMBusTicketに2026-12-30発の便として掲載。",
+      "ボガレ 13:00発 → マンダレー 翌日01:00着（到着は予定）。時刻・料金は目安です。",
+      "予約サイトに表示された経由地：ボガレ → ピャポン → ヤンゴン → マンダレー。",
+      "毎日運行しているかどうかは、この掲載だけでは確認できません。",
+      "この方向の掲載には外国人不可の表示はありませんでしたが、外国人が利用できるという記載もありません。予約前に確認してください。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "MMBusTicket「ボガレ→マンダレー」（2026-12-30発の予約掲載）",
+       "url": "https://www.mmbusticket.com/main/search?sourceId=Bogale&destinationId=Mandalay&departureDate=2026-12-30&numberOfSeats=1&isForeigner=false&searchType=express",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "不明",
+     "ticket": {
+      "where_to_buy": "MMBusTicket",
+      "how": "オンラインで便と座席を選ぶ画面があります。",
+      "advance_needed": null,
+      "notes": [],
+      "source": [
+       {
+        "name": "MMBusTicket「ボガレ→マンダレー」（2026-12-30発の予約掲載）",
+        "url": "https://www.mmbusticket.com/main/search?sourceId=Bogale&destinationId=Mandalay&departureDate=2026-12-30&numberOfSeats=1&isForeigner=false&searchType=express",
+        "checked": "2026-12-29",
+        "date": "2026-12-29"
+       }
+      ]
+     },
+     "boarding_stops": [],
+     "verification_evidence": [
+      {
+       "name": "MMBusTicket「ボガレ→マンダレー」（2026-12-30発の予約掲載）",
+       "url": "https://www.mmbusticket.com/main/search?sourceId=Bogale&destinationId=Mandalay&departureDate=2026-12-30&numberOfSeats=1&isForeigner=false&searchType=express",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      }
+     ]
+    }
+   ],
+   "tips": []
+  }
+ ],
+ "corrections_to_existing": [],
+ "verification_log": [
+  {
+   "town": "wakema",
+   "checked": "2026-12-29",
+   "result": "not found：ヤンゴン発は13時頃まで（Facebookグループ、2026年10月）、所要5〜7時間。該当するFacebookグループの投稿、13時頃までの出発、5〜7時間を示す原典は見つからなかった。アプリには追加しない。",
+   "claim": "ヤンゴン発は13時頃まで（Facebookグループ、2026年10月）、所要5〜7時間",
+   "verification": "not found",
+   "url": null,
+   "date": null
+  },
+  {
+   "town": "myaungmya",
+   "checked": "2026-12-29",
+   "result": "confirmed：運行会社はAyeyarwady Thar（KIC News、2025年5月）、料金不明。2025-05-30のKIC Newsが、ヤンゴン〜ミャウンミャのဧရာဝတီသားのバス窓口を記載。この便の料金の記載なし。古い情報として追加。",
+   "claim": "運行会社はAyeyarwady Thar（KIC News、2025年5月）、料金不明",
+   "verification": "confirmed",
+   "url": "https://kicnews.org/2025/05/%E1%80%9B%E1%80%94%E1%80%BA%E1%80%80%E1%80%AF%E1%80%94%E1%80%BA%E1%80%99%E1%80%BC%E1%80%AD%E1%80%AF%E1%80%B7-%E1%80%92%E1%80%82%E1%80%AF%E1%80%B6%E1%80%A7%E1%80%9B%E1%80%AC%E1%80%A1%E1%80%9D%E1%80%B1/",
+   "date": "2025-05-30"
+  },
+  {
+   "town": "myaungmya",
+   "checked": "2026-12-29",
+   "result": "not found：所要4〜5時間。KIC Newsにもほかに確認した原典にも、この所要時間はなかった。追加しない。",
+   "claim": "所要4〜5時間",
+   "verification": "not found",
+   "url": null,
+   "date": null
+  },
+  {
+   "town": "maubin",
+   "checked": "2026-12-29",
+   "result": "not found：Myat Mandalar Htun Expressなどが運行。マウビンを走る同社の原典は見つからなかった。MMBusTicketでは別会社Golden Mandalay Expressのマンダレー〜マウビン便を確認し、そちらを追加した。",
+   "claim": "Myat Mandalar Htun Expressなどが運行",
+   "verification": "not found",
+   "url": null,
+   "date": null
+  },
+  {
+   "town": "maubin",
+   "checked": "2026-12-29",
+   "result": "not found：2026年の投稿でも料金に幅があり、確定値なし。該当する2026年の投稿は見つからなかった。",
+   "claim": "2026年の投稿でも料金に幅があり、確定値なし",
+   "verification": "not found",
+   "url": null,
+   "date": null
+  },
+  {
+   "town": "maubin",
+   "checked": "2026-12-29",
+   "result": "not found：パテイン発20,000チャット（2026年5月）。原典が見つからなかった。追加しない。",
+   "claim": "パテイン発20,000チャット（2026年5月）",
+   "verification": "not found",
+   "url": null,
+   "date": null
+  },
+  {
+   "town": "pyapon",
+   "checked": "2026-12-29",
+   "result": "partly：Golden Mandalay Express、ピャポン13:30発→ヤンゴン18:00着（MMBusTicket）。MMBusTicketの2026-12-30発：Golden Mandalay Express、ピャポン13:30発。行き先はヤンゴン経由のマンダレーで、翌日06:00マンダレー着。ヤンゴン18:00着の記載はなく、ピャポン→ヤンゴン単独の検索では便が表示されなかった。",
+   "claim": "Golden Mandalay Express、ピャポン13:30発→ヤンゴン18:00着（MMBusTicket）",
+   "verification": "partly",
+   "url": "https://www.mmbusticket.com/main/search?sourceId=Pyapon&destinationId=Mandalay&departureDate=2026-12-30&numberOfSeats=1&isForeigner=false&searchType=express",
+   "date": "2026-12-29"
+  },
+  {
+   "town": "pyapon",
+   "checked": "2026-12-29",
+   "result": "confirmed：MMBusTicketでオンライン購入可能、外国人不可の表示。ピャポン→マンダレーのGolden Mandalay Expressに座席選択画面と「Foreign not allowed」の表示あり。外国人不可のヒントを追加。",
+   "claim": "MMBusTicketでオンライン購入可能、外国人不可の表示",
+   "verification": "confirmed",
+   "url": "https://www.mmbusticket.com/main/search?sourceId=Pyapon&destinationId=Mandalay&departureDate=2026-12-30&numberOfSeats=1&isForeigner=false&searchType=express",
+   "date": "2026-12-29"
+  },
+  {
+   "town": "bogale",
+   "checked": "2026-12-29",
+   "result": "partly：Myat Mandalar Htun Express、ボガレ発13:00、マンダレー発17:30、毎日運行（2026年5月）。MMBusTicketではMyat Mandalar Tun Expressと表記。同社公式サイトも同じFacebookページにリンクしている。2026-12-30発はボガレ13:00発、マンダレー18:00発。17:30と毎日運行、2026年5月の投稿は確認できなかった。",
+   "claim": "Myat Mandalar Htun Express、ボガレ発13:00、マンダレー発17:30、毎日運行（2026年5月）",
+   "verification": "partly",
+   "url": "https://www.mmbusticket.com/main/search?sourceId=Mandalay&destinationId=Bogale&departureDate=2026-12-30&numberOfSeats=1&isForeigner=false&searchType=express",
+   "date": "2026-12-29"
+  },
+  {
+   "town": "bogale",
+   "checked": "2026-12-29",
+   "result": "not found：パテイン発30,000チャット。原典が見つからなかった。追加しない。",
+   "claim": "パテイン発30,000チャット",
+   "verification": "not found",
+   "url": null,
+   "date": null
+  },
+  {
+   "town": "labutta",
+   "checked": "2026-12-29",
+   "result": "not found：Chan Myae Aung VIP Express（2021〜2022年）、2026年の運行は未確認、所要6〜9時間。同名のFacebook個人・旅行販売ページはあったが、ラプッタ行きバス会社とは確認できなかった。既存の2022年DVB記事は別表記のချမ်းမြေအေး。所要6〜9時間も未確認。追加しない。",
+   "claim": "Chan Myae Aung VIP Express（2021〜2022年）、2026年の運行は未確認、所要6〜9時間",
+   "verification": "not found",
+   "url": null,
+   "date": null
+  },
+  {
+   "town": "all",
+   "checked": "2026-12-29",
+   "result": "partly：6町すべてのヤンゴン発バスはアウンミンガラーではなくダゴン・エーヤー（ラインタヤー）発。ミャウンミャは2025年5月のKIC Newsでダゴン・エーヤー発を確認。ミャウンミャ・マウビン・ピャポン・ボガレへ行く一部のマンダレー発バスもダゴン・エーヤーを経由するが、ヤンゴンからそこで乗れるかは不明。ワケーマとラプッタは確認できず、6町すべての排他的な出発地とはいえない。",
+   "claim": "6町すべてのヤンゴン発バスはアウンミンガラーではなくダゴン・エーヤー（ラインタヤー）発",
+   "verification": "partly",
+   "url": "https://kicnews.org/2025/05/%E1%80%9B%E1%80%94%E1%80%BA%E1%80%80%E1%80%AF%E1%80%94%E1%80%BA%E1%80%99%E1%80%BC%E1%80%AD%E1%80%AF%E1%80%B7-%E1%80%92%E1%80%82%E1%80%AF%E1%80%B6%E1%80%A7%E1%80%9B%E1%80%AC%E1%80%A1%E1%80%9D%E1%80%B1/",
+   "date": "2025-05-30"
+  }
+ ],
+ "common_problems": []
+}

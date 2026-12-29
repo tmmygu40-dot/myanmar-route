@@ -223,10 +223,10 @@ def main():
         research_dir = os.path.join(BASE, "data", "research")
         numbered = []
         for name in os.listdir(research_dir):
-            m = re.fullmatch(r"round([0-9]+)", name)
+            m = re.fullmatch(r"round([0-9]+)([a-z]?)", name)
             p = os.path.join(research_dir, name, "routes_new.json")
             if m and os.path.exists(p):
-                numbered.append((int(m.group(1)), p))
+                numbered.append(((int(m.group(1)), m.group(2)), p))
         rounds.extend(load(p) for _, p in sorted(numbered))
     delta_corrections = []
     if d["meta"].get("research_merged"):
@@ -521,6 +521,33 @@ def main():
                         "主な出典は" + places[r["from"]]["ja"] + "出発の情報です。反対向きの運行や料金は現地で確認してください。"
                     ])
             # 第5弾以降：逆方向の同じ区間があれば、一つの路線にまとめる
+            if same is None and rnew.get("meta", {}).get("preserve_direction"):
+                rev = next((x for x in d["routes"]
+                            if x["from"] == r["to"] and x["to"] == r["from"]), None)
+                if rev is not None:
+                    # 反対向きに独立した出典がある便は、その方向だけで元の内容を表示する
+                    if not rev.get("both"):
+                        for o in rev["options"]:
+                            o["forward_only"] = True
+                    for o in out_opts:
+                        actual = copy.deepcopy(o)
+                        o["original_direction"] = actual
+                        o["reverse_only"] = True
+                        o["steps"] = list(reversed(o.get("steps") or []))
+                        for st in o["steps"]:
+                            st["from"], st["to"] = st.get("to"), st.get("from")
+                        o["departure"] = None
+                        fwd = o.get("stops") or []
+                        back = o.get("reverse_stops") or []
+                        o["stops"] = back
+                        o.pop("reverse_stops", None)
+                        if fwd:
+                            o["reverse_stops"] = fwd
+                        o["boarding_stops"] = o["stops"] + o.get("reverse_stops", [])
+                    rev["both"] = True
+                    rev["options"].extend(out_opts)
+                    add_unique(rev.setdefault("tips", []), r.get("tips"))
+                    continue
             if same is None and rnew.get("meta", {}).get("merge_reverse_routes"):
                 rev = next((x for x in d["routes"]
                             if x["from"] == r["to"] and x["to"] == r["from"]), None)
