@@ -1,0 +1,2454 @@
+{
+ "places": [
+  {
+   "id": "yangon",
+   "ja": "ヤンゴン",
+   "my": "ရန်ကုန်",
+   "en": "Yangon",
+   "lat": 16.7967,
+   "lng": 96.161,
+   "kind": "city",
+   "region": "ヤンゴン地域",
+   "aliases": [
+    "Yangon",
+    "Rangoon",
+    "らんごん"
+   ]
+  },
+  {
+   "id": "mandalay",
+   "ja": "マンダレー",
+   "my": "မန္တလေး",
+   "en": "Mandalay",
+   "lat": 21.9747,
+   "lng": 96.0836,
+   "kind": "city",
+   "region": "マンダレー地域",
+   "aliases": []
+  },
+  {
+   "id": "naypyidaw",
+   "ja": "ネピドー",
+   "my": "နေပြည်တော်",
+   "en": "Naypyidaw",
+   "lat": 19.7633,
+   "lng": 96.0785,
+   "kind": "city",
+   "region": "ネピドー連邦領",
+   "aliases": [
+    "ネピドー",
+    "ネーピードー",
+    "Nay Pyi Taw"
+   ]
+  },
+  {
+   "id": "bagan",
+   "ja": "バガン（ニャウンウー）",
+   "my": "ပုဂံ",
+   "en": "Bagan / Nyaung U",
+   "lat": 21.17,
+   "lng": 94.86,
+   "kind": "sight",
+   "region": "マンダレー地域",
+   "aliases": [
+    "ニャウンウー",
+    "Nyaung U",
+    "Bagan"
+   ]
+  },
+  {
+   "id": "ngwe_saung",
+   "ja": "グエサウンビーチ",
+   "my": "ငွေဆောင်",
+   "en": "Ngwe Saung",
+   "lat": 16.8563,
+   "lng": 94.3981,
+   "kind": "beach",
+   "region": "エーヤワディ地域",
+   "aliases": [
+    "グエサン",
+    "グエサウン",
+    "Ngwesaung",
+    "Ngwe Saung Beach"
+   ]
+  },
+  {
+   "id": "chaung_tha",
+   "ja": "チャウタービーチ",
+   "my": "ချောင်းသာ",
+   "en": "Chaung Tha",
+   "lat": 16.9644,
+   "lng": 94.4473,
+   "kind": "beach",
+   "region": "エーヤワディ地域",
+   "aliases": [
+    "チャウター",
+    "チャウンター",
+    "Chaungtha",
+    "Chaung Thar"
+   ]
+  },
+  {
+   "id": "pathein",
+   "ja": "パテイン",
+   "my": "ပုသိမ်",
+   "en": "Pathein",
+   "lat": 16.7833,
+   "lng": 94.7333,
+   "kind": "city",
+   "region": "エーヤワディ地域",
+   "aliases": [
+    "バセイン",
+    "Bassein"
+   ]
+  },
+  {
+   "id": "ngapali",
+   "ja": "ンガパリビーチ",
+   "my": "ငပလီ",
+   "en": "Ngapali",
+   "lat": 18.43,
+   "lng": 94.32,
+   "kind": "beach",
+   "region": "ラカイン州",
+   "aliases": [
+    "ンガパリ",
+    "Ngapali Beach"
+   ],
+   "caution": "外務省の危険情報（2026年12月24日）で、ラカイン州のこの地域はレベル3「渡航は止めてください（渡航中止勧告）」です。 Wikivoyageは、2024年半ばにアラカン軍がこの地域を制圧し、内戦の間は立ち入るべきでないとしています。"
+  },
+  {
+   "id": "thandwe",
+   "ja": "タンドウェ",
+   "my": "သံတွဲ",
+   "en": "Thandwe",
+   "lat": 18.4664,
+   "lng": 94.3669,
+   "kind": "town",
+   "region": "ラカイン州",
+   "aliases": [
+    "サンドウェー",
+    "Sandoway"
+   ],
+   "caution": "外務省の危険情報（2026年12月24日）で、ラカイン州のこの地域はレベル3「渡航は止めてください（渡航中止勧告）」です。 Wikivoyageは、2024年半ばにアラカン軍がこの町を制圧したとしています。"
+  },
+  {
+   "id": "kalaw",
+   "ja": "カロー",
+   "my": "ကလော",
+   "en": "Kalaw",
+   "lat": 20.6357,
+   "lng": 96.5669,
+   "kind": "town",
+   "region": "シャン州",
+   "aliases": []
+  },
+  {
+   "id": "nyaung_shwe",
+   "ja": "ニャウンシュエ（インレー湖）",
+   "my": "ညောင်ရွှေ",
+   "en": "Nyaung Shwe / Inle Lake",
+   "lat": 20.66,
+   "lng": 96.934,
+   "kind": "town",
+   "region": "シャン州",
+   "aliases": [
+    "インレー",
+    "インレー湖",
+    "Inle",
+    "Nyaungshwe"
+   ]
+  },
+  {
+   "id": "hpa_an",
+   "ja": "パアン",
+   "my": "ဘားအံ",
+   "en": "Hpa-An",
+   "lat": 16.8903,
+   "lng": 97.6363,
+   "kind": "city",
+   "region": "カイン（カレン）州",
+   "aliases": [
+    "パアン",
+    "Hpa An",
+    "Pa-an"
+   ]
+  },
+  {
+   "id": "mawlamyine",
+   "ja": "モーラミャイン",
+   "my": "မော်လမြိုင်",
+   "en": "Mawlamyine",
+   "lat": 16.4908,
+   "lng": 97.6285,
+   "kind": "city",
+   "region": "モン州",
+   "aliases": [
+    "モールメイン",
+    "Moulmein"
+   ]
+  },
+  {
+   "id": "kyaiktiyo",
+   "ja": "チャイティーヨー（ゴールデンロック）",
+   "my": "ကျိုက်ထီးရိုး",
+   "en": "Kyaiktiyo / Golden Rock",
+   "lat": 17.4836,
+   "lng": 97.098,
+   "kind": "sight",
+   "region": "モン州",
+   "aliases": [
+    "ゴールデンロック",
+    "Golden Rock",
+    "チャイティーヨー"
+   ]
+  },
+  {
+   "id": "kinpun",
+   "ja": "キンプン（ゴールデンロックのふもと）",
+   "my": "ကင်ပွန်းစခန်း",
+   "en": "Kinpun",
+   "lat": 17.3997,
+   "lng": 97.0791,
+   "kind": "village",
+   "region": "モン州",
+   "aliases": [
+    "キンポン"
+   ]
+  },
+  {
+   "id": "kyaikto",
+   "ja": "チャイトー",
+   "my": "ကျိုက်ထို",
+   "en": "Kyaikto",
+   "lat": 17.3092,
+   "lng": 97.0097,
+   "kind": "town",
+   "region": "モン州",
+   "aliases": []
+  },
+  {
+   "id": "pyay",
+   "ja": "ピィ",
+   "my": "ပြည်",
+   "en": "Pyay",
+   "lat": 18.8167,
+   "lng": 95.2167,
+   "kind": "city",
+   "region": "バゴー地域",
+   "aliases": [
+    "プローム",
+    "Prome",
+    "ピー"
+   ]
+  },
+  {
+   "id": "bago",
+   "ja": "バゴー",
+   "my": "ပဲခူး",
+   "en": "Bago",
+   "lat": 17.335,
+   "lng": 96.481,
+   "kind": "city",
+   "region": "バゴー地域",
+   "aliases": [
+    "ペグー",
+    "Pegu"
+   ]
+  },
+  {
+   "id": "hsipaw",
+   "ja": "シーポー",
+   "my": "သီပေါ",
+   "en": "Hsipaw",
+   "lat": 22.6197,
+   "lng": 97.2993,
+   "kind": "town",
+   "region": "シャン州",
+   "aliases": [
+    "ティーボー",
+    "Hsipaw"
+   ],
+   "caution": "Wikivoyageによると、2025年8月の戦闘でゴテック鉄橋が壊れ、ピンウールィンより北への列車は止まっています。"
+  },
+  {
+   "id": "pyin_oo_lwin",
+   "ja": "ピンウールィン",
+   "my": "ပြင်ဦးလွင်",
+   "en": "Pyin Oo Lwin",
+   "lat": 22.0331,
+   "lng": 96.4667,
+   "kind": "town",
+   "region": "マンダレー地域",
+   "aliases": [
+    "メイミョー",
+    "Maymyo",
+    "ピンウーリン"
+   ]
+  },
+  {
+   "id": "mrauk_u",
+   "ja": "ミャウー",
+   "my": "မြောက်ဦး",
+   "en": "Mrauk U",
+   "lat": 20.5901,
+   "lng": 93.1916,
+   "kind": "sight",
+   "region": "ラカイン州",
+   "aliases": [
+    "ミャウーウー",
+    "Mrauk-U"
+   ],
+   "caution": "外務省の危険情報（2026年12月24日）で、ラカイン州のこの地域はレベル3「渡航は止めてください（渡航中止勧告）」です。"
+  },
+  {
+   "id": "taunggyi",
+   "ja": "タウンジー",
+   "my": "တောင်ကြီး",
+   "en": "Taunggyi",
+   "lat": 20.787,
+   "lng": 97.0387,
+   "kind": "city",
+   "region": "シャン州",
+   "aliases": []
+  },
+  {
+   "id": "monywa",
+   "ja": "モンユワ",
+   "my": "မုံရွာ",
+   "en": "Monywa",
+   "lat": 22.1182,
+   "lng": 95.1325,
+   "kind": "city",
+   "region": "ザガイン地域",
+   "aliases": []
+  },
+  {
+   "id": "loikaw",
+   "ja": "ロイコー",
+   "my": "လွိုင်ကော်",
+   "en": "Loikaw",
+   "lat": 19.6742,
+   "lng": 97.2094,
+   "kind": "town",
+   "region": "カヤー州",
+   "aliases": []
+  },
+  {
+   "id": "dawei",
+   "ja": "ダウェイ",
+   "my": "ထားဝယ်",
+   "en": "Dawei",
+   "lat": 14.0797,
+   "lng": 98.199,
+   "kind": "city",
+   "region": "タニンダーリ地域",
+   "aliases": [
+    "タボイ",
+    "Tavoy"
+   ]
+  },
+  {
+   "id": "myeik",
+   "ja": "ミェイク",
+   "my": "မြိတ်",
+   "en": "Myeik",
+   "lat": 12.432,
+   "lng": 98.5956,
+   "kind": "city",
+   "region": "タニンダーリ地域",
+   "aliases": [
+    "メルギー",
+    "Mergui"
+   ]
+  },
+  {
+   "id": "kawthaung",
+   "ja": "コータウン",
+   "my": "ကော့သောင်း",
+   "en": "Kawthaung",
+   "lat": 9.9833,
+   "lng": 98.5512,
+   "kind": "town",
+   "region": "タニンダーリ地域",
+   "aliases": [
+    "ビクトリアポイント"
+   ],
+   "caution": "Wikivoyageによると、内戦のため陸路の移動手段の多くが使えなくなっています。"
+  },
+  {
+   "id": "sittwe",
+   "ja": "シットウェ",
+   "my": "စစ်တွေ",
+   "en": "Sittwe",
+   "lat": 20.1392,
+   "lng": 92.8971,
+   "kind": "city",
+   "region": "ラカイン州",
+   "aliases": [],
+   "caution": "Wikivoyageは「内戦のため立ち入り禁止」としています。外務省（2026年12月24日）では、シットウェ地区は市街地を除きレベル3です。"
+  },
+  {
+   "id": "myitkyina",
+   "ja": "ミッチーナー",
+   "my": "မြစ်ကြီးနား",
+   "en": "Myitkyina",
+   "lat": 25.3833,
+   "lng": 97.4,
+   "kind": "city",
+   "region": "カチン州",
+   "aliases": []
+  },
+  {
+   "id": "twante",
+   "ja": "トゥワンテ",
+   "my": "တွံတေး",
+   "en": "Twante",
+   "lat": 16.7167,
+   "lng": 95.9333,
+   "kind": "town",
+   "region": "ヤンゴン地域",
+   "aliases": []
+  },
+  {
+   "id": "dalah",
+   "ja": "ダラ",
+   "my": "ဒလ",
+   "en": "Dalah / Dala",
+   "lat": 16.7575,
+   "lng": 96.1525,
+   "kind": "town",
+   "region": "ヤンゴン地域",
+   "aliases": [
+    "ダラ",
+    "Dala"
+   ]
+  },
+  {
+   "id": "thanlyin",
+   "ja": "タンリン",
+   "my": "သန်လျင်",
+   "en": "Thanlyin",
+   "lat": 16.7648,
+   "lng": 96.2509,
+   "kind": "town",
+   "region": "ヤンゴン地域",
+   "aliases": [
+    "シリアム",
+    "Syriam"
+   ]
+  },
+  {
+   "id": "kyaukme",
+   "ja": "チャウメ",
+   "my": "ကျောက်မဲ",
+   "en": "Kyaukme",
+   "lat": 22.54,
+   "lng": 97.03,
+   "kind": "town",
+   "region": "シャン州",
+   "aliases": []
+  },
+  {
+   "id": "kyaikkami",
+   "ja": "チャイカミ",
+   "my": "ကျိုက္ခမီ",
+   "en": "Kyaikkami",
+   "lat": 16.0793,
+   "lng": 97.5705,
+   "kind": "village",
+   "region": "モン州",
+   "aliases": [
+    "アムハースト",
+    "Amherst"
+   ]
+  },
+  {
+   "id": "thanbyuzayat",
+   "ja": "タンビューザヤ",
+   "my": "သံဖြူဇရပ်",
+   "en": "Thanbyuzayat",
+   "lat": 15.9691,
+   "lng": 97.7278,
+   "kind": "town",
+   "region": "モン州",
+   "aliases": []
+  },
+  {
+   "id": "myawaddy",
+   "ja": "ミヤワディ",
+   "my": "မြဝတီ",
+   "en": "Myawaddy",
+   "lat": 16.6872,
+   "lng": 98.5071,
+   "kind": "town",
+   "region": "カイン（カレン）州",
+   "aliases": [],
+   "caution": "外務省の危険情報（2026年12月24日）で、カレン州ミヤワディ地区はレベル3「渡航は止めてください（渡航中止勧告）」です。"
+  },
+  {
+   "id": "ye",
+   "ja": "イェー",
+   "my": "ရေး",
+   "en": "Ye",
+   "lat": 15.247,
+   "lng": 97.855,
+   "kind": "town",
+   "region": "モン州",
+   "aliases": []
+  },
+  {
+   "id": "taungoo",
+   "ja": "タウンングー",
+   "my": "တောင်ငူ",
+   "en": "Taungoo",
+   "lat": 18.9402,
+   "lng": 96.4333,
+   "kind": "town",
+   "region": "バゴー地域",
+   "aliases": [
+    "タウングー"
+   ]
+  },
+  {
+   "id": "lashio",
+   "ja": "ラシオ",
+   "my": "လားရှိုး",
+   "en": "Lashio",
+   "lat": 22.9419,
+   "lng": 97.7452,
+   "kind": "city",
+   "region": "シャン州",
+   "aliases": []
+  },
+  {
+   "id": "bhamo",
+   "ja": "バモー",
+   "my": "ဗန်းမော်",
+   "en": "Bhamo",
+   "lat": 24.2586,
+   "lng": 97.2284,
+   "kind": "town",
+   "region": "カチン州",
+   "aliases": []
+  },
+  {
+   "id": "mount_popa",
+   "ja": "ポッパ山",
+   "my": "ပုပ္ပါးတောင်",
+   "en": "Mount Popa",
+   "lat": 20.92,
+   "lng": 95.2533,
+   "kind": "sight",
+   "region": "マンダレー地域",
+   "aliases": [
+    "ポッパ",
+    "Popa"
+   ]
+  },
+  {
+   "id": "kyaukpadaung",
+   "ja": "チャウパダウン",
+   "my": "ကျောက်ပန်းတောင်း",
+   "en": "Kyaukpadaung",
+   "lat": 20.8295,
+   "lng": 95.2805,
+   "kind": "town",
+   "region": "マンダレー地域",
+   "aliases": []
+  },
+  {
+   "id": "taungup",
+   "ja": "タングー",
+   "my": "တောင်ကုတ်",
+   "en": "Taungup",
+   "lat": 18.8548,
+   "lng": 94.2388,
+   "kind": "town",
+   "region": "ラカイン州",
+   "aliases": [
+    "タウンゴック",
+    "Taunggok"
+   ],
+   "caution": "外務省の危険情報（2026年12月24日）で、ラカイン州のこの地域はレベル3「渡航は止めてください（渡航中止勧告）」です。"
+  },
+  {
+   "id": "ngathaingchaung",
+   "ja": "ガティンジャン",
+   "my": "ငသိုင်းချောင်း",
+   "en": "Ngathaingchaung",
+   "lat": 17.3937,
+   "lng": 95.0691,
+   "kind": "town",
+   "region": "エーヤワディ地域",
+   "aliases": []
+  },
+  {
+   "id": "magway",
+   "ja": "マグウェ",
+   "my": "မကွေး",
+   "en": "Magway",
+   "lat": 20.15,
+   "lng": 94.93,
+   "kind": "city",
+   "region": "マグウェ地域",
+   "aliases": []
+  },
+  {
+   "id": "heho",
+   "ja": "ヘーホー",
+   "my": "ဟဲဟိုး",
+   "en": "Heho",
+   "lat": 20.7215,
+   "lng": 96.827,
+   "kind": "town",
+   "region": "シャン州",
+   "aliases": []
+  },
+  {
+   "id": "hinthada",
+   "ja": "ヒンタダ",
+   "my": "ဟင်္သာတ",
+   "en": "Hinthada",
+   "lat": 17.6457,
+   "lng": 95.461,
+   "kind": "town",
+   "region": "エーヤワディ地域",
+   "aliases": [
+    "ヘンザダ"
+   ]
+  },
+  {
+   "id": "thaton",
+   "ja": "タトン",
+   "my": "သထုံ",
+   "en": "Thaton",
+   "lat": 16.9137,
+   "lng": 97.369,
+   "kind": "town",
+   "region": "モン州",
+   "aliases": []
+  },
+  {
+   "id": "mingun",
+   "ja": "ミングォン",
+   "my": "မင်းကွန်း",
+   "en": "Mingun",
+   "lat": 22.0418,
+   "lng": 96.0188,
+   "kind": "village",
+   "region": "ザガイン地域",
+   "aliases": [
+    "ミングン"
+   ]
+  },
+  {
+   "id": "amarapura",
+   "ja": "アマラプラ",
+   "my": "အမရပူရ",
+   "en": "Amarapura",
+   "lat": 21.9031,
+   "lng": 96.0495,
+   "kind": "town",
+   "region": "マンダレー地域",
+   "aliases": []
+  },
+  {
+   "id": "sagaing",
+   "ja": "ザガイン",
+   "my": "စစ်ကိုင်း",
+   "en": "Sagaing",
+   "lat": 21.88,
+   "lng": 95.98,
+   "kind": "town",
+   "region": "ザガイン地域",
+   "aliases": [
+    "サガイン"
+   ]
+  },
+  {
+   "id": "maubin",
+   "ja": "マウビン",
+   "my": "မအူပင်",
+   "en": "Maubin",
+   "lat": 16.73,
+   "lng": 95.65,
+   "kind": "town",
+   "region": "エーヤワディ地域",
+   "aliases": [
+    "マウピン"
+   ],
+   "research_coord_source": "OpenStreetMap Nominatim: place=town 'Maubin'（node 26576198）。Wikipedia 'Ma-ubin' 16.73,95.65 と一致"
+  },
+  {
+   "id": "bogale",
+   "ja": "ボガレ",
+   "my": "ဘိုကလေး",
+   "en": "Bogale",
+   "lat": 16.2906,
+   "lng": 95.3969,
+   "kind": "town",
+   "region": "エーヤワディ地域",
+   "aliases": [
+    "ボガレイ"
+   ],
+   "research_coord_source": "OpenStreetMap Nominatim: place=town 'Bogale'（way 462420052）。Wikipedia 16.2875,95.3978 とほぼ一致"
+  },
+  {
+   "id": "labutta",
+   "ja": "ラプッタ",
+   "my": "လပွတ္တာ",
+   "en": "Labutta",
+   "lat": 16.1448,
+   "lng": 94.7586,
+   "kind": "town",
+   "region": "エーヤワディ地域",
+   "aliases": [],
+   "research_coord_source": "OpenStreetMap Nominatim: place=town 'Labutta'（node 263784856）。Wikipedia 16.1467,94.7611 とほぼ一致"
+  },
+  {
+   "id": "pyapon",
+   "ja": "ピャポン",
+   "my": "ဖျာပုံ",
+   "en": "Pyapon",
+   "lat": 16.2891,
+   "lng": 95.6801,
+   "kind": "town",
+   "region": "エーヤワディ地域",
+   "aliases": [],
+   "research_coord_source": "OpenStreetMap Nominatim: place=town 'Pyapon'（node 26576231）。Wikipedia 16.2860,95.6658 と近い"
+  },
+  {
+   "id": "setse",
+   "ja": "セッセービーチ",
+   "my": "ဆိပ်သာ",
+   "en": "Setse",
+   "lat": 15.9505,
+   "lng": 97.618,
+   "kind": "beach",
+   "region": "モン州",
+   "aliases": []
+  },
+  {
+   "id": "katha",
+   "ja": "カタ",
+   "my": "ကသာ",
+   "en": "Katha",
+   "lat": 24.1822,
+   "lng": 96.3306,
+   "kind": "town",
+   "region": "ザガイン地域",
+   "aliases": [
+    "カター"
+   ],
+   "coord_source": "Wikivoyage Katha",
+   "flag": "new"
+  },
+  {
+   "id": "kengtung",
+   "ja": "ケンタン",
+   "my": "ကျိုင်းတုံ",
+   "en": "Kengtung",
+   "lat": 21.2833,
+   "lng": 99.6,
+   "kind": "town",
+   "region": "シャン州",
+   "aliases": [
+    "チャイントン",
+    "Kyaingtong"
+   ],
+   "coord_source": "Wikivoyage Kengtung",
+   "flag": "new"
+  },
+  {
+   "id": "tachileik",
+   "ja": "タチレク",
+   "my": "တာချီလိတ်",
+   "en": "Tachileik",
+   "lat": 20.45,
+   "lng": 99.8833,
+   "kind": "town",
+   "region": "シャン州",
+   "aliases": [
+    "タチレック"
+   ],
+   "coord_source": "Wikivoyage Tachileik",
+   "flag": "new"
+  },
+  {
+   "id": "tamu",
+   "ja": "タム",
+   "my": "တမူး",
+   "en": "Tamu",
+   "lat": 24.219472,
+   "lng": 94.308694,
+   "kind": "town",
+   "region": "ザガイン地域",
+   "aliases": [],
+   "coord_source": "Wikivoyage Tamu",
+   "flag": "new"
+  },
+  {
+   "id": "kalay",
+   "ja": "カレー",
+   "my": "ကလေး",
+   "en": "Kalay",
+   "lat": 23.1958442,
+   "lng": 94.014583,
+   "kind": "town",
+   "region": "ザガイン地域",
+   "aliases": [
+    "Kalaymyo",
+    "カレーミョー"
+   ],
+   "coord_source": "OpenStreetMap Nominatim: place=city 'Kalay' (node 2473890571)。Wikipedia 'Kalay' 23.1944,94.0236 とほぼ一致",
+   "flag": "new"
+  },
+  {
+   "id": "putao",
+   "ja": "プータオ",
+   "my": "ပူတာအို",
+   "en": "Putao",
+   "lat": 27.333056,
+   "lng": 97.4275,
+   "kind": "town",
+   "region": "カチン州",
+   "aliases": [],
+   "coord_source": "Wikivoyage Putao",
+   "flag": "new"
+  },
+  {
+   "id": "shwenyaung",
+   "ja": "シュエニャウン",
+   "my": "ရွှေညောင်",
+   "en": "Shwenyaung",
+   "lat": 20.7614941,
+   "lng": 96.9376843,
+   "kind": "town",
+   "region": "シャン州",
+   "aliases": [],
+   "coord_source": "OpenStreetMap Nominatim: place=town 'Shwenyaung' (node 597415974)",
+   "flag": "new"
+  },
+  {
+   "id": "thazi",
+   "ja": "タジー",
+   "my": "သာစည်",
+   "en": "Thazi",
+   "lat": 20.8506295,
+   "lng": 96.0591951,
+   "kind": "town",
+   "region": "マンダレー地域",
+   "aliases": [],
+   "coord_source": "OpenStreetMap Nominatim: place=town 'Thazi' (node 4821010711)",
+   "flag": "new"
+  },
+  {
+   "id": "aungban",
+   "ja": "アウンバン",
+   "my": "အောင်ပန်း",
+   "en": "Aungban",
+   "lat": 20.6599788,
+   "lng": 96.6329522,
+   "kind": "town",
+   "region": "シャン州",
+   "aliases": [],
+   "coord_source": "OpenStreetMap Nominatim: place=city 'Aungpan' (node 1198370690)。Wikipedia 'Aungban' 20.6667,96.6333 とほぼ一致",
+   "flag": "new"
+  },
+  {
+   "id": "bokpyin",
+   "ja": "ボピィン",
+   "my": "ဘုတ်ပြင်း",
+   "en": "Bokpyin / Bokepyin",
+   "lat": 11.2637031,
+   "lng": 98.7608184,
+   "kind": "town",
+   "region": "タニンダーリ地域",
+   "aliases": [
+    "ボケピン"
+   ],
+   "coord_source": "OpenStreetMap Nominatim: place=town 'Bokepyin' (node 3148245885)。Wikipedia 'Bokepyin' 11.25,98.75 とほぼ一致",
+   "flag": "new"
+  },
+  {
+   "id": "kyauktan",
+   "ja": "チャウタン",
+   "my": "ကျောက်တန်း",
+   "en": "Kyauktan",
+   "lat": 16.63805556,
+   "lng": 96.32277778,
+   "kind": "town",
+   "region": "ヤンゴン地域",
+   "aliases": [],
+   "coord_source": "Wikipedia 'Kyauktan Township' の座標（OSMのチャウタン・ミョーマ市場 16.6327,96.3261 とほぼ一致）",
+   "flag": "new"
+  },
+  {
+   "id": "khanaungto",
+   "ja": "カナウントー",
+   "my": "ခနောင်တို",
+   "en": "Khanaungto",
+   "lat": 16.7664243,
+   "lng": 96.1126671,
+   "kind": "town",
+   "region": "ヤンゴン地域",
+   "aliases": [],
+   "coord_source": "OpenStreetMap Nominatim: セイヂーカナウントー郡区の境界の代表点 (relation 5996821)。町の中心ではなくおおよその位置",
+   "flag": "new"
+  },
+  {
+   "id": "hopin",
+   "ja": "ホーピン",
+   "my": "ဟိုပင်",
+   "en": "Hopin",
+   "lat": 24.9915677,
+   "lng": 96.5279517,
+   "kind": "town",
+   "region": "カチン州",
+   "aliases": [],
+   "coord_source": "OpenStreetMap Nominatim: place=town 'Hopin' (node 4347726673)",
+   "flag": "new"
+  },
+  {
+   "id": "indawgyi",
+   "ja": "インドーチー湖（ロントン）",
+   "my": "အင်းတော်ကြီး",
+   "en": "Indawgyi Lake / Lonton",
+   "lat": 25.0921586,
+   "lng": 96.2872419,
+   "kind": "sight",
+   "region": "カチン州",
+   "aliases": [
+    "ロントン",
+    "Longton"
+   ],
+   "coord_source": "OpenStreetMap Nominatim: place=town 'Indawgyi'（ビルマ語 လုံးတုံး で検索、node 3748684996）。ロントンの集落の位置とみなした",
+   "flag": "new"
+  },
+  {
+   "id": "naba",
+   "ja": "ナバ",
+   "my": "နဘား",
+   "en": "Naba",
+   "lat": 24.252374,
+   "lng": 96.1806713,
+   "kind": "town",
+   "region": "ザガイン地域",
+   "aliases": [],
+   "coord_source": "OpenStreetMap Nominatim: place=village 'Na Bar'（ビルマ語 နဘား、way 869076136）、インドー郡区・カタ地区",
+   "flag": "new"
+  },
+  {
+   "id": "kyaukpyu",
+   "ja": "チャウピュー",
+   "my": "ကျောက်ဖြူ",
+   "en": "Kyaukpyu",
+   "lat": 19.4266675,
+   "lng": 93.5479844,
+   "kind": "town",
+   "region": "ラカイン州",
+   "aliases": [],
+   "coord_source": "OpenStreetMap Nominatim: place=town 'Kyaukpyu' (node 1984103891)。Wikipedia 19.425,93.5315 とほぼ一致",
+   "flag": "new"
+  },
+  {
+   "id": "butbidaung",
+   "ja": "ブーディータウン",
+   "my": "ဘူးသီးတောင်",
+   "en": "Buthidaung",
+   "lat": 20.8747257,
+   "lng": 92.5280099,
+   "kind": "town",
+   "region": "ラカイン州",
+   "aliases": [],
+   "coord_source": "OpenStreetMap Nominatim: place=town 'Buthidaung' (node 4031229436)。Wikipedia 20.8667,92.5333 とほぼ一致",
+   "flag": "new"
+  },
+  {
+   "id": "homalin",
+   "ja": "ホマリン",
+   "my": "ဟုမ္မလင်း",
+   "en": "Homalin",
+   "lat": 24.8688705,
+   "lng": 94.9168779,
+   "kind": "town",
+   "region": "ザガイン地域",
+   "aliases": [],
+   "coord_source": "OpenStreetMap Nominatim: place=town 'Homalin' (node 487433292)。Wikipedia 24.8889,94.9239 とほぼ一致",
+   "flag": "new"
+  },
+  {
+   "id": "kalewa",
+   "ja": "カレーワ",
+   "my": "ကလေးဝ",
+   "en": "Kalewa",
+   "lat": 23.1986756,
+   "lng": 94.3007869,
+   "kind": "town",
+   "region": "ザガイン地域",
+   "aliases": [],
+   "coord_source": "OpenStreetMap Nominatim: place=town 'Kalewa' (node 3800343118)。Wikipedia 23.2133,94.3183 と近い",
+   "flag": "new"
+  },
+  {
+   "id": "hkamti",
+   "ja": "カンティ",
+   "my": "ခန္တီး",
+   "en": "Hkamti",
+   "lat": 26.0021393,
+   "lng": 95.6912728,
+   "kind": "town",
+   "region": "ザガイン地域",
+   "aliases": [],
+   "coord_source": "OpenStreetMap Nominatim: place=town 'Hkamti' (node 4176322910)",
+   "flag": "new"
+  },
+  {
+   "id": "gokteik",
+   "ja": "ゴテック（鉄橋）",
+   "my": "ဂုတ်ထိပ်",
+   "en": "Gokteik",
+   "lat": 22.3417212,
+   "lng": 96.8592827,
+   "kind": "sight",
+   "region": "シャン州",
+   "aliases": [
+    "ゴテイク"
+   ],
+   "coord_source": "OpenStreetMap Nominatim: tourism=attraction 'Gokteik Viaduct' (way 117348531)",
+   "flag": "new"
+  },
+  {
+   "id": "pindaya",
+   "ja": "ピンダヤ",
+   "my": "ပင်းတယ",
+   "en": "Pindaya",
+   "lat": 20.9415263,
+   "lng": 96.6626154,
+   "kind": "town",
+   "region": "シャン州",
+   "aliases": [],
+   "coord_source": "OpenStreetMap Nominatim: place=town 'Pindaya' (node 4807284180)",
+   "flag": "new"
+  },
+  {
+   "id": "inwa",
+   "ja": "インワ",
+   "my": "အင်းဝ",
+   "en": "Inwa",
+   "lat": 21.8583011,
+   "lng": 95.9830438,
+   "kind": "sight",
+   "region": "マンダレー地域",
+   "aliases": [
+    "アワ"
+   ],
+   "coord_source": "OpenStreetMap Nominatim: place=locality 'Inwa' (node 1694613492)。Wikipedia 'Inwa' 21.8578,95.985 とほぼ一致",
+   "flag": "new"
+  },
+  {
+   "id": "mudon",
+   "ja": "ムドン",
+   "my": "မုဒုံ",
+   "en": "Mudon",
+   "lat": 16.2558972,
+   "lng": 97.7292529,
+   "kind": "town",
+   "region": "モン州",
+   "aliases": [],
+   "coord_source": "OpenStreetMap Nominatim: place=town 'Mudon' (node 26576151)。Wikipedia 16.2578,97.7164 と近い",
+   "flag": "new"
+  },
+  {
+   "id": "mawlamyinegyun",
+   "ja": "モーラミャインジュン",
+   "my": "မော်လမြိုင်ကျွန်း",
+   "en": "Mawlamyinegyun",
+   "lat": 16.383333,
+   "lng": 95.266667,
+   "kind": "town",
+   "region": "エーヤワディ地域",
+   "aliases": [],
+   "coord_source": "OpenStreetMap Nominatim: place=town 'Mawlamyinegyunn'（ビルマ語で検索、node 26576166）。Wikipedia 16.3833,95.2667 と一致",
+   "flag": "new"
+  },
+  {
+   "id": "hakha",
+   "ja": "ハッカ",
+   "my": "ဟားခါး",
+   "en": "Hakha",
+   "lat": 22.6427551,
+   "lng": 93.6096217,
+   "kind": "town",
+   "region": "チン州",
+   "aliases": [
+    "ハカ"
+   ],
+   "coord_source": "OpenStreetMap Nominatim: place=city 'Hakha'（node 3689758728）。Wikipedia 22.6455,93.6050 とほぼ一致",
+   "flag": "new"
+  },
+  {
+   "id": "falam",
+   "ja": "ファラム",
+   "my": "ဖလမ်း",
+   "en": "Falam",
+   "lat": 22.9139433,
+   "lng": 93.6790091,
+   "kind": "town",
+   "region": "チン州",
+   "aliases": [],
+   "coord_source": "OpenStreetMap Nominatim: place=town 'Falam'（node 26576168）",
+   "flag": "new"
+  },
+  {
+   "id": "mindat",
+   "ja": "ミンダッ",
+   "my": "မင်းတပ်",
+   "en": "Mindat",
+   "lat": 21.371757,
+   "lng": 93.973654,
+   "kind": "town",
+   "region": "チン州",
+   "aliases": [],
+   "coord_source": "OpenStreetMap Nominatim: place=town 'Mindat'（node 4815806920）",
+   "flag": "new"
+  },
+  {
+   "id": "kanpetlet",
+   "ja": "カンペレッ",
+   "my": "ကန်ပက်လက်",
+   "en": "Kanpetlet",
+   "lat": 21.2,
+   "lng": 94.01666667,
+   "kind": "town",
+   "region": "チン州",
+   "aliases": [
+    "カンペレット"
+   ],
+   "coord_source": "Wikipedia 'Kanpetlet' の座標",
+   "flag": "new"
+  },
+  {
+   "id": "tedim",
+   "ja": "ティディム",
+   "my": "တီးတိန်",
+   "en": "Tedim",
+   "lat": 23.3755955,
+   "lng": 93.655654,
+   "kind": "town",
+   "region": "チン州",
+   "aliases": [],
+   "coord_source": "OpenStreetMap Nominatim: place=town 'Tedim'（node 3690186700）",
+   "flag": "new"
+  },
+  {
+   "id": "yangon_circular",
+   "ja": "ヤンゴン環状線（一周）",
+   "my": "ရန်ကုန် မြို့ပတ်ရထား",
+   "en": "Yangon Circular Railway",
+   "lat": 16.78155,
+   "lng": 96.16114,
+   "kind": "sight",
+   "region": "ヤンゴン地域",
+   "aliases": [
+    "ヤンゴン環状鉄道",
+    "Circular Train",
+    "ヤンゴン市内一周列車"
+   ],
+   "coord_source": "始発のヤンゴン中央駅の座標（既存データ stop_yangon_central と同じ）",
+   "flag": "new"
+  },
+  {
+   "id": "nyaungdon",
+   "ja": "ニャウンドン",
+   "my": "ညောင်တုန်း",
+   "en": "Nyaungdon",
+   "lat": 17.0417987,
+   "lng": 95.64196,
+   "kind": "town",
+   "region": "エーヤワディ地域",
+   "aliases": [
+    "ニャウンドーネ",
+    "Nyaungdone"
+   ],
+   "coord_source": "OpenStreetMap Nominatim: place=town 'Nyaungdon'（way 1333328985、マウビン郡）",
+   "flag": "new"
+  },
+  {
+   "id": "bilin",
+   "ja": "ビリン",
+   "my": "ဘီးလင်း",
+   "en": "Bilin",
+   "lat": 17.2142678,
+   "lng": 97.2318618,
+   "kind": "town",
+   "region": "モン州",
+   "aliases": [
+    "ビーリン",
+    "Belin"
+   ],
+   "coord_source": "OpenStreetMap Nominatim: place=town 'Bilin'（node 3845867853）",
+   "flag": "new"
+  },
+  {
+   "id": "pakokku",
+   "ja": "パコック",
+   "my": "ပခုက္ကူ",
+   "en": "Pakokku",
+   "lat": 21.3343349,
+   "lng": 95.0944271,
+   "kind": "town",
+   "region": "マグウェ地域",
+   "aliases": [
+    "パコク"
+   ],
+   "coord_source": "OpenStreetMap Nominatim: place=city 'Pakokku'（relation 14663704）",
+   "flag": "new"
+  },
+  {
+   "id": "shwebo",
+   "ja": "シュエボ",
+   "my": "ရွှေဘို",
+   "en": "Shwebo",
+   "lat": 22.5666618,
+   "lng": 95.6999989,
+   "kind": "town",
+   "region": "ザガイン地域",
+   "aliases": [
+    "シュエボー"
+   ],
+   "coord_source": "OpenStreetMap Nominatim: place=city 'Shwebo'（node 26576193）",
+   "flag": "new"
+  },
+  {
+   "id": "bilu_island",
+   "ja": "ビルー島（チャウンゾン）",
+   "my": "ဘီလူးကျွန်း",
+   "en": "Bilu Island / Chaungzon",
+   "lat": 16.3824604,
+   "lng": 97.5255968,
+   "kind": "sight",
+   "region": "モン州",
+   "aliases": [
+    "ビールー島",
+    "チャウンゾン",
+    "Chaungzon",
+    "Bilu Kyun",
+    "Ogre Island"
+   ],
+   "coord_source": "OpenStreetMap Nominatim: place=island 'Bilu Island'（node 4616456307）。町チャウンゾンは node 3911019881（16.3536096, 97.5517764）",
+   "flag": "new"
+  },
+  {
+   "id": "meiktila",
+   "ja": "メイクテーラ",
+   "my": "မိတ္ထီလာ",
+   "en": "Meiktila",
+   "lat": 20.8814233,
+   "lng": 95.8619463,
+   "kind": "town",
+   "region": "マンダレー地域",
+   "aliases": [
+    "メイッティーラ"
+   ],
+   "coord_source": "OpenStreetMap Nominatim: place=city 'Meiktila'（node 26576223）",
+   "flag": "new"
+  },
+  {
+   "id": "wakema",
+   "ja": "ワケーマ",
+   "my": "ဝါးခယ်မမြို့",
+   "en": "Wakema",
+   "lat": 16.604462,
+   "lng": 95.177714,
+   "kind": "town",
+   "region": "エーヤワディ地域",
+   "aliases": [
+    "Wakema"
+   ],
+   "flag": "new",
+   "coord_source": "OpenStreetMap Nominatim: node 26576177 「ဝါးခယ်မ, ဝါးခယ်မမြို့နယ်, မြောင်းမြခရိုင်, ဧရာဝတီတိုင်းဒေသကြီး, 10201, မြန်မာ」"
+  },
+  {
+   "id": "myaungmya",
+   "ja": "ミャウンミャ",
+   "my": "မြောင်းမြမြို့",
+   "en": "Myaungmya",
+   "lat": 16.620208,
+   "lng": 95.119788,
+   "kind": "town",
+   "region": "エーヤワディ地域",
+   "aliases": [
+    "Myaungmya"
+   ],
+   "flag": "new",
+   "coord_source": "OpenStreetMap Nominatim: relation 5996535 「မြောင်းမြခရိုင်, ဧရာဝတီတိုင်းဒေသကြီး, မြန်မာ」",
+   "coord_note": "Nominatimの結果が町そのものではなく郡・郡区の代表点。町の中心とは少しずれる可能性あり。",
+   "coord_approx": true
+  },
+  {
+   "id": "pantanaw",
+   "ja": "パンタノー",
+   "my": "ပန်းတနော်မြို့",
+   "en": "Pantanaw",
+   "lat": 16.983109,
+   "lng": 95.466618,
+   "kind": "town",
+   "region": "エーヤワディ地域",
+   "aliases": [
+    "Pantanaw"
+   ],
+   "flag": "new",
+   "coord_source": "OpenStreetMap Nominatim: way 660111191 「ပန်းတနော်မြို့, မအူပင်ခရိုင်, ဧရာဝတီတိုင်းဒေသကြီး, 10171, မြန်မာ」"
+  },
+  {
+   "id": "kyaunggon",
+   "ja": "チャウンゴン",
+   "my": "ကျောင်းကုန်းမြို့",
+   "en": "Kyaunggon",
+   "lat": 17.057613,
+   "lng": 95.187736,
+   "kind": "town",
+   "region": "エーヤワディ地域",
+   "aliases": [
+    "Kyaunggon"
+   ],
+   "flag": "new",
+   "coord_source": "OpenStreetMap Nominatim: relation 5996672 「ကျောင်းကုန်းမြို့နယ်, ကျုံပျော်ခရိုင်, ဧရာဝတီတိုင်းဒေသကြီး, မြန်မာ」",
+   "coord_note": "Nominatimの結果が町そのものではなく郡・郡区の代表点。町の中心とは少しずれる可能性あり。",
+   "coord_approx": true
+  },
+  {
+   "id": "einme",
+   "ja": "エインメ",
+   "my": "အိမ်မဲမြို့",
+   "en": "Einme",
+   "lat": 16.891584,
+   "lng": 95.179468,
+   "kind": "town",
+   "region": "エーヤワディ地域",
+   "aliases": [
+    "Einme"
+   ],
+   "flag": "new",
+   "coord_source": "OpenStreetMap Nominatim: node 6437668085 「အိမ်မဲ, အိမ်မဲမြို့နယ်, မြောင်းမြခရိုင်, ဧရာဝတီတိုင်းဒေသကြီး, 10191, မြန်မာ」"
+  },
+  {
+   "id": "myanaung",
+   "ja": "ミャナウン",
+   "my": "မြန်အောင်မြို့",
+   "en": "Myanaung",
+   "lat": 18.073337,
+   "lng": 95.156549,
+   "kind": "town",
+   "region": "エーヤワディ地域",
+   "aliases": [
+    "Myanaung"
+   ],
+   "flag": "new",
+   "coord_source": "OpenStreetMap Nominatim: relation 16731327 「မြန်အောင်ခရိုင်, ဧရာဝတီတိုင်းဒေသကြီး, မြန်မာ」",
+   "coord_note": "Nominatimの結果が町そのものではなく郡・郡区の代表点。町の中心とは少しずれる可能性あり。",
+   "coord_approx": true
+  },
+  {
+   "id": "kyangin",
+   "ja": "チャンギン",
+   "my": "ကြံခင်းမြို့",
+   "en": "Kyangin",
+   "lat": 18.339157,
+   "lng": 95.242545,
+   "kind": "town",
+   "region": "エーヤワディ地域",
+   "aliases": [
+    "Kyangin"
+   ],
+   "flag": "new",
+   "coord_source": "OpenStreetMap Nominatim: way 1320145846 「ကြံခင်း, ကြံခင်းမြို့နယ်, မြန်အောင်ခရိုင်, ဧရာဝတီတိုင်းဒေသကြီး, 10031, မြန်မာ」"
+  },
+  {
+   "id": "kyaiklat",
+   "ja": "チャイクラッ",
+   "my": "ကျိုက်လတ်မြို့",
+   "en": "Kyaiklat",
+   "lat": 16.443384,
+   "lng": 95.725683,
+   "kind": "town",
+   "region": "エーヤワディ地域",
+   "aliases": [
+    "Kyaiklat"
+   ],
+   "flag": "new",
+   "coord_source": "OpenStreetMap Nominatim: node 26576219 「ကျိုက်လတ်မြို့, ကျိုက်လတ်မြို့နယ်, ဖျာပုံခရိုင်, ဧရာဝတီတိုင်းဒေသကြီး, မြန်မာ」"
+  },
+  {
+   "id": "dedaye",
+   "ja": "デーダェ",
+   "my": "ဒေးဒရဲမြို့",
+   "en": "Dedaye",
+   "lat": 16.409051,
+   "lng": 95.885273,
+   "kind": "town",
+   "region": "エーヤワディ地域",
+   "aliases": [
+    "Dedaye"
+   ],
+   "flag": "new",
+   "coord_source": "OpenStreetMap Nominatim: node 5033337581 「ဒေးဒရဲမြို့, ဒေးဒရဲမြို့နယ်, ဖျာပုံခရိုင်, ဧရာဝတီတိုင်းဒေသကြီး, 10261, မြန်မာ」"
+  },
+  {
+   "id": "ngapudaw",
+   "ja": "ガプドー",
+   "my": "ငပုတောမြို့",
+   "en": "Ngapudaw",
+   "lat": 16.343254,
+   "lng": 94.421002,
+   "kind": "town",
+   "region": "エーヤワディ地域",
+   "aliases": [
+    "Ngapudaw"
+   ],
+   "flag": "new",
+   "coord_source": "OpenStreetMap Nominatim: relation 5996771 「ငပုတောမြို့နယ်, ပုသိမ်ခရိုင်, ဧရာဝတီတိုင်းဒေသကြီး, မြန်မာ」",
+   "coord_note": "Nominatimの結果が町そのものではなく郡・郡区の代表点。町の中心とは少しずれる可能性あり。",
+   "coord_approx": true
+  },
+  {
+   "id": "nyaunglebin",
+   "ja": "ニャウンレビン",
+   "my": "ညောင်လေးပင်မြို့",
+   "en": "Nyaunglebin",
+   "lat": 17.912001,
+   "lng": 96.746924,
+   "kind": "town",
+   "region": "バゴー地域",
+   "aliases": [
+    "Nyaunglebin"
+   ],
+   "flag": "new",
+   "coord_source": "OpenStreetMap Nominatim: relation 5996776 「ညောင်လေးပင်မြို့နယ, ပဲခူးခရိုင်, ပဲခူးတိုင်းဒေသကြီး, 08031, မြန်မာ」"
+  },
+  {
+   "id": "pyu",
+   "ja": "ピュー",
+   "my": "ဖြူးမြို့",
+   "en": "Pyu / Phyu",
+   "lat": 18.530825,
+   "lng": 96.26625,
+   "kind": "town",
+   "region": "バゴー地域",
+   "aliases": [
+    "Pyu / Phyu"
+   ],
+   "flag": "new",
+   "coord_source": "OpenStreetMap Nominatim: relation 5996800 「ဖြူးမြို့နယ်, တောင်ငူခရိုင်, ပဲခူးတိုင်းဒေသကြီး, မြန်မာ」",
+   "coord_note": "Nominatimの結果が町そのものではなく郡・郡区の代表点。町の中心とは少しずれる可能性あり。",
+   "coord_approx": true
+  },
+  {
+   "id": "penwegon",
+   "ja": "ペンウェゴン",
+   "my": "ပဲနွယ်ကုန်း",
+   "en": "Penwegon",
+   "lat": 18.222708,
+   "lng": 96.568855,
+   "kind": "town",
+   "region": "バゴー地域",
+   "aliases": [
+    "Penwegon"
+   ],
+   "flag": "new",
+   "coord_source": "OpenStreetMap Nominatim: node 4828452177 「ပဲနွယ်ကုန်း, ကျောက်တံခါးမြို့နယ်, ပဲခူးခရိုင်, ပဲခူးတိုင်းဒေသကြီး, 11181, မြန်မာ」"
+  },
+  {
+   "id": "kyauktaga",
+   "ja": "チャウッタガー",
+   "my": "ကျောက်တံခါး",
+   "en": "Kyauktaga",
+   "lat": 18.195677,
+   "lng": 96.390493,
+   "kind": "town",
+   "region": "バゴー地域",
+   "aliases": [
+    "Kyauktaga"
+   ],
+   "flag": "new",
+   "coord_source": "OpenStreetMap Nominatim: relation 5996669 「ကျောက်တံခါးမြို့နယ်, ပဲခူးခရိုင်, ပဲခူးတိုင်းဒေသကြီး, 11181, မြန်မာ」",
+   "coord_note": "Nominatimの結果が町そのものではなく郡・郡区の代表点。町の中心とは少しずれる可能性あり。",
+   "coord_approx": true
+  },
+  {
+   "id": "daik_u",
+   "ja": "ダイクー",
+   "my": "ဒိုက်ဦး",
+   "en": "Daik-U",
+   "lat": 17.772007,
+   "lng": 96.575393,
+   "kind": "town",
+   "region": "バゴー地域",
+   "aliases": [
+    "Daik-U"
+   ],
+   "flag": "new",
+   "coord_source": "OpenStreetMap Nominatim: relation 5996596 「ဒိုက်ဦးမြို့နယ်, ပဲခူးခရိုင်, ပဲခူးတိုင်းဒေသကြီး, မြန်မာ」",
+   "coord_note": "Nominatimの結果が町そのものではなく郡・郡区の代表点。町の中心とは少しずれる可能性あり。",
+   "coord_approx": true
+  },
+  {
+   "id": "letpadan",
+   "ja": "レパダン",
+   "my": "လက်ပံတန်းမြို့",
+   "en": "Letpadan",
+   "lat": 17.870907,
+   "lng": 95.863377,
+   "kind": "town",
+   "region": "バゴー地域",
+   "aliases": [
+    "Letpadan"
+   ],
+   "flag": "new",
+   "coord_source": "OpenStreetMap Nominatim: relation 5996690 「လက်ပတန်းမြို့နယ, သာယာဝတီခရိုင်, ပဲခူးတိုင်းဒေသကြီး, 08271, မြန်မာ」"
+  },
+  {
+   "id": "tharrawaddy",
+   "ja": "タヤワディ",
+   "my": "သာယာဝတီမြို့",
+   "en": "Tharrawaddy",
+   "lat": 18.128294,
+   "lng": 95.76785,
+   "kind": "town",
+   "region": "バゴー地域",
+   "aliases": [
+    "Tharrawaddy"
+   ],
+   "flag": "new",
+   "coord_source": "OpenStreetMap Nominatim: relation 5996559 「သာယာဝတီခရိုင်, ပဲခူးတိုင်းဒေသကြီး, မြန်မာ」",
+   "coord_note": "Nominatimの結果が町そのものではなく郡・郡区の代表点。町の中心とは少しずれる可能性あり。",
+   "coord_approx": true
+  },
+  {
+   "id": "paungde",
+   "ja": "パウンデー",
+   "my": "ပေါင်းတည်",
+   "en": "Paungde",
+   "lat": 18.636663,
+   "lng": 95.632183,
+   "kind": "town",
+   "region": "バゴー地域",
+   "aliases": [
+    "Paungde"
+   ],
+   "flag": "new",
+   "coord_source": "OpenStreetMap Nominatim: relation 5996797 「ပေါင်းတည်မြို့နယ်, ပဲခူးတိုင်းဒေသကြီး, မြန်မာ」",
+   "coord_note": "Nominatimの結果が町そのものではなく郡・郡区の代表点。町の中心とは少しずれる可能性あり。",
+   "coord_approx": true
+  },
+  {
+   "id": "shwedaung",
+   "ja": "シュエダウ",
+   "my": "ရွှေတောင်",
+   "en": "Shwedaung",
+   "lat": 18.561327,
+   "lng": 95.171742,
+   "kind": "town",
+   "region": "バゴー地域",
+   "aliases": [
+    "Shwedaung"
+   ],
+   "flag": "new",
+   "coord_source": "OpenStreetMap Nominatim: relation 5996826 「ရွှေတောင်မြို့နယ်, ပဲခူးတိုင်းဒေသကြီး, မြန်မာ」",
+   "coord_note": "Nominatimの結果が町そのものではなく郡・郡区の代表点。町の中心とは少しずれる可能性あり。",
+   "coord_approx": true
+  },
+  {
+   "id": "kawhmu",
+   "ja": "コーフムー",
+   "my": "ကော့မှူးမြို့",
+   "en": "Kawhmu",
+   "lat": 16.540769,
+   "lng": 96.109265,
+   "kind": "town",
+   "region": "ヤンゴン地域",
+   "aliases": [
+    "Kawhmu"
+   ],
+   "flag": "new",
+   "coord_source": "OpenStreetMap Nominatim: relation 5996645 「ကော့မှူးမြို့နယ်, တွံတေးခရိုင်, ရန်ကုန်တိုင်းဒေသကြီး, 11353, မြန်မာ」",
+   "coord_note": "Nominatimの結果が町そのものではなく郡・郡区の代表点。町の中心とは少しずれる可能性あり。",
+   "coord_approx": true
+  },
+  {
+   "id": "kungyangon",
+   "ja": "クンチャンゴン",
+   "my": "ကွမ်းခြံကုန်းမြို့",
+   "en": "Kungyangon",
+   "lat": 16.434719,
+   "lng": 96.109195,
+   "kind": "town",
+   "region": "ヤンゴン地域",
+   "aliases": [
+    "Kungyangon"
+   ],
+   "flag": "new",
+   "coord_source": "OpenStreetMap Nominatim: relation 5996654 「ကွမ်းခြံကုန်းမြို့နယ်, တွံတေးခရိုင်, ရန်ကုန်တိုင်းဒေသကြီး, မြန်မာ」",
+   "coord_note": "Nominatimの結果が町そのものではなく郡・郡区の代表点。町の中心とは少しずれる可能性あり。",
+   "coord_approx": true
+  },
+  {
+   "id": "thongwa",
+   "ja": "トンワ",
+   "my": "သုံးခွမြို့",
+   "en": "Thongwa",
+   "lat": 16.760844,
+   "lng": 96.523719,
+   "kind": "town",
+   "region": "ヤンゴン地域",
+   "aliases": [
+    "Thongwa"
+   ],
+   "flag": "new",
+   "coord_source": "OpenStreetMap Nominatim: node 26576215 「သုံးခွ, သုံးခွမြို့နယ်, သန်လျင်ခရိုင်, ရန်ကုန်တိုင်းဒေသကြီး, 11311, မြန်မာ」"
+  },
+  {
+   "id": "kayan",
+   "ja": "カヤン",
+   "my": "ခရမ်းမြို့",
+   "en": "Kayan",
+   "lat": 16.905556,
+   "lng": 96.563056,
+   "kind": "town",
+   "region": "ヤンゴン地域",
+   "aliases": [
+    "Kayan"
+   ],
+   "flag": "new",
+   "coord_source": "OpenStreetMap Nominatim: relation 5996649 「ခရမ်းမြို့နယ်, သန်လျင်ခရိုင်, ရန်ကုန်တိုင်းဒေသကြီး, မြန်မာ」",
+   "coord_note": "Nominatimの結果が町そのものではなく郡・郡区の代表点。町の中心とは少しずれる可能性あり。",
+   "coord_approx": true
+  },
+  {
+   "id": "hmawbi",
+   "ja": "モービー",
+   "my": "မှော်ဘီမြို့",
+   "en": "Hmawbi",
+   "lat": 17.098158,
+   "lng": 96.040578,
+   "kind": "town",
+   "region": "ヤンゴン地域",
+   "aliases": [
+    "Hmawbi"
+   ],
+   "flag": "new",
+   "coord_source": "OpenStreetMap Nominatim: relation 5996616 「မှော်ဘီမြို့နယ်, မှော်ဘီခရိုင်, ရန်ကုန်တိုင်းဒေသကြီး, မြန်မာ」",
+   "coord_note": "Nominatimの結果が町そのものではなく郡・郡区の代表点。町の中心とは少しずれる可能性あり。",
+   "coord_approx": true
+  },
+  {
+   "id": "taikkyi",
+   "ja": "タイッヂー",
+   "my": "တိုက်ကြီးမြို့",
+   "en": "Taikkyi",
+   "lat": 17.314259,
+   "lng": 95.956839,
+   "kind": "town",
+   "region": "ヤンゴン地域",
+   "aliases": [
+    "Taikkyi"
+   ],
+   "flag": "new",
+   "coord_source": "OpenStreetMap Nominatim: node 5470851823 「Taikkyi ( Ah Hta Ka ), West Myopart Street, ဈေးရပ်ကွက်, တိုက်ကြီး, တိုက်ကြီးမြို့နယ်, တိုက်ကြီးခရိုင်, ရန်ကုန်တိုင်းဒေသကြီး, မြန်မာ」"
+  }
+ ],
+ "routes": [
+  {
+   "from": "yangon",
+   "to": "ngwe_saung",
+   "both": false
+  },
+  {
+   "from": "pathein",
+   "to": "ngwe_saung",
+   "both": true
+  },
+  {
+   "from": "yangon",
+   "to": "chaung_tha",
+   "both": false
+  },
+  {
+   "from": "pathein",
+   "to": "chaung_tha",
+   "both": false
+  },
+  {
+   "from": "ngwe_saung",
+   "to": "chaung_tha",
+   "both": true
+  },
+  {
+   "from": "yangon",
+   "to": "pathein",
+   "both": false
+  },
+  {
+   "from": "pyay",
+   "to": "pathein",
+   "both": true
+  },
+  {
+   "from": "yangon",
+   "to": "bago",
+   "both": true
+  },
+  {
+   "from": "yangon",
+   "to": "kyaiktiyo",
+   "both": false
+  },
+  {
+   "from": "yangon",
+   "to": "kinpun",
+   "both": false
+  },
+  {
+   "from": "bago",
+   "to": "kyaiktiyo",
+   "both": true
+  },
+  {
+   "from": "yangon",
+   "to": "hpa_an",
+   "both": false
+  },
+  {
+   "from": "mawlamyine",
+   "to": "hpa_an",
+   "both": true
+  },
+  {
+   "from": "hpa_an",
+   "to": "kyaiktiyo",
+   "both": true
+  },
+  {
+   "from": "yangon",
+   "to": "mawlamyine",
+   "both": false
+  },
+  {
+   "from": "mawlamyine",
+   "to": "dawei",
+   "both": true
+  },
+  {
+   "from": "ye",
+   "to": "mawlamyine",
+   "both": true
+  },
+  {
+   "from": "yangon",
+   "to": "kyaikkami",
+   "both": false
+  },
+  {
+   "from": "yangon",
+   "to": "thanbyuzayat",
+   "both": false
+  },
+  {
+   "from": "hpa_an",
+   "to": "myawaddy",
+   "both": true
+  },
+  {
+   "from": "yangon",
+   "to": "pyay",
+   "both": true
+  },
+  {
+   "from": "yangon",
+   "to": "mandalay",
+   "both": false
+  },
+  {
+   "from": "yangon",
+   "to": "naypyidaw",
+   "both": false
+  },
+  {
+   "from": "yangon",
+   "to": "bagan",
+   "both": false
+  },
+  {
+   "from": "mandalay",
+   "to": "bagan",
+   "both": true
+  },
+  {
+   "from": "bagan",
+   "to": "mount_popa",
+   "both": true
+  },
+  {
+   "from": "yangon",
+   "to": "kyaukpadaung",
+   "both": false
+  },
+  {
+   "from": "yangon",
+   "to": "nyaung_shwe",
+   "both": false
+  },
+  {
+   "from": "bagan",
+   "to": "kalaw",
+   "both": false
+  },
+  {
+   "from": "mandalay",
+   "to": "kalaw",
+   "both": false
+  },
+  {
+   "from": "taunggyi",
+   "to": "nyaung_shwe",
+   "both": true
+  },
+  {
+   "from": "yangon",
+   "to": "loikaw",
+   "both": true
+  },
+  {
+   "from": "mandalay",
+   "to": "pyin_oo_lwin",
+   "both": true
+  },
+  {
+   "from": "mandalay",
+   "to": "hsipaw",
+   "both": false
+  },
+  {
+   "from": "pyin_oo_lwin",
+   "to": "hsipaw",
+   "both": true
+  },
+  {
+   "from": "kyaukme",
+   "to": "hsipaw",
+   "both": false
+  },
+  {
+   "from": "mandalay",
+   "to": "kyaukme",
+   "both": false
+  },
+  {
+   "from": "mandalay",
+   "to": "monywa",
+   "both": true
+  },
+  {
+   "from": "bagan",
+   "to": "monywa",
+   "both": true
+  },
+  {
+   "from": "yangon",
+   "to": "ngapali",
+   "both": false
+  },
+  {
+   "from": "yangon",
+   "to": "thandwe",
+   "both": false
+  },
+  {
+   "from": "pyay",
+   "to": "thandwe",
+   "both": true
+  },
+  {
+   "from": "thandwe",
+   "to": "taungup",
+   "both": true
+  },
+  {
+   "from": "pyay",
+   "to": "taungup",
+   "both": true
+  },
+  {
+   "from": "yangon",
+   "to": "mrauk_u",
+   "both": false
+  },
+  {
+   "from": "pyay",
+   "to": "mrauk_u",
+   "both": true
+  },
+  {
+   "from": "thandwe",
+   "to": "mrauk_u",
+   "both": true
+  },
+  {
+   "from": "yangon",
+   "to": "twante",
+   "both": false
+  },
+  {
+   "from": "yangon",
+   "to": "dalah",
+   "both": true
+  },
+  {
+   "from": "yangon",
+   "to": "thanlyin",
+   "both": false
+  },
+  {
+   "from": "yangon",
+   "to": "khanaungto",
+   "both": true
+  },
+  {
+   "from": "thanlyin",
+   "to": "kyauktan",
+   "both": true
+  },
+  {
+   "from": "pathein",
+   "to": "ngathaingchaung",
+   "both": true
+  },
+  {
+   "from": "ngathaingchaung",
+   "to": "thandwe",
+   "both": true
+  },
+  {
+   "from": "pathein",
+   "to": "thandwe",
+   "both": true
+  },
+  {
+   "from": "hinthada",
+   "to": "pathein",
+   "both": true
+  },
+  {
+   "from": "bago",
+   "to": "mawlamyine",
+   "both": true
+  },
+  {
+   "from": "bago",
+   "to": "hpa_an",
+   "both": true
+  },
+  {
+   "from": "bago",
+   "to": "nyaung_shwe",
+   "both": true
+  },
+  {
+   "from": "bago",
+   "to": "naypyidaw",
+   "both": true
+  },
+  {
+   "from": "yangon",
+   "to": "taungoo",
+   "both": true
+  },
+  {
+   "from": "ye",
+   "to": "dawei",
+   "both": true
+  },
+  {
+   "from": "dawei",
+   "to": "myeik",
+   "both": true
+  },
+  {
+   "from": "myeik",
+   "to": "kawthaung",
+   "both": true
+  },
+  {
+   "from": "dawei",
+   "to": "kawthaung",
+   "both": true
+  },
+  {
+   "from": "myeik",
+   "to": "bokpyin",
+   "both": true
+  },
+  {
+   "from": "yangon",
+   "to": "myeik",
+   "both": true
+  },
+  {
+   "from": "yangon",
+   "to": "dawei",
+   "both": true
+  },
+  {
+   "from": "yangon",
+   "to": "kawthaung",
+   "both": true
+  },
+  {
+   "from": "thaton",
+   "to": "hpa_an",
+   "both": true
+  },
+  {
+   "from": "mawlamyine",
+   "to": "myawaddy",
+   "both": true
+  },
+  {
+   "from": "yangon",
+   "to": "myawaddy",
+   "both": true
+  },
+  {
+   "from": "hpa_an",
+   "to": "dawei",
+   "both": true
+  },
+  {
+   "from": "kyaiktiyo",
+   "to": "mawlamyine",
+   "both": true
+  },
+  {
+   "from": "magway",
+   "to": "bagan",
+   "both": true
+  },
+  {
+   "from": "pyay",
+   "to": "bagan",
+   "both": true
+  },
+  {
+   "from": "magway",
+   "to": "mount_popa",
+   "both": true
+  },
+  {
+   "from": "mandalay",
+   "to": "mount_popa",
+   "both": true
+  },
+  {
+   "from": "kyaukpadaung",
+   "to": "mount_popa",
+   "both": true
+  },
+  {
+   "from": "bagan",
+   "to": "nyaung_shwe",
+   "both": true
+  },
+  {
+   "from": "taunggyi",
+   "to": "bagan",
+   "both": true
+  },
+  {
+   "from": "mandalay",
+   "to": "tamu",
+   "both": true
+  },
+  {
+   "from": "mandalay",
+   "to": "kalay",
+   "both": true
+  },
+  {
+   "from": "yangon",
+   "to": "tamu",
+   "both": true
+  },
+  {
+   "from": "monywa",
+   "to": "hkamti",
+   "both": true
+  },
+  {
+   "from": "monywa",
+   "to": "homalin",
+   "both": true
+  },
+  {
+   "from": "monywa",
+   "to": "kalewa",
+   "both": true
+  },
+  {
+   "from": "mandalay",
+   "to": "myitkyina",
+   "both": true
+  },
+  {
+   "from": "mandalay",
+   "to": "bhamo",
+   "both": true
+  },
+  {
+   "from": "mandalay",
+   "to": "katha",
+   "both": true
+  },
+  {
+   "from": "naba",
+   "to": "katha",
+   "both": true
+  },
+  {
+   "from": "katha",
+   "to": "bhamo",
+   "both": true
+  },
+  {
+   "from": "myitkyina",
+   "to": "bhamo",
+   "both": true
+  },
+  {
+   "from": "hopin",
+   "to": "indawgyi",
+   "both": true
+  },
+  {
+   "from": "myitkyina",
+   "to": "putao",
+   "both": true
+  },
+  {
+   "from": "hsipaw",
+   "to": "lashio",
+   "both": true
+  },
+  {
+   "from": "mandalay",
+   "to": "lashio",
+   "both": true
+  },
+  {
+   "from": "pyin_oo_lwin",
+   "to": "gokteik",
+   "both": true
+  },
+  {
+   "from": "nyaung_shwe",
+   "to": "lashio",
+   "both": true
+  },
+  {
+   "from": "kalaw",
+   "to": "hsipaw",
+   "both": true
+  },
+  {
+   "from": "thazi",
+   "to": "kalaw",
+   "both": true
+  },
+  {
+   "from": "kalaw",
+   "to": "shwenyaung",
+   "both": true
+  },
+  {
+   "from": "thazi",
+   "to": "shwenyaung",
+   "both": true
+  },
+  {
+   "from": "kalaw",
+   "to": "loikaw",
+   "both": true
+  },
+  {
+   "from": "taunggyi",
+   "to": "loikaw",
+   "both": true
+  },
+  {
+   "from": "tachileik",
+   "to": "kengtung",
+   "both": true
+  },
+  {
+   "from": "heho",
+   "to": "nyaung_shwe",
+   "both": true
+  },
+  {
+   "from": "sittwe",
+   "to": "mrauk_u",
+   "both": true
+  },
+  {
+   "from": "sittwe",
+   "to": "kyaukpyu",
+   "both": true
+  },
+  {
+   "from": "sittwe",
+   "to": "butbidaung",
+   "both": true
+  },
+  {
+   "from": "taungup",
+   "to": "sittwe",
+   "both": true
+  },
+  {
+   "from": "yangon",
+   "to": "sittwe",
+   "both": true
+  },
+  {
+   "from": "pyay",
+   "to": "sittwe",
+   "both": true
+  },
+  {
+   "from": "magway",
+   "to": "mrauk_u",
+   "both": true
+  },
+  {
+   "from": "taungup",
+   "to": "mrauk_u",
+   "both": true
+  },
+  {
+   "from": "yangon",
+   "to": "maubin",
+   "both": true
+  },
+  {
+   "from": "yangon",
+   "to": "pyapon",
+   "both": true
+  },
+  {
+   "from": "yangon",
+   "to": "bogale",
+   "both": true
+  },
+  {
+   "from": "yangon",
+   "to": "labutta",
+   "both": true
+  },
+  {
+   "from": "bogale",
+   "to": "mawlamyinegyun",
+   "both": true
+  },
+  {
+   "from": "yangon",
+   "to": "hakha",
+   "both": true
+  },
+  {
+   "from": "mandalay",
+   "to": "hakha",
+   "both": true
+  },
+  {
+   "from": "kalay",
+   "to": "hakha",
+   "both": true
+  },
+  {
+   "from": "kalay",
+   "to": "falam",
+   "both": true
+  },
+  {
+   "from": "kalay",
+   "to": "tedim",
+   "both": true
+  },
+  {
+   "from": "hakha",
+   "to": "mindat",
+   "both": true
+  },
+  {
+   "from": "mandalay",
+   "to": "mindat",
+   "both": true
+  },
+  {
+   "from": "yangon",
+   "to": "kanpetlet",
+   "both": true
+  },
+  {
+   "from": "mandalay",
+   "to": "kanpetlet",
+   "both": true
+  },
+  {
+   "from": "yangon",
+   "to": "yangon_circular",
+   "both": false
+  },
+  {
+   "from": "yangon",
+   "to": "nyaungdon",
+   "both": true
+  },
+  {
+   "from": "yangon",
+   "to": "bilin",
+   "both": true
+  },
+  {
+   "from": "taungoo",
+   "to": "mandalay",
+   "both": true
+  },
+  {
+   "from": "taungoo",
+   "to": "meiktila",
+   "both": true
+  },
+  {
+   "from": "taungoo",
+   "to": "kalaw",
+   "both": true
+  },
+  {
+   "from": "mandalay",
+   "to": "shwebo",
+   "both": true
+  },
+  {
+   "from": "mandalay",
+   "to": "pakokku",
+   "both": true
+  },
+  {
+   "from": "bagan",
+   "to": "pakokku",
+   "both": true
+  },
+  {
+   "from": "bagan",
+   "to": "magway",
+   "both": true
+  },
+  {
+   "from": "mawlamyine",
+   "to": "thaton",
+   "both": false
+  },
+  {
+   "from": "mawlamyine",
+   "to": "kyaikto",
+   "both": false
+  },
+  {
+   "from": "mawlamyine",
+   "to": "bago",
+   "both": false
+  },
+  {
+   "from": "mawlamyine",
+   "to": "yangon",
+   "both": true
+  },
+  {
+   "from": "mawlamyine",
+   "to": "bilu_island",
+   "both": true
+  },
+  {
+   "from": "pathein",
+   "to": "myaungmya",
+   "both": true
+  },
+  {
+   "from": "myaungmya",
+   "to": "wakema",
+   "both": true
+  },
+  {
+   "from": "pathein",
+   "to": "wakema",
+   "both": true
+  },
+  {
+   "from": "myanaung",
+   "to": "hinthada",
+   "both": true
+  },
+  {
+   "from": "yangon",
+   "to": "myanaung",
+   "both": true
+  },
+  {
+   "from": "bogale",
+   "to": "kyaiklat",
+   "both": true
+  },
+  {
+   "from": "einme",
+   "to": "pathein",
+   "both": true
+  },
+  {
+   "from": "dedaye",
+   "to": "pyapon",
+   "both": true
+  },
+  {
+   "from": "mandalay",
+   "to": "pyu",
+   "both": true
+  },
+  {
+   "from": "mandalay",
+   "to": "penwegon",
+   "both": true
+  },
+  {
+   "from": "mandalay",
+   "to": "kyauktaga",
+   "both": true
+  },
+  {
+   "from": "mandalay",
+   "to": "nyaunglebin",
+   "both": true
+  },
+  {
+   "from": "mandalay",
+   "to": "daik_u",
+   "both": true
+  },
+  {
+   "from": "yangon",
+   "to": "letpadan",
+   "both": true
+  }
+ ]
+}

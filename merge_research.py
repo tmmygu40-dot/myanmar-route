@@ -124,6 +124,9 @@ def apply_delta_correction(d, c, checked):
                 continue
             only_water = all(m in ("船", "フェリー", "ボート") or "IWT" in m for m in ms)
             mentions_iwt = "IWT" in text or "国営" in text
+            if op.get("title") == "高速船（国営以外）":
+                # 国営とは別に報じられた高速船。国営航路の運休をこの船に適用しない。
+                continue
             if only_water and mentions_iwt:
                 reason = "IWT（国営）のデルタの旅客航路は運休です。" + notice
                 op["title"] = op["title"].replace("（古い記述）", "")
@@ -355,6 +358,35 @@ def main():
         applied = 0
         for c in rnew.get("corrections_to_existing", []):
             spec = c["route"]
+            if c.get("type") == "coordinates":
+                pid = c["place"]
+                if pid not in places:
+                    raise SystemExit("座標の訂正対象が見つかりません: " + pid)
+                pl = places[pid]
+                new = c["new"]
+                if new.get("lat") is None or new.get("lng") is None:
+                    raise SystemExit("訂正後の座標がありません: " + pid)
+                pl["lat"], pl["lng"] = new["lat"], new["lng"]
+                pl["coord_source"] = new["coord_source"]
+                pl.pop("research_coord_source", None)
+                pl.pop("coord_note", None)
+                pl.pop("coord_approx", None)
+                pl["coord_checked"] = c.get("checked") or checked
+                applied += 1
+                continue
+            if c.get("type") == "tips":
+                # 同じ注意事項は路線データの tips に入っている。逆方向の路線にも付ける。
+                hit = [r for r in d["routes"] if {r["from"], r["to"]} == {c.get("from"), c.get("to")}]
+                if not hit:
+                    raise SystemExit("注意事項の対象が見つかりません: " + spec)
+                entry = {"text_ja": c["issue"], "source": c["sources"][0], "checked": c.get("checked") or checked}
+                if c["sources"][0].get("date"):
+                    entry["date"] = c["sources"][0]["date"]
+                for r in hit:
+                    if not any(t.get("text_ja") == entry["text_ja"] for t in (r.get("tips") or [])):
+                        r.setdefault("tips", []).append(copy.deepcopy(entry))
+                applied += 1
+                continue
             if spec.startswith("列車全般"):
                 foreign = c
                 continue
@@ -481,6 +513,37 @@ def main():
 
             same = next((x for x in d["routes"]
                          if x["from"] == r["from"] and x["to"] == r["to"]), None)
+            # 既存の両方向路線に統合する第5弾の補足も、反対向きで表示できるようにする
+            if same is not None and same.get("both") and not r.get("both") and rnew["meta"].get("merge_reverse_routes"):
+                r["both"] = True
+                for o in out_opts:
+                    add_unique(o.setdefault("notes", []), [
+                        "主な出典は" + places[r["from"]]["ja"] + "出発の情報です。反対向きの運行や料金は現地で確認してください。"
+                    ])
+            # 第5弾以降：逆方向の同じ区間があれば、一つの路線にまとめる
+            if same is None and rnew.get("meta", {}).get("merge_reverse_routes"):
+                rev = next((x for x in d["routes"]
+                            if x["from"] == r["to"] and x["to"] == r["from"]), None)
+                if rev is not None:
+                    if not rev.get("both"):
+                        raise SystemExit("逆方向の片道路線には統合できません: " + r["from"] + " -> " + r["to"])
+                    for o in out_opts:
+                        o["steps"] = list(reversed(o.get("steps") or []))
+                        for st in o["steps"]:
+                            st["from"], st["to"] = st.get("to"), st.get("from")
+                        o["departure"] = None
+                        fwd = o.get("stops") or []
+                        back = o.get("reverse_stops") or []
+                        o["stops"] = back
+                        if fwd:
+                            o["reverse_stops"] = fwd
+                        else:
+                            o.pop("reverse_stops", None)
+                        o["boarding_stops"] = o["stops"] + o.get("reverse_stops", [])
+                    rev["both"] = True
+                    rev["options"].extend(out_opts)
+                    add_unique(rev.setdefault("tips", []), r.get("tips"))
+                    continue
             if same is not None and bool(same.get("both")) != bool(r.get("both")):
                 # 同じ区間は一つにまとめ、片方向だけの行き方は反対向きに出さない
                 limited = out_opts if same.get("both") else same["options"]
@@ -520,6 +583,9 @@ def main():
 
         # 追加の確認記録
         for log in rnew.get("verification_log", []):
+            if "route" not in log:
+                # 町ごとの調査記録。保存用で、アプリの表示データには統合しない。
+                continue
             spec = log["route"]
             hits = []
             for r in d["routes"]:

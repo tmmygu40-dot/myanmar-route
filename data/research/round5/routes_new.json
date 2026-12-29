@@ -1,0 +1,1062 @@
+{
+ "meta": {
+  "title": "ミャンマー路線 追加調査データ 第5弾（エーヤワディー・デルタ）",
+  "checked": "2026-12-29",
+  "note": "第4弾と同じ形。料金・時間はすべて目安。flag=correction は既存路線への補足。方向が出典で片方向だけ確認できたものは both=false。",
+  "merge_reverse_routes": true
+ },
+ "places": [],
+ "stops": [
+  {
+   "id": "stop_myaungmya_bus",
+   "name": "ミャウンミャ バスステーション",
+   "name_my": "မြောင်းမြ",
+   "lat": 16.5868711,
+   "lng": 94.9253045,
+   "city": "myaungmya",
+   "kind": "bus",
+   "type": "stop",
+   "serves": "行き先・運行状況は地図データに記載なし",
+   "source": {
+    "name": "OpenStreetMap node 4845192823",
+    "url": "https://www.openstreetmap.org/node/4845192823",
+    "checked": "2026-12-29"
+   },
+   "coord_source": "OpenStreetMap: node 4845192823",
+   "flag": "new",
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "stop_pyapon_express",
+   "name": "ピャポン 長距離バス乗り場（Pyapon Express）",
+   "name_my": "ဖျာပုံ အဝေးပြေးကားဝင်း",
+   "lat": 16.3005251,
+   "lng": 95.6783859,
+   "city": "pyapon",
+   "kind": "bus",
+   "type": "stop",
+   "serves": "長距離バス乗り場。ヤンゴン便がここを発着するかは未確認",
+   "source": {
+    "name": "OpenStreetMap node 5918638189",
+    "url": "https://www.openstreetmap.org/node/5918638189",
+    "checked": "2026-12-29"
+   },
+   "coord_source": "OpenStreetMap: node 5918638189",
+   "flag": "new",
+   "checked": "2026-12-29"
+  }
+ ],
+ "routes": [
+  {
+   "from": "yangon",
+   "to": "wakema",
+   "both": true,
+   "flag": "new",
+   "options": [
+    {
+     "title": "バス",
+     "steps": [
+      {
+       "from": "ヤンゴン",
+       "to": "ワケーマ",
+       "mode": "バス",
+       "fare": null,
+       "time": null,
+       "depart": null
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [
+      "ワケーマとヤンゴンをバスが結んでいる、という短い記載だけ。乗り場・料金・時刻・所要時間は書かれていない。",
+      "同じ出典は、エーヤワディー川の船は便が少ないとしているが、航路は特定していない。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "Zormor「Wakema」（2026-11-27、内容があいまいな旅行サイト）",
+       "url": "https://zormor.com/destinations/asia-myanmar-burma-ayeyarwady-wakema",
+       "checked": "2026-12-29",
+       "date": "2026-11-27"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "不明",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": "切符の買い方は出典に書かれていない。",
+      "source": [
+       {
+        "name": "Zormor「Wakema」（2026-11-27、内容があいまいな旅行サイト）",
+        "url": "https://zormor.com/destinations/asia-myanmar-burma-ayeyarwady-wakema",
+        "checked": "2026-12-29",
+        "date": "2026-11-27"
+       }
+      ]
+     },
+     "boarding_stops": [],
+     "verification_evidence": [
+      {
+       "name": "Zormor「Wakema」（2026-11-27、内容があいまいな旅行サイト）",
+       "url": "https://zormor.com/destinations/asia-myanmar-burma-ayeyarwady-wakema",
+       "checked": "2026-12-29",
+       "date": "2026-11-27"
+      }
+     ]
+    }
+   ],
+   "tips": []
+  },
+  {
+   "from": "yangon",
+   "to": "maubin",
+   "both": true,
+   "flag": "correction",
+   "options": [
+    {
+     "title": "旅客バス",
+     "steps": [
+      {
+       "from": "ヤンゴン",
+       "to": "マウビン",
+       "mode": "旅客バス",
+       "fare": null,
+       "time": null,
+       "depart": null
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [
+      "2023年6月のDelta Newsに、マウビン〜ヤンゴンの旅客路線の運転手の証言がある。現在の運行は確認できない。",
+      "料金・出発ターミナル・時刻・所要時間は記載なし。既存のヤンゴン〜マウビン情報への補足。",
+      "古い情報です。今の運行・料金とは違う可能性があります。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "Delta News Agency「マウビンなど3郡区の出入口の検問所」（2023-06-08）",
+       "url": "https://deltanewsagency.com/36759/",
+       "checked": "2026-12-29",
+       "date": "2023-06-08"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "古い情報",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": "切符の買い方は出典に書かれていない。",
+      "source": [
+       {
+        "name": "Delta News Agency「マウビンなど3郡区の出入口の検問所」（2023-06-08）",
+        "url": "https://deltanewsagency.com/36759/",
+        "checked": "2026-12-29",
+        "date": "2023-06-08"
+       }
+      ]
+     },
+     "boarding_stops": [],
+     "verification_evidence": [
+      {
+       "name": "Delta News Agency「マウビンなど3郡区の出入口の検問所」（2023-06-08）",
+       "url": "https://deltanewsagency.com/36759/",
+       "checked": "2026-12-29",
+       "date": "2023-06-08"
+      }
+     ],
+     "flag": "correction"
+    }
+   ],
+   "tips": [
+    {
+     "text_ja": "2026年12月10日の報道：マウビンとモーラミャインジュンを結ぶ道路のチャイッピ村（ကျိုက်ပိ）の橋と路面が大きく傷んでいる。橋の木の板が折れ、道路に大きな穴が多い。バイクがよく転ぶという話もあり、移動時間が延びる。",
+     "source": {
+      "name": "Delta News Agency「マウビン〜モーラミャインジュン道路の橋と路面がひどく損傷」（2026-12-10）",
+      "url": "https://deltanewsagency.com/62097/",
+      "checked": "2026-12-29",
+      "date": "2026-12-10"
+     },
+     "checked": "2026-12-29",
+     "date": "2026-12-10"
+    },
+    {
+     "text_ja": "マウビン郡区とヤンゴンを結ぶヤンゴン〜パテイン道路には、パンタイン（ပန်တိုင်）、X線検査所、タントビン分岐（ထန်းတပင်）などの検問所があると2025年7月に報じられた。",
+     "source": {
+      "name": "Delta News Agency「マウビン郡区とヤンゴンを結ぶ道路の検問」（2025-07-14）",
+      "url": "https://deltanewsagency.com/56480/",
+      "checked": "2026-12-29",
+      "date": "2025-07-14"
+     },
+     "checked": "2026-12-29",
+     "date": "2025-07-14"
+    }
+   ],
+   "merge_note": "既存の同じ区間に、この情報を追加・置き換える。重複する路線として別に登録しない。"
+  },
+  {
+   "from": "yangon",
+   "to": "pyapon",
+   "both": false,
+   "flag": "correction",
+   "options": [
+    {
+     "title": "路線バス",
+     "steps": [
+      {
+       "from": "ヤンゴン",
+       "to": "ピャポン",
+       "mode": "バス",
+       "fare": "目安 約40,000チャット〜100,000チャット近く（2026年11月）",
+       "time": null,
+       "depart": null
+      }
+     ],
+     "fare": "目安 約40,000チャット〜100,000チャット近く（2026年11月）",
+     "time": null,
+     "departure": null,
+     "notes": [
+      "2026年11月20日の記事は、ヤンゴン〜ヒンタダ、ヤンゴン〜ピャポン、ヤンゴン〜ミャナウンなどをまとめて、約40,000チャットから100,000チャット近くとしており、ピャポン単独の金額ではない。",
+      "過去の料金（目安）：2026年1月はピャポン→ヤンゴンが最大30,000チャット、2026年4月11日はヤンゴン→ピャポンが最大70,000チャット、4月20日はピャポン→ヤンゴンが75,000チャット。",
+      "ヤンゴンでの出発ターミナル、運行会社、出発時刻、所要時間は今回の出典では確認できなかった。",
+      "現在の運行を示す90日以内の出典は1件のみ。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "Delta News Agency「エーヤワディー〜ヤンゴンの運賃値上げ」（2026-11-20）",
+       "url": "https://deltanewsagency.com/61789/",
+       "checked": "2026-12-29",
+       "date": "2026-11-20"
+      },
+      {
+       "name": "Delta News Agency「ヤンゴン〜エーヤワディーの高速船の運賃が2倍以上に」（2026-04-11）",
+       "url": "https://deltanewsagency.com/60112/",
+       "checked": "2026-12-29",
+       "date": "2026-04-11"
+      },
+      {
+       "name": "Delta News Agency「ティンジャン後もヤンゴン〜エーヤワディーの運賃が上昇」（2026-04-20）",
+       "url": "https://deltanewsagency.com/60165/",
+       "checked": "2026-12-29",
+       "date": "2026-04-20"
+      },
+      {
+       "name": "Delta News Agency「エーヤワディー〜ヤンゴンの路線バス運賃が上昇」（2026-01-13）",
+       "url": "https://deltanewsagency.com/58978/",
+       "checked": "2026-12-29",
+       "date": "2026-01-13"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "不明",
+     "ticket": {
+      "where_to_buy": "ピャポン〜ヤンゴン便の切符売り場",
+      "how": "2026年4月の報道では、切符売り場で事前に買う必要があった。オンライン購入の可否は不明。",
+      "advance_needed": true,
+      "notes": "2026年4月は切符が事前に売り切れることが多かった。現在も事前購入が必要かは出発前に確認。",
+      "source": [
+       {
+        "name": "Delta News Agency「ティンジャン後もヤンゴン〜エーヤワディーの運賃が上昇」（2026-04-20）",
+        "url": "https://deltanewsagency.com/60165/",
+        "checked": "2026-12-29",
+        "date": "2026-04-20"
+       }
+      ]
+     },
+     "boarding_stops": [],
+     "verification_evidence": [
+      {
+       "name": "Delta News Agency「エーヤワディー〜ヤンゴンの運賃値上げ」（2026-11-20）",
+       "url": "https://deltanewsagency.com/61789/",
+       "checked": "2026-12-29",
+       "date": "2026-11-20"
+      },
+      {
+       "name": "Delta News Agency「ヤンゴン〜エーヤワディーの高速船の運賃が2倍以上に」（2026-04-11）",
+       "url": "https://deltanewsagency.com/60112/",
+       "checked": "2026-12-29",
+       "date": "2026-04-11"
+      },
+      {
+       "name": "Delta News Agency「ティンジャン後もヤンゴン〜エーヤワディーの運賃が上昇」（2026-04-20）",
+       "url": "https://deltanewsagency.com/60165/",
+       "checked": "2026-12-29",
+       "date": "2026-04-20"
+      },
+      {
+       "name": "Delta News Agency「エーヤワディー〜ヤンゴンの路線バス運賃が上昇」（2026-01-13）",
+       "url": "https://deltanewsagency.com/58978/",
+       "checked": "2026-12-29",
+       "date": "2026-01-13"
+      }
+     ],
+     "flag": "correction"
+    }
+   ],
+   "tips": [
+    {
+     "text_ja": "2026年11月の報道：燃料代の値上がりを理由に、ヤンゴンとエーヤワディー地域の間の運賃が上がった。地域内の町と町、町と村を結ぶ運賃も2〜3倍になったという。",
+     "source": {
+      "name": "Delta News Agency「エーヤワディー〜ヤンゴンの運賃値上げ」（2026-11-20）",
+      "url": "https://deltanewsagency.com/61789/",
+      "checked": "2026-12-29",
+      "date": "2026-11-20"
+     },
+     "checked": "2026-12-29",
+     "date": "2026-11-20"
+    },
+    {
+     "text_ja": "道沿いに検問所が増え、身分証の確認や、運転手・乗客への金銭要求が報告されている（2026年11月）。身分証明書を持って、時間に余裕を持って移動する。",
+     "source": {
+      "name": "Delta News Agency「エーヤワディー〜ヤンゴンの運賃値上げ」（2026-11-20）",
+      "url": "https://deltanewsagency.com/61789/",
+      "checked": "2026-12-29",
+      "date": "2026-11-20"
+     },
+     "checked": "2026-12-29",
+     "date": "2026-11-20"
+    },
+    {
+     "text_ja": "2026年5月の報道：ピャポン、デーダェ、パテインの出入口にも検問所があり、身分証がない・古いと金銭を求められたという。ピャポン出身者は、身分証がないとバスの切符を買うのも難しいと話している。",
+     "source": {
+      "name": "Delta News Agency「エーヤワディー地域の検問所で金銭要求」（2026-05-06）",
+      "url": "https://deltanewsagency.com/60339/",
+      "checked": "2026-12-29",
+      "date": "2026-05-06"
+     },
+     "checked": "2026-12-29",
+     "date": "2026-05-06"
+    },
+    {
+     "text_ja": "2026年6月、ピャポン郡区アマー（အမာ）などで、大雨により道路が傷み、運賃や物価がさらに上がるのではという声が報じられた。雨季は道路状況を確認する。",
+     "source": {
+      "name": "Delta News Agency「エーヤワディー地域の大雨・洪水と道路の損傷」（2026-06-15）",
+      "url": "https://deltanewsagency.com/60758/",
+      "checked": "2026-12-29",
+      "date": "2026-06-15"
+     },
+     "checked": "2026-12-29",
+     "date": "2026-06-15"
+    }
+   ],
+   "merge_note": "既存の同じ区間に、この情報を追加・置き換える。重複する路線として別に登録しない。"
+  },
+  {
+   "from": "yangon",
+   "to": "bogale",
+   "both": false,
+   "flag": "correction",
+   "options": [
+    {
+     "title": "高速船（国営以外）",
+     "steps": [
+      {
+       "from": "ヤンゴン",
+       "to": "ボガレ",
+       "mode": "船",
+       "fare": "目安 約25,000チャット（2026年4月）",
+       "time": null,
+       "depart": null
+      }
+     ],
+     "fare": "目安 約25,000チャット（2026年4月）",
+     "time": null,
+     "departure": null,
+     "notes": [
+      "2026年4月11日の報道：ヤンゴンからボガレ、မြင်းကကုန်း、モーラミャインジュンへ高速船が運航していた。",
+      "モーラミャインジュンまでの航路では、ပုသိမ်သူ（Pathein Thu）、ရွှေင်စင်ကြယ်、ရွှေမော်ကျွန်း（Shwe Mawkyun）などの高速船が交替で運航していた。",
+      "以前は約10,000〜12,000チャットだった。2026年4月13日は販売されたが、14日のティンジャン期間は運休すると売り場が説明していた。",
+      "IWT公式によると国営のデルタ長距離航路は現在運休中。この記事の船はそれとは別の高速船で、2026年12月現在も運航しているかは不明。",
+      "ヤンゴンの乗船場所、出発時刻、所要時間は出典に書かれていない。",
+      "古い情報です。今の運行・料金とは違う可能性があります。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "Delta News Agency「ヤンゴン〜エーヤワディーの高速船の運賃が2倍以上に」（2026-04-11）",
+       "url": "https://deltanewsagency.com/60112/",
+       "checked": "2026-12-29",
+       "date": "2026-04-11"
+      },
+      {
+       "name": "IWT公式（ミャンマー語）デルタ部門ページ（2026-12-28 更新）",
+       "url": "https://www.iwt.gov.mm/my/delta_division",
+       "checked": "2026-12-29",
+       "date": "2026-12-28"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "古い情報",
+     "ticket": {
+      "where_to_buy": "各高速船の切符売り場（Pathein Thu などの売り場）",
+      "how": "事前に購入できた（2026年4月）。",
+      "advance_needed": false,
+      "notes": "2026年4月時点では、船の切符はバスほど混んでいなかった。",
+      "source": [
+       {
+        "name": "Delta News Agency「ヤンゴン〜エーヤワディーの高速船の運賃が2倍以上に」（2026-04-11）",
+        "url": "https://deltanewsagency.com/60112/",
+        "checked": "2026-12-29",
+        "date": "2026-04-11"
+       }
+      ]
+     },
+     "boarding_stops": [],
+     "verification_evidence": [
+      {
+       "name": "Delta News Agency「ヤンゴン〜エーヤワディーの高速船の運賃が2倍以上に」（2026-04-11）",
+       "url": "https://deltanewsagency.com/60112/",
+       "checked": "2026-12-29",
+       "date": "2026-04-11"
+      },
+      {
+       "name": "IWT公式（ミャンマー語）デルタ部門ページ（2026-12-28 更新）",
+       "url": "https://www.iwt.gov.mm/my/delta_division",
+       "checked": "2026-12-29",
+       "date": "2026-12-28"
+      }
+     ],
+     "flag": "correction"
+    }
+   ],
+   "tips": [
+    {
+     "text_ja": "2026年4月の報道：ボガレとモーラミャインジュンの住民は、ヤンゴンからの物資輸送に主に船を使い、陸路より水路に頼っている。",
+     "source": {
+      "name": "Delta News Agency「ヤンゴン〜エーヤワディーの高速船の運賃が2倍以上に」（2026-04-11）",
+      "url": "https://deltanewsagency.com/60112/",
+      "checked": "2026-12-29",
+      "date": "2026-04-11"
+     },
+     "checked": "2026-12-29",
+     "date": "2026-04-11"
+    }
+   ],
+   "merge_note": "既存の同じ区間に、この情報を追加・置き換える。重複する路線として別に登録しない。"
+  },
+  {
+   "from": "yangon",
+   "to": "mawlamyinegyun",
+   "both": false,
+   "flag": "new",
+   "options": [
+    {
+     "title": "高速船（国営以外）",
+     "steps": [
+      {
+       "from": "ヤンゴン",
+       "to": "モーラミャインジュン",
+       "mode": "船",
+       "fare": "目安 約25,000〜26,000チャット（2026年4月）",
+       "time": null,
+       "depart": null
+      }
+     ],
+     "fare": "目安 約25,000〜26,000チャット（2026年4月）",
+     "time": null,
+     "departure": null,
+     "notes": [
+      "2026年4月11日の報道：ヤンゴンからボガレ、မြင်းကကုန်း、モーラミャインジュンへ高速船が運航していた。",
+      "モーラミャインジュンまでの航路では、ပုသိမ်သူ（Pathein Thu）、ရွှေင်စင်ကြယ်、ရွှေမော်ကျွန်း（Shwe Mawkyun）などの高速船が交替で運航していた。",
+      "以前は約10,000〜12,000チャットだった。2026年4月13日は販売されたが、14日のティンジャン期間は運休すると売り場が説明していた。",
+      "IWT公式によると国営のデルタ長距離航路は現在運休中。この記事の船はそれとは別の高速船で、2026年12月現在も運航しているかは不明。",
+      "ヤンゴンの乗船場所、出発時刻、所要時間は出典に書かれていない。",
+      "古い情報です。今の運行・料金とは違う可能性があります。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "Delta News Agency「ヤンゴン〜エーヤワディーの高速船の運賃が2倍以上に」（2026-04-11）",
+       "url": "https://deltanewsagency.com/60112/",
+       "checked": "2026-12-29",
+       "date": "2026-04-11"
+      },
+      {
+       "name": "IWT公式（ミャンマー語）デルタ部門ページ（2026-12-28 更新）",
+       "url": "https://www.iwt.gov.mm/my/delta_division",
+       "checked": "2026-12-29",
+       "date": "2026-12-28"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "古い情報",
+     "ticket": {
+      "where_to_buy": "各高速船の切符売り場（Pathein Thu などの売り場）",
+      "how": "事前に購入できた（2026年4月）。",
+      "advance_needed": false,
+      "notes": "2026年4月時点では、船の切符はバスほど混んでいなかった。",
+      "source": [
+       {
+        "name": "Delta News Agency「ヤンゴン〜エーヤワディーの高速船の運賃が2倍以上に」（2026-04-11）",
+        "url": "https://deltanewsagency.com/60112/",
+        "checked": "2026-12-29",
+        "date": "2026-04-11"
+       }
+      ]
+     },
+     "boarding_stops": [],
+     "verification_evidence": [
+      {
+       "name": "Delta News Agency「ヤンゴン〜エーヤワディーの高速船の運賃が2倍以上に」（2026-04-11）",
+       "url": "https://deltanewsagency.com/60112/",
+       "checked": "2026-12-29",
+       "date": "2026-04-11"
+      },
+      {
+       "name": "IWT公式（ミャンマー語）デルタ部門ページ（2026-12-28 更新）",
+       "url": "https://www.iwt.gov.mm/my/delta_division",
+       "checked": "2026-12-29",
+       "date": "2026-12-28"
+      }
+     ]
+    }
+   ],
+   "tips": []
+  },
+  {
+   "from": "labutta",
+   "to": "yangon",
+   "both": false,
+   "flag": "correction",
+   "options": [
+    {
+     "title": "旅客バス（ချမ်းမြေအေး）",
+     "steps": [
+      {
+       "from": "ラプッタ",
+       "to": "ヤンゴン",
+       "mode": "旅客バス",
+       "fare": null,
+       "time": null,
+       "depart": null
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [
+      "2022年5月のDVB報道：ချမ်းမြေအေး（チャンミェエー）の旅客車がラプッタ〜ヤンゴン間を運行していた。その日の車両はミャウンミャの手前で転覆した。ミャウンミャで乗降できるかは不明。",
+      "料金・乗り場・出発時刻・所要時間は記載なし。ヤンゴン発の逆方向も同じ会社が運行していたかは不明。",
+      "既存のヤンゴン〜ラプッタ情報への補足。",
+      "古い情報です。今の運行・料金とは違う可能性があります。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "DVB Burmese「ラプッタ発ヤンゴン行き旅客車が転覆」（2022-05-21）",
+       "url": "https://burmese.dvb.no/post/534590",
+       "checked": "2026-12-29",
+       "date": "2022-05-21"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "古い情報",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": "切符の買い方は出典に書かれていない。",
+      "source": [
+       {
+        "name": "DVB Burmese「ラプッタ発ヤンゴン行き旅客車が転覆」（2022-05-21）",
+        "url": "https://burmese.dvb.no/post/534590",
+        "checked": "2026-12-29",
+        "date": "2022-05-21"
+       }
+      ]
+     },
+     "boarding_stops": [],
+     "verification_evidence": [
+      {
+       "name": "DVB Burmese「ラプッタ発ヤンゴン行き旅客車が転覆」（2022-05-21）",
+       "url": "https://burmese.dvb.no/post/534590",
+       "checked": "2026-12-29",
+       "date": "2022-05-21"
+      }
+     ],
+     "flag": "correction"
+    }
+   ],
+   "tips": [],
+   "merge_note": "既存の同じ区間に、この情報を追加・置き換える。重複する路線として別に登録しない。"
+  }
+ ],
+ "corrections_to_existing": [
+  {
+   "type": "coordinates",
+   "place": "myaungmya",
+   "flag": "correction",
+   "route": "ミャウンミャの地図上の位置",
+   "issue": "郡・郡区などの代表点を、町の中心（OSM place=town）に修正する。移動距離は約20.4km。",
+   "old": {
+    "lat": 16.620208,
+    "lng": 95.119788
+   },
+   "new": {
+    "lat": 16.603836,
+    "lng": 94.928955,
+    "coord_source": "OpenStreetMap: place=town 'Myaung Mya'（node 264017058）"
+   },
+   "sources": [
+    {
+     "name": "OpenStreetMap node 264017058",
+     "url": "https://www.openstreetmap.org/node/264017058",
+     "checked": "2026-12-29"
+    }
+   ],
+   "checked": "2026-12-29",
+   "verification_status": "地図データ確認"
+  },
+  {
+   "type": "coordinates",
+   "place": "myanaung",
+   "flag": "correction",
+   "route": "ミャナウンの地図上の位置",
+   "issue": "郡・郡区などの代表点を、町の中心（OSM place=town）に修正する。移動距離は約28.8km。",
+   "old": {
+    "lat": 18.073337,
+    "lng": 95.156549
+   },
+   "new": {
+    "lat": 18.283333,
+    "lng": 95.316667,
+    "coord_source": "OpenStreetMap: place=town 'Myan Aung'（node 26576216）"
+   },
+   "sources": [
+    {
+     "name": "OpenStreetMap node 26576216",
+     "url": "https://www.openstreetmap.org/node/26576216",
+     "checked": "2026-12-29"
+    }
+   ],
+   "checked": "2026-12-29",
+   "verification_status": "地図データ確認"
+  },
+  {
+   "type": "coordinates",
+   "place": "ngapudaw",
+   "flag": "correction",
+   "route": "ガプドーの地図上の位置",
+   "issue": "郡・郡区などの代表点を、町の中心（OSM place=town）に修正する。移動距離は約36.7km。",
+   "old": {
+    "lat": 16.343254,
+    "lng": 94.421002
+   },
+   "new": {
+    "lat": 16.546518,
+    "lng": 94.693614,
+    "coord_source": "OpenStreetMap: place=town 'Nagaputaw'（node 13461718936）"
+   },
+   "sources": [
+    {
+     "name": "OpenStreetMap node 13461718936",
+     "url": "https://www.openstreetmap.org/node/13461718936",
+     "checked": "2026-12-29"
+    }
+   ],
+   "checked": "2026-12-29",
+   "verification_status": "地図データ確認"
+  },
+  {
+   "type": "coordinates",
+   "place": "nyaunglebin",
+   "flag": "correction",
+   "route": "ニャウンレビンの地図上の位置",
+   "issue": "郡・郡区などの代表点を、町の中心（OSM place=town）に修正する。移動距離は約5.1km。",
+   "old": {
+    "lat": 17.912001,
+    "lng": 96.746924
+   },
+   "new": {
+    "lat": 17.953222,
+    "lng": 96.725985,
+    "coord_source": "OpenStreetMap: place=town 'Nyaunglebin'（node 26576147）"
+   },
+   "sources": [
+    {
+     "name": "OpenStreetMap node 26576147",
+     "url": "https://www.openstreetmap.org/node/26576147",
+     "checked": "2026-12-29"
+    }
+   ],
+   "checked": "2026-12-29",
+   "verification_status": "地図データ確認"
+  },
+  {
+   "type": "coordinates",
+   "place": "pyu",
+   "flag": "correction",
+   "route": "ピューの地図上の位置",
+   "issue": "郡・郡区などの代表点を、町の中心（OSM place=town）に修正する。移動距離は約18.4km。",
+   "old": {
+    "lat": 18.530825,
+    "lng": 96.26625
+   },
+   "new": {
+    "lat": 18.483333,
+    "lng": 96.433333,
+    "coord_source": "OpenStreetMap: place=town 'Pyu'（node 26576155）"
+   },
+   "sources": [
+    {
+     "name": "OpenStreetMap node 26576155",
+     "url": "https://www.openstreetmap.org/node/26576155",
+     "checked": "2026-12-29"
+    }
+   ],
+   "checked": "2026-12-29",
+   "verification_status": "地図データ確認"
+  },
+  {
+   "type": "coordinates",
+   "place": "kyauktaga",
+   "flag": "correction",
+   "route": "チャウッタガーの地図上の位置",
+   "issue": "郡・郡区などの代表点を、町の中心（OSM place=town）に修正する。移動距離は約23.9km。",
+   "old": {
+    "lat": 18.195677,
+    "lng": 96.390493
+   },
+   "new": {
+    "lat": 18.158672,
+    "lng": 96.613907,
+    "coord_source": "OpenStreetMap: place=town 'Kyauktaga'（node 4828452174）"
+   },
+   "sources": [
+    {
+     "name": "OpenStreetMap node 4828452174",
+     "url": "https://www.openstreetmap.org/node/4828452174",
+     "checked": "2026-12-29"
+    }
+   ],
+   "checked": "2026-12-29",
+   "verification_status": "地図データ確認"
+  },
+  {
+   "type": "coordinates",
+   "place": "daik_u",
+   "flag": "correction",
+   "route": "ダイクーの地図上の位置",
+   "issue": "郡・郡区などの代表点を、町の中心（OSM place=town）に修正する。移動距離は約10.2km。",
+   "old": {
+    "lat": 17.772007,
+    "lng": 96.575393
+   },
+   "new": {
+    "lat": 17.789671,
+    "lng": 96.669693,
+    "coord_source": "OpenStreetMap: place=town 'Daik-U'（node 4828452172）"
+   },
+   "sources": [
+    {
+     "name": "OpenStreetMap node 4828452172",
+     "url": "https://www.openstreetmap.org/node/4828452172",
+     "checked": "2026-12-29"
+    }
+   ],
+   "checked": "2026-12-29",
+   "verification_status": "地図データ確認"
+  },
+  {
+   "type": "coordinates",
+   "place": "letpadan",
+   "flag": "correction",
+   "route": "レパダンの地図上の位置",
+   "issue": "郡・郡区などの代表点を、町の中心（OSM place=town）に修正する。移動距離は約15.4km。",
+   "old": {
+    "lat": 17.870907,
+    "lng": 95.863377
+   },
+   "new": {
+    "lat": 17.783333,
+    "lng": 95.75,
+    "coord_source": "OpenStreetMap: place=town 'Letpadan'（node 26576221）"
+   },
+   "sources": [
+    {
+     "name": "OpenStreetMap node 26576221",
+     "url": "https://www.openstreetmap.org/node/26576221",
+     "checked": "2026-12-29"
+    }
+   ],
+   "checked": "2026-12-29",
+   "verification_status": "地図データ確認"
+  },
+  {
+   "type": "coordinates",
+   "place": "tharrawaddy",
+   "flag": "correction",
+   "route": "タヤワディの地図上の位置",
+   "issue": "郡・郡区などの代表点を、町の中心（OSM place=town）に修正する。移動距離は約52.6km。",
+   "old": {
+    "lat": 18.128294,
+    "lng": 95.76785
+   },
+   "new": {
+    "lat": 17.654413,
+    "lng": 95.786285,
+    "coord_source": "OpenStreetMap: place=town 'Thayarwady'（node 26576143）"
+   },
+   "sources": [
+    {
+     "name": "OpenStreetMap node 26576143",
+     "url": "https://www.openstreetmap.org/node/26576143",
+     "checked": "2026-12-29"
+    }
+   ],
+   "checked": "2026-12-29",
+   "verification_status": "地図データ確認"
+  },
+  {
+   "type": "coordinates",
+   "place": "paungde",
+   "flag": "correction",
+   "route": "パウンデーの地図上の位置",
+   "issue": "郡・郡区などの代表点を、町の中心（OSM place=town）に修正する。移動距離は約20.7km。",
+   "old": {
+    "lat": 18.636663,
+    "lng": 95.632183
+   },
+   "new": {
+    "lat": 18.492834,
+    "lng": 95.507161,
+    "coord_source": "OpenStreetMap: place=town 'Paungde'（node 26576141）"
+   },
+   "sources": [
+    {
+     "name": "OpenStreetMap node 26576141",
+     "url": "https://www.openstreetmap.org/node/26576141",
+     "checked": "2026-12-29"
+    }
+   ],
+   "checked": "2026-12-29",
+   "verification_status": "地図データ確認"
+  },
+  {
+   "type": "coordinates",
+   "place": "shwedaung",
+   "flag": "correction",
+   "route": "シュエダウの地図上の位置",
+   "issue": "郡・郡区などの代表点を、町の中心（OSM place=town）に修正する。移動距離は約16.6km。",
+   "old": {
+    "lat": 18.561327,
+    "lng": 95.171742
+   },
+   "new": {
+    "lat": 18.705099,
+    "lng": 95.214043,
+    "coord_source": "OpenStreetMap: place=town 'Shwedaung'（node 4828213197）"
+   },
+   "sources": [
+    {
+     "name": "OpenStreetMap node 4828213197",
+     "url": "https://www.openstreetmap.org/node/4828213197",
+     "checked": "2026-12-29"
+    }
+   ],
+   "checked": "2026-12-29",
+   "verification_status": "地図データ確認"
+  },
+  {
+   "type": "coordinates",
+   "place": "kawhmu",
+   "flag": "correction",
+   "route": "コーフムーの地図上の位置",
+   "issue": "郡・郡区などの代表点を、町の中心（OSM place=town）に修正する。移動距離は約5.0km。",
+   "old": {
+    "lat": 16.540769,
+    "lng": 96.109265
+   },
+   "new": {
+    "lat": 16.547728,
+    "lng": 96.062465,
+    "coord_source": "OpenStreetMap: place=town 'Kawt Hmoo'（node 11945048815）"
+   },
+   "sources": [
+    {
+     "name": "OpenStreetMap node 11945048815",
+     "url": "https://www.openstreetmap.org/node/11945048815",
+     "checked": "2026-12-29"
+    }
+   ],
+   "checked": "2026-12-29",
+   "verification_status": "地図データ確認"
+  },
+  {
+   "type": "coordinates",
+   "place": "kyaunggon",
+   "flag": "correction",
+   "route": "チャウンゴンの地図上の位置",
+   "issue": "郡・郡区などの代表点を、町の中心（OSM place=town）に修正する。移動距離は約3.7km。",
+   "old": {
+    "lat": 17.057613,
+    "lng": 95.187736
+   },
+   "new": {
+    "lat": 17.090599,
+    "lng": 95.183731,
+    "coord_source": "OpenStreetMap: place=town 'Kyaung Kone'（node 5205521076）"
+   },
+   "sources": [
+    {
+     "name": "OpenStreetMap node 5205521076",
+     "url": "https://www.openstreetmap.org/node/5205521076",
+     "checked": "2026-12-29"
+    }
+   ],
+   "checked": "2026-12-29",
+   "verification_status": "地図データ確認"
+  },
+  {
+   "type": "coordinates",
+   "place": "kungyangon",
+   "flag": "correction",
+   "route": "クンチャンゴンの地図上の位置",
+   "issue": "郡・郡区などの代表点を、町の中心（OSM place=town）に修正する。移動距離は約10.5km。",
+   "old": {
+    "lat": 16.434719,
+    "lng": 96.109195
+   },
+   "new": {
+    "lat": 16.439142,
+    "lng": 96.010371,
+    "coord_source": "OpenStreetMap: place=town 'Kungyangon'（node 3069767222）"
+   },
+   "sources": [
+    {
+     "name": "OpenStreetMap node 3069767222",
+     "url": "https://www.openstreetmap.org/node/3069767222",
+     "checked": "2026-12-29"
+    }
+   ],
+   "checked": "2026-12-29",
+   "verification_status": "地図データ確認"
+  },
+  {
+   "type": "coordinates",
+   "place": "kayan",
+   "flag": "correction",
+   "route": "カヤンの地図上の位置",
+   "issue": "郡・郡区などの代表点を、町の中心（OSM place=town）に修正する。移動距離は約0.0km。",
+   "old": {
+    "lat": 16.905556,
+    "lng": 96.563056
+   },
+   "new": {
+    "lat": 16.905556,
+    "lng": 96.563056,
+    "coord_source": "OpenStreetMap: place=town 'Kayan'（node 26576226）"
+   },
+   "sources": [
+    {
+     "name": "OpenStreetMap node 26576226",
+     "url": "https://www.openstreetmap.org/node/26576226",
+     "checked": "2026-12-29"
+    }
+   ],
+   "checked": "2026-12-29",
+   "verification_status": "地図データ確認"
+  },
+  {
+   "type": "coordinates",
+   "place": "hmawbi",
+   "flag": "correction",
+   "route": "モービーの地図上の位置",
+   "issue": "郡・郡区などの代表点を、町の中心（OSM place=city）に修正する。移動距離は約0.0km。",
+   "old": {
+    "lat": 17.098158,
+    "lng": 96.040578
+   },
+   "new": {
+    "lat": 17.098158,
+    "lng": 96.040578,
+    "coord_source": "OpenStreetMap: place=city 'Hmawbi'（node 9694019441）"
+   },
+   "sources": [
+    {
+     "name": "OpenStreetMap node 9694019441",
+     "url": "https://www.openstreetmap.org/node/9694019441",
+     "checked": "2026-12-29"
+    }
+   ],
+   "checked": "2026-12-29",
+   "verification_status": "地図データ確認"
+  },
+  {
+   "type": "tips",
+   "flag": "correction",
+   "route": "マウビン周辺の道路（マウビン〜モーラミャインジュン）",
+   "from": "yangon",
+   "to": "maubin",
+   "issue": "2026年12月10日の報道：マウビンとモーラミャインジュンを結ぶ道路のチャイッピ村（ကျိုက်ပိ）の橋と路面が大きく傷んでいる。橋の木の板が折れ、道路に大きな穴が多い。バイクがよく転ぶという話もあり、移動時間が延びる。",
+   "sources": [
+    {
+     "name": "Delta News Agency「マウビン〜モーラミャインジュン道路の橋と路面がひどく損傷」（2026-12-10）",
+     "url": "https://deltanewsagency.com/62097/",
+     "checked": "2026-12-29",
+     "date": "2026-12-10"
+    }
+   ],
+   "checked": "2026-12-29",
+   "verification_status": "不明"
+  }
+ ],
+ "verification_log": [
+  {
+   "town": "wakema",
+   "checked": "2026-12-29",
+   "result": "ヤンゴン〜ワケーマのバスについて、あいまいな出典1件のみ。不明。"
+  },
+  {
+   "town": "myaungmya",
+   "checked": "2026-12-29",
+   "result": "町の中心座標を修正。バスターミナルを追加。パテイン〜ミャウンミャの既存情報は重複させない。ヤンゴンからの直通便の確かな詳細は未確認。"
+  },
+  {
+   "town": "maubin",
+   "checked": "2026-12-29",
+   "result": "マウビン〜モーラミャインジュンの道路・橋の損傷を確認。",
+   "tips": [
+    {
+     "text_ja": "2026年12月10日の報道：マウビンとモーラミャインジュンを結ぶ道路のチャイッピ村（ကျိုက်ပိ）の橋と路面が大きく傷んでいる。橋の木の板が折れ、道路に大きな穴が多い。バイクがよく転ぶという話もあり、移動時間が延びる。",
+     "source": {
+      "name": "Delta News Agency「マウビン〜モーラミャインジュン道路の橋と路面がひどく損傷」（2026-12-10）",
+      "url": "https://deltanewsagency.com/62097/",
+      "checked": "2026-12-29",
+      "date": "2026-12-10"
+     },
+     "checked": "2026-12-29",
+     "date": "2026-12-10"
+    }
+   ]
+  },
+  {
+   "town": "pyapon",
+   "checked": "2026-12-29",
+   "result": "最近の出典はDelta News 1件のみのため不明。既存のヤンゴン〜ピャポンを補足。"
+  },
+  {
+   "town": "bogale",
+   "checked": "2026-12-29",
+   "result": "高速船の情報は2026年4月のもので、90日より前。古い情報。"
+  },
+  {
+   "town": "labutta",
+   "checked": "2026-12-29",
+   "result": "2022年のDVBでラプッタ〜ヤンゴンの旅客車の運行者名を確認。パテイン〜ラプッタの確かな公共交通情報は見つからず。"
+  }
+ ],
+ "common_problems": []
+}
