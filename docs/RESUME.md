@@ -93,3 +93,6 @@
 4. ピイ鉄道：GNLM 2026-07-25 73Up 05:30発→11:30着、1等15,000/上等20,000 https://www.gnlm.com.mm/yangon-pyay-demu-train-service-to-kick-off-on-31-july/
 5. シュエボー封鎖：Irrawaddy 2026-12-16 https://www.irrawaddy.com/news/burma/thousands-flee-as-myanmar-regime-burns-villages-in-push-for-key-sagaing-road.html
 6. 外国人不可表示：Easybook（モンユワ・マグウェ線）、MMBusTicket（Foreign not allowed／NRC）
+
+## 追加要望（2026-12-29 兄貴）
+- 路線ごとにバス会社の電話番号（予約・問い合わせ）を載せる。公式サイト・公式FBページ等で確認できたものだけ、出典と確認日付き。すでに調べた路線の会社（Shwe Mandalar、Mandalar Minn、JJ Express、Myat Mandalar Tun 等）も次のGOで番号を集める。
