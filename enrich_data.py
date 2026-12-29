@@ -156,3 +156,8 @@ if __name__ == "__main__" and os.path.exists(_apply18):
 _apply19 = os.path.join(BASE, "data", "research", "round19", "apply_round19.py")
 if __name__ == "__main__" and os.path.exists(_apply19):
     subprocess.run([sys.executable, _apply19], check=True)
+
+# 第21弾：新しい行き方が付いた路線の「見つからない」注記を外し、道の注意を足す。第19弾のあとに当てる。
+_apply21 = os.path.join(BASE, "data", "research", "round21", "apply_round21.py")
+if __name__ == "__main__" and os.path.exists(_apply21):
+    subprocess.run([sys.executable, _apply21], check=True)
