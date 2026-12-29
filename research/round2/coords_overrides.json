@@ -1,0 +1,232 @@
+{
+ "_comment": "Coordinates gathered 2026-12-29 from OSM Nominatim (sources/geo/nominatim_cache.json), Wikipedia API (sources/geo/wiki_coords.json) and Wikivoyage listing markers (sources/geo/wv_*_wikitext.json). Applied by build_research.py.",
+ "places": {
+  "kalay": [
+   23.1958442,
+   94.014583,
+   "OpenStreetMap Nominatim: place=city 'Kalay' (node 2473890571)。Wikipedia 'Kalay' 23.1944,94.0236 とほぼ一致"
+  ],
+  "shwenyaung": [
+   20.7614941,
+   96.9376843,
+   "OpenStreetMap Nominatim: place=town 'Shwenyaung' (node 597415974)"
+  ],
+  "thazi": [
+   20.8506295,
+   96.0591951,
+   "OpenStreetMap Nominatim: place=town 'Thazi' (node 4821010711)"
+  ],
+  "aungban": [
+   20.6599788,
+   96.6329522,
+   "OpenStreetMap Nominatim: place=city 'Aungpan' (node 1198370690)。Wikipedia 'Aungban' 20.6667,96.6333 とほぼ一致"
+  ],
+  "bokpyin": [
+   11.2637031,
+   98.7608184,
+   "OpenStreetMap Nominatim: place=town 'Bokepyin' (node 3148245885)。Wikipedia 'Bokepyin' 11.25,98.75 とほぼ一致"
+  ],
+  "kyauktan": [
+   16.63805556,
+   96.32277778,
+   "Wikipedia 'Kyauktan Township' の座標（OSMのチャウタン・ミョーマ市場 16.6327,96.3261 とほぼ一致）"
+  ],
+  "khanaungto": [
+   16.7664243,
+   96.1126671,
+   "OpenStreetMap Nominatim: セイヂーカナウントー郡区の境界の代表点 (relation 5996821)。町の中心ではなくおおよその位置"
+  ],
+  "hopin": [
+   24.9915677,
+   96.5279517,
+   "OpenStreetMap Nominatim: place=town 'Hopin' (node 4347726673)"
+  ],
+  "indawgyi": [
+   25.0921586,
+   96.2872419,
+   "OpenStreetMap Nominatim: place=town 'Indawgyi'（ビルマ語 လုံးတုံး で検索、node 3748684996）。ロントンの集落の位置とみなした"
+  ],
+  "naba": [
+   24.252374,
+   96.1806713,
+   "OpenStreetMap Nominatim: place=village 'Na Bar'（ビルマ語 နဘား、way 869076136）、インドー郡区・カタ地区"
+  ],
+  "kyaukpyu": [
+   19.4266675,
+   93.5479844,
+   "OpenStreetMap Nominatim: place=town 'Kyaukpyu' (node 1984103891)。Wikipedia 19.425,93.5315 とほぼ一致"
+  ],
+  "butbidaung": [
+   20.8747257,
+   92.5280099,
+   "OpenStreetMap Nominatim: place=town 'Buthidaung' (node 4031229436)。Wikipedia 20.8667,92.5333 とほぼ一致"
+  ],
+  "homalin": [
+   24.8688705,
+   94.9168779,
+   "OpenStreetMap Nominatim: place=town 'Homalin' (node 487433292)。Wikipedia 24.8889,94.9239 とほぼ一致"
+  ],
+  "kalewa": [
+   23.1986756,
+   94.3007869,
+   "OpenStreetMap Nominatim: place=town 'Kalewa' (node 3800343118)。Wikipedia 23.2133,94.3183 と近い"
+  ],
+  "hkamti": [
+   26.0021393,
+   95.6912728,
+   "OpenStreetMap Nominatim: place=town 'Hkamti' (node 4176322910)"
+  ],
+  "gokteik": [
+   22.3417212,
+   96.8592827,
+   "OpenStreetMap Nominatim: tourism=attraction 'Gokteik Viaduct' (way 117348531)"
+  ],
+  "pindaya": [
+   20.9415263,
+   96.6626154,
+   "OpenStreetMap Nominatim: place=town 'Pindaya' (node 4807284180)"
+  ],
+  "inwa": [
+   21.8583011,
+   95.9830438,
+   "OpenStreetMap Nominatim: place=locality 'Inwa' (node 1694613492)。Wikipedia 'Inwa' 21.8578,95.985 とほぼ一致"
+  ],
+  "mudon": [
+   16.2558972,
+   97.7292529,
+   "OpenStreetMap Nominatim: place=town 'Mudon' (node 26576151)。Wikipedia 16.2578,97.7164 と近い"
+  ]
+ },
+ "stops": {
+  "stop_yangon_aung_mingalar": [
+   16.9305179,
+   96.1558296,
+   "OpenStreetMap Nominatim: 'Aung Mingalar Highway Bus Terminal' (node 6712972085)"
+  ],
+  "stop_yangon_hlaing_thar_yar": [
+   16.8794876,
+   96.0248277,
+   "OpenStreetMap Nominatim: bus_station 'Dagon Ayeyar'（ラインタヤー西、way 252276601）"
+  ],
+  "stop_yangon_central_station": [
+   16.7816106,
+   96.1612804,
+   "OpenStreetMap Nominatim: 'Yangon Central Railway Station' (way 102685394)"
+  ],
+  "stop_yangon_pansodan_jetty": [
+   16.76822,
+   96.1617,
+   "Wikivoyage「Yangon」の地図マーカー 'Nan Thida Ferry Terminal and Pansodan Ferry Terminal'（パンソーダン通りとストランド通りの角）"
+  ],
+  "stop_dala_jetty": [
+   16.7627205,
+   96.1566348,
+   "OpenStreetMap Nominatim: ferry_terminal 'Dala Ferry Station'（ダラ側、node 4900815130）"
+  ],
+  "stop_yangon_lanthit_jetty": [
+   16.772442,
+   96.1418934,
+   "OpenStreetMap Nominatim: ferry_terminal 'Lan Thit Jetty'（node 4954593084）"
+  ],
+  "stop_mandalay_kywe_se_kan": [
+   21.924408,
+   96.0875736,
+   "OpenStreetMap Nominatim: 'Chan Mya Shwe Pyi (Kwe Se Kan) bus station'（node 5276942022）"
+  ],
+  "stop_mandalay_station": [
+   21.9768661,
+   96.0860706,
+   "OpenStreetMap Nominatim: 'Mandalay Railway Station' (way 963608868)"
+  ],
+  "stop_mandalay_gawwein_jetty": [
+   21.9712201,
+   96.0559382,
+   "OpenStreetMap Nominatim: ferry_terminal 'GAW WEIN JETTY'（node 5801873753）"
+  ],
+  "stop_mandalay_pyi_gyi_myat_shin": [
+   21.9636073,
+   96.1141237,
+   "OpenStreetMap Nominatim: 'Pyi Gyi Myat Shin Bus Terminal'（way 264407469）"
+  ],
+  "stop_nyaung_u_jetty": [
+   21.2083929,
+   94.9154751,
+   "OpenStreetMap Nominatim: 'Nyaung U Jetty'（node 253298357）。Wikivoyage「Bagan」マーカー 21.208326,94.916266 とほぼ一致"
+  ],
+  "stop_bagan_shwe_pyi_bus": [
+   21.1577419,
+   94.931985,
+   "OpenStreetMap Nominatim: 'Bagan Shwe Pyi Highway Bus Terminal'（way 722660017）"
+  ],
+  "stop_pathein_highway_bus": [
+   16.792542,
+   94.763694,
+   "Wikivoyage「Pathein」の地図マーカー 'Highway Bus Station'"
+  ],
+  "stop_pathein_city_bus": [
+   16.781129,
+   94.733533,
+   "Wikivoyage「Pathein」の地図マーカー 'City Bus Station'"
+  ],
+  "stop_pyay_station": [
+   18.8205116,
+   95.216673,
+   "OpenStreetMap Nominatim: railway=station 'Pyay'（node 2710540675）。Wikivoyage「Pyay」マーカー 18.820414,95.216469 とほぼ一致"
+  ],
+  "stop_pyay_highway_bus": [
+   18.8186447,
+   95.2496333,
+   "OpenStreetMap Nominatim: 'Highway bus station pyay'（node 4391647389）"
+  ],
+  "stop_hpa_an_clock_tower": [
+   16.8890052,
+   97.634453,
+   "OpenStreetMap Nominatim: 'Hpa-an clock tower'（way 453582346）"
+  ],
+  "stop_mawlamyine_bus": [
+   16.4783642,
+   97.6324906,
+   "OpenStreetMap Nominatim: 'Highway Bus Station'（ミョーシャウン通り、way 283435028）。Wikivoyage「Mawlamyine」マーカー 'The main bus station' 16.47838,97.6327 とほぼ一致"
+  ],
+  "stop_ye_bus": [
+   15.254647,
+   97.870236,
+   "OpenStreetMap Nominatim: 'Ye Bus Station'（node 3016173955）"
+  ],
+  "stop_naypyidaw_myoma": [
+   19.7521738,
+   96.0914933,
+   "OpenStreetMap Nominatim: 'Myoma Bus station Naypyitaw'（node 6576167688）"
+  ],
+  "stop_loikaw_bus": [
+   19.6971986,
+   97.2131029,
+   "OpenStreetMap Nominatim: 'Loikaw Bus Terminal'（node 4133829016）"
+  ],
+  "stop_kinpun_truck": [
+   17.4003121,
+   97.0778784,
+   "OpenStreetMap Nominatim: 'Kinpun Base Bus Station - Truck station'（node 1946810043）。Wikivoyage「Kyaiktiyo」マーカー 'Kinpun Truck Station' 17.400380,97.077834 とほぼ一致"
+  ],
+  "stop_sittwe_bus": [
+   20.1519955,
+   92.8726823,
+   "OpenStreetMap Nominatim: bus_station 'Bus and minibus to Mrauk U and Yangon'（シットウェ、node 4303580894）"
+  ],
+  "stop_mrauk_u_bus": [
+   20.6108702,
+   93.1767064,
+   "OpenStreetMap Nominatim: 'Bus station'（ミャウー、node 3058559045）"
+  ],
+  "stop_thandwe_bus": [
+   18.470661,
+   94.3719883,
+   "OpenStreetMap Nominatim: 'Thandwe bus station'（node 7208733789）"
+  ]
+ },
+ "not_found": {
+  "stop_yangon_advance_booking": "事前予約窓口そのものは見つからず。近くのサクラタワーは 16.7790441, 96.1593809（OSM）だが、窓口の位置ではないので入れない",
+  "stop_yangon_sawbwagyigone": "ソーボーヂーゴン地区の 'A Way Pyayy (Highway)' バス停（16.8885348, 96.1228961）は見つかったが、バスステーション本体か確信できないので入れない",
+  "stop_kalaw_bus": "カローの中央バス乗り場は見つからず（JJ/Pine City の乗り場はあるが同じ場所か不明）"
+ }
+}
