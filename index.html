@@ -24,6 +24,7 @@
     </label>
     <div class="search">
       <input id="search" type="search" placeholder="地名で探す（例：グエサウン、Ngwe Saung）" autocomplete="off" aria-label="地名で探す">
+      <span class="search-my my-label" lang="my" aria-hidden="true">ရှာရန်</span>
       <ul id="results" class="results" hidden></ul>
     </div>
   </div>
@@ -31,6 +32,7 @@
 
 <main>
   <div id="map" aria-label="ミャンマーの地図"></div>
+  <div id="lineNote" class="line-note" hidden><span class="dash-sample" aria-hidden="true"></span>地図の点線は町と町をつないだおおよその線です。実際の道路ではありません。</div>
   <section id="panel" class="panel" aria-live="polite">
     <div class="panel-handle" id="panelHandle" aria-hidden="true"></div>
     <div id="panelBody" class="panel-body"></div>
@@ -51,16 +53,20 @@
   <p id="aboutSafety"></p>
   <p><a id="aboutSafetyLink" href="#" target="_blank" rel="noopener">外務省の最新の危険情報を見る</a></p>
   <h3>表示の見方</h3>
-  <p class="status-legend"><span class="vbadge v-ok">運行確認</span> 運行の資料あり<br>
-  <span class="vbadge v-old">古い情報</span> 古い資料<br>
-  <span class="vbadge v-unknown">不明</span> 今の運行は未確認<br>
-  <span class="vbadge v-danger">⚠ 運休/危険</span> 運休、または危険な地域</p>
+  <p class="status-legend"><span class="vbadge v-ok">運行確認</span> 直近90日以内に、日付のある独立した資料が2つ以上あり、運行していることで一致<br>
+  <span class="vbadge v-old">古い情報</span> 古い資料しかない<br>
+  <span class="vbadge v-unknown">不明</span> 資料が1つだけ、または今の運行を確かめられない<br>
+  <span class="vbadge v-suspended">⚠ 運休</span> 運休している、または運行していない<br>
+  <span class="vbadge v-danger">⚠ 危険地域</span> 危険な地域</p>
+  <p class="small">同じ記事の転載は1つと数えます。資料が1つだけの場合は「不明」です。運休か危険地域か区別できない情報は「運休/危険」と表示します。危険な地域で運休もしている場合は、両方を表示します。</p>
+  <p class="small">「私たちが調べた日」は、このアプリのために調べた日です。資料自体が書かれた日とは違います。</p>
   <h3>不具合・まちがいを報告</h3>
+  <p>利用者から報告されたまちがいは、優先して調べます。</p>
   <p>アプリの不具合や、料金・行き方のまちがいがあれば教えてください。登録やログインは不要です。</p>
   <p><button type="button" class="btn report-open">不具合・まちがいを報告</button></p>
   <p><a id="feedbackLink" href="#" target="_blank" rel="noopener">GitHubで報告する（GitHubのアカウントが必要）</a></p>
-  <p class="small">地図：© OpenStreetMap contributors　／　データ確認日：<span id="aboutChecked"></span></p>
-  <form method="dialog"><button class="btn">閉じる</button></form>
+  <p class="small">地図：© OpenStreetMap contributors　／　私たちが調べた日：<span id="aboutChecked"></span></p>
+  <form method="dialog"><button class="btn">閉じる <span class="my-label" lang="my">ပိတ်ရန်</span></button></form>
 </dialog>
 
 <dialog id="reportDialog" aria-labelledby="reportTitle">
@@ -83,7 +89,13 @@
   <p id="reportCopyMsg" class="small" role="status"></p>
   <p class="small">メールが開かないときは、内容をコピーして <span id="reportAddress"></span> へ送ってください。</p>
   <p class="small"><a id="reportGithub" href="#" target="_blank" rel="noopener">別の方法：GitHubで報告する（GitHubのアカウントが必要・内容は誰でも見られます）</a></p>
-  <form method="dialog"><button class="btn secondary">閉じる</button></form>
+  <form method="dialog"><button class="btn secondary">閉じる <span class="my-label" lang="my">ပိတ်ရန်</span></button></form>
+</dialog>
+
+<dialog id="driverDialog" aria-labelledby="driverTitle">
+  <h2 id="driverTitle">運転手に見せるカード</h2>
+  <div id="driverContent"></div>
+  <form method="dialog"><button class="btn">閉じる <span class="my-label" lang="my">ပိတ်ရန်</span></button></form>
 </dialog>
 
 <script src="vendor/leaflet/leaflet.js"></script>

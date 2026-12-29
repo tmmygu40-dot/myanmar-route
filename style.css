@@ -149,3 +149,53 @@ dialog a.btn.secondary{color:var(--green)}
 .tip-list li{margin:6px 0}
 .tip-item{border-top:1px solid #ecd9a0;padding:6px 0}
 .tip-item p{margin:4px 0}
+
+/* v5 */
+.my-label{font-family:"Padauk","Noto Sans Myanmar",sans-serif;font-size:.86em;font-weight:400;line-height:1.6;white-space:nowrap}
+.v-suspended{background:#ede9fe;color:#5b21b6;border-color:#c4b5fd}
+.verification-suspended{background:#f5f3ff;color:#5b21b6;border:1px solid #c4b5fd}
+.option-suspended{border:2px solid #8b5cf6}
+.overview tr.row-suspended td{background:#f5f3ff}
+.caution.suspended-box{background:#f5f3ff;color:#5b21b6}
+.vbadge{margin:1px 0;max-width:100%}
+.verification .vbadge+.vbadge,.overview .vbadge+.vbadge{margin-left:0}
+.source-year{font-size:12px;margin-top:4px;color:#785b13;font-weight:600}
+.reason-group{margin-top:6px}
+.reason-group .vreasons{margin-top:2px}
+.nearest{margin:8px 0;padding:8px 0;border-bottom:1px solid var(--line)}
+.nearest .near-help{margin:5px 0 0;line-height:1.5}
+.destination-actions{margin:8px 0}
+.option-actions{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 6px}
+.copy-wrap{display:flex;flex-wrap:wrap;align-items:center;gap:4px;max-width:100%}
+.copy-wrap:has(.copy-manual){width:100%}
+.copy-manual{width:100%;min-height:160px;font:inherit;font-size:16px;padding:8px}
+.line-note{position:absolute;top:8px;left:52px;right:8px;z-index:500;background:rgba(255,255,255,.95);color:#26332d;border-radius:8px;padding:5px 8px;font-size:12px;line-height:1.45;box-shadow:0 1px 4px rgba(0,0,0,.2);pointer-events:none;max-width:480px}
+.line-note[hidden]{display:none}
+.dash-sample{display:inline-block;width:22px;border-top:3px dashed var(--green);vertical-align:middle;margin-right:5px}
+.alternatives{border:1px solid #b9d8cc;background:#f3faf7;border-radius:12px;padding:8px 10px;margin:10px 0}
+.alternatives h3{margin:2px 0 4px}
+.alt-list{padding-left:18px;margin:4px 0}
+.alt-list li{margin:6px 0}
+.alt-route{background:#fff;border:1px solid var(--line);border-radius:8px;padding:8px;margin:6px 0}
+.alt-route summary{cursor:pointer;font-weight:700;padding:6px 0;line-height:1.5}
+.alt-route h4{margin:12px 0 0;font-size:15px}
+#driverDialog{max-height:92dvh;overflow:auto;text-align:center;background:#fff}
+#driverDialog h2{font-size:16px;color:var(--muted)}
+.driver-dest,.driver-stop{padding:12px 0;overflow-wrap:anywhere}
+.driver-stop{border-top:1px solid var(--line)}
+.driver-caption{font-size:13px;color:var(--muted);margin-bottom:4px}
+.driver-big{font-family:"Padauk","Noto Sans Myanmar",sans-serif;font-size:clamp(40px,12vw,64px);font-weight:700;line-height:1.65;color:#111}
+.driver-stop-big{font-family:"Padauk","Noto Sans Myanmar",sans-serif;font-size:clamp(30px,8.5vw,46px);font-weight:700;line-height:1.65;color:#111}
+.driver-sub{font-size:17px;line-height:1.5}
+#driverDialog .caution{text-align:left}
+#driverDialog form{margin-top:12px}
+@media(min-width:820px){.line-note{right:auto;}}
+@media(max-width:400px){
+ .option-actions .btn{padding:8px 10px;font-size:14px}
+ .footer-actions .btn .my-label{font-size:11px}
+}
+
+.search-my{position:absolute;right:8px;top:50%;transform:translateY(-50%);color:var(--green-d);font-size:13px;pointer-events:none}
+.search input{padding-right:64px}
+.search input:not(:placeholder-shown){padding-right:10px}
+.search input:not(:placeholder-shown)~.search-my{display:none}
