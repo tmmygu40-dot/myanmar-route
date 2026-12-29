@@ -1,0 +1,1194 @@
+{
+ "meta": {
+  "title": "ミャンマー路線 追加調査データ 第20弾（古い情報だけの路線）",
+  "checked": "2026-12-29",
+  "note": "古い情報だけの路線に、今の日付つき掲載を新しい行き方として足す。古い行き方は残す。見つからない路線には短い注記を付ける。運休・危険は触らない。",
+  "preserve_direction": true
+ },
+ "places": [],
+ "stops": [],
+ "routes": [
+  {
+   "from": "yangon",
+   "to": "kinpun",
+   "both": false,
+   "flag": "new",
+   "options": [
+    {
+     "title": "高速バス（ヤンゴン→チャイトー。キンプンへは乗り換え）",
+     "steps": [
+      {
+       "from": "ヤンゴン",
+       "to": "チャイトー",
+       "mode": "バス",
+       "fare": "20,000〜30,000チャット",
+       "time": "約4時間（便による）",
+       "depart": "ヤンゴン"
+      }
+     ],
+     "fare": "20,000〜30,000チャット",
+     "time": "約4時間（便による）",
+     "departure": "ヤンゴン",
+     "notes": [
+      "2026-12-30発のMMBusTicketに、ヤンゴン→チャイトーのバスが8便あります。例：07:00発 Shwe Ohe Express 20,000チャット、チャイトー着予定11:00、約4時間。料金は20,000〜30,000チャットです。既存のヤンゴン→チャイトーは、MMBusTicketとShwe Mandalarの掲載で運行確認になっています。キンプンやゴールデンロックまでは、チャイトーからの続きの料金と便は新しく確認できていません。古い案内では、チャイトーからキンプンへ乗り合いピックアップがありました。料金・時間は目安です。",
+      "掲載はチャイトーまでです。キンプン到着の運行確認にはしていません。"
+     ],
+     "sources": [
+      {
+       "name": "MMBusTicket「Yangon→Kyaikto」（2026-12-30発の予約掲載）",
+       "url": "https://www.mmbusticket.com/main/tripResultsFragment?sourceId=Yangon&destId=Kyaikto&date=2026-12-30&numSeats=1&isForeigner=false&vehicleType=express",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "既存のヤンゴン→チャイトー（MMBusTicketとShwe Mandalar、2026-12-30発）",
+       "url": "https://shwemandalarexpress.com.mm/buses/Yangon/Kyaikto?departureDate=2026-12-30&passenger=local&seat=1",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "不明",
+     "flag": "new"
+    }
+   ]
+  },
+  {
+   "from": "yangon",
+   "to": "kyaiktiyo",
+   "both": false,
+   "flag": "new",
+   "options": [
+    {
+     "title": "高速バス（ヤンゴン→チャイトー。ゴールデンロックへは乗り換え）",
+     "steps": [
+      {
+       "from": "ヤンゴン",
+       "to": "チャイトー",
+       "mode": "バス",
+       "fare": "20,000〜30,000チャット",
+       "time": "約4時間（便による）",
+       "depart": "ヤンゴン"
+      }
+     ],
+     "fare": "20,000〜30,000チャット",
+     "time": "約4時間（便による）",
+     "departure": "ヤンゴン",
+     "notes": [
+      "2026-12-30発のMMBusTicketに、ヤンゴン→チャイトーのバスが8便あります。例：07:00発 Shwe Ohe Express 20,000チャット、チャイトー着予定11:00、約4時間。料金は20,000〜30,000チャットです。既存のヤンゴン→チャイトーは、MMBusTicketとShwe Mandalarの掲載で運行確認になっています。キンプンやゴールデンロックまでは、チャイトーからの続きの料金と便は新しく確認できていません。古い案内では、チャイトーからキンプンへ乗り合いピックアップがありました。料金・時間は目安です。",
+      "掲載はチャイトーまでです。ゴールデンロック到着の運行確認にはしていません。"
+     ],
+     "sources": [
+      {
+       "name": "MMBusTicket「Yangon→Kyaikto」（2026-12-30発の予約掲載）",
+       "url": "https://www.mmbusticket.com/main/tripResultsFragment?sourceId=Yangon&destId=Kyaikto&date=2026-12-30&numSeats=1&isForeigner=false&vehicleType=express",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "既存のヤンゴン→チャイトー（MMBusTicketとShwe Mandalar、2026-12-30発）",
+       "url": "https://shwemandalarexpress.com.mm/buses/Yangon/Kyaikto?departureDate=2026-12-30&passenger=local&seat=1",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "不明",
+     "flag": "new"
+    },
+    {
+     "title": "列車（チャイトー駅まで・公式時刻表）",
+     "steps": [
+      {
+       "from": "ヤンゴン",
+       "to": "チャイトー駅",
+       "mode": "列車",
+       "fare": "81列車 オーディナリー 4,000／アッパー 7,000チャット。83列車 ファースト 9,000／アッパー 13,000チャット",
+       "time": "81列車は約3時間56分。83列車は約3時間11分",
+       "depart": "ヤンゴン中央駅"
+      }
+     ],
+     "fare": "81列車 オーディナリー 4,000／アッパー 7,000チャット。83列車 ファースト 9,000／アッパー 13,000チャット",
+     "time": "81列車は約3時間56分。83列車は約3時間11分",
+     "departure": "ヤンゴン中央駅",
+     "notes": [
+      "公式時刻表（2026-12-29更新）：81列車 ヤンゴン07:30発、チャイトー（ကျိုက်ထို）11:26着。83列車 05:00発、08:11着。",
+      "公式運賃表：ヤンゴン→チャイトー 81列車 オーディナリー 4,000／アッパー 7,000チャット。83列車 ファースト 9,000／アッパー 13,000チャット。",
+      "列車はチャイトー駅までです。ゴールデンロックへは駅からの続きがあります。続きの今の料金は新しく確認できていません。",
+      "公式時刻表と公式運賃表は同じミャンマー鉄道の情報です。不明として追加します。料金・時間は目安です。"
+     ],
+     "sources": [
+      {
+       "name": "Myanma Railways 公式 列車時刻表 ヤンゴン〜モーラミャイン（2026-12-29更新）",
+       "url": "https://www.railways.gov.mm/train-schedule?section=ygn-mlm&view=grid&lang=en",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "Myanma Railways 公式 旅客運賃表",
+       "url": "https://www.railways.gov.mm/fares?lang=en",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "不明",
+     "flag": "new"
+    }
+   ]
+  },
+  {
+   "from": "yangon",
+   "to": "taikkyi",
+   "both": false,
+   "flag": "new",
+   "options": [
+    {
+     "title": "列車（公式時刻表・タイッヂー）",
+     "steps": [
+      {
+       "from": "ヤンゴン",
+       "to": "タイッヂー",
+       "mode": "列車",
+       "fare": "61列車 オーディナリー 2,000／アッパー 3,000／寝台 4,000チャット。71列車 オーディナリー 2,000／アッパー 3,000チャット",
+       "time": "61列車は約1時間37分。71列車は約2時間15分",
+       "depart": "ヤンゴン中央駅"
+      }
+     ],
+     "fare": "61列車 オーディナリー 2,000／アッパー 3,000／寝台 4,000チャット。71列車 オーディナリー 2,000／アッパー 3,000チャット",
+     "time": "61列車は約1時間37分。71列車は約2時間15分",
+     "departure": "ヤンゴン中央駅",
+     "notes": [
+      "公式時刻表（2026-12-29更新）：61列車 ヤンゴン16:15発、タイッヂー（တိုက်ကြီး）17:52着。71列車 11:00発、13:15着。73列車 05:30発、06:57着。",
+      "公式運賃表：ヤンゴン→タイッヂー 61列車 オーディナリー 2,000／アッパー 3,000／寝台 4,000チャット。71列車 オーディナリー 2,000／アッパー 3,000チャット。",
+      "GNLM（2026年11月13日）は、ヤンゴン〜バガンの寝台列車61列車が2026年11月20日から運行を始めると報じています。公式時刻表では61列車がタイッヂーに止まります。2つの独立した日付つき情報なので、運行確認にしました。",
+      "料金・時間は目安です。"
+     ],
+     "sources": [
+      {
+       "name": "Myanma Railways 公式 列車時刻表 ヤンゴン〜バガン（2026-12-29更新）",
+       "url": "https://www.railways.gov.mm/train-schedule?section=ygn-bgn&view=grid&lang=en",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "Myanma Railways 公式 列車時刻表 ヤンゴン〜ピィ（2026-12-29更新）",
+       "url": "https://www.railways.gov.mm/train-schedule?section=ygn-pyay&view=grid&lang=en",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "Myanma Railways 公式 旅客運賃表",
+       "url": "https://www.railways.gov.mm/fares?lang=en",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "Global New Light of Myanmar「Yangon - Bagan Sleeper Train to begin operating on 20 November」（2026年11月13日）",
+       "url": "https://www.gnlm.com.mm/yangon-bagan-sleeper-train-to-begin-operating-on-20-november/",
+       "checked": "2026-12-29",
+       "date": "2026-11-13"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "運行確認",
+     "flag": "new"
+    }
+   ]
+  },
+  {
+   "from": "mandalay",
+   "to": "kyaukse",
+   "both": false,
+   "flag": "new",
+   "options": [
+    {
+     "title": "列車（公式時刻表・マンダレー→チャウッセー）",
+     "steps": [
+      {
+       "from": "マンダレー",
+       "to": "チャウッセー",
+       "mode": "列車",
+       "fare": "4列車 ファースト 3,000／アッパー 4,000チャット",
+       "time": "約55分",
+       "depart": "マンダレー駅"
+      }
+     ],
+     "fare": "4列車 ファースト 3,000／アッパー 4,000チャット",
+     "time": "約55分",
+     "departure": "マンダレー駅",
+     "notes": [
+      "公式時刻表（2026-12-29更新）：4列車 マンダレー06:00発、チャウッセー（ကျောက်ဆည်）06:55着。",
+      "公式運賃表：マンダレー→チャウッセー 4列車 ファースト 3,000／アッパー 4,000チャット。",
+      "公式時刻表と公式運賃表は同じミャンマー鉄道の情報です。不明として追加します。料金・時間は目安です。"
+     ],
+     "sources": [
+      {
+       "name": "Myanma Railways 公式 列車時刻表 ヤンゴン〜マンダレー（2026-12-29更新）",
+       "url": "https://www.railways.gov.mm/train-schedule?section=ygn-mdy&view=grid&lang=en",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "Myanma Railways 公式 旅客運賃表",
+       "url": "https://www.railways.gov.mm/fares?lang=en",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "不明",
+     "flag": "new"
+    }
+   ]
+  },
+  {
+   "from": "bago",
+   "to": "mawlamyine",
+   "both": false,
+   "flag": "new",
+   "options": [
+    {
+     "title": "列車（公式時刻表・バゴー→モーラミャイン）",
+     "steps": [
+      {
+       "from": "バゴー",
+       "to": "モーラミャイン",
+       "mode": "列車",
+       "fare": "81列車 オーディナリー 5,000〜6,000／アッパー 9,000〜10,000チャット。83列車 ファースト 12,000／アッパー 17,000チャット",
+       "time": "81列車は約6時間49分。83列車は約4時間49分",
+       "depart": "バゴー駅"
+      }
+     ],
+     "fare": "81列車 オーディナリー 5,000〜6,000／アッパー 9,000〜10,000チャット。83列車 ファースト 12,000／アッパー 17,000チャット",
+     "time": "81列車は約6時間49分。83列車は約4時間49分",
+     "departure": "バゴー駅",
+     "notes": [
+      "公式時刻表（2026-12-29更新）：81列車 バゴー09:01発、モーラミャイン15:50着。83列車 バゴー06:11発、モーラミャイン11:00着。",
+      "公式運賃表：バゴー→モーラミャイン 81列車 オーディナリー 5,000または6,000チャット、アッパー 9,000または10,000チャット。83列車 ファースト 12,000／アッパー 17,000チャット。",
+      "公式時刻表と公式運賃表は同じミャンマー鉄道の情報です。不明として追加します。料金・時間は目安です。"
+     ],
+     "sources": [
+      {
+       "name": "Myanma Railways 公式 列車時刻表 ヤンゴン〜モーラミャイン（2026-12-29更新）",
+       "url": "https://www.railways.gov.mm/train-schedule?section=ygn-mlm&view=grid&lang=en",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "Myanma Railways 公式 旅客運賃表",
+       "url": "https://www.railways.gov.mm/fares?lang=en",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "不明",
+     "flag": "new"
+    }
+   ]
+  },
+  {
+   "from": "mawlamyine",
+   "to": "bago",
+   "both": false,
+   "flag": "new",
+   "options": [
+    {
+     "title": "列車（公式時刻表・モーラミャイン→バゴー）",
+     "steps": [
+      {
+       "from": "モーラミャイン",
+       "to": "バゴー",
+       "mode": "列車",
+       "fare": "82列車 オーディナリー 6,000／アッパー 10,000チャット。84列車 ファースト 12,000／アッパー 17,000チャット",
+       "time": "82列車は約6時間32分。84列車は約4時間45分",
+       "depart": "モーラミャイン駅"
+      }
+     ],
+     "fare": "82列車 オーディナリー 6,000／アッパー 10,000チャット。84列車 ファースト 12,000／アッパー 17,000チャット",
+     "time": "82列車は約6時間32分。84列車は約4時間45分",
+     "departure": "モーラミャイン駅",
+     "notes": [
+      "公式時刻表（2026-12-29更新）：82列車 モーラミャイン07:30発、バゴー14:02着。84列車 モーラミャイン12:00発、バゴー16:45着。",
+      "公式運賃表：モーラミャイン→バゴー 82列車 オーディナリー 6,000／アッパー 10,000チャット。84列車 ファースト 12,000／アッパー 17,000チャット。",
+      "公式時刻表と公式運賃表は同じミャンマー鉄道の情報です。不明として追加します。料金・時間は目安です。"
+     ],
+     "sources": [
+      {
+       "name": "Myanma Railways 公式 列車時刻表 ヤンゴン〜モーラミャイン（2026-12-29更新）",
+       "url": "https://www.railways.gov.mm/train-schedule?section=ygn-mlm&view=grid&lang=en",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "Myanma Railways 公式 旅客運賃表",
+       "url": "https://www.railways.gov.mm/fares?lang=en",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "不明",
+     "flag": "new"
+    }
+   ]
+  },
+  {
+   "from": "mawlamyine",
+   "to": "kyaikto",
+   "both": false,
+   "flag": "new",
+   "options": [
+    {
+     "title": "列車（公式時刻表・モーラミャイン→チャイトー）",
+     "steps": [
+      {
+       "from": "モーラミャイン",
+       "to": "チャイトー",
+       "mode": "列車",
+       "fare": "82列車 オーディナリー 4,000／アッパー 6,000チャット。84列車 ファースト 7,000／アッパー 10,000チャット",
+       "time": "82列車は約3時間53分。84列車は約2時間41分",
+       "depart": "モーラミャイン駅"
+      }
+     ],
+     "fare": "82列車 オーディナリー 4,000／アッパー 6,000チャット。84列車 ファースト 7,000／アッパー 10,000チャット",
+     "time": "82列車は約3時間53分。84列車は約2時間41分",
+     "departure": "モーラミャイン駅",
+     "notes": [
+      "公式時刻表（2026-12-29更新）：82列車 モーラミャイン07:30発、チャイトー11:23着。84列車 モーラミャイン12:00発、チャイトー14:41着。",
+      "公式運賃表：モーラミャイン→チャイトー 82列車 オーディナリー 4,000／アッパー 6,000チャット。84列車 ファースト 7,000／アッパー 10,000チャット。",
+      "公式時刻表と公式運賃表は同じミャンマー鉄道の情報です。不明として追加します。料金・時間は目安です。"
+     ],
+     "sources": [
+      {
+       "name": "Myanma Railways 公式 列車時刻表 ヤンゴン〜モーラミャイン（2026-12-29更新）",
+       "url": "https://www.railways.gov.mm/train-schedule?section=ygn-mlm&view=grid&lang=en",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "Myanma Railways 公式 旅客運賃表",
+       "url": "https://www.railways.gov.mm/fares?lang=en",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "不明",
+     "flag": "new"
+    }
+   ]
+  },
+  {
+   "from": "mawlamyine",
+   "to": "thaton",
+   "both": false,
+   "flag": "new",
+   "options": [
+    {
+     "title": "列車（公式時刻表・モーラミャイン→タトン）",
+     "steps": [
+      {
+       "from": "モーラミャイン",
+       "to": "タトン",
+       "mode": "列車",
+       "fare": "82列車 オーディナリー 2,000／アッパー 3,000チャット。84列車 ファースト 4,000／アッパー 5,000チャット",
+       "time": "82列車は約1時間56分。84列車は約1時間22分",
+       "depart": "モーラミャイン駅"
+      }
+     ],
+     "fare": "82列車 オーディナリー 2,000／アッパー 3,000チャット。84列車 ファースト 4,000／アッパー 5,000チャット",
+     "time": "82列車は約1時間56分。84列車は約1時間22分",
+     "departure": "モーラミャイン駅",
+     "notes": [
+      "公式時刻表（2026-12-29更新）：82列車 モーラミャイン07:30発、タトン09:26着。84列車 モーラミャイン12:00発、タトン13:22着。",
+      "公式運賃表：モーラミャイン→タトン 82列車 オーディナリー 2,000／アッパー 3,000チャット。84列車 ファースト 4,000／アッパー 5,000チャット。",
+      "公式時刻表と公式運賃表は同じミャンマー鉄道の情報です。不明として追加します。料金・時間は目安です。"
+     ],
+     "sources": [
+      {
+       "name": "Myanma Railways 公式 列車時刻表 ヤンゴン〜モーラミャイン（2026-12-29更新）",
+       "url": "https://www.railways.gov.mm/train-schedule?section=ygn-mlm&view=grid&lang=en",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "Myanma Railways 公式 旅客運賃表",
+       "url": "https://www.railways.gov.mm/fares?lang=en",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "不明",
+     "flag": "new"
+    }
+   ]
+  },
+  {
+   "from": "bago",
+   "to": "naypyidaw",
+   "both": false,
+   "flag": "new",
+   "options": [
+    {
+     "title": "列車（公式時刻表・バゴー→ネピドー）",
+     "steps": [
+      {
+       "from": "バゴー",
+       "to": "ネピドー",
+       "mode": "列車",
+       "fare": "3列車 ファースト 16,000／アッパー 23,000チャット",
+       "time": "3列車は約4時間13分",
+       "depart": "バゴー駅"
+      }
+     ],
+     "fare": "3列車 ファースト 16,000／アッパー 23,000チャット",
+     "time": "3列車は約4時間13分",
+     "departure": "バゴー駅",
+     "notes": [
+      "公式時刻表（2026-12-29更新）：3列車 バゴー07:04発、ネピドー11:17着。5列車 バゴー08:04発、ネピドー12:17着。",
+      "公式運賃表：バゴー→ネピドー 3列車 ファースト 16,000／アッパー 23,000チャット。",
+      "公式時刻表と公式運賃表は同じミャンマー鉄道の情報です。不明として追加します。料金・時間は目安です。"
+     ],
+     "sources": [
+      {
+       "name": "Myanma Railways 公式 列車時刻表 ヤンゴン〜マンダレー（2026-12-29更新）",
+       "url": "https://www.railways.gov.mm/train-schedule?section=ygn-mdy&view=grid&lang=en",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "Myanma Railways 公式 旅客運賃表",
+       "url": "https://www.railways.gov.mm/fares?lang=en",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "不明",
+     "flag": "new"
+    }
+   ]
+  }
+ ],
+ "corrections_to_existing": [],
+ "verification_log": [],
+ "common_problems": [],
+ "option_updates": [
+  {
+   "from": "pathein",
+   "to": "ngwe_saung",
+   "type": "tip",
+   "tip": {
+    "text_ja": "2025年以降の情報が見つからない",
+    "checked": "2026-12-29"
+   }
+  },
+  {
+   "from": "pyay",
+   "to": "pathein",
+   "type": "tip",
+   "tip": {
+    "text_ja": "2025年以降の情報が見つからない",
+    "checked": "2026-12-29"
+   }
+  },
+  {
+   "from": "bago",
+   "to": "kyaiktiyo",
+   "type": "tip",
+   "tip": {
+    "text_ja": "2025年以降の情報が見つからない",
+    "checked": "2026-12-29"
+   }
+  },
+  {
+   "from": "hpa_an",
+   "to": "kyaiktiyo",
+   "type": "tip",
+   "tip": {
+    "text_ja": "2025年以降の情報が見つからない",
+    "checked": "2026-12-29"
+   }
+  },
+  {
+   "from": "mawlamyine",
+   "to": "dawei",
+   "type": "tip",
+   "tip": {
+    "text_ja": "2025年以降の情報が見つからない",
+    "checked": "2026-12-29"
+   }
+  },
+  {
+   "from": "ye",
+   "to": "mawlamyine",
+   "type": "tip",
+   "tip": {
+    "text_ja": "2025年以降の情報が見つからない",
+    "checked": "2026-12-29"
+   }
+  },
+  {
+   "from": "yangon",
+   "to": "kyaikkami",
+   "type": "tip",
+   "tip": {
+    "text_ja": "2025年以降の情報が見つからない",
+    "checked": "2026-12-29"
+   }
+  },
+  {
+   "from": "bagan",
+   "to": "mount_popa",
+   "type": "tip",
+   "tip": {
+    "text_ja": "2025年以降の情報が見つからない",
+    "checked": "2026-12-29"
+   }
+  },
+  {
+   "from": "bagan",
+   "to": "kalaw",
+   "type": "tip",
+   "tip": {
+    "text_ja": "2025年以降の情報が見つからない",
+    "checked": "2026-12-29"
+   }
+  },
+  {
+   "from": "mandalay",
+   "to": "monywa",
+   "type": "tip",
+   "tip": {
+    "text_ja": "2025年以降の情報が見つからない",
+    "checked": "2026-12-29"
+   }
+  },
+  {
+   "from": "yangon",
+   "to": "twante",
+   "type": "tip",
+   "tip": {
+    "text_ja": "2025年以降の情報が見つからない",
+    "checked": "2026-12-29"
+   }
+  },
+  {
+   "from": "yangon",
+   "to": "thanlyin",
+   "type": "tip",
+   "tip": {
+    "text_ja": "2025年以降の情報が見つからない",
+    "checked": "2026-12-29"
+   }
+  },
+  {
+   "from": "thanlyin",
+   "to": "kyauktan",
+   "type": "tip",
+   "tip": {
+    "text_ja": "2025年以降の情報が見つからない",
+    "checked": "2026-12-29"
+   }
+  },
+  {
+   "from": "pathein",
+   "to": "ngathaingchaung",
+   "type": "tip",
+   "tip": {
+    "text_ja": "2025年以降の情報が見つからない",
+    "checked": "2026-12-29"
+   }
+  },
+  {
+   "from": "ngathaingchaung",
+   "to": "thandwe",
+   "type": "tip",
+   "tip": {
+    "text_ja": "2025年以降の情報が見つからない",
+    "checked": "2026-12-29"
+   }
+  },
+  {
+   "from": "pathein",
+   "to": "thandwe",
+   "type": "tip",
+   "tip": {
+    "text_ja": "2025年以降の情報が見つからない",
+    "checked": "2026-12-29"
+   }
+  },
+  {
+   "from": "hinthada",
+   "to": "pathein",
+   "type": "tip",
+   "tip": {
+    "text_ja": "2025年以降の情報が見つからない",
+    "checked": "2026-12-29"
+   }
+  },
+  {
+   "from": "bago",
+   "to": "hpa_an",
+   "type": "tip",
+   "tip": {
+    "text_ja": "2025年以降の情報が見つからない",
+    "checked": "2026-12-29"
+   }
+  },
+  {
+   "from": "bago",
+   "to": "nyaung_shwe",
+   "type": "tip",
+   "tip": {
+    "text_ja": "2025年以降の情報が見つからない",
+    "checked": "2026-12-29"
+   }
+  },
+  {
+   "from": "ye",
+   "to": "dawei",
+   "type": "tip",
+   "tip": {
+    "text_ja": "2025年以降の情報が見つからない",
+    "checked": "2026-12-29"
+   }
+  },
+  {
+   "from": "dawei",
+   "to": "myeik",
+   "type": "tip",
+   "tip": {
+    "text_ja": "2025年以降の情報が見つからない",
+    "checked": "2026-12-29"
+   }
+  },
+  {
+   "from": "myeik",
+   "to": "kawthaung",
+   "type": "tip",
+   "tip": {
+    "text_ja": "2025年以降の情報が見つからない",
+    "checked": "2026-12-29"
+   }
+  },
+  {
+   "from": "dawei",
+   "to": "kawthaung",
+   "type": "tip",
+   "tip": {
+    "text_ja": "2025年以降の情報が見つからない",
+    "checked": "2026-12-29"
+   }
+  },
+  {
+   "from": "myeik",
+   "to": "bokpyin",
+   "type": "tip",
+   "tip": {
+    "text_ja": "2025年以降の情報が見つからない",
+    "checked": "2026-12-29"
+   }
+  },
+  {
+   "from": "thaton",
+   "to": "hpa_an",
+   "type": "tip",
+   "tip": {
+    "text_ja": "2025年以降の情報が見つからない",
+    "checked": "2026-12-29"
+   }
+  },
+  {
+   "from": "mawlamyine",
+   "to": "myawaddy",
+   "type": "tip",
+   "tip": {
+    "text_ja": "2025年以降の情報が見つからない",
+    "checked": "2026-12-29"
+   }
+  },
+  {
+   "from": "hpa_an",
+   "to": "dawei",
+   "type": "tip",
+   "tip": {
+    "text_ja": "2025年以降の情報が見つからない",
+    "checked": "2026-12-29"
+   }
+  },
+  {
+   "from": "kyaiktiyo",
+   "to": "mawlamyine",
+   "type": "tip",
+   "tip": {
+    "text_ja": "2025年以降の情報が見つからない",
+    "checked": "2026-12-29"
+   }
+  },
+  {
+   "from": "magway",
+   "to": "bagan",
+   "type": "tip",
+   "tip": {
+    "text_ja": "2025年以降の情報が見つからない",
+    "checked": "2026-12-29"
+   }
+  },
+  {
+   "from": "magway",
+   "to": "mount_popa",
+   "type": "tip",
+   "tip": {
+    "text_ja": "2025年以降の情報が見つからない",
+    "checked": "2026-12-29"
+   }
+  },
+  {
+   "from": "mandalay",
+   "to": "mount_popa",
+   "type": "tip",
+   "tip": {
+    "text_ja": "2025年以降の情報が見つからない",
+    "checked": "2026-12-29"
+   }
+  },
+  {
+   "from": "kyaukpadaung",
+   "to": "mount_popa",
+   "type": "tip",
+   "tip": {
+    "text_ja": "2025年以降の情報が見つからない",
+    "checked": "2026-12-29"
+   }
+  },
+  {
+   "from": "bagan",
+   "to": "nyaung_shwe",
+   "type": "tip",
+   "tip": {
+    "text_ja": "2025年以降の情報が見つからない",
+    "checked": "2026-12-29"
+   }
+  },
+  {
+   "from": "taunggyi",
+   "to": "bagan",
+   "type": "tip",
+   "tip": {
+    "text_ja": "2025年以降の情報が見つからない",
+    "checked": "2026-12-29"
+   }
+  },
+  {
+   "from": "mandalay",
+   "to": "tamu",
+   "type": "tip",
+   "tip": {
+    "text_ja": "2025年以降の情報が見つからない",
+    "checked": "2026-12-29"
+   }
+  },
+  {
+   "from": "mandalay",
+   "to": "kalay",
+   "type": "tip",
+   "tip": {
+    "text_ja": "2025年以降の情報が見つからない",
+    "checked": "2026-12-29"
+   }
+  },
+  {
+   "from": "yangon",
+   "to": "tamu",
+   "type": "tip",
+   "tip": {
+    "text_ja": "2025年以降の情報が見つからない",
+    "checked": "2026-12-29"
+   }
+  },
+  {
+   "from": "naba",
+   "to": "katha",
+   "type": "tip",
+   "tip": {
+    "text_ja": "2025年以降の情報が見つからない",
+    "checked": "2026-12-29"
+   }
+  },
+  {
+   "from": "katha",
+   "to": "bhamo",
+   "type": "tip",
+   "tip": {
+    "text_ja": "2025年以降の情報が見つからない",
+    "checked": "2026-12-29"
+   }
+  },
+  {
+   "from": "hopin",
+   "to": "indawgyi",
+   "type": "tip",
+   "tip": {
+    "text_ja": "2025年以降の情報が見つからない",
+    "checked": "2026-12-29"
+   }
+  },
+  {
+   "from": "kalaw",
+   "to": "hsipaw",
+   "type": "tip",
+   "tip": {
+    "text_ja": "2025年以降の情報が見つからない",
+    "checked": "2026-12-29"
+   }
+  },
+  {
+   "from": "thazi",
+   "to": "kalaw",
+   "type": "tip",
+   "tip": {
+    "text_ja": "2025年以降の情報が見つからない",
+    "checked": "2026-12-29"
+   }
+  },
+  {
+   "from": "kalaw",
+   "to": "shwenyaung",
+   "type": "tip",
+   "tip": {
+    "text_ja": "2025年以降の情報が見つからない",
+    "checked": "2026-12-29"
+   }
+  },
+  {
+   "from": "thazi",
+   "to": "shwenyaung",
+   "type": "tip",
+   "tip": {
+    "text_ja": "2025年以降の情報が見つからない",
+    "checked": "2026-12-29"
+   }
+  },
+  {
+   "from": "heho",
+   "to": "nyaung_shwe",
+   "type": "tip",
+   "tip": {
+    "text_ja": "2025年以降の情報が見つからない",
+    "checked": "2026-12-29"
+   }
+  },
+  {
+   "from": "yangon",
+   "to": "nyaungdon",
+   "type": "tip",
+   "tip": {
+    "text_ja": "2025年以降の情報が見つからない",
+    "checked": "2026-12-29"
+   }
+  },
+  {
+   "from": "taungoo",
+   "to": "mandalay",
+   "type": "tip",
+   "tip": {
+    "text_ja": "2025年以降の情報が見つからない",
+    "checked": "2026-12-29"
+   }
+  },
+  {
+   "from": "taungoo",
+   "to": "meiktila",
+   "type": "tip",
+   "tip": {
+    "text_ja": "2025年以降の情報が見つからない",
+    "checked": "2026-12-29"
+   }
+  },
+  {
+   "from": "taungoo",
+   "to": "kalaw",
+   "type": "tip",
+   "tip": {
+    "text_ja": "2025年以降の情報が見つからない",
+    "checked": "2026-12-29"
+   }
+  },
+  {
+   "from": "mandalay",
+   "to": "shwebo",
+   "type": "tip",
+   "tip": {
+    "text_ja": "2025年以降の情報が見つからない",
+    "checked": "2026-12-29"
+   }
+  },
+  {
+   "from": "mandalay",
+   "to": "pakokku",
+   "type": "tip",
+   "tip": {
+    "text_ja": "2025年以降の情報が見つからない",
+    "checked": "2026-12-29"
+   }
+  },
+  {
+   "from": "bagan",
+   "to": "pakokku",
+   "type": "tip",
+   "tip": {
+    "text_ja": "2025年以降の情報が見つからない",
+    "checked": "2026-12-29"
+   }
+  },
+  {
+   "from": "bagan",
+   "to": "magway",
+   "type": "tip",
+   "tip": {
+    "text_ja": "2025年以降の情報が見つからない",
+    "checked": "2026-12-29"
+   }
+  },
+  {
+   "from": "pathein",
+   "to": "myaungmya",
+   "type": "tip",
+   "tip": {
+    "text_ja": "2025年以降の情報が見つからない",
+    "checked": "2026-12-29"
+   }
+  },
+  {
+   "from": "myaungmya",
+   "to": "wakema",
+   "type": "tip",
+   "tip": {
+    "text_ja": "2025年以降の情報が見つからない",
+    "checked": "2026-12-29"
+   }
+  },
+  {
+   "from": "myanaung",
+   "to": "hinthada",
+   "type": "tip",
+   "tip": {
+    "text_ja": "2025年以降の情報が見つからない",
+    "checked": "2026-12-29"
+   }
+  },
+  {
+   "from": "yangon",
+   "to": "mawlamyinegyun",
+   "type": "tip",
+   "tip": {
+    "text_ja": "2025年以降の情報が見つからない",
+    "checked": "2026-12-29"
+   }
+  },
+  {
+   "from": "yangon",
+   "to": "myaungmya",
+   "type": "tip",
+   "tip": {
+    "text_ja": "2025年以降の情報が見つからない",
+    "checked": "2026-12-29"
+   }
+  },
+  {
+   "from": "myingyan",
+   "to": "thazi",
+   "type": "tip",
+   "tip": {
+    "text_ja": "2025年以降の情報が見つからない",
+    "checked": "2026-12-29"
+   }
+  },
+  {
+   "from": "mandalay",
+   "to": "madaya",
+   "type": "tip",
+   "tip": {
+    "text_ja": "2025年以降の情報が見つからない",
+    "checked": "2026-12-29"
+   }
+  },
+  {
+   "from": "mandalay",
+   "to": "singu",
+   "type": "tip",
+   "tip": {
+    "text_ja": "2025年以降の情報が見つからない",
+    "checked": "2026-12-29"
+   }
+  },
+  {
+   "from": "mandalay",
+   "to": "tada_u",
+   "type": "tip",
+   "tip": {
+    "text_ja": "2025年以降の情報が見つからない",
+    "checked": "2026-12-29"
+   }
+  },
+  {
+   "from": "magway",
+   "to": "taungdwingyi",
+   "type": "tip",
+   "tip": {
+    "text_ja": "2025年以降の情報が見つからない",
+    "checked": "2026-12-29"
+   }
+  },
+  {
+   "from": "ye_u",
+   "to": "monywa",
+   "type": "tip",
+   "tip": {
+    "text_ja": "2025年以降の情報が見つからない",
+    "checked": "2026-12-29"
+   }
+  },
+  {
+   "from": "ye_u",
+   "to": "shwebo",
+   "type": "tip",
+   "tip": {
+    "text_ja": "2025年以降の情報が見つからない",
+    "checked": "2026-12-29"
+   }
+  },
+  {
+   "from": "shwebo",
+   "to": "kanbalu",
+   "type": "tip",
+   "tip": {
+    "text_ja": "2025年以降の情報が見つからない",
+    "checked": "2026-12-29"
+   }
+  },
+  {
+   "from": "monywa",
+   "to": "mingin",
+   "type": "tip",
+   "tip": {
+    "text_ja": "2025年以降の情報が見つからない",
+    "checked": "2026-12-29"
+   }
+  },
+  {
+   "from": "chauk",
+   "to": "salay",
+   "type": "tip",
+   "tip": {
+    "text_ja": "2025年以降の情報が見つからない",
+    "checked": "2026-12-29"
+   }
+  },
+  {
+   "from": "mandalay",
+   "to": "amarapura",
+   "type": "tip",
+   "tip": {
+    "text_ja": "2025年以降の情報が見つからない",
+    "checked": "2026-12-29"
+   }
+  },
+  {
+   "from": "kawkareik",
+   "to": "yangon",
+   "type": "tip",
+   "tip": {
+    "text_ja": "2025年以降の情報が見つからない",
+    "checked": "2026-12-29"
+   }
+  },
+  {
+   "from": "mandalay",
+   "to": "mingun",
+   "type": "tip",
+   "tip": {
+    "text_ja": "2025年以降の情報が見つからない",
+    "checked": "2026-12-29"
+   }
+  },
+  {
+   "from": "mandalay",
+   "to": "inwa",
+   "type": "tip",
+   "tip": {
+    "text_ja": "2025年以降の情報が見つからない",
+    "checked": "2026-12-29"
+   }
+  },
+  {
+   "from": "yangon",
+   "to": "kawhmu",
+   "type": "tip",
+   "tip": {
+    "text_ja": "2025年以降の情報が見つからない",
+    "checked": "2026-12-29"
+   }
+  },
+  {
+   "from": "yangon",
+   "to": "kungyangon",
+   "type": "tip",
+   "tip": {
+    "text_ja": "2025年以降の情報が見つからない",
+    "checked": "2026-12-29"
+   }
+  },
+  {
+   "from": "thanlyin",
+   "to": "thongwa",
+   "type": "tip",
+   "tip": {
+    "text_ja": "2025年以降の情報が見つからない",
+    "checked": "2026-12-29"
+   }
+  },
+  {
+   "from": "yangon",
+   "to": "kayan",
+   "type": "tip",
+   "tip": {
+    "text_ja": "2025年以降の情報が見つからない",
+    "checked": "2026-12-29"
+   }
+  },
+  {
+   "from": "pyay",
+   "to": "shwedaung",
+   "type": "tip",
+   "tip": {
+    "text_ja": "2025年以降の情報が見つからない",
+    "checked": "2026-12-29"
+   }
+  },
+  {
+   "from": "pathein",
+   "to": "kyaunggon",
+   "type": "tip",
+   "tip": {
+    "text_ja": "2025年以降の情報が見つからない",
+    "checked": "2026-12-29"
+   }
+  }
+ ],
+ "route_phone_updates": []
+}
