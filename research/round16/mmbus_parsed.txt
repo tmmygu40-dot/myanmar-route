@@ -1,0 +1,129 @@
+== mmbus_Mandalay_Ayadaw.html trips 0
+== mmbus_Mandalay_Budalin.html trips 0
+== mmbus_Mandalay_Myinmu.html trips 0
+== mmbus_Mandalay_Myittha.html trips 0
+== mmbus_Mandalay_Natogyi.html trips 0
+== mmbus_Mandalay_Taungtha.html trips 0
+== mmbus_Mandalay_Thabeikkyin.html trips 0
+== mmbus_Pathein_Hinthada.html trips 0
+== mmbus_Pyay_Gyobingauk.html trips 0
+== mmbus_Yangon_Ayadaw.html trips 1
+  04:00 PM | New Swan | 60,000 | Estimated Duration : 21 Hr | Yangon-Sagaing-Htee Saung-Ayadaw-Naung Gyi Aing-Saing Pyin-Mee The-Ywarthit-Nyaunghla-YeU | Foreigner Not Allowed; NRC+Letter of Endorsement from ward+Letter of Endorsement
+== mmbus_Yangon_Budalin.html trips 0
+== mmbus_Yangon_ChaungU.html trips 4
+  05:00 PM | New Swan | 70,000 | Estimated Duration : 15 Hr 30 Min | Yangon-Ohntaw-Myinmu-ChaungU-Monywa | NRC+Letter of Endorsement from ward+Letter of Endorsement from Police; Foreigner
+  05:00 PM | Foreigner not allowed | 70,000 | Estimated Duration : 16 Hr 30 Min | Yangon-Sagaing-Myinmu-ChaungU-Monywa | NRC; Foreigner Not Allowed
+  05:00 PM | Foreigner Not Allowed | 55,000 | Estimated Duration : 17 Hr | Yangon-Sagaing-Ohntaw-Myinmu-ChaungU-Monywa | Foreigner Not Allow; NRC
+  05:00 PM | NRC | 65,000 | Estimated Duration : 15 Hr | Yangon-Sagaing-Myinmu-Htee Saung-ChaungU-Monywa | Foreigner Not Allowed; NRC+Letter of Endorsement from ward+Letter of Endorsement
+== mmbus_Yangon_Danubyu.html trips 4
+  06:00 AM | Ayar Thitsar | 25,000 | Estimated Duration : 10 Hr | Standard Bus - 33 Seats | NRC+Letter of Endorsement from ward+Letter of Endorsement from Police; Foreigner
+  07:30 AM | Foreigner not allowed | 25,000 | Estimated Duration : 10 Hr | Standard Bus - 33 Seats | NRC+Letter of Endorsement from ward+Letter of Endorsement from Police; Foreigner
+  09:00 AM | Foreigner not allowed | 25,000 | Estimated Duration : 10 Hr | Standard Bus - 33 Seats | NRC+Letter of Endorsement from ward+Letter of Endorsement from Police; Foreigner
+  12:00 PM | Foreigner not allowed | 25,000 | Estimated Duration : 10 Hr | Standard Bus - 33 Seats | NRC+Letter of Endorsement from ward+Letter of Endorsement from Police; Foreigner
+== mmbus_Yangon_Gwa.html trips 0
+== mmbus_Yangon_Gyobingauk.html trips 0
+== mmbus_Yangon_Hinthada.html trips 5
+  06:00 AM | Ayar Thitsar | 30,000 | Estimated Duration : 10 Hr | Standard Bus - 33 Seats | NRC+Letter of Endorsement from ward+Letter of Endorsement from Police; Foreigner
+  07:30 AM | Foreigner not allowed | 30,000 | Estimated Duration : 10 Hr | Standard Bus - 33 Seats | NRC+Letter of Endorsement from ward+Letter of Endorsement from Police; Foreigner
+  09:00 AM | Foreigner not allowed | 30,000 | Estimated Duration : 10 Hr | Standard Bus - 33 Seats | NRC+Letter of Endorsement from ward+Letter of Endorsement from Police; Foreigner
+  12:00 PM | Foreigner not allowed | 30,000 | Estimated Duration : 10 Hr | Standard Bus - 33 Seats | NRC+Letter of Endorsement from ward+Letter of Endorsement from Police; Foreigner
+  04:00 PM | Foreigner not allowed | 30,000 | Estimated Duration : 15 Hr 30 Min | Yangon-Dagonayar(Yangon)-Danubyu-Zalun-Hinthada-Ingapu-Me Za Li Kone-Tugyi-Inbin-Myanaung-Kyangin-Petye-Oke Sh | NRC+Letter of Endorsement from ward+Letter of Endorsement from Police; Foreigner
+== mmbus_Yangon_Hlegu.html trips 0
+== mmbus_Yangon_Hsihseng.html trips 0
+== mmbus_Yangon_Ingapu.html trips 5
+  06:00 AM | Ayar Thitsar | 35,000 | Estimated Duration : 10 Hr | Standard Bus - 33 Seats | NRC+Letter of Endorsement from ward+Letter of Endorsement from Police; Foreigner
+  07:30 AM | Foreigner not allowed | 35,000 | Estimated Duration : 10 Hr | Standard Bus - 33 Seats | NRC+Letter of Endorsement from ward+Letter of Endorsement from Police; Foreigner
+  09:00 AM | Foreigner not allowed | 35,000 | Estimated Duration : 10 Hr | Standard Bus - 33 Seats | NRC+Letter of Endorsement from ward+Letter of Endorsement from Police; Foreigner
+  12:00 PM | Foreigner not allowed | 35,000 | Estimated Duration : 10 Hr | Standard Bus - 33 Seats | NRC+Letter of Endorsement from ward+Letter of Endorsement from Police; Foreigner
+  04:00 PM | Foreigner not allowed | 35,000 | Estimated Duration : 15 Hr 30 Min | Yangon-Dagonayar(Yangon)-Danubyu-Zalun-Hinthada-Ingapu-Me Za Li Kone-Tugyi-Inbin-Myanaung-Kyangin-Petye-Oke Sh | NRC+Letter of Endorsement from ward+Letter of Endorsement from Police; Foreigner
+== mmbus_Yangon_Kale.html trips 0
+== mmbus_Yangon_Kamma.html trips 0
+== mmbus_Yangon_Kyainseikgyi.html trips 0
+== mmbus_Yangon_Lawksawk.html trips 1
+  05:00 PM | Lumbini | 50,000 | Estimated Duration : 16 Hr | Yangon-Kalaw-Pindaya-Lawksawk | Riding is not permitted without the original NRC; No Refund if the original NRC 
+== mmbus_Yangon_Lewe.html trips 3
+  09:00 AM | Myat Mandalar Tun Express | 42,000 | Estimated Duration : 7 Hr | Yangon-Lewe-Naypyitaw (Thapyaygone)-Naypyitaw (Myoma)-Naypyitaw (Bawga) | Foreigner Not Allow; NRC+Letter of Endorsement from ward+Letter of Endorsement f
+  05:30 PM | NRC+Letter of Endorsement from ward+Letter of Endorsement from Police | 42,000 | Estimated Duration : 5 Hr | Yangon-Lewe-Naypyitaw (Thapyaygone)-Naypyitaw (Myoma)-Naypyitaw (Bawga) | Foreigner Not Allow; NRC+Letter of Endorsement from ward+Letter of Endorsement f
+  08:30 PM | NRC+Letter of Endorsement from ward+Letter of Endorsement from Police | 33,000 | Estimated Duration : 7 Hr | Yangon-Lewe-Naypyitaw (Thapyaygone)-Naypyitaw (Myoma)-Naypyitaw (Bawga) | Foreigner Not Allow; NRC+Letter of Endorsement from ward+Letter of Endorsement f
+== mmbus_Yangon_Loilem.html trips 0
+== mmbus_Yangon_Mahlaing.html trips 7
+  07:00 AM | Thitsar Oo | 45,000 | Estimated Duration : 10 Hr | Yangon-Mahlaing-Pyinsi-Natogyi-Myingyan | NRC+Letter of Endorsement from ward+Letter of Endorsement from Police
+  07:00 AM | NRC+Letter of Endorsement from ward+Letter of Endorsement from Police | 55,000 | Estimated Duration : 9 Hr | Yangon-Mahlaing-Pan Ai-Taungtha-Myingyan | Foreigner Not Allowed; NRC+Letter of Endorsement from ward+Letter of Endorsement
+  05:00 PM | NRC+Letter of Endorsement from ward+Letter of Endorsement from Police | 55,000 | Estimated Duration : 14 Hr 30 Min | Yangon-Mahlaing-Toungtha-Myingyan | NRC+Letter of Endorsement from ward+Letter of Endorsement from Police; Foreigner
+  05:00 PM | Foreigner Not Allowed | 45,000 | Estimated Duration : 14 Hr | Yangon-Mahlaing-Pyinsi-Natogyi-Myingyan-Toungtha-Wea Laung | NRC+Letter of Endorsement from ward+Letter of Endorsement from Police; Foreigner
+  05:00 PM | Foreigner Not Allowed | 45,000 | Estimated Duration : 14 Hr | Yangon-Mahlaing-Pan Ai-Taungtha-Myingyan | Foreigner Not Allowed; NRC+Letter of Endorsement from ward+Letter of Endorsement
+  05:30 PM | NRC+Letter of Endorsement from ward+Letter of Endorsement from Police | 55,000 | Estimated Duration : 12 Hr | Yangon-Mahlaing-Taungtha-Myingyan-GyokePin-Cho Nwe Yoe-Thee Kone-Tamaiketha-Min Kyo-Kyar Po-Sin Phyu-Kyaw Zi-M | NRC; Foreigner Not Allowed
+  06:00 PM | Foreigner Not Allowed | 45,000 | Estimated Duration : 13 Hr | Yangon-Mahlaing-Taungtha-Myingyan | NRC+Letter of Endorsement from ward+Letter of Endorsement from Police
+== mmbus_Yangon_Mogaung.html trips 0
+== mmbus_Yangon_Myinmu.html trips 4
+  05:00 PM | New Swan | 55,000 | Estimated Duration : 17 Hr | Yangon-Sagaing-Ohntaw-Myinmu-ChaungU-Monywa | Foreigner Not Allow; NRC
+  05:00 PM | NRC | 70,000 | Estimated Duration : 15 Hr 30 Min | Yangon-Ohntaw-Myinmu-ChaungU-Monywa | NRC+Letter of Endorsement from ward+Letter of Endorsement from Police; Foreigner
+  05:00 PM | Foreigner not allowed | 70,000 | Estimated Duration : 16 Hr 30 Min | Yangon-Sagaing-Myinmu-ChaungU-Monywa | NRC; Foreigner Not Allowed
+  05:00 PM | Foreigner Not Allowed | 65,000 | Estimated Duration : 15 Hr | Yangon-Sagaing-Myinmu-Htee Saung-ChaungU-Monywa | Foreigner Not Allowed; NRC+Letter of Endorsement from ward+Letter of Endorsement
+== mmbus_Yangon_Myittha.html trips 0
+== mmbus_Yangon_Myothit.html trips 0
+== mmbus_Yangon_Namsang.html trips 4
+  10:00 AM | Myat Mandalar Tun Express | 140,000 | Estimated Duration : 52 Hr | VIP(1+1+1) -Min Mahar Express- Wifi free | NRC; Foreigner Not Allowed; Buy after contact us to check NRC Type
+  10:00 AM | Buy after contact us to check NRC Type | 100,000 | Estimated Duration : 48 Hr | Yangon-Loilem-Namsang-Kho Lam-Kunhing-Kar Li-Mongping-Keng Tung-Monghpyak-Tarlay-Tachileik | NRC+Letter of Endorsement from ward+Letter of Endorsement from Police; Foreigner
+  11:00 AM | Need to be advance enquiry for Travel Restriction | 130,000 | Estimated Duration : 69 Hr | Yangon-Kalaw-Taunggyi-Hopong-Loilem-Namsang-Kho Lam-Kunhing-Kar Li-Mongping-Keng Tung-Monghpyak-Tarlay-Tachile | Foreigner Not Allow; NRC+Letter of Endorsement from Police & Ward
+  12:00 PM | Need advance inquiry for Travel Restriction | 100,000 | Estimated Duration : 25 Hr | Yangon-Pyawbwe-Kalaw-Aungpan-HeHoe-Taunggyi-Hopong-Mong Pawn-Loilem-Pinlon-Namsang | Foreigner Not Allowed; NRC+Letter of Endorsement from ward+Letter of Endorsement
+== mmbus_Yangon_Natmauk.html trips 2
+  07:30 AM | Shwe Sin Express | 40,000 | Estimated Duration : 10 Hr | Yangon-Ywar Mon-Natmauk-Kyar Kan-Magway | Foreigner Not Allowed; NRC+Letter of Endorsement from ward+Letter of Endorsement
+  05:30 PM | NRC+Letter of Endorsement from ward+Letter of Endorsement from Police | 40,000 | Estimated Duration : 12 Hr | Yangon-Ywar Mon-Natmauk-Kyar Kan-Magway-Yenangyaung | Foreigner Not Allowed; NRC+Letter of Endorsement from ward+Letter of Endorsement
+== mmbus_Yangon_Natogyi.html trips 2
+  07:00 AM | Shwe Set Kyar Express | 45,000 | Estimated Duration : 10 Hr | Yangon-Mahlaing-Pyinsi-Natogyi-Myingyan | NRC+Letter of Endorsement from ward+Letter of Endorsement from Police
+  05:00 PM | NRC+Letter of Endorsement from ward+Letter of Endorsement from Police | 45,000 | Estimated Duration : 14 Hr | Yangon-Mahlaing-Pyinsi-Natogyi-Myingyan-Toungtha-Wea Laung | NRC+Letter of Endorsement from ward+Letter of Endorsement from Police; Foreigner
+== mmbus_Yangon_Nattalin.html trips 0
+== mmbus_Yangon_Ngape.html trips 0
+== mmbus_Yangon_Oak_Pho.html trips 0
+== mmbus_Yangon_Oktwin.html trips 3
+  07:00 AM | Say Ta Man Express | 30,000 | Estimated Duration : 5 Hr | Yangon-Phyu-Za Ya Wa Di-Nyaung Chay Htauk-Oktwin-Taungoo | NRC+Letter of Endorsement from ward+Letter of Endorsement from Police
+  09:00 AM | Riding not allowed on the way.Come and ride to Aung Mingalar Gate. | 30,000 | Estimated Duration : 5 Hr | Yangon-Phyu-Za Ya Wa Di-Nyaung Chay Htauk-Oktwin-Taungoo | NRC+Letter of Endorsement from ward+Letter of Endorsement from Police
+  02:00 PM | Riding not allowed on the way.Come and ride to Aung Mingalar Gate. | 30,000 | Estimated Duration : 5 Hr | Yangon-Phyu-Za Ya Wa Di-Nyaung Chay Htauk-Oktwin-Taungoo | NRC+Letter of Endorsement from ward+Letter of Endorsement from Police
+== mmbus_Yangon_Padaung.html trips 0
+== mmbus_Yangon_Paukkhaung.html trips 3
+  08:30 AM | Phone Myat Paing | 30,000 | Estimated Duration : 9 Hr 30 Min | Yangon-Pyay-Paungdale-Paukkhaung | NRC+Letter of Endorsement from ward+Letter of Endorsement from Police
+  09:00 AM | NRC+Letter of Endorsement from ward+Letter of Endorsement from Police | 30,000 | Estimated Duration : 11 Hr 30 Min | Yangon-Pyay-Paungdale-Paukkhaung | Foreigner Not Allowed; NRC+Letter of Endorsement from ward+Letter of Endorsement
+  06:00 PM | NRC+Letter of Endorsement from ward+Letter of Endorsement from Police | 30,000 | Estimated Duration : 15 Hr | Yangon-Pyay-Paungdale-Paukkhaung | NRC+Letter of Endorsement from ward+Letter of Endorsement from Police
+== mmbus_Yangon_Pwintbyu.html trips 4
+  04:30 PM | Shwe Pyi Hein | 60,000 | Estimated Duration : 12 Hr 30 Min | Yangon-Lelu-Lay Tine Sin-Kanbya-Magway-Minbu-Saku-Pwintbyu-Salin-Sin Hpyu Kyun | Foreigner Not Allowed; NRC
+  05:00 PM | NRC | 50,000 | Estimated Duration : 13 Hr 30 Min | Yangon-Lelu-Lay Tine Sin-Kanbya-Magway-Minbu-Saku-Pwintbyu-Salin-Sin Hpyu Kyun | Foreigner Not Allowed; NRC
+  06:00 PM | NRC | 60,000 | Estimated Duration : 12 Hr 30 Min | Yangon-Magway-Minbu-Pwint Phyu-Salin-Sinbyugyun | NRC+Letter of Endorsement from ward for female; NRC+ SmartCard+Letter of Endorse
+  06:00 PM | Foreigner Not Allowed | 60,000 | Estimated Duration : 11 Hr | Yangon-Lelu-Lay Tine Sin-Kanbya-Magway-Minbu-Saku-Pwintbyu | Foreigner Not Allowed; NRC
+== mmbus_Yangon_Sinbaungwe.html trips 0
+== mmbus_Yangon_Sintgaing.html trips 9
+  08:00 AM | Shwe Mandalar Express | 45,000 | Estimated Duration : 11 Hr | Yangon-Meiktila-Wundwin-Kume-Kyaukse-Sintgaing-Mandalay | NRC+Letter of Endorsement from ward+Letter of Endorsement from Police; Foreigner
+  08:00 AM | Foreigner Not Allowed | 45,000 | Estimated Duration : 9 Hr 30 Min | Standard - Scania | NRC; Foreigner: Immigration Form C
+  01:30 PM | Foreigner: Immigration Form C | 50,000 | Estimated Duration : 16 Hr | Yangon-Hlegu-Inn Ta Kaw-Bago-Payagyi-Diak-U-Pyuntasa-Kyauktaga-Penwegon-Ka Nyut Kwin-Nyaung Pin Thar-Phyu-(AhM | Foreigner Not Allowed
+  05:00 PM | Foreigner Not Allowed | 50,000 | Estimated Duration : 20 Hr 30 Min | Yangon-Taungoo(Highway)-Kaytumadi(Myothit)-Yedashe-Swar-Thar Ga Ya-Myohla-Yae Ni-Thar Wut Hti-Aye Lar-Naypyita | Foreigner Not Allowed; NRC+Letter of Endorsement from ward+Letter of Endorsement
+  05:00 PM | Road Passenger Not Allow Between 0 Mile & 39Mile | 45,000 | Estimated Duration : 12 Hr | Yangon-Meiktila-Wundwin-Kume-Kyaukse-Sintgaing-Mandalay | NRC+Letter of Endorsement from ward+Letter of Endorsement from Police; Foreigner
+  06:00 PM | Foreigner Not Allowed | 45,000 | Estimated Duration : 12 Hr | Yangon-Meiktila-Wundwin-Kume-Kyaukse-Sintgaing-Mandalay | NRC+Letter of Endorsement from ward+Letter of Endorsement from Police; Foreigner
+  07:00 PM | Foreigner Not Allowed | 45,000 | Estimated Duration : 9 Hr 30 Min | Standard - Scania | NRC; Foreigner: Immigration Form C
+  08:00 PM | Foreigner: Immigration Form C | 60,000 | Estimated Duration : 9 Hr | VIP(1+1+1) -Min Mahar Express- Wifi free | NRC
+  08:30 PM | NRC | 60,000 | Estimated Duration : 9 Hr | VIP(1+1+1) -Min Mahar Express- Wifi free | NRC
+== mmbus_Yangon_Tanintharyi.html trips 0
+== mmbus_Yangon_Tatkon.html trips 8
+  07:00 AM | Shwe Mandalar Express | 37,000 | Estimated Duration : 9 Hr | Standard- Higer | NRC; Foreigner: Immigration Form C
+  08:00 AM | Foreigner: Immigration Form C | 45,000 | Estimated Duration : 8 Hr | Yangon-Naypyitaw (Myoma)-Naypyitaw (Thapyaygone)-Naypyitaw (Bawga)-Tatkon | Foreigner Not Allowed
+  08:00 AM | Foreigner Not Allowed | 35,000 | Estimated Duration : 8 Hr | Yangon-Taungoo(Highway)-Kaytumadi(Myothit)-Yedashe-Swar-Thar Ga Ya-Myohla-Yae Ni-Thar Wut Hti-Aye Lar-Naypyita | Foreigner Not Allowed; NRC+Letter of Endorsement from ward+Letter of Endorsement
+  11:00 AM | Road Passenger Not Allow Between 0 Mile & 39Mile | 37,000 | Estimated Duration : 8 Hr 30 Min | Standard- Higer | NRC; Foreigner: Immigration Form C
+  01:00 PM | Foreigner: Immigration Form C | 35,000 | Estimated Duration : 16 Hr | Yangon-Taungoo(Highway)-Kaytumadi(Myothit)-Yedashe-Swar-Thar Ga Ya-Myo Hla-Yae Ni-Thar Wut Hti-Aye Lar-Naypyit | Foreigner Not Allowed; NRC+Letter of Endorsement from ward+Letter of Endorsement
+  05:00 PM | Road Passenger Not Allow Between 0 Mile & 39Mile | 35,000 | Estimated Duration : 20 Hr 30 Min | Yangon-Taungoo(Highway)-Kaytumadi(Myothit)-Yedashe-Swar-Thar Ga Ya-Myohla-Yae Ni-Thar Wut Hti-Aye Lar-Naypyita | Foreigner Not Allowed; NRC+Letter of Endorsement from ward+Letter of Endorsement
+  07:30 PM | Road Passenger Not Allow Between 0 Mile & 39Mile | 35,000 | Estimated Duration : 12 Hr 30 Min | Yangon-Naypyitaw(Myoma)-Naypyitaw(Thapyaygone)-Tatkon-Yamethin-Pyawbwe | NRC+Letter of Endorsement from ward+Letter of Endorsement from Police
+  08:30 PM | NRC+Letter of Endorsement from ward+Letter of Endorsement from Police | 45,000 | Estimated Duration : 8 Hr | Yangon-Naypyitaw (Myoma)-Naypyitaw (Thapyaygone)-Naypyitaw (Bawga)-Tatkon | Foreigner Not Allowed
+== mmbus_Yangon_Taungtha.html trips 4
+  07:00 AM | Ngwe Lamin Express | 65,000 | Estimated Duration : 9 Hr | Yangon-Mahlaing-Pan Ai-Taungtha-Myingyan | Foreigner Not Allowed; NRC+Letter of Endorsement from ward+Letter of Endorsement
+  05:00 PM | NRC+Letter of Endorsement from ward+Letter of Endorsement from Police | 55,000 | Estimated Duration : 14 Hr | Yangon-Mahlaing-Pan Ai-Taungtha-Myingyan | Foreigner Not Allowed; NRC+Letter of Endorsement from ward+Letter of Endorsement
+  05:30 PM | NRC+Letter of Endorsement from ward+Letter of Endorsement from Police | 55,000 | Estimated Duration : 12 Hr 30 Min | Yangon-Mahlaing-Taungtha-Myingyan-GyokePin-Cho Nwe Yoe-Thee Kone-Tamaiketha-Min Kyo-Kyar Po-Sin Phyu-Kyaw Zi-M | NRC; Foreigner Not Allowed
+  06:00 PM | Foreigner Not Allowed | 55,000 | Estimated Duration : 13 Hr | Yangon-Mahlaing-Taungtha-Myingyan | NRC+Letter of Endorsement from ward+Letter of Endorsement from Police
+== mmbus_Yangon_Thabeikkyin.html trips 0
+== mmbus_Yangon_Thegon.html trips 0
+== mmbus_Yangon_Waw.html trips 0
+== mmbus_Yangon_Yin_Mar_Bin.html trips 0
+== mmbus_Yangon_Ywangan.html trips 0
+== mmbus_Yangon_Zalun.html trips 4
+  06:00 AM | Ayar Thitsar | 25,000 | Estimated Duration : 10 Hr | Standard Bus - 33 Seats | NRC+Letter of Endorsement from ward+Letter of Endorsement from Police; Foreigner
+  07:30 AM | Foreigner not allowed | 25,000 | Estimated Duration : 10 Hr | Standard Bus - 33 Seats | NRC+Letter of Endorsement from ward+Letter of Endorsement from Police; Foreigner
+  09:00 AM | Foreigner not allowed | 25,000 | Estimated Duration : 10 Hr | Standard Bus - 33 Seats | NRC+Letter of Endorsement from ward+Letter of Endorsement from Police; Foreigner
+  12:00 PM | Foreigner not allowed | 25,000 | Estimated Duration : 10 Hr | Standard Bus - 33 Seats | NRC+Letter of Endorsement from ward+Letter of Endorsement from Police; Foreigner
+== mmbus_Yangon_Zigon.html trips 0

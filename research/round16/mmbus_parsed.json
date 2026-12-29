@@ -1,0 +1,1895 @@
+[
+ {
+  "file": "mmbus_Mandalay_Ayadaw.html",
+  "trips": 0
+ },
+ {
+  "file": "mmbus_Mandalay_Budalin.html",
+  "trips": 0
+ },
+ {
+  "file": "mmbus_Mandalay_Myinmu.html",
+  "trips": 0
+ },
+ {
+  "file": "mmbus_Mandalay_Myittha.html",
+  "trips": 0
+ },
+ {
+  "file": "mmbus_Mandalay_Natogyi.html",
+  "trips": 0
+ },
+ {
+  "file": "mmbus_Mandalay_Taungtha.html",
+  "trips": 0
+ },
+ {
+  "file": "mmbus_Mandalay_Thabeikkyin.html",
+  "trips": 0
+ },
+ {
+  "file": "mmbus_Pathein_Hinthada.html",
+  "trips": 0
+ },
+ {
+  "file": "mmbus_Pyay_Gyobingauk.html",
+  "trips": 0
+ },
+ {
+  "file": "mmbus_Yangon_Ahtet_Min_Hla.html",
+  "trips": 4,
+  "items": [
+   {
+    "dep": "05:30 AM",
+    "prev": "Nan Htike Taw Win",
+    "route": "Yangon-Pyay-AungLan-Koebin-Chaung Kauk-7Miles-Sanmagyi-Thit Yar Kaut-Migyaungye-Malun-Ahtet Min Hla-Magway",
+    "dur": "Estimated Duration : 12 Hr 30 Min",
+    "fare": "45,000",
+    "flags": [
+     "NRC",
+     "Foreigner Not Allowed"
+    ],
+    "ops": [
+     "Ahtet Min Hla",
+     "Kaung Myat Thar Express",
+     "▹",
+     "NRC"
+    ]
+   },
+   {
+    "dep": "06:00 AM",
+    "prev": "Foreigner Not Allowed",
+    "route": "Yangon-Pyay-AungLan-Koebin-Chaung Kauk-7Miles-Thit Yar Kaut-Migyaungye-Malun-Ahtet Min Hla-Magway",
+    "dur": "Estimated Duration : 12 Hr",
+    "fare": "45,000",
+    "flags": [
+     "Foreigner Not Allowed",
+     "NRC+Letter of Endorsement from ward+Letter of Endorsement from Police"
+    ],
+    "ops": [
+     "Ahtet Min Hla",
+     "Ayar Thitsar",
+     "▹",
+     "Foreigner Not Allowed"
+    ]
+   },
+   {
+    "dep": "03:30 PM",
+    "prev": "NRC+Letter of Endorsement from ward+Letter of Endorsement from Police",
+    "route": "Yangon-Pyay-AungLan-Koebin-Chaung Kauk-7Miles-Sanmagyi-Thit Yar Kaut-Migyaungye-Malun-Ahtet Min Hla-Magway",
+    "dur": "Estimated Duration : 14 Hr 30 Min",
+    "fare": "45,000",
+    "flags": [
+     "NRC",
+     "Foreigner Not Allowed"
+    ],
+    "ops": [
+     "Ahtet Min Hla",
+     "Kaung Myat Thar Express",
+     "▹",
+     "NRC"
+    ]
+   },
+   {
+    "dep": "04:30 PM",
+    "prev": "Foreigner Not Allowed",
+    "route": "Yangon-Lay Tine Sin-Magway-Ahtet Min Hla-Yae Nan Ma-Padein",
+    "dur": "Estimated Duration : 12 Hr",
+    "fare": "45,000",
+    "flags": [
+     "NRC+Letter of Endorsement from ward for female",
+     "NRC+ SmartCard+Letter of Endorsement from Ward & Police for Male",
+     "Foreigner Not Allowed"
+    ],
+    "ops": [
+     "Ahtet Min Hla",
+     "Nan Htike Taw Win",
+     "▹",
+     "Foreigner Not Allowed"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "mmbus_Yangon_Ayadaw.html",
+  "trips": 1,
+  "items": [
+   {
+    "dep": "04:00 PM",
+    "prev": "New Swan",
+    "route": "Yangon-Sagaing-Htee Saung-Ayadaw-Naung Gyi Aing-Saing Pyin-Mee The-Ywarthit-Nyaunghla-YeU",
+    "dur": "Estimated Duration : 21 Hr",
+    "fare": "60,000",
+    "flags": [
+     "Foreigner Not Allowed",
+     "NRC+Letter of Endorsement from ward+Letter of Endorsement from Police"
+    ],
+    "ops": [
+     "Ayadaw",
+     "New Swan",
+     "▹",
+     "Foreigner Not Allowed"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "mmbus_Yangon_Budalin.html",
+  "trips": 0
+ },
+ {
+  "file": "mmbus_Yangon_ChaungU.html",
+  "trips": 4,
+  "items": [
+   {
+    "dep": "05:00 PM",
+    "prev": "New Swan",
+    "route": "Yangon-Ohntaw-Myinmu-ChaungU-Monywa",
+    "dur": "Estimated Duration : 15 Hr 30 Min",
+    "fare": "70,000",
+    "flags": [
+     "NRC+Letter of Endorsement from ward+Letter of Endorsement from Police",
+     "Foreigner not allowed"
+    ],
+    "ops": [
+     "Yangon-Ohntaw-Myinmu-ChaungU-Monywa",
+     "ChaungU",
+     "Jing Hpaw Thu Express",
+     "▹"
+    ]
+   },
+   {
+    "dep": "05:00 PM",
+    "prev": "Foreigner not allowed",
+    "route": "Yangon-Sagaing-Myinmu-ChaungU-Monywa",
+    "dur": "Estimated Duration : 16 Hr 30 Min",
+    "fare": "70,000",
+    "flags": [
+     "NRC",
+     "Foreigner Not Allowed"
+    ],
+    "ops": [
+     "Yangon-Sagaing-Myinmu-ChaungU-Monywa",
+     "ChaungU",
+     "Aung Gabar Express",
+     "▹"
+    ]
+   },
+   {
+    "dep": "05:00 PM",
+    "prev": "Foreigner Not Allowed",
+    "route": "Yangon-Sagaing-Ohntaw-Myinmu-ChaungU-Monywa",
+    "dur": "Estimated Duration : 17 Hr",
+    "fare": "55,000",
+    "flags": [
+     "Foreigner Not Allow",
+     "NRC"
+    ],
+    "ops": [
+     "ChaungU",
+     "New Mandalar Htun",
+     "▹",
+     "Foreigner Not Allow"
+    ]
+   },
+   {
+    "dep": "05:00 PM",
+    "prev": "NRC",
+    "route": "Yangon-Sagaing-Myinmu-Htee Saung-ChaungU-Monywa",
+    "dur": "Estimated Duration : 15 Hr",
+    "fare": "65,000",
+    "flags": [
+     "Foreigner Not Allowed",
+     "NRC+Letter of Endorsement from ward+Letter of Endorsement from Police"
+    ],
+    "ops": [
+     "Scania Marcopolo VIP",
+     "ChaungU",
+     "New Swan",
+     "▹"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "mmbus_Yangon_Chaungzon.html",
+  "trips": 1,
+  "items": [
+   {
+    "dep": "08:00 AM",
+    "prev": "Shwe Sin Set Kyar 1",
+    "route": "Yangon-Mawlamyine-Chaungzon",
+    "dur": "Estimated Duration : 9 Hr 30 Min",
+    "fare": "35,000",
+    "flags": [
+     "Foreigner Not Allowed"
+    ],
+    "ops": [
+     "Yangon-Mawlamyine-Chaungzon",
+     "Chaungzon",
+     "▹",
+     "ID Card"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "mmbus_Yangon_Danubyu.html",
+  "trips": 4,
+  "items": [
+   {
+    "dep": "06:00 AM",
+    "prev": "Ayar Thitsar",
+    "route": "Standard Bus - 33 Seats",
+    "dur": "Estimated Duration : 10 Hr",
+    "fare": "25,000",
+    "flags": [
+     "NRC+Letter of Endorsement from ward+Letter of Endorsement from Police",
+     "Foreigner not allowed"
+    ],
+    "ops": [
+     "Danubyu",
+     "Ayar Thitsar",
+     "▹",
+     "Foreigner not allowed"
+    ]
+   },
+   {
+    "dep": "07:30 AM",
+    "prev": "Foreigner not allowed",
+    "route": "Standard Bus - 33 Seats",
+    "dur": "Estimated Duration : 10 Hr",
+    "fare": "25,000",
+    "flags": [
+     "NRC+Letter of Endorsement from ward+Letter of Endorsement from Police",
+     "Foreigner not allowed"
+    ],
+    "ops": [
+     "Danubyu",
+     "Ayar Thitsar",
+     "▹",
+     "Foreigner not allowed"
+    ]
+   },
+   {
+    "dep": "09:00 AM",
+    "prev": "Foreigner not allowed",
+    "route": "Standard Bus - 33 Seats",
+    "dur": "Estimated Duration : 10 Hr",
+    "fare": "25,000",
+    "flags": [
+     "NRC+Letter of Endorsement from ward+Letter of Endorsement from Police",
+     "Foreigner not allowed"
+    ],
+    "ops": [
+     "Danubyu",
+     "Ayar Thitsar",
+     "▹",
+     "Foreigner not allowed"
+    ]
+   },
+   {
+    "dep": "12:00 PM",
+    "prev": "Foreigner not allowed",
+    "route": "Standard Bus - 33 Seats",
+    "dur": "Estimated Duration : 10 Hr",
+    "fare": "25,000",
+    "flags": [
+     "NRC+Letter of Endorsement from ward+Letter of Endorsement from Police",
+     "Foreigner not allowed"
+    ],
+    "ops": [
+     "Danubyu",
+     "Ayar Thitsar",
+     "▹",
+     "Foreigner not allowed"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "mmbus_Yangon_Demoso.html",
+  "trips": 0
+ },
+ {
+  "file": "mmbus_Yangon_Gwa.html",
+  "trips": 0
+ },
+ {
+  "file": "mmbus_Yangon_Gyobingauk.html",
+  "trips": 0
+ },
+ {
+  "file": "mmbus_Yangon_Hinthada.html",
+  "trips": 5,
+  "items": [
+   {
+    "dep": "06:00 AM",
+    "prev": "Ayar Thitsar",
+    "route": "Standard Bus - 33 Seats",
+    "dur": "Estimated Duration : 10 Hr",
+    "fare": "30,000",
+    "flags": [
+     "NRC+Letter of Endorsement from ward+Letter of Endorsement from Police",
+     "Foreigner not allowed"
+    ],
+    "ops": [
+     "Hinthada",
+     "Ayar Thitsar",
+     "▹",
+     "Foreigner not allowed"
+    ]
+   },
+   {
+    "dep": "07:30 AM",
+    "prev": "Foreigner not allowed",
+    "route": "Standard Bus - 33 Seats",
+    "dur": "Estimated Duration : 10 Hr",
+    "fare": "30,000",
+    "flags": [
+     "NRC+Letter of Endorsement from ward+Letter of Endorsement from Police",
+     "Foreigner not allowed"
+    ],
+    "ops": [
+     "Hinthada",
+     "Ayar Thitsar",
+     "▹",
+     "Foreigner not allowed"
+    ]
+   },
+   {
+    "dep": "09:00 AM",
+    "prev": "Foreigner not allowed",
+    "route": "Standard Bus - 33 Seats",
+    "dur": "Estimated Duration : 10 Hr",
+    "fare": "30,000",
+    "flags": [
+     "NRC+Letter of Endorsement from ward+Letter of Endorsement from Police",
+     "Foreigner not allowed"
+    ],
+    "ops": [
+     "Hinthada",
+     "Ayar Thitsar",
+     "▹",
+     "Foreigner not allowed"
+    ]
+   },
+   {
+    "dep": "12:00 PM",
+    "prev": "Foreigner not allowed",
+    "route": "Standard Bus - 33 Seats",
+    "dur": "Estimated Duration : 10 Hr",
+    "fare": "30,000",
+    "flags": [
+     "NRC+Letter of Endorsement from ward+Letter of Endorsement from Police",
+     "Foreigner not allowed"
+    ],
+    "ops": [
+     "Hinthada",
+     "Ayar Thitsar",
+     "▹",
+     "Foreigner not allowed"
+    ]
+   },
+   {
+    "dep": "04:00 PM",
+    "prev": "Foreigner not allowed",
+    "route": "Yangon-Dagonayar(Yangon)-Danubyu-Zalun-Hinthada-Ingapu-Me Za Li Kone-Tugyi-Inbin-Myanaung-Kyangin-Petye-Oke Shit Pin",
+    "dur": "Estimated Duration : 15 Hr 30 Min",
+    "fare": "30,000",
+    "flags": [
+     "NRC+Letter of Endorsement from ward+Letter of Endorsement from Police",
+     "Foreigner not allowed"
+    ],
+    "ops": [
+     "Hinthada",
+     "Ayar Thitsar",
+     "▹",
+     "Foreigner not allowed"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "mmbus_Yangon_Hlegu.html",
+  "trips": 0
+ },
+ {
+  "file": "mmbus_Yangon_Hsihseng.html",
+  "trips": 0
+ },
+ {
+  "file": "mmbus_Yangon_Ingapu.html",
+  "trips": 5,
+  "items": [
+   {
+    "dep": "06:00 AM",
+    "prev": "Ayar Thitsar",
+    "route": "Standard Bus - 33 Seats",
+    "dur": "Estimated Duration : 10 Hr",
+    "fare": "35,000",
+    "flags": [
+     "NRC+Letter of Endorsement from ward+Letter of Endorsement from Police",
+     "Foreigner not allowed"
+    ],
+    "ops": [
+     "Ingapu",
+     "Ayar Thitsar",
+     "▹",
+     "Foreigner not allowed"
+    ]
+   },
+   {
+    "dep": "07:30 AM",
+    "prev": "Foreigner not allowed",
+    "route": "Standard Bus - 33 Seats",
+    "dur": "Estimated Duration : 10 Hr",
+    "fare": "35,000",
+    "flags": [
+     "NRC+Letter of Endorsement from ward+Letter of Endorsement from Police",
+     "Foreigner not allowed"
+    ],
+    "ops": [
+     "Ingapu",
+     "Ayar Thitsar",
+     "▹",
+     "Foreigner not allowed"
+    ]
+   },
+   {
+    "dep": "09:00 AM",
+    "prev": "Foreigner not allowed",
+    "route": "Standard Bus - 33 Seats",
+    "dur": "Estimated Duration : 10 Hr",
+    "fare": "35,000",
+    "flags": [
+     "NRC+Letter of Endorsement from ward+Letter of Endorsement from Police",
+     "Foreigner not allowed"
+    ],
+    "ops": [
+     "Ingapu",
+     "Ayar Thitsar",
+     "▹",
+     "Foreigner not allowed"
+    ]
+   },
+   {
+    "dep": "12:00 PM",
+    "prev": "Foreigner not allowed",
+    "route": "Standard Bus - 33 Seats",
+    "dur": "Estimated Duration : 10 Hr",
+    "fare": "35,000",
+    "flags": [
+     "NRC+Letter of Endorsement from ward+Letter of Endorsement from Police",
+     "Foreigner not allowed"
+    ],
+    "ops": [
+     "Ingapu",
+     "Ayar Thitsar",
+     "▹",
+     "Foreigner not allowed"
+    ]
+   },
+   {
+    "dep": "04:00 PM",
+    "prev": "Foreigner not allowed",
+    "route": "Yangon-Dagonayar(Yangon)-Danubyu-Zalun-Hinthada-Ingapu-Me Za Li Kone-Tugyi-Inbin-Myanaung-Kyangin-Petye-Oke Shit Pin",
+    "dur": "Estimated Duration : 15 Hr 30 Min",
+    "fare": "35,000",
+    "flags": [
+     "NRC+Letter of Endorsement from ward+Letter of Endorsement from Police",
+     "Foreigner not allowed"
+    ],
+    "ops": [
+     "Ingapu",
+     "Ayar Thitsar",
+     "▹",
+     "Foreigner not allowed"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "mmbus_Yangon_Kale.html",
+  "trips": 0
+ },
+ {
+  "file": "mmbus_Yangon_Kamma.html",
+  "trips": 0
+ },
+ {
+  "file": "mmbus_Yangon_Kangyidaunt.html",
+  "trips": 0,
+  "items": []
+ },
+ {
+  "file": "mmbus_Yangon_Kunhing.html",
+  "trips": 3,
+  "items": [
+   {
+    "dep": "10:00 AM",
+    "prev": "Myat Mandalar Tun Express",
+    "route": "VIP(1+1+1) -Min Mahar Express- Wifi free",
+    "dur": "Estimated Duration : 52 Hr",
+    "fare": "160,000",
+    "flags": [
+     "NRC",
+     "Foreigner Not Allowed",
+     "Buy after contact us to check NRC Type"
+    ],
+    "ops": [
+     "Kunhing",
+     "High Class",
+     "▹",
+     "NRC"
+    ]
+   },
+   {
+    "dep": "10:00 AM",
+    "prev": "Buy after contact us to check NRC Type",
+    "route": "Yangon-Loilem-Namsang-Kho Lam-Kunhing-Kar Li-Mongping-Keng Tung-Monghpyak-Tarlay-Tachileik",
+    "dur": "Estimated Duration : 48 Hr",
+    "fare": "115,000",
+    "flags": [
+     "NRC+Letter of Endorsement from ward+Letter of Endorsement from Police",
+     "Foreigner Not Allowed"
+    ],
+    "ops": [
+     "Kunhing",
+     "GI Express",
+     "▹",
+     "Foreigner Not Allowed"
+    ]
+   },
+   {
+    "dep": "11:00 AM",
+    "prev": "Need to be advance enquiry for Travel Restriction",
+    "route": "Yangon-Kalaw-Taunggyi-Hopong-Loilem-Namsang-Kho Lam-Kunhing-Kar Li-Mongping-Keng Tung-Monghpyak-Tarlay-Tachileik",
+    "dur": "Estimated Duration : 48 Hr",
+    "fare": "130,000",
+    "flags": [
+     "Foreigner Not Allow",
+     "NRC+Letter of Endorsement from Police & Ward"
+    ],
+    "ops": [
+     "Marcopolo",
+     "Kunhing",
+     "Myat Mandalar Tun Express",
+     "▹"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "mmbus_Yangon_Kyaikmaraw.html",
+  "trips": 0,
+  "items": []
+ },
+ {
+  "file": "mmbus_Yangon_Kyainseikgyi.html",
+  "trips": 0
+ },
+ {
+  "file": "mmbus_Yangon_Kyonpyaw.html",
+  "trips": 0,
+  "items": []
+ },
+ {
+  "file": "mmbus_Yangon_Kyun_Hla.html",
+  "trips": 0
+ },
+ {
+  "file": "mmbus_Yangon_Lawksawk.html",
+  "trips": 1,
+  "items": [
+   {
+    "dep": "05:00 PM",
+    "prev": "Lumbini",
+    "route": "Yangon-Kalaw-Pindaya-Lawksawk",
+    "dur": "Estimated Duration : 16 Hr",
+    "fare": "50,000",
+    "flags": [
+     "Riding is not permitted without the original NRC",
+     "No Refund if the original NRC is not presented."
+    ],
+    "ops": [
+     "Yangon-Kalaw-Pindaya-Lawksawk",
+     "Lawksawk",
+     "Lumbini",
+     "▹"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "mmbus_Yangon_Lewe.html",
+  "trips": 3,
+  "items": [
+   {
+    "dep": "09:00 AM",
+    "prev": "Myat Mandalar Tun Express",
+    "route": "Yangon-Lewe-Naypyitaw (Thapyaygone)-Naypyitaw (Myoma)-Naypyitaw (Bawga)",
+    "dur": "Estimated Duration : 7 Hr",
+    "fare": "42,000",
+    "flags": [
+     "Foreigner Not Allow",
+     "NRC+Letter of Endorsement from ward+Letter of Endorsement from Police"
+    ],
+    "ops": [
+     "VIP",
+     "Lewe",
+     "Myat Mandalar Tun Express",
+     "▹"
+    ]
+   },
+   {
+    "dep": "05:30 PM",
+    "prev": "NRC+Letter of Endorsement from ward+Letter of Endorsement from Police",
+    "route": "Yangon-Lewe-Naypyitaw (Thapyaygone)-Naypyitaw (Myoma)-Naypyitaw (Bawga)",
+    "dur": "Estimated Duration : 5 Hr",
+    "fare": "42,000",
+    "flags": [
+     "Foreigner Not Allow",
+     "NRC+Letter of Endorsement from ward+Letter of Endorsement from Police"
+    ],
+    "ops": [
+     "VIP",
+     "Lewe",
+     "Myat Mandalar Tun Express",
+     "▹"
+    ]
+   },
+   {
+    "dep": "08:30 PM",
+    "prev": "NRC+Letter of Endorsement from ward+Letter of Endorsement from Police",
+    "route": "Yangon-Lewe-Naypyitaw (Thapyaygone)-Naypyitaw (Myoma)-Naypyitaw (Bawga)",
+    "dur": "Estimated Duration : 7 Hr",
+    "fare": "33,000",
+    "flags": [
+     "Foreigner Not Allow",
+     "NRC+Letter of Endorsement from ward+Letter of Endorsement from Police"
+    ],
+    "ops": [
+     "Marcopolo",
+     "Lewe",
+     "Myat Mandalar Tun Express",
+     "▹"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "mmbus_Yangon_Loilem.html",
+  "trips": 4,
+  "items": [
+   {
+    "dep": "10:00 AM",
+    "prev": "Myat Mandalar Tun Express",
+    "route": "Yangon-Loilem-Namsang-Kho Lam-Kunhing-Kar Li-Mongping-Keng Tung-Monghpyak-Tarlay-Tachileik",
+    "dur": "Estimated Duration : 48 Hr",
+    "fare": "100,000",
+    "flags": [
+     "NRC+Letter of Endorsement from ward+Letter of Endorsement from Police",
+     "Foreigner Not Allowed"
+    ],
+    "ops": [
+     "Loilem",
+     "GI Express",
+     "▹",
+     "Foreigner Not Allowed"
+    ]
+   },
+   {
+    "dep": "10:00 AM",
+    "prev": "Need to be advance enquiry for Travel Restriction",
+    "route": "VIP(1+1+1) -Min Mahar Express- Wifi free",
+    "dur": "Estimated Duration : 52 Hr",
+    "fare": "140,000",
+    "flags": [
+     "NRC",
+     "Foreigner Not Allowed",
+     "Buy after contact us to check NRC Type"
+    ],
+    "ops": [
+     "Loilem",
+     "High Class",
+     "▹",
+     "NRC"
+    ]
+   },
+   {
+    "dep": "11:00 AM",
+    "prev": "Buy after contact us to check NRC Type",
+    "route": "Yangon-Kalaw-Taunggyi-Hopong-Loilem-Namsang-Kho Lam-Kunhing-Kar Li-Mongping-Keng Tung-Monghpyak-Tarlay-Tachileik",
+    "dur": "Estimated Duration : 67 Hr",
+    "fare": "130,000",
+    "flags": [
+     "Foreigner Not Allow",
+     "NRC+Letter of Endorsement from Police & Ward"
+    ],
+    "ops": [
+     "Marcopolo",
+     "Loilem",
+     "Myat Mandalar Tun Express",
+     "▹"
+    ]
+   },
+   {
+    "dep": "12:00 PM",
+    "prev": "Need advance inquiry for Travel Restriction",
+    "route": "Yangon-Pyawbwe-Kalaw-Aungpan-HeHoe-Taunggyi-Hopong-Mong Pawn-Loilem-Pinlon-Namsang",
+    "dur": "Estimated Duration : 25 Hr",
+    "fare": "100,000",
+    "flags": [
+     "Foreigner Not Allowed",
+     "NRC+Letter of Endorsement from ward+Letter of Endorsement from Police"
+    ],
+    "ops": [
+     "Loilem",
+     "Doe Nyi Naung",
+     "▹",
+     "Foreigner Not Allowed"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "mmbus_Yangon_Mabein.html",
+  "trips": 0
+ },
+ {
+  "file": "mmbus_Yangon_Mahlaing.html",
+  "trips": 7,
+  "items": [
+   {
+    "dep": "07:00 AM",
+    "prev": "Thitsar Oo",
+    "route": "Yangon-Mahlaing-Pyinsi-Natogyi-Myingyan",
+    "dur": "Estimated Duration : 10 Hr",
+    "fare": "45,000",
+    "flags": [
+     "NRC+Letter of Endorsement from ward+Letter of Endorsement from Police"
+    ],
+    "ops": [
+     "Yangon-Mahlaing-Pyinsi-Natogyi-Myingyan",
+     "Mahlaing",
+     "Mahar Express",
+     "▹"
+    ]
+   },
+   {
+    "dep": "07:00 AM",
+    "prev": "NRC+Letter of Endorsement from ward+Letter of Endorsement from Police",
+    "route": "Yangon-Mahlaing-Pan Ai-Taungtha-Myingyan",
+    "dur": "Estimated Duration : 9 Hr",
+    "fare": "55,000",
+    "flags": [
+     "Foreigner Not Allowed",
+     "NRC+Letter of Endorsement from ward+Letter of Endorsement from Police"
+    ],
+    "ops": [
+     "Mahlaing",
+     "Ngwe Lamin Express",
+     "▹",
+     "Foreigner Not Allowed"
+    ]
+   },
+   {
+    "dep": "05:00 PM",
+    "prev": "NRC+Letter of Endorsement from ward+Letter of Endorsement from Police",
+    "route": "Yangon-Mahlaing-Toungtha-Myingyan",
+    "dur": "Estimated Duration : 14 Hr 30 Min",
+    "fare": "55,000",
+    "flags": [
+     "NRC+Letter of Endorsement from ward+Letter of Endorsement from Police",
+     "Foreigner Not Allowed"
+    ],
+    "ops": [
+     "Yangon-Mahlaing-Toungtha-Myingyan",
+     "Mahlaing",
+     "Thitsar Oo",
+     "▹"
+    ]
+   },
+   {
+    "dep": "05:00 PM",
+    "prev": "Foreigner Not Allowed",
+    "route": "Yangon-Mahlaing-Pyinsi-Natogyi-Myingyan-Toungtha-Wea Laung",
+    "dur": "Estimated Duration : 14 Hr",
+    "fare": "45,000",
+    "flags": [
+     "NRC+Letter of Endorsement from ward+Letter of Endorsement from Police",
+     "Foreigner Not Allowed"
+    ],
+    "ops": [
+     "Mahlaing",
+     "Shwe Set Kyar Express",
+     "▹",
+     "Foreigner Not Allowed"
+    ]
+   },
+   {
+    "dep": "05:00 PM",
+    "prev": "Foreigner Not Allowed",
+    "route": "Yangon-Mahlaing-Pan Ai-Taungtha-Myingyan",
+    "dur": "Estimated Duration : 14 Hr",
+    "fare": "45,000",
+    "flags": [
+     "Foreigner Not Allowed",
+     "NRC+Letter of Endorsement from ward+Letter of Endorsement from Police"
+    ],
+    "ops": [
+     "Mahlaing",
+     "Ngwe Lamin Express",
+     "▹",
+     "Foreigner Not Allowed"
+    ]
+   },
+   {
+    "dep": "05:30 PM",
+    "prev": "NRC+Letter of Endorsement from ward+Letter of Endorsement from Police",
+    "route": "Yangon-Mahlaing-Taungtha-Myingyan-GyokePin-Cho Nwe Yoe-Thee Kone-Tamaiketha-Min Kyo-Kyar Po-Sin Phyu-Kyaw Zi-Mar Lar-Let Htote-Pakokku",
+    "dur": "Estimated Duration : 12 Hr",
+    "fare": "55,000",
+    "flags": [
+     "NRC",
+     "Foreigner Not Allowed"
+    ],
+    "ops": [
+     "Mahlaing",
+     "New Shwe Myint Mol Express",
+     "▹",
+     "NRC"
+    ]
+   },
+   {
+    "dep": "06:00 PM",
+    "prev": "Foreigner Not Allowed",
+    "route": "Yangon-Mahlaing-Taungtha-Myingyan",
+    "dur": "Estimated Duration : 13 Hr",
+    "fare": "45,000",
+    "flags": [
+     "NRC+Letter of Endorsement from ward+Letter of Endorsement from Police"
+    ],
+    "ops": [
+     "Yangon-Mahlaing-Taungtha-Myingyan",
+     "Mahlaing",
+     "Mahar Express",
+     "▹"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "mmbus_Yangon_Mogaung.html",
+  "trips": 0
+ },
+ {
+  "file": "mmbus_Yangon_Mong_Hsu.html",
+  "trips": 0
+ },
+ {
+  "file": "mmbus_Yangon_Mong_Ton.html",
+  "trips": 0
+ },
+ {
+  "file": "mmbus_Yangon_Mong_Yang.html",
+  "trips": 0
+ },
+ {
+  "file": "mmbus_Yangon_Mongmit.html",
+  "trips": 0
+ },
+ {
+  "file": "mmbus_Yangon_Mongping.html",
+  "trips": 1,
+  "items": [
+   {
+    "dep": "10:00 AM",
+    "prev": "High Class",
+    "route": "VIP(1+1+1) -Min Mahar Express- Wifi free",
+    "dur": "Estimated Duration : 52 Hr",
+    "fare": "190,000",
+    "flags": [
+     "NRC",
+     "Foreigner Not Allowed",
+     "Buy after contact us to check NRC Type"
+    ],
+    "ops": [
+     "Mongping",
+     "High Class",
+     "▹",
+     "NRC"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "mmbus_Yangon_Mongyai.html",
+  "trips": 1,
+  "items": [
+   {
+    "dep": "05:00 PM",
+    "prev": "Ayeyarwaddy",
+    "route": "Yangon-Nawnghkio-Kyaukme-Hsipaw-Mongyai-Lashio",
+    "dur": "Estimated Duration : 22 Hr",
+    "fare": "200,000",
+    "flags": [
+     "Foreigner Not Allowed",
+     "NRC+Letter of Endorsement from ward+Letter of Endorsement from Police"
+    ],
+    "ops": [
+     "Mongyai",
+     "Ayeyarwaddy",
+     "▹",
+     "Foreigner Not Allowed"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "mmbus_Yangon_Mongyawng.html",
+  "trips": 0
+ },
+ {
+  "file": "mmbus_Yangon_Monyo.html",
+  "trips": 0,
+  "items": []
+ },
+ {
+  "file": "mmbus_Yangon_Myinmu.html",
+  "trips": 4,
+  "items": [
+   {
+    "dep": "05:00 PM",
+    "prev": "New Swan",
+    "route": "Yangon-Sagaing-Ohntaw-Myinmu-ChaungU-Monywa",
+    "dur": "Estimated Duration : 17 Hr",
+    "fare": "55,000",
+    "flags": [
+     "Foreigner Not Allow",
+     "NRC"
+    ],
+    "ops": [
+     "Myinmu",
+     "New Mandalar Htun",
+     "▹",
+     "Foreigner Not Allow"
+    ]
+   },
+   {
+    "dep": "05:00 PM",
+    "prev": "NRC",
+    "route": "Yangon-Ohntaw-Myinmu-ChaungU-Monywa",
+    "dur": "Estimated Duration : 15 Hr 30 Min",
+    "fare": "70,000",
+    "flags": [
+     "NRC+Letter of Endorsement from ward+Letter of Endorsement from Police",
+     "Foreigner not allowed"
+    ],
+    "ops": [
+     "Yangon-Ohntaw-Myinmu-ChaungU-Monywa",
+     "Myinmu",
+     "Jing Hpaw Thu Express",
+     "▹"
+    ]
+   },
+   {
+    "dep": "05:00 PM",
+    "prev": "Foreigner not allowed",
+    "route": "Yangon-Sagaing-Myinmu-ChaungU-Monywa",
+    "dur": "Estimated Duration : 16 Hr 30 Min",
+    "fare": "70,000",
+    "flags": [
+     "NRC",
+     "Foreigner Not Allowed"
+    ],
+    "ops": [
+     "Yangon-Sagaing-Myinmu-ChaungU-Monywa",
+     "Myinmu",
+     "Aung Gabar Express",
+     "▹"
+    ]
+   },
+   {
+    "dep": "05:00 PM",
+    "prev": "Foreigner Not Allowed",
+    "route": "Yangon-Sagaing-Myinmu-Htee Saung-ChaungU-Monywa",
+    "dur": "Estimated Duration : 15 Hr",
+    "fare": "65,000",
+    "flags": [
+     "Foreigner Not Allowed",
+     "NRC+Letter of Endorsement from ward+Letter of Endorsement from Police"
+    ],
+    "ops": [
+     "Scania Marcopolo VIP",
+     "Myinmu",
+     "New Swan",
+     "▹"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "mmbus_Yangon_Myittha.html",
+  "trips": 0
+ },
+ {
+  "file": "mmbus_Yangon_Myothit.html",
+  "trips": 0
+ },
+ {
+  "file": "mmbus_Yangon_Namsang.html",
+  "trips": 4,
+  "items": [
+   {
+    "dep": "10:00 AM",
+    "prev": "Myat Mandalar Tun Express",
+    "route": "VIP(1+1+1) -Min Mahar Express- Wifi free",
+    "dur": "Estimated Duration : 52 Hr",
+    "fare": "140,000",
+    "flags": [
+     "NRC",
+     "Foreigner Not Allowed",
+     "Buy after contact us to check NRC Type"
+    ],
+    "ops": [
+     "Namsang",
+     "High Class",
+     "▹",
+     "NRC"
+    ]
+   },
+   {
+    "dep": "10:00 AM",
+    "prev": "Buy after contact us to check NRC Type",
+    "route": "Yangon-Loilem-Namsang-Kho Lam-Kunhing-Kar Li-Mongping-Keng Tung-Monghpyak-Tarlay-Tachileik",
+    "dur": "Estimated Duration : 48 Hr",
+    "fare": "100,000",
+    "flags": [
+     "NRC+Letter of Endorsement from ward+Letter of Endorsement from Police",
+     "Foreigner Not Allowed"
+    ],
+    "ops": [
+     "Namsang",
+     "GI Express",
+     "▹",
+     "Foreigner Not Allowed"
+    ]
+   },
+   {
+    "dep": "11:00 AM",
+    "prev": "Need to be advance enquiry for Travel Restriction",
+    "route": "Yangon-Kalaw-Taunggyi-Hopong-Loilem-Namsang-Kho Lam-Kunhing-Kar Li-Mongping-Keng Tung-Monghpyak-Tarlay-Tachileik",
+    "dur": "Estimated Duration : 69 Hr",
+    "fare": "130,000",
+    "flags": [
+     "Foreigner Not Allow",
+     "NRC+Letter of Endorsement from Police & Ward"
+    ],
+    "ops": [
+     "Marcopolo",
+     "Namsang",
+     "Myat Mandalar Tun Express",
+     "▹"
+    ]
+   },
+   {
+    "dep": "12:00 PM",
+    "prev": "Need advance inquiry for Travel Restriction",
+    "route": "Yangon-Pyawbwe-Kalaw-Aungpan-HeHoe-Taunggyi-Hopong-Mong Pawn-Loilem-Pinlon-Namsang",
+    "dur": "Estimated Duration : 25 Hr",
+    "fare": "100,000",
+    "flags": [
+     "Foreigner Not Allowed",
+     "NRC+Letter of Endorsement from ward+Letter of Endorsement from Police"
+    ],
+    "ops": [
+     "Namsang",
+     "Doe Nyi Naung",
+     "▹",
+     "Foreigner Not Allowed"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "mmbus_Yangon_Natmauk.html",
+  "trips": 2,
+  "items": [
+   {
+    "dep": "07:30 AM",
+    "prev": "Shwe Sin Express",
+    "route": "Yangon-Ywar Mon-Natmauk-Kyar Kan-Magway",
+    "dur": "Estimated Duration : 10 Hr",
+    "fare": "40,000",
+    "flags": [
+     "Foreigner Not Allowed",
+     "NRC+Letter of Endorsement from ward+Letter of Endorsement from Police"
+    ],
+    "ops": [
+     "Yangon-Ywar Mon-Natmauk-Kyar Kan-Magway",
+     "Natmauk",
+     "Shwe Sin Express",
+     "▹"
+    ]
+   },
+   {
+    "dep": "05:30 PM",
+    "prev": "NRC+Letter of Endorsement from ward+Letter of Endorsement from Police",
+    "route": "Yangon-Ywar Mon-Natmauk-Kyar Kan-Magway-Yenangyaung",
+    "dur": "Estimated Duration : 12 Hr",
+    "fare": "40,000",
+    "flags": [
+     "Foreigner Not Allowed",
+     "NRC+Letter of Endorsement from ward+Letter of Endorsement from Police"
+    ],
+    "ops": [
+     "Natmauk",
+     "Shwe Sin Express",
+     "▹",
+     "Foreigner Not Allowed"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "mmbus_Yangon_Natogyi.html",
+  "trips": 2,
+  "items": [
+   {
+    "dep": "07:00 AM",
+    "prev": "Shwe Set Kyar Express",
+    "route": "Yangon-Mahlaing-Pyinsi-Natogyi-Myingyan",
+    "dur": "Estimated Duration : 10 Hr",
+    "fare": "45,000",
+    "flags": [
+     "NRC+Letter of Endorsement from ward+Letter of Endorsement from Police"
+    ],
+    "ops": [
+     "Yangon-Mahlaing-Pyinsi-Natogyi-Myingyan",
+     "Natogyi",
+     "Mahar Express",
+     "▹"
+    ]
+   },
+   {
+    "dep": "05:00 PM",
+    "prev": "NRC+Letter of Endorsement from ward+Letter of Endorsement from Police",
+    "route": "Yangon-Mahlaing-Pyinsi-Natogyi-Myingyan-Toungtha-Wea Laung",
+    "dur": "Estimated Duration : 14 Hr",
+    "fare": "45,000",
+    "flags": [
+     "NRC+Letter of Endorsement from ward+Letter of Endorsement from Police",
+     "Foreigner Not Allowed"
+    ],
+    "ops": [
+     "Natogyi",
+     "Shwe Set Kyar Express",
+     "▹",
+     "Foreigner Not Allowed"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "mmbus_Yangon_Nattalin.html",
+  "trips": 0
+ },
+ {
+  "file": "mmbus_Yangon_Ngape.html",
+  "trips": 0
+ },
+ {
+  "file": "mmbus_Yangon_Oak_Pho.html",
+  "trips": 0
+ },
+ {
+  "file": "mmbus_Yangon_Oktwin.html",
+  "trips": 3,
+  "items": [
+   {
+    "dep": "07:00 AM",
+    "prev": "Say Ta Man Express",
+    "route": "Yangon-Phyu-Za Ya Wa Di-Nyaung Chay Htauk-Oktwin-Taungoo",
+    "dur": "Estimated Duration : 5 Hr",
+    "fare": "30,000",
+    "flags": [
+     "NRC+Letter of Endorsement from ward+Letter of Endorsement from Police"
+    ],
+    "ops": [
+     "Oktwin",
+     "Say Ta Man Express",
+     "▹"
+    ]
+   },
+   {
+    "dep": "09:00 AM",
+    "prev": "Riding not allowed on the way.Come and ride to Aung Mingalar Gate.",
+    "route": "Yangon-Phyu-Za Ya Wa Di-Nyaung Chay Htauk-Oktwin-Taungoo",
+    "dur": "Estimated Duration : 5 Hr",
+    "fare": "30,000",
+    "flags": [
+     "NRC+Letter of Endorsement from ward+Letter of Endorsement from Police"
+    ],
+    "ops": [
+     "Oktwin",
+     "Say Ta Man Express",
+     "▹"
+    ]
+   },
+   {
+    "dep": "02:00 PM",
+    "prev": "Riding not allowed on the way.Come and ride to Aung Mingalar Gate.",
+    "route": "Yangon-Phyu-Za Ya Wa Di-Nyaung Chay Htauk-Oktwin-Taungoo",
+    "dur": "Estimated Duration : 5 Hr",
+    "fare": "30,000",
+    "flags": [
+     "NRC+Letter of Endorsement from ward+Letter of Endorsement from Police"
+    ],
+    "ops": [
+     "Oktwin",
+     "Say Ta Man Express",
+     "▹",
+     "No trip matches your filters."
+    ]
+   }
+  ]
+ },
+ {
+  "file": "mmbus_Yangon_Padaung.html",
+  "trips": 0
+ },
+ {
+  "file": "mmbus_Yangon_Paukkhaung.html",
+  "trips": 3,
+  "items": [
+   {
+    "dep": "08:30 AM",
+    "prev": "Phone Myat Paing",
+    "route": "Yangon-Pyay-Paungdale-Paukkhaung",
+    "dur": "Estimated Duration : 9 Hr 30 Min",
+    "fare": "30,000",
+    "flags": [
+     "NRC+Letter of Endorsement from ward+Letter of Endorsement from Police"
+    ],
+    "ops": [
+     "Yangon-Pyay-Paungdale-Paukkhaung",
+     "Paukkhaung",
+     "New Generation Express",
+     "▹"
+    ]
+   },
+   {
+    "dep": "09:00 AM",
+    "prev": "NRC+Letter of Endorsement from ward+Letter of Endorsement from Police",
+    "route": "Yangon-Pyay-Paungdale-Paukkhaung",
+    "dur": "Estimated Duration : 11 Hr 30 Min",
+    "fare": "30,000",
+    "flags": [
+     "Foreigner Not Allowed",
+     "NRC+Letter of Endorsement from ward+Letter of Endorsement from Police"
+    ],
+    "ops": [
+     "Yangon-Pyay-Paungdale-Paukkhaung",
+     "Paukkhaung",
+     "Phone Myat Paing",
+     "▹"
+    ]
+   },
+   {
+    "dep": "06:00 PM",
+    "prev": "NRC+Letter of Endorsement from ward+Letter of Endorsement from Police",
+    "route": "Yangon-Pyay-Paungdale-Paukkhaung",
+    "dur": "Estimated Duration : 15 Hr",
+    "fare": "30,000",
+    "flags": [
+     "NRC+Letter of Endorsement from ward+Letter of Endorsement from Police"
+    ],
+    "ops": [
+     "Yangon-Pyay-Paungdale-Paukkhaung",
+     "Paukkhaung",
+     "New Generation Express",
+     "▹"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "mmbus_Yangon_Pwintbyu.html",
+  "trips": 4,
+  "items": [
+   {
+    "dep": "04:30 PM",
+    "prev": "Shwe Pyi Hein",
+    "route": "Yangon-Lelu-Lay Tine Sin-Kanbya-Magway-Minbu-Saku-Pwintbyu-Salin-Sin Hpyu Kyun",
+    "dur": "Estimated Duration : 12 Hr 30 Min",
+    "fare": "60,000",
+    "flags": [
+     "Foreigner Not Allowed",
+     "NRC"
+    ],
+    "ops": [
+     "Pwintbyu",
+     "Shwe Pyi Hein",
+     "▹",
+     "Foreigner Not Allowed"
+    ]
+   },
+   {
+    "dep": "05:00 PM",
+    "prev": "NRC",
+    "route": "Yangon-Lelu-Lay Tine Sin-Kanbya-Magway-Minbu-Saku-Pwintbyu-Salin-Sin Hpyu Kyun",
+    "dur": "Estimated Duration : 13 Hr 30 Min",
+    "fare": "50,000",
+    "flags": [
+     "Foreigner Not Allowed",
+     "NRC"
+    ],
+    "ops": [
+     "Pwintbyu",
+     "Shwe Pyi Hein",
+     "▹",
+     "Foreigner Not Allowed"
+    ]
+   },
+   {
+    "dep": "06:00 PM",
+    "prev": "NRC",
+    "route": "Yangon-Magway-Minbu-Pwint Phyu-Salin-Sinbyugyun",
+    "dur": "Estimated Duration : 12 Hr 30 Min",
+    "fare": "60,000",
+    "flags": [
+     "NRC+Letter of Endorsement from ward for female",
+     "NRC+ SmartCard+Letter of Endorsement from Ward & Police for Male",
+     "Foreigner Not Allowed"
+    ],
+    "ops": [
+     "Pwintbyu",
+     "Nan Htike Taw Win",
+     "▹",
+     "Foreigner Not Allowed"
+    ]
+   },
+   {
+    "dep": "06:00 PM",
+    "prev": "Foreigner Not Allowed",
+    "route": "Yangon-Lelu-Lay Tine Sin-Kanbya-Magway-Minbu-Saku-Pwintbyu",
+    "dur": "Estimated Duration : 11 Hr",
+    "fare": "60,000",
+    "flags": [
+     "Foreigner Not Allowed",
+     "NRC"
+    ],
+    "ops": [
+     "Pwintbyu",
+     "Shwe Pyi Hein",
+     "▹",
+     "Foreigner Not Allowed"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "mmbus_Yangon_Shwe_Ku.html",
+  "trips": 0
+ },
+ {
+  "file": "mmbus_Yangon_Sinbaungwe.html",
+  "trips": 0
+ },
+ {
+  "file": "mmbus_Yangon_Sintgaing.html",
+  "trips": 9,
+  "items": [
+   {
+    "dep": "08:00 AM",
+    "prev": "Shwe Mandalar Express",
+    "route": "Yangon-Meiktila-Wundwin-Kume-Kyaukse-Sintgaing-Mandalay",
+    "dur": "Estimated Duration : 11 Hr",
+    "fare": "45,000",
+    "flags": [
+     "NRC+Letter of Endorsement from ward+Letter of Endorsement from Police",
+     "Foreigner Not Allowed"
+    ],
+    "ops": [
+     "Scania",
+     "Sintgaing",
+     "Lin Mandalar Express",
+     "▹"
+    ]
+   },
+   {
+    "dep": "08:00 AM",
+    "prev": "Foreigner Not Allowed",
+    "route": "Standard - Scania",
+    "dur": "Estimated Duration : 9 Hr 30 Min",
+    "fare": "45,000",
+    "flags": [
+     "NRC",
+     "Foreigner: Immigration Form C"
+    ],
+    "ops": [
+     "Sintgaing",
+     "Mandalar Minn Express",
+     "▹",
+     "NRC"
+    ]
+   },
+   {
+    "dep": "01:30 PM",
+    "prev": "Foreigner: Immigration Form C",
+    "route": "Yangon-Hlegu-Inn Ta Kaw-Bago-Payagyi-Diak-U-Pyuntasa-Kyauktaga-Penwegon-Ka Nyut Kwin-Nyaung Pin Thar-Phyu-(AhMyan Lan)-Meiktila-Wundwin-Kume-Kyaukse-Sintgaing-Myitnge-Mandalay",
+    "dur": "Estimated Duration : 16 Hr",
+    "fare": "50,000",
+    "flags": [
+     "Foreigner Not Allowed"
+    ],
+    "ops": [
+     "(Scania) Standard",
+     "Mandalay",
+     "Shwe Mandalar Express",
+     "▹"
+    ]
+   },
+   {
+    "dep": "05:00 PM",
+    "prev": "Foreigner Not Allowed",
+    "route": "Yangon-Taungoo(Highway)-Kaytumadi(Myothit)-Yedashe-Swar-Thar Ga Ya-Myohla-Yae Ni-Thar Wut Hti-Aye Lar-Naypyitaw(Bawga)-Thaikchaung-Tatkon-Yamethin-Shweda-Pyawbwe-Meiktila-Wundwin-Kume-Kyaukse-Sintgaing-Mandalay",
+    "dur": "Estimated Duration : 20 Hr 30 Min",
+    "fare": "50,000",
+    "flags": [
+     "Foreigner Not Allowed",
+     "NRC+Letter of Endorsement from ward+Letter of Endorsement from Police"
+    ],
+    "ops": [
+     "Sintgaing",
+     "Shwe Kyun Thit Express",
+     "▹",
+     "Foreigner Not Allowed"
+    ]
+   },
+   {
+    "dep": "05:00 PM",
+    "prev": "Road Passenger Not Allow Between 0 Mile & 39Mile",
+    "route": "Yangon-Meiktila-Wundwin-Kume-Kyaukse-Sintgaing-Mandalay",
+    "dur": "Estimated Duration : 12 Hr",
+    "fare": "45,000",
+    "flags": [
+     "NRC+Letter of Endorsement from ward+Letter of Endorsement from Police",
+     "Foreigner Not Allowed"
+    ],
+    "ops": [
+     "Scania",
+     "Sintgaing",
+     "Lin Mandalar Express",
+     "▹"
+    ]
+   },
+   {
+    "dep": "06:00 PM",
+    "prev": "Foreigner Not Allowed",
+    "route": "Yangon-Meiktila-Wundwin-Kume-Kyaukse-Sintgaing-Mandalay",
+    "dur": "Estimated Duration : 12 Hr",
+    "fare": "45,000",
+    "flags": [
+     "NRC+Letter of Endorsement from ward+Letter of Endorsement from Police",
+     "Foreigner Not Allowed"
+    ],
+    "ops": [
+     "Scania",
+     "Sintgaing",
+     "Lin Mandalar Express",
+     "▹"
+    ]
+   },
+   {
+    "dep": "07:00 PM",
+    "prev": "Foreigner Not Allowed",
+    "route": "Standard - Scania",
+    "dur": "Estimated Duration : 9 Hr 30 Min",
+    "fare": "45,000",
+    "flags": [
+     "NRC",
+     "Foreigner: Immigration Form C"
+    ],
+    "ops": [
+     "Sintgaing",
+     "Mandalar Minn Express",
+     "▹",
+     "NRC"
+    ]
+   },
+   {
+    "dep": "08:00 PM",
+    "prev": "Foreigner: Immigration Form C",
+    "route": "VIP(1+1+1) -Min Mahar Express- Wifi free",
+    "dur": "Estimated Duration : 9 Hr",
+    "fare": "60,000",
+    "flags": [
+     "NRC"
+    ],
+    "ops": [
+     "Sintgaing",
+     "High Class",
+     "▹",
+     "NRC"
+    ]
+   },
+   {
+    "dep": "08:30 PM",
+    "prev": "NRC",
+    "route": "VIP(1+1+1) -Min Mahar Express- Wifi free",
+    "dur": "Estimated Duration : 9 Hr",
+    "fare": "60,000",
+    "flags": [
+     "NRC"
+    ],
+    "ops": [
+     "Sintgaing",
+     "High Class",
+     "▹",
+     "NRC"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "mmbus_Yangon_Tabayin.html",
+  "trips": 0
+ },
+ {
+  "file": "mmbus_Yangon_Tangyan.html",
+  "trips": 0
+ },
+ {
+  "file": "mmbus_Yangon_Tanintharyi.html",
+  "trips": 0
+ },
+ {
+  "file": "mmbus_Yangon_Tatkon.html",
+  "trips": 8,
+  "items": [
+   {
+    "dep": "07:00 AM",
+    "prev": "Shwe Mandalar Express",
+    "route": "Standard- Higer",
+    "dur": "Estimated Duration : 9 Hr",
+    "fare": "37,000",
+    "flags": [
+     "NRC",
+     "Foreigner: Immigration Form C"
+    ],
+    "ops": [
+     "Tatkon",
+     "Mandalar Minn Express",
+     "▹",
+     "NRC"
+    ]
+   },
+   {
+    "dep": "08:00 AM",
+    "prev": "Foreigner: Immigration Form C",
+    "route": "Yangon-Naypyitaw (Myoma)-Naypyitaw (Thapyaygone)-Naypyitaw (Bawga)-Tatkon",
+    "dur": "Estimated Duration : 8 Hr",
+    "fare": "45,000",
+    "flags": [
+     "Foreigner Not Allowed"
+    ],
+    "ops": [
+     "VIP",
+     "Tatkon",
+     "Shwe Mandalar Express",
+     "▹"
+    ]
+   },
+   {
+    "dep": "08:00 AM",
+    "prev": "Foreigner Not Allowed",
+    "route": "Yangon-Taungoo(Highway)-Kaytumadi(Myothit)-Yedashe-Swar-Thar Ga Ya-Myohla-Yae Ni-Thar Wut Hti-Aye Lar-Naypyitaw(Bawga)-Thaikchaung-Tatkon-Yamethin-Shweda",
+    "dur": "Estimated Duration : 8 Hr",
+    "fare": "35,000",
+    "flags": [
+     "Foreigner Not Allowed",
+     "NRC+Letter of Endorsement from ward+Letter of Endorsement from Police"
+    ],
+    "ops": [
+     "Tatkon",
+     "Shwe Kyun Thit Express",
+     "▹",
+     "Foreigner Not Allowed"
+    ]
+   },
+   {
+    "dep": "11:00 AM",
+    "prev": "Road Passenger Not Allow Between 0 Mile & 39Mile",
+    "route": "Standard- Higer",
+    "dur": "Estimated Duration : 8 Hr 30 Min",
+    "fare": "37,000",
+    "flags": [
+     "NRC",
+     "Foreigner: Immigration Form C"
+    ],
+    "ops": [
+     "Tatkon",
+     "Mandalar Minn Express",
+     "▹",
+     "NRC"
+    ]
+   },
+   {
+    "dep": "01:00 PM",
+    "prev": "Foreigner: Immigration Form C",
+    "route": "Yangon-Taungoo(Highway)-Kaytumadi(Myothit)-Yedashe-Swar-Thar Ga Ya-Myo Hla-Yae Ni-Thar Wut Hti-Aye Lar-Naypyitaw (Bawga)-Thaikchaung-Tatkon-Yamethin-Shweda-Pyawbwe-Meiktila(High Way)-Mandalay",
+    "dur": "Estimated Duration : 16 Hr",
+    "fare": "35,000",
+    "flags": [
+     "Foreigner Not Allowed",
+     "NRC+Letter of Endorsement from ward+Letter of Endorsement from Police"
+    ],
+    "ops": [
+     "Tatkon",
+     "Shwe Kyun Thit Express",
+     "▹",
+     "Foreigner Not Allowed"
+    ]
+   },
+   {
+    "dep": "05:00 PM",
+    "prev": "Road Passenger Not Allow Between 0 Mile & 39Mile",
+    "route": "Yangon-Taungoo(Highway)-Kaytumadi(Myothit)-Yedashe-Swar-Thar Ga Ya-Myohla-Yae Ni-Thar Wut Hti-Aye Lar-Naypyitaw(Bawga)-Thaikchaung-Tatkon-Yamethin-Shweda-Pyawbwe-Meiktila-Wundwin-Kume-Kyaukse-Sintgaing-Mandalay",
+    "dur": "Estimated Duration : 20 Hr 30 Min",
+    "fare": "35,000",
+    "flags": [
+     "Foreigner Not Allowed",
+     "NRC+Letter of Endorsement from ward+Letter of Endorsement from Police"
+    ],
+    "ops": [
+     "Tatkon",
+     "Shwe Kyun Thit Express",
+     "▹",
+     "Foreigner Not Allowed"
+    ]
+   },
+   {
+    "dep": "07:30 PM",
+    "prev": "Road Passenger Not Allow Between 0 Mile & 39Mile",
+    "route": "Yangon-Naypyitaw(Myoma)-Naypyitaw(Thapyaygone)-Tatkon-Yamethin-Pyawbwe",
+    "dur": "Estimated Duration : 12 Hr 30 Min",
+    "fare": "35,000",
+    "flags": [
+     "NRC+Letter of Endorsement from ward+Letter of Endorsement from Police"
+    ],
+    "ops": [
+     "Tatkon",
+     "Nan Htike San Express",
+     "▹"
+    ]
+   },
+   {
+    "dep": "08:30 PM",
+    "prev": "NRC+Letter of Endorsement from ward+Letter of Endorsement from Police",
+    "route": "Yangon-Naypyitaw (Myoma)-Naypyitaw (Thapyaygone)-Naypyitaw (Bawga)-Tatkon",
+    "dur": "Estimated Duration : 8 Hr",
+    "fare": "45,000",
+    "flags": [
+     "Foreigner Not Allowed"
+    ],
+    "ops": [
+     "VIP",
+     "Tatkon",
+     "Shwe Mandalar Express",
+     "▹"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "mmbus_Yangon_Taungtha.html",
+  "trips": 4,
+  "items": [
+   {
+    "dep": "07:00 AM",
+    "prev": "Ngwe Lamin Express",
+    "route": "Yangon-Mahlaing-Pan Ai-Taungtha-Myingyan",
+    "dur": "Estimated Duration : 9 Hr",
+    "fare": "65,000",
+    "flags": [
+     "Foreigner Not Allowed",
+     "NRC+Letter of Endorsement from ward+Letter of Endorsement from Police"
+    ],
+    "ops": [
+     "Taungtha",
+     "Ngwe Lamin Express",
+     "▹",
+     "Foreigner Not Allowed"
+    ]
+   },
+   {
+    "dep": "05:00 PM",
+    "prev": "NRC+Letter of Endorsement from ward+Letter of Endorsement from Police",
+    "route": "Yangon-Mahlaing-Pan Ai-Taungtha-Myingyan",
+    "dur": "Estimated Duration : 14 Hr",
+    "fare": "55,000",
+    "flags": [
+     "Foreigner Not Allowed",
+     "NRC+Letter of Endorsement from ward+Letter of Endorsement from Police"
+    ],
+    "ops": [
+     "Taungtha",
+     "Ngwe Lamin Express",
+     "▹",
+     "Foreigner Not Allowed"
+    ]
+   },
+   {
+    "dep": "05:30 PM",
+    "prev": "NRC+Letter of Endorsement from ward+Letter of Endorsement from Police",
+    "route": "Yangon-Mahlaing-Taungtha-Myingyan-GyokePin-Cho Nwe Yoe-Thee Kone-Tamaiketha-Min Kyo-Kyar Po-Sin Phyu-Kyaw Zi-Mar Lar-Let Htote-Pakokku",
+    "dur": "Estimated Duration : 12 Hr 30 Min",
+    "fare": "55,000",
+    "flags": [
+     "NRC",
+     "Foreigner Not Allowed"
+    ],
+    "ops": [
+     "Taungtha",
+     "New Shwe Myint Mol Express",
+     "▹",
+     "NRC"
+    ]
+   },
+   {
+    "dep": "06:00 PM",
+    "prev": "Foreigner Not Allowed",
+    "route": "Yangon-Mahlaing-Taungtha-Myingyan",
+    "dur": "Estimated Duration : 13 Hr",
+    "fare": "55,000",
+    "flags": [
+     "NRC+Letter of Endorsement from ward+Letter of Endorsement from Police"
+    ],
+    "ops": [
+     "Yangon-Mahlaing-Taungtha-Myingyan",
+     "Taungtha",
+     "Mahar Express",
+     "▹"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "mmbus_Yangon_Thabaung.html",
+  "trips": 0,
+  "items": []
+ },
+ {
+  "file": "mmbus_Yangon_Thabeikkyin.html",
+  "trips": 0
+ },
+ {
+  "file": "mmbus_Yangon_Thegon.html",
+  "trips": 0
+ },
+ {
+  "file": "mmbus_Yangon_Tigyaing.html",
+  "trips": 0
+ },
+ {
+  "file": "mmbus_Yangon_Tilin.html",
+  "trips": 0
+ },
+ {
+  "file": "mmbus_Yangon_Waw.html",
+  "trips": 0
+ },
+ {
+  "file": "mmbus_Yangon_Yin_Mar_Bin.html",
+  "trips": 0
+ },
+ {
+  "file": "mmbus_Yangon_Ywangan.html",
+  "trips": 0
+ },
+ {
+  "file": "mmbus_Yangon_Zalun.html",
+  "trips": 4,
+  "items": [
+   {
+    "dep": "06:00 AM",
+    "prev": "Ayar Thitsar",
+    "route": "Standard Bus - 33 Seats",
+    "dur": "Estimated Duration : 10 Hr",
+    "fare": "25,000",
+    "flags": [
+     "NRC+Letter of Endorsement from ward+Letter of Endorsement from Police",
+     "Foreigner not allowed"
+    ],
+    "ops": [
+     "Zalun",
+     "Ayar Thitsar",
+     "▹",
+     "Foreigner not allowed"
+    ]
+   },
+   {
+    "dep": "07:30 AM",
+    "prev": "Foreigner not allowed",
+    "route": "Standard Bus - 33 Seats",
+    "dur": "Estimated Duration : 10 Hr",
+    "fare": "25,000",
+    "flags": [
+     "NRC+Letter of Endorsement from ward+Letter of Endorsement from Police",
+     "Foreigner not allowed"
+    ],
+    "ops": [
+     "Zalun",
+     "Ayar Thitsar",
+     "▹",
+     "Foreigner not allowed"
+    ]
+   },
+   {
+    "dep": "09:00 AM",
+    "prev": "Foreigner not allowed",
+    "route": "Standard Bus - 33 Seats",
+    "dur": "Estimated Duration : 10 Hr",
+    "fare": "25,000",
+    "flags": [
+     "NRC+Letter of Endorsement from ward+Letter of Endorsement from Police",
+     "Foreigner not allowed"
+    ],
+    "ops": [
+     "Zalun",
+     "Ayar Thitsar",
+     "▹",
+     "Foreigner not allowed"
+    ]
+   },
+   {
+    "dep": "12:00 PM",
+    "prev": "Foreigner not allowed",
+    "route": "Standard Bus - 33 Seats",
+    "dur": "Estimated Duration : 10 Hr",
+    "fare": "25,000",
+    "flags": [
+     "NRC+Letter of Endorsement from ward+Letter of Endorsement from Police",
+     "Foreigner not allowed"
+    ],
+    "ops": [
+     "Zalun",
+     "Ayar Thitsar",
+     "▹",
+     "Foreigner not allowed"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "mmbus_Yangon_Zigon.html",
+  "trips": 0
+ },
+ {
+  "file": "mmbus_Yangon_ZigonHtantabin.html",
+  "trips": 0
+ }
+]

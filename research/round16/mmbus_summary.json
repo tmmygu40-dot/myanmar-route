@@ -1,0 +1,346 @@
+[
+ {
+  "src": "Yangon",
+  "dst": "Hinthada",
+  "code": 200,
+  "bytes": 43748,
+  "file": "mmbus_Yangon_Hinthada.html",
+  "snippet": "<div class=\"d-flex justify-content-between mb-2\"> <div class=\"d-md-flex trip-searched-description mr-3\"> <span>Yangon - Hinthada,&nbsp;</span> <span>Dec 30,&nbsp;</span> <span> <sp"
+ },
+ {
+  "src": "Yangon",
+  "dst": "Zalun",
+  "code": 200,
+  "bytes": 35862,
+  "file": "mmbus_Yangon_Zalun.html",
+  "snippet": "<div class=\"d-flex justify-content-between mb-2\"> <div class=\"d-md-flex trip-searched-description mr-3\"> <span>Yangon - Zalun,&nbsp;</span> <span>Dec 30,&nbsp;</span> <span> <span>"
+ },
+ {
+  "src": "Yangon",
+  "dst": "Danubyu",
+  "code": 200,
+  "bytes": 35872,
+  "file": "mmbus_Yangon_Danubyu.html",
+  "snippet": "<div class=\"d-flex justify-content-between mb-2\"> <div class=\"d-md-flex trip-searched-description mr-3\"> <span>Yangon - Danubyu,&nbsp;</span> <span>Dec 30,&nbsp;</span> <span> <spa"
+ },
+ {
+  "src": "Yangon",
+  "dst": "Ingapu",
+  "code": 200,
+  "bytes": 43736,
+  "file": "mmbus_Yangon_Ingapu.html",
+  "snippet": "<div class=\"d-flex justify-content-between mb-2\"> <div class=\"d-md-flex trip-searched-description mr-3\"> <span>Yangon - Ingapu,&nbsp;</span> <span>Dec 30,&nbsp;</span> <span> <span"
+ },
+ {
+  "src": "Yangon",
+  "dst": "Waw",
+  "code": 200,
+  "bytes": 151,
+  "file": "mmbus_Yangon_Waw.html",
+  "snippet": "<div class=\"text-center p-md-5 m-5\"> <h4>No trip is available.</h4> <div class=\"mt-3\">Please find another date or route.</div> </div>"
+ },
+ {
+  "src": "Yangon",
+  "dst": "Oktwin",
+  "code": 200,
+  "bytes": 27956,
+  "file": "mmbus_Yangon_Oktwin.html",
+  "snippet": "<div class=\"d-flex justify-content-between mb-2\"> <div class=\"d-md-flex trip-searched-description mr-3\"> <span>Yangon - Oktwin,&nbsp;</span> <span>Dec 30,&nbsp;</span> <span> <span"
+ },
+ {
+  "src": "Yangon",
+  "dst": "Gyobingauk",
+  "code": 200,
+  "bytes": 151,
+  "file": "mmbus_Yangon_Gyobingauk.html",
+  "snippet": "<div class=\"text-center p-md-5 m-5\"> <h4>No trip is available.</h4> <div class=\"mt-3\">Please find another date or route.</div> </div>"
+ },
+ {
+  "src": "Yangon",
+  "dst": "Nattalin",
+  "code": 200,
+  "bytes": 151,
+  "file": "mmbus_Yangon_Nattalin.html",
+  "snippet": "<div class=\"text-center p-md-5 m-5\"> <h4>No trip is available.</h4> <div class=\"mt-3\">Please find another date or route.</div> </div>"
+ },
+ {
+  "src": "Yangon",
+  "dst": "Zigon",
+  "code": 200,
+  "bytes": 151,
+  "file": "mmbus_Yangon_Zigon.html",
+  "snippet": "<div class=\"text-center p-md-5 m-5\"> <h4>No trip is available.</h4> <div class=\"mt-3\">Please find another date or route.</div> </div>"
+ },
+ {
+  "src": "Yangon",
+  "dst": "Thegon",
+  "code": 200,
+  "bytes": 151,
+  "file": "mmbus_Yangon_Thegon.html",
+  "snippet": "<div class=\"text-center p-md-5 m-5\"> <h4>No trip is available.</h4> <div class=\"mt-3\">Please find another date or route.</div> </div>"
+ },
+ {
+  "src": "Yangon",
+  "dst": "Hlegu",
+  "code": 200,
+  "bytes": 151,
+  "file": "mmbus_Yangon_Hlegu.html",
+  "snippet": "<div class=\"text-center p-md-5 m-5\"> <h4>No trip is available.</h4> <div class=\"mt-3\">Please find another date or route.</div> </div>"
+ },
+ {
+  "src": "Yangon",
+  "dst": "Lewe",
+  "code": 200,
+  "bytes": 27887,
+  "file": "mmbus_Yangon_Lewe.html",
+  "snippet": "<div class=\"d-flex justify-content-between mb-2\"> <div class=\"d-md-flex trip-searched-description mr-3\"> <span>Yangon - Lewe,&nbsp;</span> <span>Dec 30,&nbsp;</span> <span> <span> "
+ },
+ {
+  "src": "Yangon",
+  "dst": "Tatkon",
+  "code": 200,
+  "bytes": 69358,
+  "file": "mmbus_Yangon_Tatkon.html",
+  "snippet": "<div class=\"d-flex justify-content-between mb-2\"> <div class=\"d-md-flex trip-searched-description mr-3\"> <span>Yangon - Tatkon,&nbsp;</span> <span>Dec 30,&nbsp;</span> <span> <span"
+ },
+ {
+  "src": "Yangon",
+  "dst": "Myittha",
+  "code": 200,
+  "bytes": 151,
+  "file": "mmbus_Yangon_Myittha.html",
+  "snippet": "<div class=\"text-center p-md-5 m-5\"> <h4>No trip is available.</h4> <div class=\"mt-3\">Please find another date or route.</div> </div>"
+ },
+ {
+  "src": "Yangon",
+  "dst": "Sintgaing",
+  "code": 200,
+  "bytes": 76820,
+  "file": "mmbus_Yangon_Sintgaing.html",
+  "snippet": "<div class=\"d-flex justify-content-between mb-2\"> <div class=\"d-md-flex trip-searched-description mr-3\"> <span>Yangon - Sintgaing,&nbsp;</span> <span>Dec 30,&nbsp;</span> <span> <s"
+ },
+ {
+  "src": "Yangon",
+  "dst": "Mahlaing",
+  "code": 200,
+  "bytes": 60618,
+  "file": "mmbus_Yangon_Mahlaing.html",
+  "snippet": "<div class=\"d-flex justify-content-between mb-2\"> <div class=\"d-md-flex trip-searched-description mr-3\"> <span>Yangon - Mahlaing,&nbsp;</span> <span>Dec 30,&nbsp;</span> <span> <sp"
+ },
+ {
+  "src": "Yangon",
+  "dst": "Natogyi",
+  "code": 200,
+  "bytes": 20310,
+  "file": "mmbus_Yangon_Natogyi.html",
+  "snippet": "<div class=\"d-flex justify-content-between mb-2\"> <div class=\"d-md-flex trip-searched-description mr-3\"> <span>Yangon - Natogyi,&nbsp;</span> <span>Dec 30,&nbsp;</span> <span> <spa"
+ },
+ {
+  "src": "Yangon",
+  "dst": "Taungtha",
+  "code": 200,
+  "bytes": 36358,
+  "file": "mmbus_Yangon_Taungtha.html",
+  "snippet": "<div class=\"d-flex justify-content-between mb-2\"> <div class=\"d-md-flex trip-searched-description mr-3\"> <span>Yangon - Taungtha,&nbsp;</span> <span>Dec 30,&nbsp;</span> <span> <sp"
+ },
+ {
+  "src": "Yangon",
+  "dst": "Thabeikkyin",
+  "code": 200,
+  "bytes": 151,
+  "file": "mmbus_Yangon_Thabeikkyin.html",
+  "snippet": "<div class=\"text-center p-md-5 m-5\"> <h4>No trip is available.</h4> <div class=\"mt-3\">Please find another date or route.</div> </div>"
+ },
+ {
+  "src": "Yangon",
+  "dst": "Natmauk",
+  "code": 200,
+  "bytes": 19987,
+  "file": "mmbus_Yangon_Natmauk.html",
+  "snippet": "<div class=\"d-flex justify-content-between mb-2\"> <div class=\"d-md-flex trip-searched-description mr-3\"> <span>Yangon - Natmauk,&nbsp;</span> <span>Dec 30,&nbsp;</span> <span> <spa"
+ },
+ {
+  "src": "Yangon",
+  "dst": "Pwintbyu",
+  "code": 200,
+  "bytes": 36034,
+  "file": "mmbus_Yangon_Pwintbyu.html",
+  "snippet": "<div class=\"d-flex justify-content-between mb-2\"> <div class=\"d-md-flex trip-searched-description mr-3\"> <span>Yangon - Pwintbyu,&nbsp;</span> <span>Dec 30,&nbsp;</span> <span> <sp"
+ },
+ {
+  "src": "Yangon",
+  "dst": "Sinbaungwe",
+  "code": 200,
+  "bytes": 151,
+  "file": "mmbus_Yangon_Sinbaungwe.html",
+  "snippet": "<div class=\"text-center p-md-5 m-5\"> <h4>No trip is available.</h4> <div class=\"mt-3\">Please find another date or route.</div> </div>"
+ },
+ {
+  "src": "Yangon",
+  "dst": "Myothit",
+  "code": 200,
+  "bytes": 151,
+  "file": "mmbus_Yangon_Myothit.html",
+  "snippet": "<div class=\"text-center p-md-5 m-5\"> <h4>No trip is available.</h4> <div class=\"mt-3\">Please find another date or route.</div> </div>"
+ },
+ {
+  "src": "Yangon",
+  "dst": "Ngape",
+  "code": 200,
+  "bytes": 151,
+  "file": "mmbus_Yangon_Ngape.html",
+  "snippet": "<div class=\"text-center p-md-5 m-5\"> <h4>No trip is available.</h4> <div class=\"mt-3\">Please find another date or route.</div> </div>"
+ },
+ {
+  "src": "Yangon",
+  "dst": "Ayadaw",
+  "code": 200,
+  "bytes": 12206,
+  "file": "mmbus_Yangon_Ayadaw.html",
+  "snippet": "<div class=\"d-flex justify-content-between mb-2\"> <div class=\"d-md-flex trip-searched-description mr-3\"> <span>Yangon - Ayadaw,&nbsp;</span> <span>Dec 30,&nbsp;</span> <span> <span"
+ },
+ {
+  "src": "Yangon",
+  "dst": "Budalin",
+  "code": 200,
+  "bytes": 151,
+  "file": "mmbus_Yangon_Budalin.html",
+  "snippet": "<div class=\"text-center p-md-5 m-5\"> <h4>No trip is available.</h4> <div class=\"mt-3\">Please find another date or route.</div> </div>"
+ },
+ {
+  "src": "Yangon",
+  "dst": "ChaungU",
+  "code": 200,
+  "bytes": 36708,
+  "file": "mmbus_Yangon_ChaungU.html",
+  "snippet": "<div class=\"d-flex justify-content-between mb-2\"> <div class=\"d-md-flex trip-searched-description mr-3\"> <span>Yangon - ChaungU,&nbsp;</span> <span>Dec 30,&nbsp;</span> <span> <spa"
+ },
+ {
+  "src": "Yangon",
+  "dst": "Myinmu",
+  "code": 200,
+  "bytes": 36703,
+  "file": "mmbus_Yangon_Myinmu.html",
+  "snippet": "<div class=\"d-flex justify-content-between mb-2\"> <div class=\"d-md-flex trip-searched-description mr-3\"> <span>Yangon - Myinmu,&nbsp;</span> <span>Dec 30,&nbsp;</span> <span> <span"
+ },
+ {
+  "src": "Yangon",
+  "dst": "Ywangan",
+  "code": 200,
+  "bytes": 151,
+  "file": "mmbus_Yangon_Ywangan.html",
+  "snippet": "<div class=\"text-center p-md-5 m-5\"> <h4>No trip is available.</h4> <div class=\"mt-3\">Please find another date or route.</div> </div>"
+ },
+ {
+  "src": "Yangon",
+  "dst": "Hsihseng",
+  "code": 200,
+  "bytes": 151,
+  "file": "mmbus_Yangon_Hsihseng.html",
+  "snippet": "<div class=\"text-center p-md-5 m-5\"> <h4>No trip is available.</h4> <div class=\"mt-3\">Please find another date or route.</div> </div>"
+ },
+ {
+  "src": "Yangon",
+  "dst": "Lawksawk",
+  "code": 200,
+  "bytes": 12147,
+  "file": "mmbus_Yangon_Lawksawk.html",
+  "snippet": "<div class=\"d-flex justify-content-between mb-2\"> <div class=\"d-md-flex trip-searched-description mr-3\"> <span>Yangon - Lawksawk,&nbsp;</span> <span>Dec 30,&nbsp;</span> <span> <sp"
+ },
+ {
+  "src": "Yangon",
+  "dst": "Tanintharyi",
+  "code": 200,
+  "bytes": 151,
+  "file": "mmbus_Yangon_Tanintharyi.html",
+  "snippet": "<div class=\"text-center p-md-5 m-5\"> <h4>No trip is available.</h4> <div class=\"mt-3\">Please find another date or route.</div> </div>"
+ },
+ {
+  "src": "Yangon",
+  "dst": "Mogaung",
+  "code": 200,
+  "bytes": 151,
+  "file": "mmbus_Yangon_Mogaung.html",
+  "snippet": "<div class=\"text-center p-md-5 m-5\"> <h4>No trip is available.</h4> <div class=\"mt-3\">Please find another date or route.</div> </div>"
+ },
+ {
+  "src": "Yangon",
+  "dst": "Kale",
+  "code": 200,
+  "bytes": 151,
+  "file": "mmbus_Yangon_Kale.html",
+  "snippet": "<div class=\"text-center p-md-5 m-5\"> <h4>No trip is available.</h4> <div class=\"mt-3\">Please find another date or route.</div> </div>"
+ },
+ {
+  "src": "Mandalay",
+  "dst": "Myittha",
+  "code": 200,
+  "bytes": 151,
+  "file": "mmbus_Mandalay_Myittha.html",
+  "snippet": "<div class=\"text-center p-md-5 m-5\"> <h4>No trip is available.</h4> <div class=\"mt-3\">Please find another date or route.</div> </div>"
+ },
+ {
+  "src": "Mandalay",
+  "dst": "Natogyi",
+  "code": 200,
+  "bytes": 151,
+  "file": "mmbus_Mandalay_Natogyi.html",
+  "snippet": "<div class=\"text-center p-md-5 m-5\"> <h4>No trip is available.</h4> <div class=\"mt-3\">Please find another date or route.</div> </div>"
+ },
+ {
+  "src": "Mandalay",
+  "dst": "Taungtha",
+  "code": 200,
+  "bytes": 151,
+  "file": "mmbus_Mandalay_Taungtha.html",
+  "snippet": "<div class=\"text-center p-md-5 m-5\"> <h4>No trip is available.</h4> <div class=\"mt-3\">Please find another date or route.</div> </div>"
+ },
+ {
+  "src": "Mandalay",
+  "dst": "Thabeikkyin",
+  "code": 200,
+  "bytes": 151,
+  "file": "mmbus_Mandalay_Thabeikkyin.html",
+  "snippet": "<div class=\"text-center p-md-5 m-5\"> <h4>No trip is available.</h4> <div class=\"mt-3\">Please find another date or route.</div> </div>"
+ },
+ {
+  "src": "Mandalay",
+  "dst": "Ayadaw",
+  "code": 200,
+  "bytes": 151,
+  "file": "mmbus_Mandalay_Ayadaw.html",
+  "snippet": "<div class=\"text-center p-md-5 m-5\"> <h4>No trip is available.</h4> <div class=\"mt-3\">Please find another date or route.</div> </div>"
+ },
+ {
+  "src": "Mandalay",
+  "dst": "Budalin",
+  "code": 200,
+  "bytes": 151,
+  "file": "mmbus_Mandalay_Budalin.html",
+  "snippet": "<div class=\"text-center p-md-5 m-5\"> <h4>No trip is available.</h4> <div class=\"mt-3\">Please find another date or route.</div> </div>"
+ },
+ {
+  "src": "Mandalay",
+  "dst": "Myinmu",
+  "code": 200,
+  "bytes": 151,
+  "file": "mmbus_Mandalay_Myinmu.html",
+  "snippet": "<div class=\"text-center p-md-5 m-5\"> <h4>No trip is available.</h4> <div class=\"mt-3\">Please find another date or route.</div> </div>"
+ },
+ {
+  "src": "Pyay",
+  "dst": "Gyobingauk",
+  "code": 200,
+  "bytes": 151,
+  "file": "mmbus_Pyay_Gyobingauk.html",
+  "snippet": "<div class=\"text-center p-md-5 m-5\"> <h4>No trip is available.</h4> <div class=\"mt-3\">Please find another date or route.</div> </div>"
+ },
+ {
+  "src": "Pathein",
+  "dst": "Hinthada",
+  "code": 200,
+  "bytes": 151,
+  "file": "mmbus_Pathein_Hinthada.html",
+  "snippet": "<div class=\"text-center p-md-5 m-5\"> <h4>No trip is available.</h4> <div class=\"mt-3\">Please find another date or route.</div> </div>"
+ }
+]
