@@ -1,0 +1,467 @@
+{
+ "common_problems": [
+  {
+   "text_ja": "ラカイン州（11/）、シャン州北部のチャウメ・ラシオ・ナムトゥ・シーポー・コンチャン（13/）、モゴック（9/）、マグウェ（8/）、モンユワ・ミャウン・シュエボ（5/）の国民登録証（NRC）を持つ人は、警察署と区の管理者の推薦状がないと高速バスの切符を買えない、とバス会社が発表しています。推薦状は1週間以上前に取る必要があります。ヤンゴンに入る検問所の指示によるものです。",
+   "source": {
+    "name": "IMNA「Bus Companies Refuse Tickets Without Recommendation Letters from Conflict Areas」",
+    "url": "https://monnews.org/2026/02/11/bus-companies-refuse-tickets-without-recommendation-letters-from-conflict-areas/"
+   },
+   "date": "2026-02-11",
+   "checked": "2026-12-29",
+   "id": "recommendation_letter",
+   "title_ja": "推薦状がないと高速バスの切符が買えないことがある",
+   "applies_to": "高速バス全般（対象の国民登録証を持つ人）"
+  },
+  {
+   "text_ja": "アウンミンガラー・バスターミナルで、客引きのブローカーが、着いたお客さんに自分たちのタクシーに乗るよう迫ったり、普通より高い料金を取ったりしていたとして、2026年5月に警察に逮捕されました。降りるときは、料金を先に決めてからタクシーに乗ってください。",
+   "source": {
+    "name": "Eleven Media「Yangon Bus Terminal Brokers Arrested for Extorting Taxi Drivers and Passengers」",
+    "url": "https://elevenmyanmar.com/news/yangon-bus-terminal-brokers-arrested-for-extorting-taxi-drivers-and-passengers"
+   },
+   "date": "2026-05-12",
+   "checked": "2026-12-29",
+   "id": "aung_mingalar_brokers",
+   "title_ja": "アウンミンガラーでタクシーの客引き・ぼったくり",
+   "applies_to": "アウンミンガラー発着のバス"
+  },
+  {
+   "text_ja": "アウンミンガラーは広くて道が入り組んでいて、案内表示も少ないため、初めてだと迷いやすいです。バス会社ごとに乗り場が違うので、切符に書いてある会社名を確かめてから乗り場を探してください。",
+   "source": {
+    "name": "asia-study「Aung Mingalar Highway Bus Terminal Guide」（2026-11-01 更新）",
+    "url": "https://asia-study.com/en/aungmingalar-busstation/"
+   },
+   "date": "2026-11-01",
+   "checked": "2026-12-29",
+   "id": "aung_mingalar_maze",
+   "title_ja": "アウンミンガラーは広くて迷いやすい",
+   "applies_to": "アウンミンガラー発のバス"
+  },
+  {
+   "text_ja": "ティンジャン（水かけ祭り）の時期は、アウンミンガラーとダゴン・エーヤーの高速バスに、値上げをせず適正な料金で売るように指示が出ています。お客が多ければ便を増やすとも言っています。",
+   "source": {
+    "name": "Myanmar Digital News「Highway bus lines instructed not to raise ticket prices during Thingyan」",
+    "url": "https://mdn.gov.mm/en/highway-bus-lines-instructed-not-raise-ticket-prices-during-thingyan"
+   },
+   "date": "2026-03-30",
+   "checked": "2026-12-29",
+   "id": "thingyan_fare",
+   "title_ja": "ティンジャン中の高速バスの値上げ",
+   "applies_to": "アウンミンガラー・ダゴン・エーヤー発の高速バス"
+  },
+  {
+   "text_ja": "燃料が高くなって長距離バスの料金が上がり、列車を使う人が増えています。列車の切符は何日も前に売り切れることがあります。ヤンゴン〜マンダレーの新しいエアコン急行（5列車・6列車）は、それぞれ6:00発で約10時間、ファーストクラス34,000チャット、アッパークラス48,000チャット（目安）。バゴー・タウンングー・ネピドー・タジーに停まります。",
+   "source": {
+    "name": "Thailand Construction「Myanmar's Yangon–Mandalay modernised express launches amid fuel crisis」（元の出典：ASEAN NOW）",
+    "url": "https://thailand-construction.com/myanmars-yangon-mandalay-modernised-express-launches-amid-fuel-crisis/"
+   },
+   "date": "2026-05-11",
+   "checked": "2026-12-29",
+   "id": "train_sold_out",
+   "title_ja": "列車の切符が売り切れることがある",
+   "applies_to": "ヤンゴン〜マンダレーの列車"
+  },
+  {
+   "text_ja": "マンダレー〜ミッチーナーの幹線道路が通れず、畑の中の回り道を使うため、料金が上がっています。片道は以前およそ270,000チャットでしたが、中型バンでおよそ370,000チャット、パジェロなどの小さい車で650,000〜700,000チャットになっています。時間も3日2泊から4日3泊に延びています（目安）。",
+   "source": {
+    "name": "Burma News International / Kachin News Group「Fares on Mandalay-Myitkyina Route Surge as Vehicles Take Alternative Roads」",
+    "url": "https://www.bnionline.net/en/news/fares-mandalay-myitkyina-route-surge-vehicles-take-alternative-roads"
+   },
+   "date": "2026-12-11",
+   "checked": "2026-12-29",
+   "id": "mandalay_myitkyina_fare",
+   "title_ja": "マンダレー〜ミッチーナーの料金が上がっている",
+   "applies_to": "マンダレー→ミッチーナー"
+  },
+  {
+   "text_ja": "ヤンゴンの市内バス（YBS）は、2026年9月1日から料金が200→300チャット、400→600チャットに上がりました。走っているバスが足りず、バス停や車内が混み合っています。",
+   "source": {
+    "name": "Eleven Media「YBS bus fares to increase from 200 to 300 kyats and 400 to 600 kyats starting September 1」",
+    "url": "https://elevenmyanmar.com/news/ybs-bus-fares-to-increase-from-200-to-300-kyats-and-400-to-600-kyats-starting-september-1"
+   },
+   "date": "2026-08-15",
+   "checked": "2026-12-29",
+   "id": "ybs_fare",
+   "title_ja": "ヤンゴン市内バス（YBS）の値上げ",
+   "applies_to": "ヤンゴン市内バス"
+  },
+  {
+   "text_ja": "ヤンゴンから南へ向かう通過バスは、途中の町では降ろすだけで、乗せないことがあります。南へ行くときは、その町から出る便を探してください（2016年初め時点の情報）。",
+   "source": {
+    "name": "Travelfish「How to get to Dawei」（2016年初め時点と記載）",
+    "url": "https://www.travelfish.org/transport/burma_myanmar/southern_burma_myanmar/tanintharyi_region/dawei/all"
+   },
+   "date": "2016年初め（記事の記載）",
+   "checked": "2026-12-29",
+   "id": "south_through_bus",
+   "title_ja": "南へ向かう通過バスは途中の町で乗せないことがある",
+   "applies_to": "モーラミャイン・イェー・ダウェイ・ミェイク方面"
+  }
+ ],
+ "route_tips": {
+  "yangon->yangon_circular": [
+   {
+    "text_ja": "ヤンゴン中央駅には兵士が多いので、写真や動画は撮らないようにしてください、と案内に書かれています。環状線の切符売り場は、改札を入って歩道橋を渡った先のホームにあります。",
+    "source": {
+     "name": "Myanmar Travels「Yangon Circular Train: Complete 2026 Guide」",
+     "url": "https://myanmar-travels.com/yangon-circular-train/"
+    },
+    "date": "2026-08-12",
+    "checked": "2026-12-29"
+   }
+  ],
+  "yangon->nyaungdon": [
+   {
+    "text_ja": "ニャウンドンは観光客が少ないため、着いたあとパスポートとビザの確認に時間がかかることがあります（2017年の記事）。",
+    "source": {
+     "name": "MYANMORE「Nyaungdone & Danubyu: Life in the Delta」",
+     "url": "https://www.myanmore.com/2017/10/nyaungdone-danubyu-life-delta/"
+    },
+    "date": "2017-10-02",
+    "checked": "2026-12-29"
+   }
+  ],
+  "yangon->bilin": [
+   {
+    "text_ja": "アウンミンガラー・バスターミナルで、客引きのブローカーが、着いたお客さんに自分たちのタクシーに乗るよう迫ったり、普通より高い料金を取ったりしていたとして、2026年5月に警察に逮捕されました。降りるときは、料金を先に決めてからタクシーに乗ってください。",
+    "source": {
+     "name": "Eleven Media「Yangon Bus Terminal Brokers Arrested for Extorting Taxi Drivers and Passengers」",
+     "url": "https://elevenmyanmar.com/news/yangon-bus-terminal-brokers-arrested-for-extorting-taxi-drivers-and-passengers"
+    },
+    "date": "2026-05-12",
+    "checked": "2026-12-29"
+   },
+   {
+    "text_ja": "アウンミンガラーは広くて道が入り組んでいて、案内表示も少ないため、初めてだと迷いやすいです。バス会社ごとに乗り場が違うので、切符に書いてある会社名を確かめてから乗り場を探してください。",
+    "source": {
+     "name": "asia-study「Aung Mingalar Highway Bus Terminal Guide」（2026-11-01 更新）",
+     "url": "https://asia-study.com/en/aungmingalar-busstation/"
+    },
+    "date": "2026-11-01",
+    "checked": "2026-12-29"
+   },
+   {
+    "text_ja": "ラカイン州（11/）、シャン州北部のチャウメ・ラシオ・ナムトゥ・シーポー・コンチャン（13/）、モゴック（9/）、マグウェ（8/）、モンユワ・ミャウン・シュエボ（5/）の国民登録証（NRC）を持つ人は、警察署と区の管理者の推薦状がないと高速バスの切符を買えない、とバス会社が発表しています。推薦状は1週間以上前に取る必要があります。ヤンゴンに入る検問所の指示によるものです。",
+    "source": {
+     "name": "IMNA「Bus Companies Refuse Tickets Without Recommendation Letters from Conflict Areas」",
+     "url": "https://monnews.org/2026/02/11/bus-companies-refuse-tickets-without-recommendation-letters-from-conflict-areas/"
+    },
+    "date": "2026-02-11",
+    "checked": "2026-12-29"
+   }
+  ],
+  "yangon->taungoo": [
+   {
+    "text_ja": "アウンミンガラー・バスターミナルで、客引きのブローカーが、着いたお客さんに自分たちのタクシーに乗るよう迫ったり、普通より高い料金を取ったりしていたとして、2026年5月に警察に逮捕されました。降りるときは、料金を先に決めてからタクシーに乗ってください。",
+    "source": {
+     "name": "Eleven Media「Yangon Bus Terminal Brokers Arrested for Extorting Taxi Drivers and Passengers」",
+     "url": "https://elevenmyanmar.com/news/yangon-bus-terminal-brokers-arrested-for-extorting-taxi-drivers-and-passengers"
+    },
+    "date": "2026-05-12",
+    "checked": "2026-12-29"
+   },
+   {
+    "text_ja": "アウンミンガラーは広くて道が入り組んでいて、案内表示も少ないため、初めてだと迷いやすいです。バス会社ごとに乗り場が違うので、切符に書いてある会社名を確かめてから乗り場を探してください。",
+    "source": {
+     "name": "asia-study「Aung Mingalar Highway Bus Terminal Guide」（2026-11-01 更新）",
+     "url": "https://asia-study.com/en/aungmingalar-busstation/"
+    },
+    "date": "2026-11-01",
+    "checked": "2026-12-29"
+   },
+   {
+    "text_ja": "タウンングーでは、バス会社の切符売り場が町の東側に点在しています。どこで買えばいいか宿に聞くか、宿に代わりに買ってもらえます（少し手数料がかかります）。",
+    "source": {
+     "name": "Travelfish「How to get to Taungoo」（日付なし）",
+     "url": "https://www.travelfish.org/transport/burma_myanmar/yangon_and_surrounds/bago_region/taungoo/all"
+    },
+    "date": "日付なし",
+    "checked": "2026-12-29"
+   },
+   {
+    "text_ja": "燃料が高くなって長距離バスの料金が上がり、列車を使う人が増えています。列車の切符は何日も前に売り切れることがあります。ヤンゴン〜マンダレーの新しいエアコン急行（5列車・6列車）は、それぞれ6:00発で約10時間、ファーストクラス34,000チャット、アッパークラス48,000チャット（目安）。バゴー・タウンングー・ネピドー・タジーに停まります。",
+    "source": {
+     "name": "Thailand Construction「Myanmar's Yangon–Mandalay modernised express launches amid fuel crisis」（元の出典：ASEAN NOW）",
+     "url": "https://thailand-construction.com/myanmars-yangon-mandalay-modernised-express-launches-amid-fuel-crisis/"
+    },
+    "date": "2026-05-11",
+    "checked": "2026-12-29"
+   }
+  ],
+  "taungoo->mandalay": [
+   {
+    "text_ja": "タウンングーでは、バス会社の切符売り場が町の東側に点在しています。どこで買えばいいか宿に聞くか、宿に代わりに買ってもらえます（少し手数料がかかります）。",
+    "source": {
+     "name": "Travelfish「How to get to Taungoo」（日付なし）",
+     "url": "https://www.travelfish.org/transport/burma_myanmar/yangon_and_surrounds/bago_region/taungoo/all"
+    },
+    "date": "日付なし",
+    "checked": "2026-12-29"
+   },
+   {
+    "text_ja": "燃料が高くなって長距離バスの料金が上がり、列車を使う人が増えています。列車の切符は何日も前に売り切れることがあります。ヤンゴン〜マンダレーの新しいエアコン急行（5列車・6列車）は、それぞれ6:00発で約10時間、ファーストクラス34,000チャット、アッパークラス48,000チャット（目安）。バゴー・タウンングー・ネピドー・タジーに停まります。",
+    "source": {
+     "name": "Thailand Construction「Myanmar's Yangon–Mandalay modernised express launches amid fuel crisis」（元の出典：ASEAN NOW）",
+     "url": "https://thailand-construction.com/myanmars-yangon-mandalay-modernised-express-launches-amid-fuel-crisis/"
+    },
+    "date": "2026-05-11",
+    "checked": "2026-12-29"
+   }
+  ],
+  "taungoo->meiktila": [
+   {
+    "text_ja": "タウンングーでは、バス会社の切符売り場が町の東側に点在しています。どこで買えばいいか宿に聞くか、宿に代わりに買ってもらえます（少し手数料がかかります）。",
+    "source": {
+     "name": "Travelfish「How to get to Taungoo」（日付なし）",
+     "url": "https://www.travelfish.org/transport/burma_myanmar/yangon_and_surrounds/bago_region/taungoo/all"
+    },
+    "date": "日付なし",
+    "checked": "2026-12-29"
+   }
+  ],
+  "taungoo->kalaw": [
+   {
+    "text_ja": "タウンングーでは、バス会社の切符売り場が町の東側に点在しています。どこで買えばいいか宿に聞くか、宿に代わりに買ってもらえます（少し手数料がかかります）。",
+    "source": {
+     "name": "Travelfish「How to get to Taungoo」（日付なし）",
+     "url": "https://www.travelfish.org/transport/burma_myanmar/yangon_and_surrounds/bago_region/taungoo/all"
+    },
+    "date": "日付なし",
+    "checked": "2026-12-29"
+   }
+  ],
+  "mandalay->monywa": [
+   {
+    "text_ja": "ラカイン州（11/）、シャン州北部のチャウメ・ラシオ・ナムトゥ・シーポー・コンチャン（13/）、モゴック（9/）、マグウェ（8/）、モンユワ・ミャウン・シュエボ（5/）の国民登録証（NRC）を持つ人は、警察署と区の管理者の推薦状がないと高速バスの切符を買えない、とバス会社が発表しています。推薦状は1週間以上前に取る必要があります。ヤンゴンに入る検問所の指示によるものです。",
+    "source": {
+     "name": "IMNA「Bus Companies Refuse Tickets Without Recommendation Letters from Conflict Areas」",
+     "url": "https://monnews.org/2026/02/11/bus-companies-refuse-tickets-without-recommendation-letters-from-conflict-areas/"
+    },
+    "date": "2026-02-11",
+    "checked": "2026-12-29"
+   }
+  ],
+  "mandalay->shwebo": [
+   {
+    "text_ja": "ラカイン州（11/）、シャン州北部のチャウメ・ラシオ・ナムトゥ・シーポー・コンチャン（13/）、モゴック（9/）、マグウェ（8/）、モンユワ・ミャウン・シュエボ（5/）の国民登録証（NRC）を持つ人は、警察署と区の管理者の推薦状がないと高速バスの切符を買えない、とバス会社が発表しています。推薦状は1週間以上前に取る必要があります。ヤンゴンに入る検問所の指示によるものです。",
+    "source": {
+     "name": "IMNA「Bus Companies Refuse Tickets Without Recommendation Letters from Conflict Areas」",
+     "url": "https://monnews.org/2026/02/11/bus-companies-refuse-tickets-without-recommendation-letters-from-conflict-areas/"
+    },
+    "date": "2026-02-11",
+    "checked": "2026-12-29"
+   }
+  ],
+  "mawlamyine->yangon": [
+   {
+    "text_ja": "アウンミンガラー・バスターミナルで、客引きのブローカーが、着いたお客さんに自分たちのタクシーに乗るよう迫ったり、普通より高い料金を取ったりしていたとして、2026年5月に警察に逮捕されました。降りるときは、料金を先に決めてからタクシーに乗ってください。",
+    "source": {
+     "name": "Eleven Media「Yangon Bus Terminal Brokers Arrested for Extorting Taxi Drivers and Passengers」",
+     "url": "https://elevenmyanmar.com/news/yangon-bus-terminal-brokers-arrested-for-extorting-taxi-drivers-and-passengers"
+    },
+    "date": "2026-05-12",
+    "checked": "2026-12-29"
+   }
+  ]
+ },
+ "existing_route_tips": {
+  "yangon->mandalay": [
+   {
+    "text_ja": "アウンミンガラー・バスターミナルで、客引きのブローカーが、着いたお客さんに自分たちのタクシーに乗るよう迫ったり、普通より高い料金を取ったりしていたとして、2026年5月に警察に逮捕されました。降りるときは、料金を先に決めてからタクシーに乗ってください。",
+    "source": {
+     "name": "Eleven Media「Yangon Bus Terminal Brokers Arrested for Extorting Taxi Drivers and Passengers」",
+     "url": "https://elevenmyanmar.com/news/yangon-bus-terminal-brokers-arrested-for-extorting-taxi-drivers-and-passengers"
+    },
+    "date": "2026-05-12",
+    "checked": "2026-12-29"
+   },
+   {
+    "text_ja": "アウンミンガラーは広くて道が入り組んでいて、案内表示も少ないため、初めてだと迷いやすいです。バス会社ごとに乗り場が違うので、切符に書いてある会社名を確かめてから乗り場を探してください。",
+    "source": {
+     "name": "asia-study「Aung Mingalar Highway Bus Terminal Guide」（2026-11-01 更新）",
+     "url": "https://asia-study.com/en/aungmingalar-busstation/"
+    },
+    "date": "2026-11-01",
+    "checked": "2026-12-29"
+   },
+   {
+    "text_ja": "燃料が高くなって長距離バスの料金が上がり、列車を使う人が増えています。列車の切符は何日も前に売り切れることがあります。ヤンゴン〜マンダレーの新しいエアコン急行（5列車・6列車）は、それぞれ6:00発で約10時間、ファーストクラス34,000チャット、アッパークラス48,000チャット（目安）。バゴー・タウンングー・ネピドー・タジーに停まります。",
+    "source": {
+     "name": "Thailand Construction「Myanmar's Yangon–Mandalay modernised express launches amid fuel crisis」（元の出典：ASEAN NOW）",
+     "url": "https://thailand-construction.com/myanmars-yangon-mandalay-modernised-express-launches-amid-fuel-crisis/"
+    },
+    "date": "2026-05-11",
+    "checked": "2026-12-29"
+   },
+   {
+    "text_ja": "ティンジャン（水かけ祭り）の時期は、アウンミンガラーとダゴン・エーヤーの高速バスに、値上げをせず適正な料金で売るように指示が出ています。お客が多ければ便を増やすとも言っています。",
+    "source": {
+     "name": "Myanmar Digital News「Highway bus lines instructed not to raise ticket prices during Thingyan」",
+     "url": "https://mdn.gov.mm/en/highway-bus-lines-instructed-not-raise-ticket-prices-during-thingyan"
+    },
+    "date": "2026-03-30",
+    "checked": "2026-12-29"
+   }
+  ],
+  "yangon->bagan": [
+   {
+    "text_ja": "アウンミンガラー・バスターミナルで、客引きのブローカーが、着いたお客さんに自分たちのタクシーに乗るよう迫ったり、普通より高い料金を取ったりしていたとして、2026年5月に警察に逮捕されました。降りるときは、料金を先に決めてからタクシーに乗ってください。",
+    "source": {
+     "name": "Eleven Media「Yangon Bus Terminal Brokers Arrested for Extorting Taxi Drivers and Passengers」",
+     "url": "https://elevenmyanmar.com/news/yangon-bus-terminal-brokers-arrested-for-extorting-taxi-drivers-and-passengers"
+    },
+    "date": "2026-05-12",
+    "checked": "2026-12-29"
+   },
+   {
+    "text_ja": "アウンミンガラーは広くて道が入り組んでいて、案内表示も少ないため、初めてだと迷いやすいです。バス会社ごとに乗り場が違うので、切符に書いてある会社名を確かめてから乗り場を探してください。",
+    "source": {
+     "name": "asia-study「Aung Mingalar Highway Bus Terminal Guide」（2026-11-01 更新）",
+     "url": "https://asia-study.com/en/aungmingalar-busstation/"
+    },
+    "date": "2026-11-01",
+    "checked": "2026-12-29"
+   }
+  ],
+  "yangon->naypyidaw": [
+   {
+    "text_ja": "アウンミンガラー・バスターミナルで、客引きのブローカーが、着いたお客さんに自分たちのタクシーに乗るよう迫ったり、普通より高い料金を取ったりしていたとして、2026年5月に警察に逮捕されました。降りるときは、料金を先に決めてからタクシーに乗ってください。",
+    "source": {
+     "name": "Eleven Media「Yangon Bus Terminal Brokers Arrested for Extorting Taxi Drivers and Passengers」",
+     "url": "https://elevenmyanmar.com/news/yangon-bus-terminal-brokers-arrested-for-extorting-taxi-drivers-and-passengers"
+    },
+    "date": "2026-05-12",
+    "checked": "2026-12-29"
+   },
+   {
+    "text_ja": "アウンミンガラーは広くて道が入り組んでいて、案内表示も少ないため、初めてだと迷いやすいです。バス会社ごとに乗り場が違うので、切符に書いてある会社名を確かめてから乗り場を探してください。",
+    "source": {
+     "name": "asia-study「Aung Mingalar Highway Bus Terminal Guide」（2026-11-01 更新）",
+     "url": "https://asia-study.com/en/aungmingalar-busstation/"
+    },
+    "date": "2026-11-01",
+    "checked": "2026-12-29"
+   },
+   {
+    "text_ja": "燃料が高くなって長距離バスの料金が上がり、列車を使う人が増えています。列車の切符は何日も前に売り切れることがあります。ヤンゴン〜マンダレーの新しいエアコン急行（5列車・6列車）は、それぞれ6:00発で約10時間、ファーストクラス34,000チャット、アッパークラス48,000チャット（目安）。バゴー・タウンングー・ネピドー・タジーに停まります。",
+    "source": {
+     "name": "Thailand Construction「Myanmar's Yangon–Mandalay modernised express launches amid fuel crisis」（元の出典：ASEAN NOW）",
+     "url": "https://thailand-construction.com/myanmars-yangon-mandalay-modernised-express-launches-amid-fuel-crisis/"
+    },
+    "date": "2026-05-11",
+    "checked": "2026-12-29"
+   }
+  ],
+  "yangon->mawlamyine": [
+   {
+    "text_ja": "アウンミンガラー・バスターミナルで、客引きのブローカーが、着いたお客さんに自分たちのタクシーに乗るよう迫ったり、普通より高い料金を取ったりしていたとして、2026年5月に警察に逮捕されました。降りるときは、料金を先に決めてからタクシーに乗ってください。",
+    "source": {
+     "name": "Eleven Media「Yangon Bus Terminal Brokers Arrested for Extorting Taxi Drivers and Passengers」",
+     "url": "https://elevenmyanmar.com/news/yangon-bus-terminal-brokers-arrested-for-extorting-taxi-drivers-and-passengers"
+    },
+    "date": "2026-05-12",
+    "checked": "2026-12-29"
+   },
+   {
+    "text_ja": "アウンミンガラーは広くて道が入り組んでいて、案内表示も少ないため、初めてだと迷いやすいです。バス会社ごとに乗り場が違うので、切符に書いてある会社名を確かめてから乗り場を探してください。",
+    "source": {
+     "name": "asia-study「Aung Mingalar Highway Bus Terminal Guide」（2026-11-01 更新）",
+     "url": "https://asia-study.com/en/aungmingalar-busstation/"
+    },
+    "date": "2026-11-01",
+    "checked": "2026-12-29"
+   }
+  ],
+  "yangon->bago": [
+   {
+    "text_ja": "燃料が高くなって長距離バスの料金が上がり、列車を使う人が増えています。列車の切符は何日も前に売り切れることがあります。ヤンゴン〜マンダレーの新しいエアコン急行（5列車・6列車）は、それぞれ6:00発で約10時間、ファーストクラス34,000チャット、アッパークラス48,000チャット（目安）。バゴー・タウンングー・ネピドー・タジーに停まります。",
+    "source": {
+     "name": "Thailand Construction「Myanmar's Yangon–Mandalay modernised express launches amid fuel crisis」（元の出典：ASEAN NOW）",
+     "url": "https://thailand-construction.com/myanmars-yangon-mandalay-modernised-express-launches-amid-fuel-crisis/"
+    },
+    "date": "2026-05-11",
+    "checked": "2026-12-29"
+   }
+  ],
+  "mandalay->myitkyina": [
+   {
+    "text_ja": "マンダレー〜ミッチーナーの幹線道路が通れず、畑の中の回り道を使うため、料金が上がっています。片道は以前およそ270,000チャットでしたが、中型バンでおよそ370,000チャット、パジェロなどの小さい車で650,000〜700,000チャットになっています。時間も3日2泊から4日3泊に延びています（目安）。",
+    "source": {
+     "name": "Burma News International / Kachin News Group「Fares on Mandalay-Myitkyina Route Surge as Vehicles Take Alternative Roads」",
+     "url": "https://www.bnionline.net/en/news/fares-mandalay-myitkyina-route-surge-vehicles-take-alternative-roads"
+    },
+    "date": "2026-12-11",
+    "checked": "2026-12-29"
+   }
+  ],
+  "yangon->thanlyin": [
+   {
+    "text_ja": "ヤンゴンの市内バス（YBS）は、2026年9月1日から料金が200→300チャット、400→600チャットに上がりました。走っているバスが足りず、バス停や車内が混み合っています。",
+    "source": {
+     "name": "Eleven Media「YBS bus fares to increase from 200 to 300 kyats and 400 to 600 kyats starting September 1」",
+     "url": "https://elevenmyanmar.com/news/ybs-bus-fares-to-increase-from-200-to-300-kyats-and-400-to-600-kyats-starting-september-1"
+    },
+    "date": "2026-08-15",
+    "checked": "2026-12-29"
+   }
+  ],
+  "mandalay->lashio": [
+   {
+    "text_ja": "ラカイン州（11/）、シャン州北部のチャウメ・ラシオ・ナムトゥ・シーポー・コンチャン（13/）、モゴック（9/）、マグウェ（8/）、モンユワ・ミャウン・シュエボ（5/）の国民登録証（NRC）を持つ人は、警察署と区の管理者の推薦状がないと高速バスの切符を買えない、とバス会社が発表しています。推薦状は1週間以上前に取る必要があります。ヤンゴンに入る検問所の指示によるものです。",
+    "source": {
+     "name": "IMNA「Bus Companies Refuse Tickets Without Recommendation Letters from Conflict Areas」",
+     "url": "https://monnews.org/2026/02/11/bus-companies-refuse-tickets-without-recommendation-letters-from-conflict-areas/"
+    },
+    "date": "2026-02-11",
+    "checked": "2026-12-29"
+   }
+  ],
+  "mandalay->hsipaw": [
+   {
+    "text_ja": "ラカイン州（11/）、シャン州北部のチャウメ・ラシオ・ナムトゥ・シーポー・コンチャン（13/）、モゴック（9/）、マグウェ（8/）、モンユワ・ミャウン・シュエボ（5/）の国民登録証（NRC）を持つ人は、警察署と区の管理者の推薦状がないと高速バスの切符を買えない、とバス会社が発表しています。推薦状は1週間以上前に取る必要があります。ヤンゴンに入る検問所の指示によるものです。",
+    "source": {
+     "name": "IMNA「Bus Companies Refuse Tickets Without Recommendation Letters from Conflict Areas」",
+     "url": "https://monnews.org/2026/02/11/bus-companies-refuse-tickets-without-recommendation-letters-from-conflict-areas/"
+    },
+    "date": "2026-02-11",
+    "checked": "2026-12-29"
+   }
+  ],
+  "mandalay->kyaukme": [
+   {
+    "text_ja": "ラカイン州（11/）、シャン州北部のチャウメ・ラシオ・ナムトゥ・シーポー・コンチャン（13/）、モゴック（9/）、マグウェ（8/）、モンユワ・ミャウン・シュエボ（5/）の国民登録証（NRC）を持つ人は、警察署と区の管理者の推薦状がないと高速バスの切符を買えない、とバス会社が発表しています。推薦状は1週間以上前に取る必要があります。ヤンゴンに入る検問所の指示によるものです。",
+    "source": {
+     "name": "IMNA「Bus Companies Refuse Tickets Without Recommendation Letters from Conflict Areas」",
+     "url": "https://monnews.org/2026/02/11/bus-companies-refuse-tickets-without-recommendation-letters-from-conflict-areas/"
+    },
+    "date": "2026-02-11",
+    "checked": "2026-12-29"
+   }
+  ],
+  "mawlamyine->dawei": [
+   {
+    "text_ja": "モーラミャインからダウェイ・イェー方面へ出るときは、メインのバスステーションではなく、町の南の「ダウェイ・バスステーション」へ行きます。ヤンゴン〜ダウェイ／ミェイクのバスは、モーラミャインではお客さんを乗せないためです（2016年ごろの情報）。",
+    "source": {
+     "name": "Travelfish「How to get to Mawlamyine」（2016年ごろ・日付なし）",
+     "url": "https://www.travelfish.org/transport/burma_myanmar/southern_burma_myanmar/mon_state/mawlamyine/all"
+    },
+    "date": "2016年ごろ（日付なし）",
+    "checked": "2026-12-29"
+   },
+   {
+    "text_ja": "ヤンゴンから南へ向かう通過バスは、途中の町では降ろすだけで、乗せないことがあります。南へ行くときは、その町から出る便を探してください（2016年初め時点の情報）。",
+    "source": {
+     "name": "Travelfish「How to get to Dawei」（2016年初め時点と記載）",
+     "url": "https://www.travelfish.org/transport/burma_myanmar/southern_burma_myanmar/tanintharyi_region/dawei/all"
+    },
+    "date": "2016年初め（記事の記載）",
+    "checked": "2026-12-29"
+   }
+  ]
+ },
+ "not_used": [
+  {
+   "what": "Facebook グループのコメント「2026年は外国人も DEMU 列車に乗れる」",
+   "reason": "検索結果の抜粋だけで、投稿日が分からないため入れていません（要確認）。"
+  }
+ ]
+}

@@ -333,14 +333,47 @@
     return h;
   }
 
+  function tipSource(t) {
+    var src = t.source || {};
+    var link = src.url ? '<a href="' + esc(safeUrl(src.url)) + '" target="_blank" rel="noopener">' + esc(src.name || src.url) + "</a>" : esc(src.name || "");
+    return '<div class="sources">出典：' + link + (t.date && String(src.name || "").indexOf(t.date) < 0 ? "（" + esc(t.date) + "）" : "") + (t.checked ? "　確認日：" + esc(t.checked) : "") + "</div>";
+  }
+
+  function renderTips(route) {
+    var tips = (route && route.tips) || [];
+    if (!tips.length) return "";
+    var h = '<details class="tips" open><summary>よくある困りごと・ヒント（' + tips.length + '件）</summary><ul class="tip-list">';
+    tips.forEach(function (t) {
+      h += "<li>" + esc(t.text_ja) + tipSource(t) + "</li>";
+    });
+    return h + "</ul></details>";
+  }
+
+  function commonProblemsHtml() {
+    var list = DATA.common_problems || [];
+    if (!list.length) return "";
+    var h = '<details class="tips common-problems"><summary>よくある困りごと（全体・' + list.length + '件）</summary>';
+    list.forEach(function (t) {
+      h += '<div class="tip-item"><b>' + esc(t.title_ja || "") + "</b><p>" + esc(t.text_ja) + "</p>";
+      if (t.applies_to) h += '<div class="small">関係する行き方：' + esc(t.applies_to) + "</div>";
+      h += tipSource(t) + "</div>";
+    });
+    return h + "</details>";
+  }
+
   function renderLeg(a, b, idx, total) {
     var list = edges[a][b];
     var h = "";
     if (total > 1) h += '<h3 class="leghead">区間' + (idx + 1) + "：" + esc(nameOf(a)) + " → " + esc(nameOf(b)) + "</h3>";
+    var seenRoutes = [];
     list.forEach(function (e) {
       e.route.options.forEach(function (op) {
         h += renderOption(e.reversed ? reverseOption(op) : op);
       });
+      if (seenRoutes.indexOf(e.route) < 0) {
+        seenRoutes.push(e.route);
+        h += renderTips(e.route);
+      }
     });
     return h;
   }
@@ -375,6 +408,7 @@
     });
     if (feat.length) h += "<h3>よく行く行き先</h3>" + chips(feat);
     h += "<h3>行き方が載っている行き先（" + (rc.direct.length + rc.via.length) + "か所）</h3>" + chips(rc.direct.concat(rc.via));
+    h += commonProblemsHtml();
     h += '<div class="caution warn">⚠ ' + esc(DATA.meta.disclaimer) + "</div>";
     h += '<p class="small">' + esc(DATA.meta.safety) + "</p>";
     h += '<p class="report-actions"><button type="button" class="btn report-open">不具合・まちがいを報告</button></p>';
