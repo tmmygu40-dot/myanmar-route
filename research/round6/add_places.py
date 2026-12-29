@@ -1,0 +1,30 @@
+import json
+geo=json.load(open('sources/geo/nominatim_round6.json'))
+meta={
+"myingyan":("ミャインジャン","မြင်းခြံ","Myingyan","マンダレー地域"),
+"kyaukse":("チャウッセー","ကျောက်ဆည်","Kyaukse","マンダレー地域"),
+"mogok":("モゴック","မိုးကုတ်","Mogok","マンダレー地域"),
+"singu":("シングー","စဉ့်ကူး","Singu","マンダレー地域"),
+"madaya":("マダヤ","မတ္တရာ","Madaya","マンダレー地域"),
+"wundwin":("ウンドウィン","ဝမ်းတွင်း","Wundwin","マンダレー地域"),
+"yamethin":("ヤメティン","ရမည်းသင်း","Yamethin","マンダレー地域"),
+"pyawbwe":("ピョーベ","ပျော်ဘွယ်","Pyawbwe","マンダレー地域"),
+"tada_u":("タダウー","တံတားဦး","Tada-U","マンダレー地域"),
+"minbu":("ミンブ","မင်းဘူး","Minbu","マグウェ地域"),
+"salay":("サレー","စလေ","Salay","マグウェ地域"),
+"chauk":("チャウッ","ချောက်","Chauk","マグウェ地域"),
+"yenangyaung":("イェナンジャウン","ရေနံချောင်း","Yenangyaung","マグウェ地域"),
+"taungdwingyi":("タウンドウィンジー","တောင်တွင်းကြီး","Taungdwingyi","マグウェ地域"),
+"gangaw":("ガンゴー","ဂန့်ဂေါ","Gangaw","マグウェ地域"),
+"aunglan":("アウンラン","အောင်လံ","Aunglan","マグウェ地域"),
+"thayet":("タヤ","သရက်","Thayet","マグウェ地域"),
+"kanbalu":("カンバル","ကန့်ဘလူ","Kanbalu","ザガイン地域"),
+"ye_u":("イェーウー","ရေဦး","Ye-U","ザガイン地域"),
+"mingin":("ミンギン","မင်းကင်း","Mingin","ザガイン地域"),
+}
+F=json.load(open('findings.json'))
+F['places']=[]
+for k,(ja,my,en,reg) in meta.items():
+    F['places'].append({"id":k,"ja":ja,"my":my,"en":en,"kind":"town","region":reg,"aliases":[en]})
+json.dump(F,open('findings.json','w'),ensure_ascii=False,indent=1)
+print(len(F['places']))

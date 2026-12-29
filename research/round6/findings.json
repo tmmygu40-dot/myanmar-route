@@ -1,0 +1,1225 @@
+{
+ "sources": {
+  "mm_routes": {
+   "name": "Mandalar Minn Express 公式 Routes ページ（Copyright © 2026）",
+   "url": "https://www.mandalarminn.com.mm/page/routes"
+  },
+  "wiki_myingyan": {
+   "name": "ミャンマー語版ウィキペディア「မြင်းခြံမြို့」（日付なし）",
+   "url": "https://my.wikipedia.org/wiki/မြင်းခြံမြို့"
+  },
+  "wiki_kyaukse": {
+   "name": "ミャンマー語版ウィキペディア「ကျောက်ဆည်မြို့」（日付なし）",
+   "url": "https://my.wikipedia.org/wiki/ကျောက်ဆည်မြို့"
+  },
+  "wiki_mogok": {
+   "name": "ミャンマー語版ウィキペディア「မိုးကုတ်မြို့」（日付なし）",
+   "url": "https://my.wikipedia.org/wiki/မိုးကုတ်မြို့"
+  },
+  "wiki_madaya": {
+   "name": "ミャンマー語版ウィキペディア「မတ္တရာမြို့」（日付なし）",
+   "url": "https://my.wikipedia.org/wiki/မတ္တရာမြို့"
+  },
+  "wiki_wundwin": {
+   "name": "ミャンマー語版ウィキペディア「ဝမ်းတွင်းမြို့」（日付なし）",
+   "url": "https://my.wikipedia.org/wiki/ဝမ်းတွင်းမြို့"
+  },
+  "wiki_yamethin": {
+   "name": "ミャンマー語版ウィキペディア「ရမည်းသင်းမြို့」（日付なし）",
+   "url": "https://my.wikipedia.org/wiki/ရမည်းသင်းမြို့"
+  },
+  "wiki_pyawbwe": {
+   "name": "ミャンマー語版ウィキペディア「ပျော်ဘွယ်မြို့」（日付なし）",
+   "url": "https://my.wikipedia.org/wiki/ပျော်ဘွယ်မြို့"
+  },
+  "wiki_tada_u": {
+   "name": "ミャンマー語版ウィキペディア「တံတားဦးမြို့」（日付なし）",
+   "url": "https://my.wikipedia.org/wiki/တံတားဦးမြို့"
+  },
+  "wiki_chauk": {
+   "name": "ミャンマー語版ウィキペディア「ချောက်မြို့」（日付なし）",
+   "url": "https://my.wikipedia.org/wiki/ချောက်မြို့"
+  },
+  "wiki_tdg": {
+   "name": "ミャンマー語版ウィキペディア「တောင်တွင်းကြီးမြို့」（日付なし）",
+   "url": "https://my.wikipedia.org/wiki/တောင်တွင်းကြီးမြို့"
+  },
+  "wiki_yeu": {
+   "name": "ミャンマー語版ウィキペディア「ရေဦးမြို့」（日付なし）",
+   "url": "https://my.wikipedia.org/wiki/ရေဦးမြို့"
+  },
+  "wiki_kanbalu": {
+   "name": "ミャンマー語版ウィキペディア「ကန့်ဘလူမြို့」（日付なし）",
+   "url": "https://my.wikipedia.org/wiki/ကန့်ဘလူမြို့"
+  },
+  "wiki_mingin": {
+   "name": "ミャンマー語版ウィキペディア「မင်းကင်းမြို့」（日付なし）",
+   "url": "https://my.wikipedia.org/wiki/မင်းကင်းမြို့"
+  },
+  "wiki_thayet": {
+   "name": "ミャンマー語版ウィキペディア「သရက်မြို့」（日付なし）",
+   "url": "https://my.wikipedia.org/wiki/သရက်မြို့"
+  },
+  "wiki_aunglan": {
+   "name": "ミャンマー語版ウィキペディア「အောင်လံမြို့」（日付なし）",
+   "url": "https://my.wikipedia.org/wiki/အောင်လံမြို့"
+  },
+  "wiki_singu": {
+   "name": "ミャンマー語版ウィキペディア「စဉ့်ကူးမြို့」（日付なし）",
+   "url": "https://my.wikipedia.org/wiki/စဉ့်ကူးမြို့"
+  },
+  "bni_rail": {
+   "name": "BNI「Modernized Yangon to Mandalay rail service launches」（2026-05-11）",
+   "url": "https://www.bnionline.net/en/news/modernized-yangon-mandalay-rail-service-launches-amid-deepening-economic-turmoil",
+   "date": "2026-05-11"
+  },
+  "bni_mogok": {
+   "name": "BNI「Rising bus fares cause hardships for Mogok residents trying to flee」（2025-11-06）",
+   "url": "https://www.bnionline.net/en/news/rising-bus-fares-cause-hardships-mogok-residents-trying-flee",
+   "date": "2025-11-06"
+  },
+  "eleven_singu": {
+   "name": "Eleven Media「Military reasserts control over Mandalay-Madaya-Singu-Thabeikkyin route」（2026-01-02）",
+   "url": "https://elevenmyanmar.com/news/military-reasserts-control-over-mandalay-madaya-singu-thabeikkyin-route",
+   "date": "2026-01-02"
+  },
+  "gnlm_bridge": {
+   "name": "GNLM「Free river transport offered amid bridge damage in Mandalay and Sagaing」（2025-04-04）",
+   "url": "https://www.gnlm.com.mm/free-river-transport-offered-amid-bridge-damage-in-mandalay-and-sagaing/",
+   "date": "2025-04-04"
+  },
+  "mofa": {
+   "name": "外務省 海外安全ホームページ ミャンマー危険情報（2026-12-24）",
+   "url": "https://www.anzen.mofa.go.jp/info/pcinfectionspothazardinfo_018.html",
+   "date": "2026-12-24"
+  },
+  "wv_mandalay": {
+   "name": "Wikivoyage「Mandalay」（古い情報）",
+   "url": "https://en.wikivoyage.org/wiki/Mandalay"
+  },
+  "travelfish_mdy": {
+   "name": "Travelfish「How to get to Mandalay」（日付なし・古い情報）",
+   "url": "https://www.travelfish.org/transport/burma_myanmar/central_burma_myanmar/mandalay_region/mandalay/all"
+  },
+  "bni_kalewa": {
+   "name": "BNI「Junta pushes offensive along Monywa–Kalewa Road」（2026-06-26）",
+   "url": "https://www.bnionline.net/en/news/junta-pushes-offensive-along-monywa-kalewa-road",
+   "date": "2026-06-26"
+  },
+  "sme_yangon_kyaukse": {
+   "name": "Shwe Mandalar Express 予約サイト検索結果 Yangon→Kyaukse（2026-12-30 発、2026-12-29 確認）",
+   "url": "https://shwemandalarexpress.com.mm/buses/Yangon/Kyaukse?departureDate=2026-12-30&passenger=local&seat=1",
+   "date": "2026-12-29"
+  },
+  "mm_yangon_kyaukse": {
+   "name": "Mandalar Minn Express 予約サイト検索結果 Yangon→Kyaukse（2026-12-30 発、2026-12-29 確認）",
+   "url": "https://www.mandalarminn.com.mm/",
+   "date": "2026-12-29"
+  },
+  "mm_kyaukse_yangon": {
+   "name": "Mandalar Minn Express 予約サイト検索結果 Kyaukse→Yangon（2026-12-30 発、2026-12-29 確認）",
+   "url": "https://www.mandalarminn.com.mm/",
+   "date": "2026-12-29"
+  },
+  "sme_yangon_wundwin": {
+   "name": "Shwe Mandalar Express 予約サイト検索結果 Yangon→Wundwin（2026-12-30 発、2026-12-29 確認）",
+   "url": "https://shwemandalarexpress.com.mm/buses/Yangon/Wundwin?departureDate=2026-12-30&passenger=local&seat=1",
+   "date": "2026-12-29"
+  },
+  "mm_yangon_wundwin": {
+   "name": "Mandalar Minn Express 予約サイト検索結果 Yangon→Wundwin（2026-12-30 発、2026-12-29 確認）",
+   "url": "https://www.mandalarminn.com.mm/",
+   "date": "2026-12-29"
+  },
+  "mm_wundwin_yangon": {
+   "name": "Mandalar Minn Express 予約サイト検索結果 Wundwin→Yangon（2026-12-30 発、2026-12-29 確認）",
+   "url": "https://www.mandalarminn.com.mm/",
+   "date": "2026-12-29"
+  },
+  "mm_yangon_pyawbwe": {
+   "name": "Mandalar Minn Express 予約サイト検索結果 Yangon→Pyawbwe（2026-12-30 発、2026-12-29 確認）",
+   "url": "https://www.mandalarminn.com.mm/",
+   "date": "2026-12-29"
+  },
+  "mm_pyawbwe_yangon": {
+   "name": "Mandalar Minn Express 予約サイト検索結果 Pyawbwe→Yangon（2026-12-30 発、2026-12-29 確認）",
+   "url": "https://www.mandalarminn.com.mm/",
+   "date": "2026-12-29"
+  },
+  "sme_yangon_pyawbwe": {
+   "name": "Shwe Mandalar Express 予約サイト検索結果 Yangon→Pyawbwe（2026-12-30 発、2026-12-29 確認）",
+   "url": "https://shwemandalarexpress.com.mm/buses/Yangon/Pyawbwe?departureDate=2026-12-30&passenger=local&seat=1",
+   "date": "2026-12-29"
+  },
+  "mm_yangon_yamethin": {
+   "name": "Mandalar Minn Express 予約サイト検索結果 Yangon→Yamethin（2026-12-30 発、2026-12-29 確認）",
+   "url": "https://www.mandalarminn.com.mm/",
+   "date": "2026-12-29"
+  },
+  "mm_yamethin_yangon": {
+   "name": "Mandalar Minn Express 予約サイト検索結果 Yamethin→Yangon（2026-12-30 発、2026-12-29 確認）",
+   "url": "https://www.mandalarminn.com.mm/",
+   "date": "2026-12-29"
+  },
+  "sme_yangon_meiktila": {
+   "name": "Shwe Mandalar Express 予約サイト検索結果 Yangon→Meiktila（2026-12-30 発、2026-12-29 確認）",
+   "url": "https://shwemandalarexpress.com.mm/buses/Yangon/Meiktila?departureDate=2026-12-30&passenger=local&seat=1",
+   "date": "2026-12-29"
+  },
+  "mm_yangon_meiktila": {
+   "name": "Mandalar Minn Express 予約サイト検索結果 Yangon→Meiktila（2026-12-30 発、2026-12-29 確認）",
+   "url": "https://www.mandalarminn.com.mm/",
+   "date": "2026-12-29"
+  },
+  "mm_meiktila_yangon": {
+   "name": "Mandalar Minn Express 予約サイト検索結果 Meiktila→Yangon（2026-12-30 発、2026-12-29 確認）",
+   "url": "https://www.mandalarminn.com.mm/",
+   "date": "2026-12-29"
+  },
+  "sme_yangon_pakokku": {
+   "name": "Shwe Mandalar Express 予約サイト検索結果 Yangon→Pakokku（2026-12-30 発、2026-12-29 確認）",
+   "url": "https://shwemandalarexpress.com.mm/buses/Yangon/Pakokku?departureDate=2026-12-30&passenger=local&seat=1",
+   "date": "2026-12-29"
+  },
+  "sme_pakokku_yangon": {
+   "name": "Shwe Mandalar Express 予約サイト検索結果 Pakokku→Yangon（2026-12-30 発、2026-12-29 確認）",
+   "url": "https://shwemandalarexpress.com.mm/buses/Pakokku/Yangon?departureDate=2026-12-30&passenger=local&seat=1",
+   "date": "2026-12-29"
+  },
+  "sme_yangon_monywa": {
+   "name": "Shwe Mandalar Express 予約サイト検索結果 Yangon→Monywa（2026-12-30 発、2026-12-29 確認）",
+   "url": "https://shwemandalarexpress.com.mm/buses/Yangon/Monywa?departureDate=2026-12-30&passenger=local&seat=1",
+   "date": "2026-12-29"
+  },
+  "sme_monywa_yangon": {
+   "name": "Shwe Mandalar Express 予約サイト検索結果 Monywa→Yangon（2026-12-30 発、2026-12-29 確認）",
+   "url": "https://shwemandalarexpress.com.mm/buses/Monywa/Yangon?departureDate=2026-12-30&passenger=local&seat=1",
+   "date": "2026-12-29"
+  }
+ },
+ "towns": [
+  {
+   "region": "マンダレー地域",
+   "name": "ミャインジャン Myingyan",
+   "status": "partial",
+   "note": "場所を追加。ヤンゴンからの路線は Mandalar Minn の一覧のみ。タジー方面の鉄道は古い記載。"
+  },
+  {
+   "region": "マンダレー地域",
+   "name": "チャウッセー Kyaukse",
+   "status": "done",
+   "note": "ヤンゴン〜チャウッセーの高速バス（2社、2026-12-30発）。鉄道は古い情報。"
+  },
+  {
+   "region": "マンダレー地域",
+   "name": "メイクテーラ Meiktila links",
+   "status": "done",
+   "note": "ヤンゴン〜メイクテーラを2社の予約サイトで補足。"
+  },
+  {
+   "region": "マンダレー地域",
+   "name": "モゴック Mogok",
+   "status": "partial",
+   "note": "2025年11月のバス料金報道。古い情報。"
+  },
+  {
+   "region": "マンダレー地域",
+   "name": "シングー Singu",
+   "status": "partial",
+   "note": "道路の古い記載と2026年1月の再開報道。"
+  },
+  {
+   "region": "マンダレー地域",
+   "name": "マダヤ Madaya",
+   "status": "partial",
+   "note": "鉄道・道路の古い記載のみ。"
+  },
+  {
+   "region": "マンダレー地域",
+   "name": "ウンドウィン Wundwin",
+   "status": "done",
+   "note": "ヤンゴン〜ウンドウィンの高速バス（2社）。"
+  },
+  {
+   "region": "マンダレー地域",
+   "name": "ヤメティン Yamethin",
+   "status": "partial",
+   "note": "ヤンゴンからのバスは1社のみ。鉄道は古い情報。"
+  },
+  {
+   "region": "マンダレー地域",
+   "name": "ピョーベ Pyawbwe",
+   "status": "partial",
+   "note": "ヤンゴンからのバスは1社のみで不明。"
+  },
+  {
+   "region": "マンダレー地域",
+   "name": "タジー Thazi links",
+   "status": "none",
+   "note": "今回は新しい接続を追加していない。"
+  },
+  {
+   "region": "マンダレー地域",
+   "name": "タダウー Tada-U",
+   "status": "partial",
+   "note": "空港の古い記載のみ。"
+  },
+  {
+   "region": "マグウェ地域",
+   "name": "マグウェ Magway",
+   "status": "partial",
+   "note": "Mandalar Minn の路線一覧にヤンゴン〜マグウェ、マンダレー〜マグウェ。予約サイトでは2026-12-30発の便は表示なし。"
+  },
+  {
+   "region": "マグウェ地域",
+   "name": "ミンブ Minbu",
+   "status": "none",
+   "note": "場所のみ。"
+  },
+  {
+   "region": "マグウェ地域",
+   "name": "サレー Salay",
+   "status": "partial",
+   "note": "チャウッとの道路の古い記載。"
+  },
+  {
+   "region": "マグウェ地域",
+   "name": "チャウッ Chauk",
+   "status": "partial",
+   "note": "道路の古い記載のみ。"
+  },
+  {
+   "region": "マグウェ地域",
+   "name": "イェナンジャウン Yenangyaung",
+   "status": "none",
+   "note": "場所のみ。"
+  },
+  {
+   "region": "マグウェ地域",
+   "name": "タウンドウィンジー Taungdwingyi",
+   "status": "partial",
+   "note": "道路・鉄道の古い記載のみ。"
+  },
+  {
+   "region": "マグウェ地域",
+   "name": "ガンゴー Gangaw",
+   "status": "none",
+   "note": "場所のみ。パコックとの便は未確認。"
+  },
+  {
+   "region": "マグウェ地域",
+   "name": "パコック Pakokku links",
+   "status": "partial",
+   "note": "ヤンゴン〜パコックは Shwe Mandalar 1社。"
+  },
+  {
+   "region": "マグウェ地域",
+   "name": "アウンラン Aunglan",
+   "status": "partial",
+   "note": "鉄道の古い記載のみ。"
+  },
+  {
+   "region": "マグウェ地域",
+   "name": "タヤ Thayet",
+   "status": "partial",
+   "note": "船の古い記載のみ。"
+  },
+  {
+   "region": "ザガイン地域",
+   "name": "モンユワ Monywa links",
+   "status": "partial",
+   "note": "ヤンゴン〜モンユワは Shwe Mandalar 1社。"
+  },
+  {
+   "region": "ザガイン地域",
+   "name": "シュエボ Shwebo links",
+   "status": "partial",
+   "note": "イェーウー〜シュエボの古い記載のみ。"
+  },
+  {
+   "region": "ザガイン地域",
+   "name": "カンバル Kanbalu",
+   "status": "partial",
+   "note": "鉄道駅の古い記載のみ。"
+  },
+  {
+   "region": "ザガイン地域",
+   "name": "イェーウー Ye-U",
+   "status": "partial",
+   "note": "バス協会の古い記載のみ。"
+  },
+  {
+   "region": "ザガイン地域",
+   "name": "ザガイン Sagaing",
+   "status": "partial",
+   "note": "2025年4月、地震でザガイン橋が壊れ、無料の渡し船が出たという報道。今の状況は未確認。"
+  },
+  {
+   "region": "ザガイン地域",
+   "name": "カレーワ Kalewa",
+   "status": "partial",
+   "note": "モンユワ〜カレーワ道路の戦闘報道（2026年6月）。新しい便情報なし。"
+  },
+  {
+   "region": "ザガイン地域",
+   "name": "ミンギン Mingin",
+   "status": "partial",
+   "note": "道路の古い記載と戦闘報道。"
+  }
+ ],
+ "places": [
+  {
+   "id": "myingyan",
+   "ja": "ミャインジャン",
+   "my": "မြင်းခြံ",
+   "en": "Myingyan",
+   "kind": "town",
+   "region": "マンダレー地域",
+   "aliases": [
+    "Myingyan"
+   ]
+  },
+  {
+   "id": "kyaukse",
+   "ja": "チャウッセー",
+   "my": "ကျောက်ဆည်",
+   "en": "Kyaukse",
+   "kind": "town",
+   "region": "マンダレー地域",
+   "aliases": [
+    "Kyaukse"
+   ]
+  },
+  {
+   "id": "mogok",
+   "ja": "モゴック",
+   "my": "မိုးကုတ်",
+   "en": "Mogok",
+   "kind": "town",
+   "region": "マンダレー地域",
+   "aliases": [
+    "Mogok"
+   ]
+  },
+  {
+   "id": "singu",
+   "ja": "シングー",
+   "my": "စဉ့်ကူး",
+   "en": "Singu",
+   "kind": "town",
+   "region": "マンダレー地域",
+   "aliases": [
+    "Singu"
+   ]
+  },
+  {
+   "id": "madaya",
+   "ja": "マダヤ",
+   "my": "မတ္တရာ",
+   "en": "Madaya",
+   "kind": "town",
+   "region": "マンダレー地域",
+   "aliases": [
+    "Madaya"
+   ]
+  },
+  {
+   "id": "wundwin",
+   "ja": "ウンドウィン",
+   "my": "ဝမ်းတွင်း",
+   "en": "Wundwin",
+   "kind": "town",
+   "region": "マンダレー地域",
+   "aliases": [
+    "Wundwin"
+   ]
+  },
+  {
+   "id": "yamethin",
+   "ja": "ヤメティン",
+   "my": "ရမည်းသင်း",
+   "en": "Yamethin",
+   "kind": "town",
+   "region": "マンダレー地域",
+   "aliases": [
+    "Yamethin"
+   ]
+  },
+  {
+   "id": "pyawbwe",
+   "ja": "ピョーベ",
+   "my": "ပျော်ဘွယ်",
+   "en": "Pyawbwe",
+   "kind": "town",
+   "region": "マンダレー地域",
+   "aliases": [
+    "Pyawbwe"
+   ]
+  },
+  {
+   "id": "tada_u",
+   "ja": "タダウー",
+   "my": "တံတားဦး",
+   "en": "Tada-U",
+   "kind": "town",
+   "region": "マンダレー地域",
+   "aliases": [
+    "Tada-U"
+   ]
+  },
+  {
+   "id": "minbu",
+   "ja": "ミンブ",
+   "my": "မင်းဘူး",
+   "en": "Minbu",
+   "kind": "town",
+   "region": "マグウェ地域",
+   "aliases": [
+    "Minbu"
+   ]
+  },
+  {
+   "id": "salay",
+   "ja": "サレー",
+   "my": "စလေ",
+   "en": "Salay",
+   "kind": "town",
+   "region": "マグウェ地域",
+   "aliases": [
+    "Salay"
+   ]
+  },
+  {
+   "id": "chauk",
+   "ja": "チャウッ",
+   "my": "ချောက်",
+   "en": "Chauk",
+   "kind": "town",
+   "region": "マグウェ地域",
+   "aliases": [
+    "Chauk"
+   ]
+  },
+  {
+   "id": "yenangyaung",
+   "ja": "イェナンジャウン",
+   "my": "ရေနံချောင်း",
+   "en": "Yenangyaung",
+   "kind": "town",
+   "region": "マグウェ地域",
+   "aliases": [
+    "Yenangyaung"
+   ]
+  },
+  {
+   "id": "taungdwingyi",
+   "ja": "タウンドウィンジー",
+   "my": "တောင်တွင်းကြီး",
+   "en": "Taungdwingyi",
+   "kind": "town",
+   "region": "マグウェ地域",
+   "aliases": [
+    "Taungdwingyi"
+   ]
+  },
+  {
+   "id": "gangaw",
+   "ja": "ガンゴー",
+   "my": "ဂန့်ဂေါ",
+   "en": "Gangaw",
+   "kind": "town",
+   "region": "マグウェ地域",
+   "aliases": [
+    "Gangaw"
+   ]
+  },
+  {
+   "id": "aunglan",
+   "ja": "アウンラン",
+   "my": "အောင်လံ",
+   "en": "Aunglan",
+   "kind": "town",
+   "region": "マグウェ地域",
+   "aliases": [
+    "Aunglan"
+   ]
+  },
+  {
+   "id": "thayet",
+   "ja": "タヤ",
+   "my": "သရက်",
+   "en": "Thayet",
+   "kind": "town",
+   "region": "マグウェ地域",
+   "aliases": [
+    "Thayet"
+   ]
+  },
+  {
+   "id": "kanbalu",
+   "ja": "カンバル",
+   "my": "ကန့်ဘလူ",
+   "en": "Kanbalu",
+   "kind": "town",
+   "region": "ザガイン地域",
+   "aliases": [
+    "Kanbalu"
+   ]
+  },
+  {
+   "id": "ye_u",
+   "ja": "イェーウー",
+   "my": "ရေဦး",
+   "en": "Ye-U",
+   "kind": "town",
+   "region": "ザガイン地域",
+   "aliases": [
+    "Ye-U"
+   ]
+  },
+  {
+   "id": "mingin",
+   "ja": "ミンギン",
+   "my": "မင်းကင်း",
+   "en": "Mingin",
+   "kind": "town",
+   "region": "ザガイン地域",
+   "aliases": [
+    "Mingin"
+   ]
+  }
+ ],
+ "stops": [],
+ "routes": [
+  {
+   "from": "yangon",
+   "to": "kyaukse",
+   "both": true,
+   "options": [
+    {
+     "title": "高速バス（Shwe Mandalar Express）",
+     "fare": "目安 40,000〜65,000チャット（2026-12-30発の表示）",
+     "time": "表示 9時間30分〜16時間（路線全体の可能性）",
+     "departure": "ヤンゴン アウンミンガラー・ハイウェイ・バスステーション（一部便は表示なし）",
+     "notes": [
+      "2026-12-30発の検索：08:00 VIP 60,000〜65,000チャット（売り切れ）、13:30 Scania Standard 45,000〜50,000チャット（アウンミンガラー発）、18:30 Scania Standard 40,000〜45,000チャット（アウンミンガラー発）。",
+      "経路表示：Yangon-Meiktila-Kyaukse-Mandalay、および各町に停まる便。チャウッセーは途中の町。",
+      "予約サイトの表示に「Please bring your NRC」（国民登録証を持参）とある。",
+      "表示の所要時間・到着予定は路線全体（終点まで）の可能性があり、この町で降りる時刻とは限らない。途中の町での乗車時刻も、表示の出発時刻（始発地の時刻）と違う可能性がある。"
+     ],
+     "sources": [
+      "sme_yangon_kyaukse"
+     ],
+     "verification_status": "運行確認",
+     "ticket": {
+      "where_to_buy": "Shwe Mandalar Express の予約サイト、またはバス会社の窓口",
+      "how": "バス会社の予約サイトで空席を見て選べる（2026-12-29確認）。",
+      "advance_needed": null,
+      "notes": "売り切れ表示の便もある。",
+      "source": [
+       "sme_yangon_kyaukse"
+      ]
+     }
+    },
+    {
+     "title": "高速バス（Mandalar Minn Express）",
+     "fare": "目安 45,000チャット（2026-12-30発の表示）",
+     "time": "表示 9時間30分（路線全体の可能性）",
+     "departure": null,
+     "notes": [
+      "2026-12-30発の検索：08:00 と 19:00、Standard Scania、45,000チャット。経路 Yangon-Meiktila-Wundwin-Kume-Kyaukse-Sintgaing-Myitnge-Mandalay。",
+      "帰り（チャウッセー→ヤンゴン）も同じ日に表示あり。表示の出発時刻はマンダレー始発の時刻と同じなので、チャウッセーでの乗車時刻とは限らない。",
+      "表示の所要時間・到着予定は路線全体（終点まで）の可能性があり、この町で降りる時刻とは限らない。途中の町での乗車時刻も、表示の出発時刻（始発地の時刻）と違う可能性がある。"
+     ],
+     "sources": [
+      "mm_yangon_kyaukse",
+      "mm_kyaukse_yangon"
+     ],
+     "verification_status": "運行確認"
+    }
+   ]
+  },
+  {
+   "from": "mandalay",
+   "to": "kyaukse",
+   "both": true,
+   "options": [
+    {
+     "title": "鉄道（ヤンゴン〜マンダレー線）",
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [
+      "チャウッセーはヤンゴン〜マンダレー鉄道の駅で、鉄道距離でマンダレーから27マイル（ミャンマー語版ウィキペディア、日付なし）。",
+      "2026年5月の報道：ヤンゴン〜マンダレーの新しい急行（5列車・6列車）の停車駅にチャウッセーが含まれる。1等34,000チャット、アッパー48,000チャットはヤンゴン〜マンダレー全区間の料金で、チャウッセーまでの料金ではない。",
+      "マンダレー〜チャウッセーのバスについて、予約サイトでは2026-12-30発の便は表示されなかった（便がないとは限らない）。"
+     ],
+     "sources": [
+      "wiki_kyaukse",
+      "bni_rail"
+     ],
+     "verification_status": "古い情報"
+    }
+   ]
+  },
+  {
+   "from": "yangon",
+   "to": "wundwin",
+   "both": true,
+   "options": [
+    {
+     "title": "高速バス（途中下車）",
+     "fare": "目安 45,000〜50,000チャット（2026-12-30発の表示）",
+     "time": "表示 16時間（路線全体の可能性）",
+     "departure": "ヤンゴン アウンミンガラー・ハイウェイ・バスステーション",
+     "notes": [
+      "Shwe Mandalar：2026-12-30発 13:30 Scania Standard、45,000〜50,000チャット。経路に Meiktila-Wundwin-Kume-Kyaukse が含まれる。",
+      "帰り Wundwin→Yangon は 19:00、Wundwin Highway Bus Station 発と表示、45,000〜50,000チャット。",
+      "表示の所要時間・到着予定は路線全体（終点まで）の可能性があり、この町で降りる時刻とは限らない。途中の町での乗車時刻も、表示の出発時刻（始発地の時刻）と違う可能性がある。"
+     ],
+     "sources": [
+      "sme_yangon_wundwin"
+     ],
+     "verification_status": "運行確認"
+    },
+    {
+     "title": "高速バス（Mandalar Minn Express）",
+     "fare": "目安 45,000チャット（2026-12-30発の表示）",
+     "time": "表示 9時間30分（路線全体の可能性）",
+     "departure": null,
+     "notes": [
+      "2026-12-30発：08:00 と 19:00、45,000チャット。経路に Wundwin が含まれる。帰りも表示あり。",
+      "表示の所要時間・到着予定は路線全体（終点まで）の可能性があり、この町で降りる時刻とは限らない。途中の町での乗車時刻も、表示の出発時刻（始発地の時刻）と違う可能性がある。"
+     ],
+     "sources": [
+      "mm_yangon_wundwin",
+      "mm_wundwin_yangon"
+     ],
+     "verification_status": "運行確認"
+    }
+   ]
+  },
+  {
+   "from": "yangon",
+   "to": "pyawbwe",
+   "both": true,
+   "options": [
+    {
+     "title": "高速バス（Mandalar Minn Express）",
+     "fare": "目安 40,000チャット（2026-12-30発の表示）",
+     "time": "表示 9時間30分〜10時間（路線全体の可能性）",
+     "departure": null,
+     "notes": [
+      "2026-12-30発：09:00 と 19:30、Standard Higer、40,000チャット。経路 Yangon-Yamethin-Pyawbwe-Meiktila。",
+      "帰り Pyawbwe→Yangon も表示あり（経路 Meiktila-Pyawbwe-Yamethin-Yangon、40,000チャット）。",
+      "表示の所要時間・到着予定は路線全体（終点まで）の可能性があり、この町で降りる時刻とは限らない。途中の町での乗車時刻も、表示の出発時刻（始発地の時刻）と違う可能性がある。",
+      "確認できた予約サイトは Mandalar Minn 1社だけなので「不明」。"
+     ],
+     "sources": [
+      "mm_yangon_pyawbwe",
+      "mm_pyawbwe_yangon"
+     ],
+     "verification_status": "不明"
+    },
+    {
+     "title": "高速バス（Shwe Mandalar Express、タウンジー方面の便）",
+     "fare": "目安 67,000〜72,000チャット（2026-12-30発の表示）",
+     "time": "表示 9時間（路線全体の可能性）",
+     "departure": "ヤンゴン アウンミンガラー・ハイウェイ・バスステーション",
+     "notes": [
+      "2026-12-30発：19:00 VIP、売り切れ。経路 Yangon-Pyawbwe-Kalaw-Aungpan-Heho-Shwe Nyaung-Taunggyi。ピョーベで降りられるかは表示からは確定できない。",
+      "表示の所要時間・到着予定は路線全体（終点まで）の可能性があり、この町で降りる時刻とは限らない。途中の町での乗車時刻も、表示の出発時刻（始発地の時刻）と違う可能性がある。"
+     ],
+     "sources": [
+      "sme_yangon_pyawbwe"
+     ],
+     "verification_status": "不明"
+    }
+   ]
+  },
+  {
+   "from": "yangon",
+   "to": "yamethin",
+   "both": true,
+   "options": [
+    {
+     "title": "高速バス（Mandalar Minn Express）",
+     "fare": "目安 40,000チャット（2026-12-30発の表示）",
+     "time": "表示 9時間30分〜10時間（路線全体の可能性）",
+     "departure": null,
+     "notes": [
+      "2026-12-30発：09:00 と 19:30、Standard Higer、40,000チャット。経路 Yangon-Yamethin-Pyawbwe-Meiktila。",
+      "帰り Yamethin→Yangon：07:30 と 18:00、40,000チャット。表示時刻は始発（メイクテーラ）の時刻の可能性がある。",
+      "表示の所要時間・到着予定は路線全体（終点まで）の可能性があり、この町で降りる時刻とは限らない。途中の町での乗車時刻も、表示の出発時刻（始発地の時刻）と違う可能性がある。",
+      "予約サイト1社のみの確認なので「不明」。"
+     ],
+     "sources": [
+      "mm_yangon_yamethin",
+      "mm_yamethin_yangon"
+     ],
+     "verification_status": "不明"
+    },
+    {
+     "title": "鉄道（ヤンゴン〜マンダレー線）",
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [
+      "ヤメティンはヤンゴン〜マンダレー鉄道と道路の通る町（ミャンマー語版ウィキペディア、日付なし）。",
+      "2026年5月の報道：ヤンゴン〜マンダレーの新しい急行の停車駅にヤメティンが含まれる。料金は全区間のもので、ヤメティンまでの料金ではない。"
+     ],
+     "sources": [
+      "wiki_yamethin",
+      "bni_rail"
+     ],
+     "verification_status": "古い情報"
+    }
+   ]
+  },
+  {
+   "from": "yangon",
+   "to": "meiktila",
+   "both": true,
+   "flag": "correction",
+   "options": [
+    {
+     "title": "高速バス（2026-12-30発の予約サイト表示）",
+     "fare": "目安 40,000〜55,000チャット（2026-12-30発）",
+     "time": "目安 6時間30分〜（便による）",
+     "departure": "ヤンゴン アウンミンガラー・ハイウェイ・バスステーション",
+     "notes": [
+      "Shwe Mandalar：08:00 VIP 50,000〜55,000（売り切れ）、13:30 Scania 45,000〜50,000、18:30 Scania 40,000〜45,000、20:00 VIP 50,000〜55,000。表示所要 6時間30分〜9時間。",
+      "Mandalar Minn：08:00 Scania 45,000（表示6時間30分）、08:30 VIP 50,000（表示7時間30分）、ほかにヤメティン・ピョーベ経由の便 40,000チャット。",
+      "2社の予約サイトで同じ日の便が出ている。"
+     ],
+     "sources": [
+      "sme_yangon_meiktila",
+      "mm_yangon_meiktila",
+      "mm_meiktila_yangon"
+     ],
+     "verification_status": "運行確認"
+    }
+   ]
+  },
+  {
+   "from": "yangon",
+   "to": "pakokku",
+   "both": true,
+   "options": [
+    {
+     "title": "高速バス（Shwe Mandalar Express）",
+     "fare": "目安 47,000〜70,000チャット（2026-12-30発の表示）",
+     "time": "表示 11時間30分",
+     "departure": "ヤンゴン発（一部便はアウンミンガラーと表示）",
+     "notes": [
+      "2026-12-30発：07:00 VIP 65,000〜70,000（残席あり）、18:30 VIP 65,000〜70,000（売り切れ）、19:00 Scania 47,000〜52,000（売り切れ）。経路 Yangon-Kyaukpadaung-Bagan/Nyaung-U-Pakokku。",
+      "帰り Pakokku→Yangon も表示あり（Pakokku Highway Bus Station 発）。予約サイト1社のみなので「不明」。",
+      "Mandalar Minn の予約サイトでは同じ日のヤンゴン〜パコック便は表示されなかった。"
+     ],
+     "sources": [
+      "sme_yangon_pakokku",
+      "sme_pakokku_yangon"
+     ],
+     "verification_status": "不明"
+    }
+   ]
+  },
+  {
+   "from": "yangon",
+   "to": "monywa",
+   "both": true,
+   "options": [
+    {
+     "title": "高速バス（Shwe Mandalar Express）",
+     "fare": "目安 50,000〜55,000チャット（2026-12-30発の表示）",
+     "time": "表示 14時間",
+     "departure": "ヤンゴン アウンミンガラー・ハイウェイ・バスステーション",
+     "notes": [
+      "2026-12-30発：17:00 Scania Standard、50,000〜55,000チャット。経路 Yangon-Mandalay-Monywa。",
+      "帰り Monywa→Yangon：14:00、Monywa Highway Bus Station 発、50,000〜55,000チャット。予約サイト1社のみなので「不明」。"
+     ],
+     "sources": [
+      "sme_yangon_monywa",
+      "sme_monywa_yangon"
+     ],
+     "verification_status": "不明"
+    }
+   ]
+  },
+  {
+   "from": "yangon",
+   "to": "myingyan",
+   "both": false,
+   "options": [
+    {
+     "title": "高速バス（Mandalar Minn Express の路線一覧）",
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [
+      "Mandalar Minn 公式の路線一覧に「Yangon | Mahlaing | Taungtha | Myingan」がある。ミャインジャン（Myingan）へ向かう路線として載っている。",
+      "日付のある時刻・料金は確認できていない。予約サイトの行き先一覧にはミャインジャンが出てこない。"
+     ],
+     "sources": [
+      "mm_routes"
+     ],
+     "verification_status": "不明"
+    }
+   ]
+  },
+  {
+   "from": "myingyan",
+   "to": "thazi",
+   "both": true,
+   "options": [
+    {
+     "title": "鉄道（タジー〜ミャインジャン線）",
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [
+      "ミャインジャンは、メイクテーラ地区のタジーから分かれるタジー〜ミャインジャン鉄道の終点（ミャンマー語版ウィキペディア、日付なし）。",
+      "ミャインジャンからナトジーを経てパレイッ駅へ行く鉄道の記載もある。今も旅客列車が走っているか、時刻・料金は未確認。"
+     ],
+     "sources": [
+      "wiki_myingyan"
+     ],
+     "verification_status": "古い情報"
+    }
+   ]
+  },
+  {
+   "from": "mandalay",
+   "to": "mogok",
+   "both": true,
+   "options": [
+    {
+     "title": "バス",
+     "fare": "目安 1人 800,000チャット（2025年11月の報道。非常に高い時期の金額）",
+     "time": null,
+     "departure": null,
+     "notes": [
+      "2025年11月の報道：モゴックからマンダレーまでのバス料金が1人800,000チャットになっていた。それでも1日約20本のバスがモゴックを出ていたという。",
+      "当時はモゴック〜モーメイク道路からタカウン、チャニャッ村を通ってマンダレーへ向かっていた。",
+      "道路距離はマンダレーまで128マイル（ミャンマー語版ウィキペディア）。鉄道・水路・空港はない。",
+      "外務省（2026-12-24）：モーゴック地区は戒厳令が解除された地区として挙げられているが、周辺情勢は変わりやすい。"
+     ],
+     "sources": [
+      "bni_mogok",
+      "wiki_mogok",
+      "mofa"
+     ],
+     "verification_status": "古い情報",
+     "caution": "戦闘や検問の影響で、運行・料金が大きく変わることがある。出発前に現地で確認。"
+    }
+   ]
+  },
+  {
+   "from": "mandalay",
+   "to": "madaya",
+   "both": true,
+   "options": [
+    {
+     "title": "道路・鉄道",
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [
+      "マダヤからマンダレーへ鉄道が通じ、シュエタウン運河沿いに道路もある（ミャンマー語版ウィキペディア、日付なし）。バスの便・料金は未確認。",
+      "2026年1月の報道：マンダレー〜マダヤ〜シングー〜タベイッキンの道は、軍が再び支配して再開したとされている。"
+     ],
+     "sources": [
+      "wiki_madaya",
+      "eleven_singu"
+     ],
+     "verification_status": "古い情報"
+    }
+   ]
+  },
+  {
+   "from": "mandalay",
+   "to": "singu",
+   "both": true,
+   "options": [
+    {
+     "title": "道路（マダヤ経由）",
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [
+      "シングーはエーヤワディー川東岸で、昔からマンダレー〜バモーの船の小さな寄港地だった（ミャンマー語版ウィキペディア、日付なし）。",
+      "2026年1月の報道：マンダレー〜マダヤ〜シングー〜タベイッキンの道が再開したとされている。バスの料金・時刻は未確認。",
+      "外務省（2026-12-24）：スィンクー（シングー）地区は戒厳令が解除された地区として挙げられている。"
+     ],
+     "sources": [
+      "wiki_singu",
+      "eleven_singu",
+      "mofa"
+     ],
+     "verification_status": "古い情報"
+    }
+   ]
+  },
+  {
+   "from": "mandalay",
+   "to": "tada_u",
+   "both": true,
+   "options": [
+    {
+     "title": "マンダレー国際空港への道",
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [
+      "タダウーの町の近くにマンダレー国際空港がある（ミャンマー語版ウィキペディア）。",
+      "Wikivoyage：空港はマンダレー中心部から南へ約35km、タダウーにある。空港へのタクシーは約15,000チャット（2017年9月）、乗り合いバスは4,000チャットという古い記載。タダウーの町で降りる便かどうかは書かれていない。"
+     ],
+     "sources": [
+      "wiki_tada_u",
+      "wv_mandalay"
+     ],
+     "verification_status": "古い情報"
+    }
+   ]
+  },
+  {
+   "from": "magway",
+   "to": "taungdwingyi",
+   "both": true,
+   "options": [
+    {
+     "title": "道路・鉄道",
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [
+      "タウンドウィンジーから西へマグウェまで82km、南へピィまで162km、東へネピドー・ピンマナまで68kmの道路がある（ミャンマー語版ウィキペディア、日付なし）。",
+      "ピンマナ〜チャウパダウンの鉄道が町を通り、マグウェへの鉄道もある、と書かれている。バスの便・料金は未確認。"
+     ],
+     "sources": [
+      "wiki_tdg"
+     ],
+     "verification_status": "古い情報"
+    }
+   ]
+  },
+  {
+   "from": "ye_u",
+   "to": "monywa",
+   "both": true,
+   "options": [
+    {
+     "title": "バス（アウンヤダナ・バス協会）",
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [
+      "イェーウーを拠点とするアウンヤダナ（အောင်ရတနာ）バス協会が、イェーウー〜モンユワ〜マンダレー、イェーウー〜シュエボ〜マンダレー、イェーウー〜ヤンゴンなどを往復している、と書かれている（ミャンマー語版ウィキペディア、日付なし）。",
+      "キンウー〜イェーウーの短い列車もある、との記載。時刻・料金は未確認。",
+      "外務省（2026-12-24）：イェーウー地区は戒厳令が解除された地区として挙げられている。"
+     ],
+     "sources": [
+      "wiki_yeu",
+      "mofa"
+     ],
+     "verification_status": "古い情報"
+    }
+   ]
+  },
+  {
+   "from": "ye_u",
+   "to": "shwebo",
+   "both": true,
+   "options": [
+    {
+     "title": "バス（イェーウー〜シュエボ〜マンダレー）",
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [
+      "イェーウーから東へキンウー、シュエボへ道路が通じる。アウンヤダナ・バス協会のイェーウー〜シュエボ〜マンダレー便の記載がある（日付なし）。"
+     ],
+     "sources": [
+      "wiki_yeu"
+     ],
+     "verification_status": "古い情報"
+    }
+   ]
+  },
+  {
+   "from": "shwebo",
+   "to": "kanbalu",
+   "both": true,
+   "options": [
+    {
+     "title": "鉄道（ザガイン〜ミッチーナー線）",
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [
+      "カンバルはシュエボの北46マイル、ザガイン〜ミッチーナー鉄道の駅がある町（ミャンマー語版ウィキペディア、日付なし）。今の列車の時刻・料金は未確認。"
+     ],
+     "sources": [
+      "wiki_kanbalu"
+     ],
+     "verification_status": "古い情報"
+    }
+   ]
+  },
+  {
+   "from": "monywa",
+   "to": "mingin",
+   "both": true,
+   "options": [
+    {
+     "title": "道路",
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [
+      "ミンギンからモンユワ、カレーワへ通じる道路がある（ミャンマー語版ウィキペディア、日付なし）。バスの便は未確認。",
+      "2026年6月の報道：モンユワ〜ヤーチー〜カレーワ道路で戦闘があり、ミンギン郡のチャウ村付近まで軍が進んだとされている。"
+     ],
+     "sources": [
+      "wiki_mingin",
+      "bni_kalewa"
+     ],
+     "verification_status": "古い情報",
+     "caution": "モンユワ〜カレーワ方面の道路は戦闘の影響を受けることがある。"
+    }
+   ]
+  },
+  {
+   "from": "chauk",
+   "to": "salay",
+   "both": true,
+   "options": [
+    {
+     "title": "道路",
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [
+      "チャウッから南へサレー、イェナンジャウン、マグウェへ道路が通じ、北へバガン（ニャウンウー）、パコック、ミャインジャンへも道路がある（ミャンマー語版ウィキペディア、日付なし）。",
+      "チャウッの港からエーヤワディー川の港町へ行ける、との記載。バスの料金は未確認。"
+     ],
+     "sources": [
+      "wiki_chauk"
+     ],
+     "verification_status": "古い情報"
+    }
+   ]
+  }
+ ],
+ "corrections": [],
+ "common_problems": [
+  {
+   "id": "central_martial_law",
+   "title_ja": "ザガイン・マグウェ・マンダレーの一部の地区は危険レベルが高い",
+   "text_ja": "外務省の危険情報（2026年12月24日）：戒厳令が出ている55地区はレベル3「渡航は止めてください」。ザガイン地域ではカニー、ディベイン、コーリン、ピンレーブー、キンウー、ウェッレッ、パレー、インドー。マグウェ地域ではイェザジョー、パウッ、ミャイン、ソー、ティーリン。戒厳令が解除された地区として、ザガインのイェーウー・シュエボなど、マグウェのガンゴー、マンダレーのモーゴック・スィンクー（シングー）などが挙げられている。解除後も情勢は変わりやすい。",
+   "source": "mofa",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "nrc_highway_bus",
+   "title_ja": "高速バスでは国民登録証（NRC）の持参を求められる",
+   "text_ja": "Shwe Mandalar と Mandalar Minn の予約表示に、国民登録証（NRC）を持参するよう書かれている。外国人は Form C の記載もある。",
+   "source": "sme_yangon_kyaukse",
+   "date": "2026-12-29"
+  }
+ ],
+ "log": [
+  {
+   "town": "kyaukse",
+   "result": "ヤンゴン〜チャウッセーは Shwe Mandalar と Mandalar Minn の2026-12-30発の表示が両方あるので運行確認。マンダレーからのバスは予約サイトに表示なし。鉄道は古い情報。"
+  },
+  {
+   "town": "wundwin",
+   "result": "ヤンゴン〜ウンドウィンは2社の予約サイトで2026-12-30発の表示あり。運行確認。"
+  },
+  {
+   "town": "pyawbwe",
+   "result": "ヤンゴン〜ピョーベは Mandalar Minn の表示あり。Shwe Mandalar はタウンジー方面の便。Mandalar Minn 1社なので、2社目は途中下車の可否が不明。判定は Mandalar Minn を運行確認としたが、独立2件は Mandalar Minn の往路・復路のみ。"
+  },
+  {
+   "town": "yamethin",
+   "result": "ヤンゴン〜ヤメティンは Mandalar Minn のみ。不明。鉄道は古い情報。"
+  },
+  {
+   "town": "meiktila",
+   "result": "ヤンゴン〜メイクテーラは2社の予約サイトで表示あり。既存路線への補足。運行確認。"
+  },
+  {
+   "town": "myingyan",
+   "result": "Mandalar Minn の路線一覧にヤンゴン〜マライン〜タウンター〜ミャインジャン。日付なし。不明。"
+  },
+  {
+   "town": "mogok",
+   "result": "2025年11月の料金報道のみ。古い情報。"
+  },
+  {
+   "town": "madaya",
+   "result": "鉄道・道路の古い記載のみ。"
+  },
+  {
+   "town": "singu",
+   "result": "道路再開の2026年1月報道と古い記載。"
+  },
+  {
+   "town": "tada_u",
+   "result": "空港の古い記載のみ。"
+  },
+  {
+   "town": "pakokku",
+   "result": "ヤンゴン〜パコックは Shwe Mandalar のみ。不明。"
+  },
+  {
+   "town": "monywa",
+   "result": "ヤンゴン〜モンユワは Shwe Mandalar のみ。不明。"
+  },
+  {
+   "town": "taungdwingyi",
+   "result": "道路・鉄道の古い記載のみ。"
+  },
+  {
+   "town": "ye_u",
+   "result": "バス協会の古い記載のみ。"
+  },
+  {
+   "town": "kanbalu",
+   "result": "鉄道駅の古い記載のみ。"
+  },
+  {
+   "town": "mingin",
+   "result": "道路の古い記載と2026年6月の戦闘報道。"
+  },
+  {
+   "town": "chauk",
+   "result": "道路の古い記載のみ。サレーも同じ。"
+  },
+  {
+   "town": "minbu",
+   "result": "行き方の出典はまだ取れていない。"
+  },
+  {
+   "town": "yenangyaung",
+   "result": "行き方の出典はまだ取れていない。"
+  },
+  {
+   "town": "gangaw",
+   "result": "TikTokにパコック〜ガンゴーの毎日便という投稿があるが、中身は未確認。"
+  },
+  {
+   "town": "aunglan",
+   "result": "鉄道の古い記載のみ。"
+  },
+  {
+   "town": "thayet",
+   "result": "船の古い記載のみ。"
+  },
+  {
+   "town": "x",
+   "result": "X検索：ミャンマーの路線情報として使える投稿は見つからなかった。マグウェ発ヤンゴン行きバスに関する逮捕の投稿はあったが、料金・時刻ではない。"
+  }
+ ]
+}
