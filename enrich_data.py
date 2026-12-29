@@ -141,3 +141,8 @@ for r in d["routes"]:
 # 追加調査データがあれば続けて統合する
 if __name__ == "__main__" and os.path.exists(os.path.join(BASE, "data", "research", "routes_new.json")):
     subprocess.run([sys.executable, os.path.join(BASE, "merge_research.py")], check=True)
+
+# 第16弾：ヤンゴン→バガン直通列車の運休解除と、払い戻しの注記。統合のあとに当てる。
+_apply16 = os.path.join(BASE, "data", "research", "round16", "apply_round16.py")
+if __name__ == "__main__" and os.path.exists(_apply16):
+    subprocess.run([sys.executable, _apply16], check=True)
