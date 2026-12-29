@@ -1,5 +1,24 @@
 # 次回ここから再開（2026-12-29 日本時間）
 
+第17弾（郡の町追加その2）まで作業。
+現在、場所206か所・路線280本・行き方400件。
+運行確認の行き方は41件のまま。運休・危険は36件のまま。ヤンゴン→バガン直通列車は運行確認のまま。
+ホームページ（GitHub Pages、ストアではありません）：https://tmmygu40-dot.github.io/myanmar-route/
+
+## 第17弾で済んだこと
+- 新しい町14か所。
+- 行き方あり（不明）：イエダシェ、パウン（列車）、クンヘン、モンピン、モンヤイ、モンパヤク、セイッピュー。
+- 便は見つからず、出典のある近い町のヒントだけ：チョンピョー、ブダリン、カンジダウ、レメッナー、イェーチー、ミャウン、レグー。
+- 30〜40か所には届いていない。MMBusTicketで便なし、または行き先として使えない町が多い。429になった検索は次の回に回す。
+- 既存の不明を運行確認に上げる2つ目の出典は、今回は足していない。
+
+## 次に調べる町
+Kyaikmaraw、Yinmabin、Monyo、Kawa、Thanatpin、Nganzun、Thabeikkyin、Sinbaungwe、Htantabin、Pandaung、Tanintharyi、Kyunsu、Ywangan、Hsihseng、Thabaung、Tabayin、Kale、Kyethi、Salingyi、Thayetchaung、Yebyu、Ngape、Mindon。
+Kyonpyaw と Kyaikmaraw は MMBusTicket で BAD_REQUEST。
+
+
+# 次回ここから再開（2026-12-29 日本時間）
+
 第16弾（郡の町を追加）まで作業。
 現在、場所192か所・路線273本・行き方393件。
 運行確認の行き方は40件から41件。運行確認がある路線は34本のまま（バガン路線には、もともと運行確認のバスがあるため）。

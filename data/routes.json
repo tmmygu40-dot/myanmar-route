@@ -2782,6 +2782,225 @@
    "lng": 95.0367,
    "coord_source": "OpenStreetMap Overpass: node 4819426966 「အထက်မင်းလှ」",
    "coord_checked": "2026-12-29"
+  },
+  {
+   "id": "yedashe",
+   "ja": "イエダシェ",
+   "my": "ရေတာရှည်",
+   "en": "Yedashe",
+   "kind": "town",
+   "region": "バゴー地域",
+   "aliases": [
+    "Yedashe"
+   ],
+   "lat": 19.156925,
+   "lng": 96.342339,
+   "coord_source": "OpenStreetMap Nominatim: node 4828224414 「ရေတာရှည်」",
+   "coord_checked": "2026-12-29"
+  },
+  {
+   "id": "paung",
+   "ja": "パウン",
+   "my": "ပေါင်",
+   "en": "Paung",
+   "kind": "town",
+   "region": "モン州",
+   "aliases": [
+    "Paung"
+   ],
+   "lat": 16.6192913,
+   "lng": 97.45625,
+   "coord_source": "OpenStreetMap Nominatim: node 5065154859 「ပေါင်」",
+   "coord_checked": "2026-12-29"
+  },
+  {
+   "id": "kunhing",
+   "ja": "クンヘン",
+   "my": "ကွန်ဟိန်း",
+   "en": "Kunhing",
+   "kind": "town",
+   "region": "シャン州",
+   "aliases": [
+    "Kunhing"
+   ],
+   "lat": 21.3046935,
+   "lng": 98.4283692,
+   "coord_source": "OpenStreetMap Nominatim: node 2149922677 「ကွန်ဟိန်း」",
+   "coord_checked": "2026-12-29"
+  },
+  {
+   "id": "mongping",
+   "ja": "モンピン",
+   "my": "မိုင်းပြင်း",
+   "en": "Mong Ping",
+   "kind": "town",
+   "region": "シャン州",
+   "aliases": [
+    "Mong Ping",
+    "Mongping"
+   ],
+   "lat": 21.350414,
+   "lng": 99.0225863,
+   "coord_source": "OpenStreetMap Overpass: node 4799156885 「မိုင်းပြင်း」",
+   "coord_checked": "2026-12-29"
+  },
+  {
+   "id": "mongyai",
+   "ja": "モンヤイ",
+   "my": "မိုင်းရယ်",
+   "en": "Mongyai",
+   "kind": "town",
+   "region": "シャン州",
+   "aliases": [
+    "Mongyai"
+   ],
+   "lat": 22.4267906,
+   "lng": 98.0390793,
+   "coord_source": "OpenStreetMap Nominatim: node 4799584054 「မိုင်းရယ်」",
+   "coord_checked": "2026-12-29"
+  },
+  {
+   "id": "monghpayak",
+   "ja": "モンパヤク",
+   "my": "မိုင်းဖြတ်",
+   "en": "Mong Hpayak",
+   "kind": "town",
+   "region": "シャン州",
+   "aliases": [
+    "Mong Hpayak",
+    "Monghpyak"
+   ],
+   "lat": 20.8785968,
+   "lng": 99.9226581,
+   "coord_source": "OpenStreetMap Nominatim: node 1219279080 「မိုင်းဖြတ်」",
+   "coord_checked": "2026-12-29"
+  },
+  {
+   "id": "seikphyu",
+   "ja": "セイッピュー",
+   "my": "ဆိပ်ဖြူ",
+   "en": "Seikphyu",
+   "kind": "town",
+   "region": "マグウェ地域",
+   "aliases": [
+    "Seikphyu"
+   ],
+   "lat": 20.9069916,
+   "lng": 94.7895505,
+   "coord_source": "OpenStreetMap Nominatim: node 4818592850 「ဆိပ်ဖြူ」",
+   "coord_checked": "2026-12-29"
+  },
+  {
+   "id": "kyonpyaw",
+   "ja": "チョンピョー",
+   "my": "ကျုံပျော်",
+   "en": "Kyonpyaw",
+   "kind": "town",
+   "region": "エーヤワディ地域",
+   "aliases": [
+    "Kyonpyaw"
+   ],
+   "lat": 17.302549,
+   "lng": 95.193531,
+   "coord_source": "OpenStreetMap Nominatim: node 2569928856 「Kyonpyaw」",
+   "coord_checked": "2026-12-29",
+   "caution": "行き方の便は、MMBusTicketでは見つかりませんでした（町名が行き先一覧になく、検索はエラー）。Wikipedia「Kyonpyaw Township」は、ヤンゴン〜パテイン道路ができる前は、ダカ川がヤンゴンからの主な行き方だったと書いています。今の道路便の料金と時間は未確認です。近い大きな町はパテイン方面です。"
+  },
+  {
+   "id": "budalin",
+   "ja": "ブダリン",
+   "my": "ဘုတလင်",
+   "en": "Budalin",
+   "kind": "town",
+   "region": "ザガイン地域",
+   "aliases": [
+    "Budalin"
+   ],
+   "lat": 22.3871145,
+   "lng": 95.1436405,
+   "coord_source": "OpenStreetMap Overpass: node 487047261 「ဘုတလင်」",
+   "coord_checked": "2026-12-29",
+   "caution": "ヤンゴンおよびマンダレー、モンユワからのMMBusTicket（2026-12-30発）では便が見つかりませんでした。Wikipedia「Budalin Township」は、ブダリンの町がモンユワ、タバイン、キンウー、イェウーと道路と鉄道でつながっていると書いています。近い大きな町はモンユワです。料金と時間は未確認です。"
+  },
+  {
+   "id": "kangyidaunt",
+   "ja": "カンジダウ",
+   "my": "ကန်ကြီးတောင့်",
+   "en": "Kangyidaunt",
+   "kind": "town",
+   "region": "エーヤワディ地域",
+   "aliases": [
+    "Kangyidaunt"
+   ],
+   "lat": 16.9339085,
+   "lng": 94.897229,
+   "coord_source": "OpenStreetMap Nominatim: node 4342152469 「ကန်ကြီးတောင့်မြို့」",
+   "coord_checked": "2026-12-29",
+   "caution": "MMBusTicketのヤンゴン→カンジダウは、町名が行き先として使えず検索エラーでした。Wikipedia「Kangyidaunt Township」は、ヤンゴンからパテインへ向かう道路がこの郡を通ると書いています。近い大きな町はパテインです。料金と時間は未確認です。"
+  },
+  {
+   "id": "lemyethna",
+   "ja": "レメッナー",
+   "my": "လေးမျက်နှာ",
+   "en": "Lemyethna",
+   "kind": "town",
+   "region": "エーヤワディ地域",
+   "aliases": [
+    "Lemyethna"
+   ],
+   "lat": 17.600007,
+   "lng": 95.1773645,
+   "coord_source": "OpenStreetMap Overpass: node 12989812810 「လေးမျက်နှာ」",
+   "coord_checked": "2026-12-29",
+   "caution": "直行便は見つかっていません。Wikipedia「Lemyethna Township」は、米などが水路と道路でヒンタダ、パテイン、ヤンゴン方面へ運ばれると書いています。近い大きな町はヒンタダまたはパテインです。料金と時間は未確認です。"
+  },
+  {
+   "id": "yekyi",
+   "ja": "イェーチー",
+   "my": "ရေကြည်",
+   "en": "Yekyi",
+   "kind": "town",
+   "region": "エーヤワディ地域",
+   "aliases": [
+    "Yekyi"
+   ],
+   "lat": 17.3422261,
+   "lng": 95.1133498,
+   "coord_source": "OpenStreetMap Overpass: node 7194931739 「ရေကြည်မြို့」",
+   "coord_checked": "2026-12-29",
+   "caution": "直行便は見つかっていません。Wikipedia「Yekyi Township」は、グワ〜ガティンジャン道路がこの郡を通ると書いています。近い大きな町の目安はガティンジャン方面です。料金と時間は未確認です。"
+  },
+  {
+   "id": "myaung",
+   "ja": "ミャウン",
+   "my": "မြောင်",
+   "en": "Myaung",
+   "kind": "town",
+   "region": "ザガイン地域",
+   "aliases": [
+    "Myaung"
+   ],
+   "lat": 21.8318746,
+   "lng": 95.4224842,
+   "coord_source": "OpenStreetMap Nominatim: node 4813671431 「မြောင်」",
+   "coord_checked": "2026-12-29",
+   "caution": "直行便は見つかっていません。Wikipedia「Myaung Township」は、モンユワ〜マンダレー道路から分かれるミャウン〜パインマー道路で行けると書いています。近い大きな町はモンユワ方面です。料金と時間は未確認です。"
+  },
+  {
+   "id": "hlegu",
+   "ja": "レグー",
+   "my": "လှည်းကူး",
+   "en": "Hlegu",
+   "kind": "town",
+   "region": "ヤンゴン地域",
+   "aliases": [
+    "Hlegu"
+   ],
+   "lat": 17.0946935,
+   "lng": 96.219853,
+   "coord_source": "OpenStreetMap Nominatim: node 13461544395 「လှည်းကူးမြို့」",
+   "coord_checked": "2026-12-29",
+   "caution": "MMBusTicketのヤンゴン→レグー（2026-12-30発）では便が見つかりませんでした。同じ日のヤンゴン→シンガインの掲載経路には、Yangon-Hlegu-Inn Ta Kaw-Bago とレグーが入っています。レグーで降りられるか、料金は未確認です。近い大きな町はヤンゴンです。"
   }
  ],
  "routes": [
@@ -32925,6 +33144,431 @@
       "stop_dagon_ayar"
      ],
      "boarding_stops": []
+    }
+   ]
+  },
+  {
+   "from": "yangon",
+   "to": "yedashe",
+   "both": false,
+   "flag": "new",
+   "options": [
+    {
+     "title": "高速バス（MMBusTicketの掲載）",
+     "steps": [
+      {
+       "from": "ヤンゴン",
+       "to": "イエダシェ",
+       "mode": "バス",
+       "fare": "33,000チャット",
+       "time": "約6時間30分〜8時間（長い便は約16〜20時間30分）",
+       "depart": "ヤンゴン（乗り場は便による）"
+      }
+     ],
+     "fare": "33,000チャット",
+     "time": "約6時間30分〜8時間（長い便は約16〜20時間30分）",
+     "departure": "ヤンゴン（乗り場は便による）",
+     "notes": [
+      "2026-12-30発のMMBusTicket掲載は5便。08:00発は約8時間、09:00発と10:30発は約6時間30分、13:00発は約16時間、17:00発は約20時間30分。料金は33,000チャット。経路はタウンングー、イエダシェ方面です。",
+      "会社：Shwe Kyun Thit Express。",
+      "料金・時間は目安です。確認日 2026-12-29。掲載は1つの予約サイトだけなので、運行確認にはしていません。"
+     ],
+     "sources": [
+      {
+       "name": "MMBusTicket「Yangon→Yedashe」（2026-12-30発の予約掲載）",
+       "url": "https://www.mmbusticket.com/main/tripResultsFragment?sourceId=Yangon&destId=Yedashe&date=2026-12-30&numSeats=1&isForeigner=false&vehicleType=express",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "不明",
+     "flag": "new",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [],
+      "source": []
+     },
+     "verification_evidence": [
+      {
+       "name": "MMBusTicket「Yangon→Yedashe」（2026-12-30発の予約掲載）",
+       "url": "https://www.mmbusticket.com/main/tripResultsFragment?sourceId=Yangon&destId=Yedashe&date=2026-12-30&numSeats=1&isForeigner=false&vehicleType=express"
+      }
+     ],
+     "stops": [],
+     "boarding_stops": []
+    }
+   ]
+  },
+  {
+   "from": "yangon",
+   "to": "kunhing",
+   "both": false,
+   "flag": "new",
+   "options": [
+    {
+     "title": "高速バス（MMBusTicketの掲載）",
+     "steps": [
+      {
+       "from": "ヤンゴン",
+       "to": "クンヘン",
+       "mode": "バス",
+       "fare": "115,000〜160,000チャット",
+       "time": "約48〜52時間",
+       "depart": "ヤンゴン（乗り場は便による）"
+      }
+     ],
+     "fare": "115,000〜160,000チャット",
+     "time": "約48〜52時間",
+     "departure": "ヤンゴン（乗り場は便による）",
+     "notes": [
+      "2026-12-30発のMMBusTicket掲載は3便。10:00発と11:00発。料金は115,000〜160,000チャット、約48〜52時間。経路はロイレム、ナンサン、クンヘン方面です。",
+      "会社：GI Express、High Class、Myat Mandalar Tun Express。",
+      "料金・時間は目安です。確認日 2026-12-29。掲載は1つの予約サイトだけなので、運行確認にはしていません。"
+     ],
+     "sources": [
+      {
+       "name": "MMBusTicket「Yangon→Kunhing」（2026-12-30発の予約掲載）",
+       "url": "https://www.mmbusticket.com/main/tripResultsFragment?sourceId=Yangon&destId=Kunhing&date=2026-12-30&numSeats=1&isForeigner=false&vehicleType=express",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "不明",
+     "flag": "new",
+     "caution": "掲載に、国民登録証の種類を確認してから買う、旅行制限があるので事前に問い合わせる、という表示があります。出発前に会社へ確認してください。",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [],
+      "source": []
+     },
+     "verification_evidence": [
+      {
+       "name": "MMBusTicket「Yangon→Kunhing」（2026-12-30発の予約掲載）",
+       "url": "https://www.mmbusticket.com/main/tripResultsFragment?sourceId=Yangon&destId=Kunhing&date=2026-12-30&numSeats=1&isForeigner=false&vehicleType=express"
+      }
+     ],
+     "stops": [],
+     "boarding_stops": []
+    }
+   ]
+  },
+  {
+   "from": "yangon",
+   "to": "mongping",
+   "both": false,
+   "flag": "new",
+   "options": [
+    {
+     "title": "高速バス（MMBusTicketの掲載）",
+     "steps": [
+      {
+       "from": "ヤンゴン",
+       "to": "モンピン",
+       "mode": "バス",
+       "fare": "190,000チャット",
+       "time": "約52時間",
+       "depart": "ヤンゴン（乗り場は便による）"
+      }
+     ],
+     "fare": "190,000チャット",
+     "time": "約52時間",
+     "departure": "ヤンゴン（乗り場は便による）",
+     "notes": [
+      "2026-12-30発のMMBusTicket掲載は1便。10:00発、190,000チャット、約52時間。経路はロイレム、クンヘン、モンピン、ケンタン方面です。",
+      "会社：High Class。",
+      "料金・時間は目安です。確認日 2026-12-29。掲載は1つの予約サイトだけなので、運行確認にはしていません。"
+     ],
+     "sources": [
+      {
+       "name": "MMBusTicket「Yangon→Mongping」（2026-12-30発の予約掲載）",
+       "url": "https://www.mmbusticket.com/main/tripResultsFragment?sourceId=Yangon&destId=Mongping&date=2026-12-30&numSeats=1&isForeigner=false&vehicleType=express",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "不明",
+     "flag": "new",
+     "caution": "掲載に、国民登録証の種類を確認してから買う、という表示があります。出発前に会社へ確認してください。",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [],
+      "source": []
+     },
+     "verification_evidence": [
+      {
+       "name": "MMBusTicket「Yangon→Mongping」（2026-12-30発の予約掲載）",
+       "url": "https://www.mmbusticket.com/main/tripResultsFragment?sourceId=Yangon&destId=Mongping&date=2026-12-30&numSeats=1&isForeigner=false&vehicleType=express"
+      }
+     ],
+     "stops": [],
+     "boarding_stops": []
+    }
+   ]
+  },
+  {
+   "from": "yangon",
+   "to": "mongyai",
+   "both": false,
+   "flag": "new",
+   "options": [
+    {
+     "title": "高速バス（MMBusTicketの掲載）",
+     "steps": [
+      {
+       "from": "ヤンゴン",
+       "to": "モンヤイ",
+       "mode": "バス",
+       "fare": "200,000チャット",
+       "time": "約22時間",
+       "depart": "ヤンゴン（乗り場は便による）"
+      }
+     ],
+     "fare": "200,000チャット",
+     "time": "約22時間",
+     "departure": "ヤンゴン（乗り場は便による）",
+     "notes": [
+      "2026-12-30発のMMBusTicket掲載は1便。17:00発、200,000チャット、約22時間。経路はナウンチョー、チャウメ、シーポー、モンヤイ、ラシオ方面です。外国人不可の表示があります。",
+      "会社：Ayeyarwaddy。",
+      "料金・時間は目安です。確認日 2026-12-29。掲載は1つの予約サイトだけなので、運行確認にはしていません。"
+     ],
+     "sources": [
+      {
+       "name": "MMBusTicket「Yangon→Mongyai」（2026-12-30発の予約掲載）",
+       "url": "https://www.mmbusticket.com/main/tripResultsFragment?sourceId=Yangon&destId=Mongyai&date=2026-12-30&numSeats=1&isForeigner=false&vehicleType=express",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "不明",
+     "flag": "new",
+     "caution": "経路はチャウメ、シーポー方面を通ります。このあたりは情勢が変わりやすいので、出発前に道路の状況を確認してください。",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [],
+      "source": []
+     },
+     "verification_evidence": [
+      {
+       "name": "MMBusTicket「Yangon→Mongyai」（2026-12-30発の予約掲載）",
+       "url": "https://www.mmbusticket.com/main/tripResultsFragment?sourceId=Yangon&destId=Mongyai&date=2026-12-30&numSeats=1&isForeigner=false&vehicleType=express"
+      }
+     ],
+     "stops": [],
+     "boarding_stops": []
+    }
+   ]
+  },
+  {
+   "from": "yangon",
+   "to": "monghpayak",
+   "both": false,
+   "flag": "new",
+   "options": [
+    {
+     "title": "高速バス（MMBusTicketの掲載）",
+     "steps": [
+      {
+       "from": "ヤンゴン",
+       "to": "モンパヤク",
+       "mode": "バス",
+       "fare": "175,000〜200,000チャット",
+       "time": "約48〜52時間",
+       "depart": "ヤンゴン（乗り場は便による）"
+      }
+     ],
+     "fare": "175,000〜200,000チャット",
+     "time": "約48〜52時間",
+     "departure": "ヤンゴン（乗り場は便による）",
+     "notes": [
+      "2026-12-30発のMMBusTicket掲載は3便。10:00発と11:00発。料金は175,000〜200,000チャット、約48〜52時間。経路はクンヘン、モンピン、ケンタン、モンパヤク、タチレク方面です。",
+      "会社：GI Express、High Class、Myat Mandalar Tun Express。",
+      "料金・時間は目安です。確認日 2026-12-29。掲載は1つの予約サイトだけなので、運行確認にはしていません。"
+     ],
+     "sources": [
+      {
+       "name": "MMBusTicket「Yangon→Monghpyak」（2026-12-30発の予約掲載）",
+       "url": "https://www.mmbusticket.com/main/tripResultsFragment?sourceId=Yangon&destId=Monghpyak&date=2026-12-30&numSeats=1&isForeigner=false&vehicleType=express",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "不明",
+     "flag": "new",
+     "caution": "掲載に、国民登録証の種類を確認してから買う、という表示があります。出発前に会社へ確認してください。",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [],
+      "source": []
+     },
+     "verification_evidence": [
+      {
+       "name": "MMBusTicket「Yangon→Monghpyak」（2026-12-30発の予約掲載）",
+       "url": "https://www.mmbusticket.com/main/tripResultsFragment?sourceId=Yangon&destId=Monghpyak&date=2026-12-30&numSeats=1&isForeigner=false&vehicleType=express"
+      }
+     ],
+     "stops": [],
+     "boarding_stops": []
+    }
+   ]
+  },
+  {
+   "from": "yangon",
+   "to": "seikphyu",
+   "both": false,
+   "flag": "new",
+   "options": [
+    {
+     "title": "高速バス（MMBusTicketの掲載）",
+     "steps": [
+      {
+       "from": "ヤンゴン",
+       "to": "セイッピュー",
+       "mode": "バス",
+       "fare": "40,000チャット",
+       "time": "約11〜14時間",
+       "depart": "ヤンゴン（乗り場は便による）"
+      }
+     ],
+     "fare": "40,000チャット",
+     "time": "約11〜14時間",
+     "departure": "ヤンゴン（乗り場は便による）",
+     "notes": [
+      "2026-12-30発のMMBusTicket掲載は2便。17:00発は約11時間、18:00発は約14時間。料金は40,000チャット。経路はチャウッパンダウン、チョーク、セイッピュー方面です。",
+      "会社：Ngwe Taunggyi、Wai Phyo Aung Express。",
+      "料金・時間は目安です。確認日 2026-12-29。掲載は1つの予約サイトだけなので、運行確認にはしていません。"
+     ],
+     "sources": [
+      {
+       "name": "MMBusTicket「Yangon→Seikphyu」（2026-12-30発の予約掲載）",
+       "url": "https://www.mmbusticket.com/main/tripResultsFragment?sourceId=Yangon&destId=Seikphyu&date=2026-12-30&numSeats=1&isForeigner=false&vehicleType=express",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "不明",
+     "flag": "new",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [],
+      "source": []
+     },
+     "verification_evidence": [
+      {
+       "name": "MMBusTicket「Yangon→Seikphyu」（2026-12-30発の予約掲載）",
+       "url": "https://www.mmbusticket.com/main/tripResultsFragment?sourceId=Yangon&destId=Seikphyu&date=2026-12-30&numSeats=1&isForeigner=false&vehicleType=express"
+      }
+     ],
+     "stops": [],
+     "boarding_stops": []
+    }
+   ]
+  },
+  {
+   "from": "yangon",
+   "to": "paung",
+   "both": false,
+   "flag": "new",
+   "options": [
+    {
+     "title": "列車（公式時刻表）",
+     "steps": [
+      {
+       "from": "ヤンゴン",
+       "to": "パウン",
+       "mode": "列車",
+       "fare": "81列車 オーディナリー 7,000／アッパー 11,000〜12,000チャット",
+       "time": "81列車は約6時間59分。83列車は約5時間10分",
+       "depart": "ヤンゴン中央駅"
+      }
+     ],
+     "fare": "81列車 オーディナリー 7,000／アッパー 11,000〜12,000チャット",
+     "time": "81列車は約6時間59分。83列車は約5時間10分",
+     "departure": "ヤンゴン中央駅",
+     "notes": [
+      "公式時刻表（2026-12-29更新）：81列車 ヤンゴン07:30発、パウン（ပေါင်）14:29着。83列車 05:00発、10:10着。",
+      "公式運賃表：ヤンゴン→パウン 81列車 オーディナリー 7,000チャット、アッパー 11,000または12,000チャット。83列車 ファースト 14,000／アッパー 20,000チャット。",
+      "公式時刻表と公式運賃表は同じミャンマー鉄道の情報です。1つの発行元なので、運行確認にはしていません。",
+      "外国人には安全上の理由で列車の切符を売っていないとの報告があります（Seat61）。買う前に駅で確認してください。",
+      "料金・時間は目安です。"
+     ],
+     "sources": [
+      {
+       "name": "Myanma Railways 公式 列車時刻表（2026-12-29更新）",
+       "url": "https://www.railways.gov.mm/train-schedule?section=ygn-mlm&view=grid&lang=en",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "Myanma Railways 公式 旅客運賃表",
+       "url": "https://www.railways.gov.mm/fares?lang=en",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "不明",
+     "flag": "new",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [
+       "外国人には安全上の理由で列車の切符を売っていないとの報告があります（Seat61）。買う前に確認してください。"
+      ],
+      "source": []
+     },
+     "verification_evidence": [
+      {
+       "name": "Myanma Railways 公式 列車時刻表（2026-12-29更新）",
+       "url": "https://www.railways.gov.mm/train-schedule?section=ygn-mlm&view=grid&lang=en"
+      },
+      {
+       "name": "Myanma Railways 公式 旅客運賃表",
+       "url": "https://www.railways.gov.mm/fares?lang=en"
+      },
+      {
+       "name": "The Man in Seat 61「Train travel in Myanmar」（2024年1月8日以降更新なし。2026年の注意書きあり）",
+       "url": "https://www.seat61.com/Burma.htm"
+      }
+     ],
+     "stops": [],
+     "boarding_stops": [],
+     "foreigner_note": {
+      "text": "外国人には安全上の理由で列車の切符を売っていないとの報告があります（Seat61）。買う前に確認してください。",
+      "sources": [
+       {
+        "name": "The Man in Seat 61「Train travel in Myanmar」（2024年1月8日以降更新なし。2026年の注意書きあり）",
+        "url": "https://www.seat61.com/Burma.htm"
+       }
+      ],
+      "verification_status": "不明",
+      "checked": "2026-12-29"
+     }
     }
    ]
   }
