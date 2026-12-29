@@ -1,0 +1,784 @@
+{
+  "meta": {
+    "title": "ミャンマー路線 追加調査データ 第10弾（北部とシャン）",
+    "checked": "2026-12-29",
+    "note": "料金・時間はすべて目安。既存の運休・危険の表示は解除しない。",
+    "preserve_direction": true
+  },
+  "places": [
+    {
+      "id": "mohnyin",
+      "ja": "モーニン",
+      "my": "မိုးညှင်း",
+      "en": "Mohnyin",
+      "kind": "town",
+      "region": "カチン州",
+      "aliases": [
+        "Mohnyin"
+      ],
+      "lat": 24.779057,
+      "lng": 96.373198,
+      "coord_source": "OpenStreetMap Nominatim: node 4810849419 「မိုးညှင်းမြို့」"
+    },
+    {
+      "id": "namhsan",
+      "ja": "ナムサン",
+      "my": "နမ့်ဆန်",
+      "en": "Namhsan",
+      "kind": "town",
+      "region": "シャン州",
+      "aliases": [
+        "Namhsan",
+        "Nam Hsan"
+      ],
+      "lat": 22.9637241,
+      "lng": 97.1611404,
+      "coord_source": "OpenStreetMap Nominatim: node 2078577099 「နမ့်ဆန်」"
+    },
+    {
+      "id": "namtu",
+      "ja": "ナムトゥ",
+      "my": "နမ္မတူ",
+      "en": "Namtu",
+      "kind": "town",
+      "region": "シャン州",
+      "aliases": [
+        "Namtu"
+      ],
+      "lat": 23.0968111,
+      "lng": 97.3975962,
+      "coord_source": "OpenStreetMap Nominatim: node 1670179703 「နမ္မတူ」"
+    },
+    {
+      "id": "muse",
+      "ja": "ムセ",
+      "my": "မူဆယ်",
+      "en": "Muse",
+      "kind": "town",
+      "region": "シャン州",
+      "aliases": [
+        "Muse",
+        "ミューズ"
+      ],
+      "lat": 23.9978074,
+      "lng": 97.9012716,
+      "coord_source": "OpenStreetMap Nominatim: node 1542638342 「မူဆယ်」"
+    },
+    {
+      "id": "kutkai",
+      "ja": "クッカイ",
+      "my": "ကွတ်ခိုင်",
+      "en": "Kutkai",
+      "kind": "town",
+      "region": "シャン州",
+      "aliases": [
+        "Kutkai"
+      ],
+      "lat": 23.4576299,
+      "lng": 97.931597,
+      "coord_source": "OpenStreetMap Nominatim: relation 20378821 「ကွတ်ခိုင်မြို့」（町の区域）"
+    },
+    {
+      "id": "nawnghkio",
+      "ja": "ナウンチョー",
+      "my": "နောင်ချို",
+      "en": "Nawnghkio",
+      "kind": "town",
+      "region": "シャン州",
+      "aliases": [
+        "Nawnghkio",
+        "Naungcho"
+      ],
+      "lat": 22.332277,
+      "lng": 96.801856,
+      "coord_source": "OpenStreetMap Nominatim: node 4167628764 「နောင်ချို」"
+    },
+    {
+      "id": "mongla",
+      "ja": "モンラー",
+      "my": "မိုင်းလား",
+      "en": "Mongla",
+      "kind": "town",
+      "region": "シャン州",
+      "aliases": [
+        "Mongla",
+        "Mong La"
+      ],
+      "lat": 21.6762344,
+      "lng": 100.0222807,
+      "coord_source": "OpenStreetMap Nominatim: node 2121413974 「မိုင်းလား」"
+    },
+    {
+      "id": "monghsat",
+      "ja": "モンサッ",
+      "my": "မိုင်းဆတ်",
+      "en": "Mong Hsat",
+      "kind": "town",
+      "region": "シャン州",
+      "aliases": [
+        "Mong Hsat",
+        "Monghsat"
+      ],
+      "lat": 20.5061211,
+      "lng": 99.2507246,
+      "coord_source": "OpenStreetMap Nominatim: node 4799135499 「မိုင်းဆတ်」"
+    },
+    {
+      "id": "indaw",
+      "ja": "インドー",
+      "my": "အင်းတော်",
+      "en": "Indaw",
+      "kind": "town",
+      "region": "ザガイン地域",
+      "aliases": [
+        "Indaw"
+      ],
+      "lat": 24.2226633,
+      "lng": 96.1411781,
+      "coord_source": "OpenStreetMap Nominatim: node 4813559032 「အင်းတော်」"
+    },
+    {
+      "id": "kawlin",
+      "ja": "コーリン",
+      "my": "ကောလင်း",
+      "en": "Kawlin",
+      "kind": "town",
+      "region": "ザガイン地域",
+      "aliases": [
+        "Kawlin"
+      ],
+      "lat": 23.7939666,
+      "lng": 95.6776956,
+      "coord_source": "OpenStreetMap Nominatim: node 4352851798 「ကောလင်းမြို့」"
+    },
+    {
+      "id": "wuntho",
+      "ja": "ウントー",
+      "my": "ဝန်းသို",
+      "en": "Wuntho",
+      "kind": "town",
+      "region": "ザガイン地域",
+      "aliases": [
+        "Wuntho"
+      ],
+      "lat": 23.8989024,
+      "lng": 95.6855946,
+      "coord_source": "OpenStreetMap Nominatim: node 4352851800 「ဝန်းသို」"
+    }
+  ],
+  "stops": [],
+  "routes": [
+    {
+      "from": "yangon",
+      "to": "lashio",
+      "both": false,
+      "flag": "new",
+      "options": [
+        {
+          "title": "高速バス（MMBusTicketとShwe Mandalarの掲載）",
+          "steps": [
+            {
+              "from": "ヤンゴン",
+              "to": "ラシオ",
+              "mode": "バス",
+              "fare": "130,000〜180,000チャット",
+              "time": "約21〜24時間",
+              "depart": "乗り場は便による"
+            }
+          ],
+          "fare": "130,000〜180,000チャット",
+          "time": "約21〜24時間",
+          "departure": "乗り場は便による",
+          "notes": [
+            "2026-12-30発のMMBusTicket掲載は8便。例：16:00 Tatlan Express 130,000チャット、約21時間。17:00 Shwe Mandalar Express VIP 160,000チャット、約21時間。経路はピンウールィン、ナウンチョー、チャウメ、シーポー方面。",
+            "同じ日のShwe Mandalar Express公式予約にも、17:00発、160,000チャット、ヤンゴン〜ナウンチョー〜チャウメ〜シーポー〜ナウンモン〜ラシオの便が出ています。",
+            "多くの便に「Foreigner Not Allowed（外国人不可）」や国民登録証（NRC）の表示があります。便ごとに確認してください。",
+            "シャン州北部は情勢が不安定です。外務省の危険情報（2026年12月24日）では、ラショー、ムセ、チャウメー、ティボーの各地区は戒厳令が解除されていますが、ナムトゥ、クッカイ、ナムサンなど一部地区はレベル3（渡航中止勧告）です。"
+          ],
+          "caution": "多くの便に「Foreigner Not Allowed（外国人不可）」や国民登録証（NRC）の表示があります。便ごとに確認してください。 シャン州北部は情勢が不安定です。外務省の危険情報（2026年12月24日）では、ラショー、ムセ、チャウメー、ティボーの各地区は戒厳令が解除されていますが、ナムトゥ、クッカイ、ナムサンなど一部地区はレベル3（渡航中止勧告）です。",
+          "sources": [
+            {
+              "name": "MMBusTicket「Yangon→Lashio」（2026-12-30発の予約掲載）",
+              "url": "https://www.mmbusticket.com/main/search?sourceId=Yangon&destinationId=Lashio&departureDate=2026-12-30&numberOfSeats=1&isForeigner=false&searchType=express",
+              "checked": "2026-12-29",
+              "date": "2026-12-29"
+            },
+            {
+              "name": "Shwe Mandalar Express 予約サイト Yangon→Lashio（2026-12-30発）",
+              "url": "https://shwemandalarexpress.com.mm/buses/Yangon/Lashio?departureDate=2026-12-30&passenger=local&seat=1",
+              "checked": "2026-12-29",
+              "date": "2026-12-29"
+            }
+          ],
+          "status": "目安",
+          "checked": "2026-12-29",
+          "verification_status": "運行確認",
+          "ticket": {
+            "where_to_buy": null,
+            "how": null,
+            "advance_needed": null,
+            "notes": [
+              "切符の買い方は未確認です。"
+            ],
+            "source": []
+          },
+          "boarding_stops": [],
+          "verification_evidence": [
+            {
+              "name": "MMBusTicket「Yangon→Lashio」（2026-12-30発の予約掲載）",
+              "url": "https://www.mmbusticket.com/main/search?sourceId=Yangon&destinationId=Lashio&departureDate=2026-12-30&numberOfSeats=1&isForeigner=false&searchType=express",
+              "checked": "2026-12-29",
+              "date": "2026-12-29"
+            },
+            {
+              "name": "Shwe Mandalar Express 予約サイト Yangon→Lashio（2026-12-30発）",
+              "url": "https://shwemandalarexpress.com.mm/buses/Yangon/Lashio?departureDate=2026-12-30&passenger=local&seat=1",
+              "checked": "2026-12-29",
+              "date": "2026-12-29"
+            }
+          ]
+        }
+      ],
+      "tips": []
+    },
+    {
+      "from": "mandalay",
+      "to": "lashio",
+      "both": false,
+      "flag": "new",
+      "options": [
+        {
+          "title": "高速バス（MMBusTicketの掲載・GI Express）",
+          "steps": [
+            {
+              "from": "マンダレー",
+              "to": "ラシオ",
+              "mode": "バス",
+              "fare": "100,000チャット",
+              "time": "約10時間",
+              "depart": "乗り場は便による"
+            }
+          ],
+          "fare": "100,000チャット",
+          "time": "約10時間",
+          "departure": "乗り場は便による",
+          "notes": [
+            "2026-12-30発：08:00 GI Express Standard 100,000チャット、約10時間。経路は Mandalay-Pyin Oo Lwin-Nawnghkio-Kyaukme-Hsipaw-Lashio。",
+            "出典は予約サイト1つなので不明です。以前から載っている列車とは別の行き方です。",
+            "多くの便に「Foreigner Not Allowed（外国人不可）」や国民登録証（NRC）の表示があります。便ごとに確認してください。",
+            "シャン州北部は情勢が不安定です。外務省の危険情報（2026年12月24日）では、ラショー、ムセ、チャウメー、ティボーの各地区は戒厳令が解除されていますが、ナムトゥ、クッカイ、ナムサンなど一部地区はレベル3（渡航中止勧告）です。"
+          ],
+          "caution": "多くの便に「Foreigner Not Allowed（外国人不可）」や国民登録証（NRC）の表示があります。便ごとに確認してください。 シャン州北部は情勢が不安定です。外務省の危険情報（2026年12月24日）では、ラショー、ムセ、チャウメー、ティボーの各地区は戒厳令が解除されていますが、ナムトゥ、クッカイ、ナムサンなど一部地区はレベル3（渡航中止勧告）です。",
+          "sources": [
+            {
+              "name": "MMBusTicket「Mandalay→Lashio」（2026-12-30発の予約掲載）",
+              "url": "https://www.mmbusticket.com/main/search?sourceId=Mandalay&destinationId=Lashio&departureDate=2026-12-30&numberOfSeats=1&isForeigner=false&searchType=express",
+              "checked": "2026-12-29",
+              "date": "2026-12-29"
+            }
+          ],
+          "status": "目安",
+          "checked": "2026-12-29",
+          "verification_status": "不明",
+          "ticket": {
+            "where_to_buy": null,
+            "how": null,
+            "advance_needed": null,
+            "notes": [
+              "切符の買い方は未確認です。"
+            ],
+            "source": []
+          },
+          "boarding_stops": [],
+          "verification_evidence": [
+            {
+              "name": "MMBusTicket「Mandalay→Lashio」（2026-12-30発の予約掲載）",
+              "url": "https://www.mmbusticket.com/main/search?sourceId=Mandalay&destinationId=Lashio&departureDate=2026-12-30&numberOfSeats=1&isForeigner=false&searchType=express",
+              "checked": "2026-12-29",
+              "date": "2026-12-29"
+            }
+          ]
+        }
+      ],
+      "tips": []
+    },
+    {
+      "from": "mandalay",
+      "to": "hsipaw",
+      "both": false,
+      "flag": "new",
+      "options": [
+        {
+          "title": "高速バス（MMBusTicketの掲載・GI Express）",
+          "steps": [
+            {
+              "from": "マンダレー",
+              "to": "シーポー",
+              "mode": "バス",
+              "fare": "50,000チャット",
+              "time": "掲載上は約10時間",
+              "depart": "乗り場は便による"
+            }
+          ],
+          "fare": "50,000チャット",
+          "time": "掲載上は約10時間",
+          "departure": "乗り場は便による",
+          "notes": [
+            "2026-12-30発：08:00 GI Express Standard 50,000チャット。経路はピンウールィン、ナウンチョー、チャウメ、シーポーを通りラシオまで続きます。",
+            "到着欄はシーポーですが、所要表示はラシオ行きと同じ約10時間です。シーポー到着がもっと早いかは、この掲載だけでは分かりません。",
+            "列車はゴテック鉄橋の損傷で止まっている、という以前の注意は外していません。",
+            "多くの便に「Foreigner Not Allowed（外国人不可）」や国民登録証（NRC）の表示があります。便ごとに確認してください。"
+          ],
+          "caution": "多くの便に「Foreigner Not Allowed（外国人不可）」や国民登録証（NRC）の表示があります。便ごとに確認してください。",
+          "sources": [
+            {
+              "name": "MMBusTicket「Mandalay→Hsipaw」（2026-12-30発の予約掲載）",
+              "url": "https://www.mmbusticket.com/main/search?sourceId=Mandalay&destinationId=Hsipaw&departureDate=2026-12-30&numberOfSeats=1&isForeigner=false&searchType=express",
+              "checked": "2026-12-29",
+              "date": "2026-12-29"
+            }
+          ],
+          "status": "目安",
+          "checked": "2026-12-29",
+          "verification_status": "不明",
+          "ticket": {
+            "where_to_buy": null,
+            "how": null,
+            "advance_needed": null,
+            "notes": [
+              "切符の買い方は未確認です。"
+            ],
+            "source": []
+          },
+          "boarding_stops": [],
+          "verification_evidence": [
+            {
+              "name": "MMBusTicket「Mandalay→Hsipaw」（2026-12-30発の予約掲載）",
+              "url": "https://www.mmbusticket.com/main/search?sourceId=Mandalay&destinationId=Hsipaw&departureDate=2026-12-30&numberOfSeats=1&isForeigner=false&searchType=express",
+              "checked": "2026-12-29",
+              "date": "2026-12-29"
+            }
+          ]
+        }
+      ],
+      "tips": []
+    },
+    {
+      "from": "mandalay",
+      "to": "kyaukme",
+      "both": false,
+      "flag": "new",
+      "options": [
+        {
+          "title": "高速バス（MMBusTicketの掲載・GI Express）",
+          "steps": [
+            {
+              "from": "マンダレー",
+              "to": "チャウメ",
+              "mode": "バス",
+              "fare": "50,000チャット",
+              "time": "掲載上は約10時間",
+              "depart": "乗り場は便による"
+            }
+          ],
+          "fare": "50,000チャット",
+          "time": "掲載上は約10時間",
+          "departure": "乗り場は便による",
+          "notes": [
+            "2026-12-30発：08:00 GI Express Standard 50,000チャット。経路はピンウールィン、ナウンチョー、チャウメを通り、シーポー、ラシオ方面へ続きます。",
+            "所要表示はラシオ行きと同じ約10時間です。チャウメ到着の時間とは限らない可能性があります。",
+            "多くの便に「Foreigner Not Allowed（外国人不可）」や国民登録証（NRC）の表示があります。便ごとに確認してください。"
+          ],
+          "caution": "多くの便に「Foreigner Not Allowed（外国人不可）」や国民登録証（NRC）の表示があります。便ごとに確認してください。",
+          "sources": [
+            {
+              "name": "MMBusTicket「Mandalay→Kyaukme」（2026-12-30発の予約掲載）",
+              "url": "https://www.mmbusticket.com/main/search?sourceId=Mandalay&destinationId=Kyaukme&departureDate=2026-12-30&numberOfSeats=1&isForeigner=false&searchType=express",
+              "checked": "2026-12-29",
+              "date": "2026-12-29"
+            }
+          ],
+          "status": "目安",
+          "checked": "2026-12-29",
+          "verification_status": "不明",
+          "ticket": {
+            "where_to_buy": null,
+            "how": null,
+            "advance_needed": null,
+            "notes": [
+              "切符の買い方は未確認です。"
+            ],
+            "source": []
+          },
+          "boarding_stops": [],
+          "verification_evidence": [
+            {
+              "name": "MMBusTicket「Mandalay→Kyaukme」（2026-12-30発の予約掲載）",
+              "url": "https://www.mmbusticket.com/main/search?sourceId=Mandalay&destinationId=Kyaukme&departureDate=2026-12-30&numberOfSeats=1&isForeigner=false&searchType=express",
+              "checked": "2026-12-29",
+              "date": "2026-12-29"
+            }
+          ]
+        }
+      ],
+      "tips": []
+    },
+    {
+      "from": "mandalay",
+      "to": "nawnghkio",
+      "both": false,
+      "flag": "new",
+      "options": [
+        {
+          "title": "高速バス（MMBusTicketの掲載・GI Express）",
+          "steps": [
+            {
+              "from": "マンダレー",
+              "to": "ナウンチョー",
+              "mode": "バス",
+              "fare": "40,000チャット",
+              "time": "掲載上は約10時間",
+              "depart": "乗り場は便による"
+            }
+          ],
+          "fare": "40,000チャット",
+          "time": "掲載上は約10時間",
+          "departure": "乗り場は便による",
+          "notes": [
+            "2026-12-30発：08:00 GI Express Standard 40,000チャット。経路は Mandalay-Pyin Oo Lwin-Nawnghkio-Kyaukme-Hsipaw-Lashio。",
+            "到着欄はナウンチョーですが、所要表示はラシオ行きと同じ約10時間です。",
+            "多くの便に「Foreigner Not Allowed（外国人不可）」や国民登録証（NRC）の表示があります。便ごとに確認してください。",
+            "シャン州北部は情勢が不安定です。外務省の危険情報（2026年12月24日）では、ラショー、ムセ、チャウメー、ティボーの各地区は戒厳令が解除されていますが、ナムトゥ、クッカイ、ナムサンなど一部地区はレベル3（渡航中止勧告）です。"
+          ],
+          "caution": "多くの便に「Foreigner Not Allowed（外国人不可）」や国民登録証（NRC）の表示があります。便ごとに確認してください。",
+          "sources": [
+            {
+              "name": "MMBusTicket「Mandalay→Nawnghkio」（2026-12-30発の予約掲載）",
+              "url": "https://www.mmbusticket.com/main/search?sourceId=Mandalay&destinationId=Nawnghkio&departureDate=2026-12-30&numberOfSeats=1&isForeigner=false&searchType=express",
+              "checked": "2026-12-29",
+              "date": "2026-12-29"
+            }
+          ],
+          "status": "目安",
+          "checked": "2026-12-29",
+          "verification_status": "不明",
+          "ticket": {
+            "where_to_buy": null,
+            "how": null,
+            "advance_needed": null,
+            "notes": [
+              "切符の買い方は未確認です。"
+            ],
+            "source": []
+          },
+          "boarding_stops": [],
+          "verification_evidence": [
+            {
+              "name": "MMBusTicket「Mandalay→Nawnghkio」（2026-12-30発の予約掲載）",
+              "url": "https://www.mmbusticket.com/main/search?sourceId=Mandalay&destinationId=Nawnghkio&departureDate=2026-12-30&numberOfSeats=1&isForeigner=false&searchType=express",
+              "checked": "2026-12-29",
+              "date": "2026-12-29"
+            }
+          ]
+        }
+      ],
+      "tips": []
+    },
+    {
+      "from": "yangon",
+      "to": "kengtung",
+      "both": false,
+      "flag": "new",
+      "options": [
+        {
+          "title": "高速バス（MMBusTicketの掲載・複数社）",
+          "steps": [
+            {
+              "from": "ヤンゴン",
+              "to": "ケンタン",
+              "mode": "バス",
+              "fare": "170,000〜190,000チャット",
+              "time": "掲載上は約36時間30分〜48時間",
+              "depart": "乗り場は便による"
+            }
+          ],
+          "fare": "170,000〜190,000チャット",
+          "time": "掲載上は約36時間30分〜48時間",
+          "departure": "乗り場は便による",
+          "notes": [
+            "2026-12-30発の掲載は4便。09:45 Akarit Express VIP 190,000チャット、約48時間。10:00 GI Express 170,000チャット、約48時間。10:00 High Class（Min Mahar）190,000チャット、約36時間30分。11:00の便は180,000チャット、約48時間。",
+            "経路はタウンジー、ホーポン、ロイレム、ケンタンを通り、タチレク方面へ続く便があります。",
+            "「Need to be advance enquiry for Travel Restriction（旅行制限があるので事前に問い合わせ）」の表示がある便があります。",
+            "多くの便に「Foreigner Not Allowed（外国人不可）」や国民登録証（NRC）の表示があります。便ごとに確認してください。"
+          ],
+          "caution": "旅行制限の事前問い合わせが必要、という表示がある便があります。多くの便に「Foreigner Not Allowed（外国人不可）」や国民登録証（NRC）の表示があります。便ごとに確認してください。",
+          "sources": [
+            {
+              "name": "MMBusTicket「Yangon→Keng Tung」（2026-12-30発の予約掲載）",
+              "url": "https://www.mmbusticket.com/main/search?sourceId=Yangon&destinationId=Keng Tung&departureDate=2026-12-30&numberOfSeats=1&isForeigner=false&searchType=express",
+              "checked": "2026-12-29",
+              "date": "2026-12-29"
+            }
+          ],
+          "status": "目安",
+          "checked": "2026-12-29",
+          "verification_status": "不明",
+          "ticket": {
+            "where_to_buy": null,
+            "how": null,
+            "advance_needed": null,
+            "notes": [
+              "切符の買い方は未確認です。"
+            ],
+            "source": []
+          },
+          "boarding_stops": [],
+          "verification_evidence": [
+            {
+              "name": "MMBusTicket「Yangon→Keng Tung」（2026-12-30発の予約掲載）",
+              "url": "https://www.mmbusticket.com/main/search?sourceId=Yangon&destinationId=Keng Tung&departureDate=2026-12-30&numberOfSeats=1&isForeigner=false&searchType=express",
+              "checked": "2026-12-29",
+              "date": "2026-12-29"
+            }
+          ]
+        }
+      ],
+      "tips": []
+    },
+    {
+      "from": "mandalay",
+      "to": "kengtung",
+      "both": false,
+      "flag": "new",
+      "options": [
+        {
+          "title": "高速バス（MMBusTicketの掲載・複数社）",
+          "steps": [
+            {
+              "from": "マンダレー",
+              "to": "ケンタン",
+              "mode": "バス",
+              "fare": "170,000〜180,000チャット",
+              "time": "掲載上は約40〜49時間",
+              "depart": "乗り場は便による"
+            }
+          ],
+          "fare": "170,000〜180,000チャット",
+          "time": "掲載上は約40〜49時間",
+          "departure": "乗り場は便による",
+          "notes": [
+            "2026-12-30発：11:30 VIP 180,000チャット、約45時間。12:00 High Class（Min Mahar）180,000チャット、約40時間。13:00 Standard 170,000チャット、約49時間。",
+            "経路はタウンジー、ホーポン、ケンタンを通り、タチレク方面へ続きます。",
+            "多くの便に「Foreigner Not Allowed（外国人不可）」や国民登録証（NRC）の表示があります。便ごとに確認してください。"
+          ],
+          "caution": "多くの便に「Foreigner Not Allowed（外国人不可）」や国民登録証（NRC）の表示があります。便ごとに確認してください。",
+          "sources": [
+            {
+              "name": "MMBusTicket「Mandalay→Keng Tung」（2026-12-30発の予約掲載）",
+              "url": "https://www.mmbusticket.com/main/search?sourceId=Mandalay&destinationId=Keng Tung&departureDate=2026-12-30&numberOfSeats=1&isForeigner=false&searchType=express",
+              "checked": "2026-12-29",
+              "date": "2026-12-29"
+            }
+          ],
+          "status": "目安",
+          "checked": "2026-12-29",
+          "verification_status": "不明",
+          "ticket": {
+            "where_to_buy": null,
+            "how": null,
+            "advance_needed": null,
+            "notes": [
+              "切符の買い方は未確認です。"
+            ],
+            "source": []
+          },
+          "boarding_stops": [],
+          "verification_evidence": [
+            {
+              "name": "MMBusTicket「Mandalay→Keng Tung」（2026-12-30発の予約掲載）",
+              "url": "https://www.mmbusticket.com/main/search?sourceId=Mandalay&destinationId=Keng Tung&departureDate=2026-12-30&numberOfSeats=1&isForeigner=false&searchType=express",
+              "checked": "2026-12-29",
+              "date": "2026-12-29"
+            }
+          ]
+        }
+      ],
+      "tips": []
+    },
+    {
+      "from": "yangon",
+      "to": "tachileik",
+      "both": false,
+      "flag": "new",
+      "options": [
+        {
+          "title": "高速バス（MMBusTicketの掲載・複数社）",
+          "steps": [
+            {
+              "from": "ヤンゴン",
+              "to": "タチレク",
+              "mode": "バス",
+              "fare": "180,000〜200,000チャット",
+              "time": "掲載上は約48〜52時間",
+              "depart": "乗り場は便による"
+            }
+          ],
+          "fare": "180,000〜200,000チャット",
+          "time": "掲載上は約48〜52時間",
+          "departure": "乗り場は便による",
+          "notes": [
+            "2026-12-30発の掲載は4便。09:45 Akarit Express 200,000チャット、約48時間。10:00 GI Express 180,000チャット、約48時間。10:00 High Class 200,000チャット、約52時間。11:00の便は190,000チャット、約48時間。",
+            "経路はケンタン、モンピャッ、ターレーを通ります。",
+            "多くの便に「Foreigner Not Allowed（外国人不可）」や国民登録証（NRC）の表示があります。便ごとに確認してください。"
+          ],
+          "caution": "多くの便に「Foreigner Not Allowed（外国人不可）」や国民登録証（NRC）の表示があります。便ごとに確認してください。",
+          "sources": [
+            {
+              "name": "MMBusTicket「Yangon→Tachileik」（2026-12-30発の予約掲載）",
+              "url": "https://www.mmbusticket.com/main/search?sourceId=Yangon&destinationId=Tachileik&departureDate=2026-12-30&numberOfSeats=1&isForeigner=false&searchType=express",
+              "checked": "2026-12-29",
+              "date": "2026-12-29"
+            }
+          ],
+          "status": "目安",
+          "checked": "2026-12-29",
+          "verification_status": "不明",
+          "ticket": {
+            "where_to_buy": null,
+            "how": null,
+            "advance_needed": null,
+            "notes": [
+              "切符の買い方は未確認です。"
+            ],
+            "source": []
+          },
+          "boarding_stops": [],
+          "verification_evidence": [
+            {
+              "name": "MMBusTicket「Yangon→Tachileik」（2026-12-30発の予約掲載）",
+              "url": "https://www.mmbusticket.com/main/search?sourceId=Yangon&destinationId=Tachileik&departureDate=2026-12-30&numberOfSeats=1&isForeigner=false&searchType=express",
+              "checked": "2026-12-29",
+              "date": "2026-12-29"
+            }
+          ]
+        }
+      ],
+      "tips": []
+    },
+    {
+      "from": "mandalay",
+      "to": "tachileik",
+      "both": false,
+      "flag": "new",
+      "options": [
+        {
+          "title": "高速バス（MMBusTicketの掲載・複数社）",
+          "steps": [
+            {
+              "from": "マンダレー",
+              "to": "タチレク",
+              "mode": "バス",
+              "fare": "180,000〜190,000チャット",
+              "time": "掲載上は約40〜49時間",
+              "depart": "乗り場は便による"
+            }
+          ],
+          "fare": "180,000〜190,000チャット",
+          "time": "掲載上は約40〜49時間",
+          "departure": "乗り場は便による",
+          "notes": [
+            "2026-12-30発：11:30 VIP 190,000チャット、約45時間。12:00 High Class（Min Mahar）190,000チャット、約40時間。13:00 Standard 180,000チャット、約49時間。",
+            "経路はケンタンを通りタチレクへ向かいます。",
+            "多くの便に「Foreigner Not Allowed（外国人不可）」や国民登録証（NRC）の表示があります。便ごとに確認してください。"
+          ],
+          "caution": "多くの便に「Foreigner Not Allowed（外国人不可）」や国民登録証（NRC）の表示があります。便ごとに確認してください。",
+          "sources": [
+            {
+              "name": "MMBusTicket「Mandalay→Tachileik」（2026-12-30発の予約掲載）",
+              "url": "https://www.mmbusticket.com/main/search?sourceId=Mandalay&destinationId=Tachileik&departureDate=2026-12-30&numberOfSeats=1&isForeigner=false&searchType=express",
+              "checked": "2026-12-29",
+              "date": "2026-12-29"
+            }
+          ],
+          "status": "目安",
+          "checked": "2026-12-29",
+          "verification_status": "不明",
+          "ticket": {
+            "where_to_buy": null,
+            "how": null,
+            "advance_needed": null,
+            "notes": [
+              "切符の買い方は未確認です。"
+            ],
+            "source": []
+          },
+          "boarding_stops": [],
+          "verification_evidence": [
+            {
+              "name": "MMBusTicket「Mandalay→Tachileik」（2026-12-30発の予約掲載）",
+              "url": "https://www.mmbusticket.com/main/search?sourceId=Mandalay&destinationId=Tachileik&departureDate=2026-12-30&numberOfSeats=1&isForeigner=false&searchType=express",
+              "checked": "2026-12-29",
+              "date": "2026-12-29"
+            }
+          ]
+        }
+      ],
+      "tips": []
+    }
+  ],
+  "corrections_to_existing": [],
+  "verification_log": [],
+  "common_problems": [],
+  "option_updates": [
+    {
+      "type": "tip",
+      "from": "mandalay",
+      "to": "myitkyina",
+      "tip": {
+        "text_ja": "Eleven Media（2026年5月6日）は、軍がマンダレー〜マダヤ〜タベイッキン〜カタ〜インドー〜モーニン〜モガウン〜ミッチーナーの道路を全面的に取り戻し、旅客と貨物の通行が再開したと報じました。記事は道路の話で、列車の再開とは書いていません。確認日（2026-12-29）から90日より前です。MMBusTicketの2026-12-30発、マンダレー→ミッチーナーとヤンゴン→ミッチーナーでは便が見つかりませんでした。列車の状況は不明のままです。",
+        "source": {
+          "name": "Eleven Media「Military Regains Full Control of Mandalay–Myitkyina Route, Reopens Key Transport Corridor」（2026-05-06）",
+          "url": "https://elevenmyanmar.com/news/military-regains-full-control-of-mandalay-myitkyina-route-reopens-key-transport-corridor",
+          "checked": "2026-12-29",
+          "date": "2026-05-06"
+        },
+        "checked": "2026-12-29",
+        "date": "2026-05-06"
+      }
+    }
+  ],
+  "route_phone_updates": [
+    {
+      "from": "yangon",
+      "to": "lashio",
+      "phones": [
+        {
+          "operator": "Shwe Mandalar Express",
+          "label": "公式サイトの連絡先",
+          "phone": "09765461126",
+          "tel": "+959765461126",
+          "source": {
+            "name": "Shwe Mandalar Express 公式サイト",
+            "url": "https://shwemandalarexpress.com.mm/",
+            "checked": "2026-12-29",
+            "date": "2026-12-29"
+          },
+          "checked": "2026-12-29"
+        },
+        {
+          "operator": "Shwe Mandalar Express",
+          "label": "公式サイトの連絡先",
+          "phone": "09760410430",
+          "tel": "+959760410430",
+          "source": {
+            "name": "Shwe Mandalar Express 公式サイト",
+            "url": "https://shwemandalarexpress.com.mm/",
+            "checked": "2026-12-29",
+            "date": "2026-12-29"
+          },
+          "checked": "2026-12-29"
+        }
+      ]
+    }
+  ]
+}
