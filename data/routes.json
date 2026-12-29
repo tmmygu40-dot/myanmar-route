@@ -3486,6 +3486,12 @@
       }
      ]
     }
+   ],
+   "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-29"
+    }
    ]
   },
   {
@@ -4351,6 +4357,12 @@
       "checked": "2026-12-29"
      }
     }
+   ],
+   "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-29"
+    }
    ]
   },
   {
@@ -4869,6 +4881,140 @@
       "verification_status": "不明",
       "checked": "2026-12-29"
      }
+    },
+    {
+     "title": "高速バス（ヤンゴン→チャイトー。ゴールデンロックへは乗り換え）",
+     "steps": [
+      {
+       "from": "ヤンゴン",
+       "to": "チャイトー",
+       "mode": "バス",
+       "fare": "20,000〜30,000チャット",
+       "time": "約4時間（便による）",
+       "depart": "ヤンゴン"
+      }
+     ],
+     "fare": "20,000〜30,000チャット",
+     "time": "約4時間（便による）",
+     "departure": "ヤンゴン",
+     "notes": [
+      "2026-12-30発のMMBusTicketに、ヤンゴン→チャイトーのバスが8便あります。例：07:00発 Shwe Ohe Express 20,000チャット、チャイトー着予定11:00、約4時間。料金は20,000〜30,000チャットです。既存のヤンゴン→チャイトーは、MMBusTicketとShwe Mandalarの掲載で運行確認になっています。キンプンやゴールデンロックまでは、チャイトーからの続きの料金と便は新しく確認できていません。古い案内では、チャイトーからキンプンへ乗り合いピックアップがありました。料金・時間は目安です。",
+      "掲載はチャイトーまでです。ゴールデンロック到着の運行確認にはしていません。",
+      "払い戻し：Shwe Mandalar の公式FAQでは、買った切符は払い戻しも変更もできません。天候・不可抗力・自然災害でバス自体が運休したときだけ払い戻しです（確認日 2026-12-29）。"
+     ],
+     "sources": [
+      {
+       "name": "MMBusTicket「Yangon→Kyaikto」（2026-12-30発の予約掲載）",
+       "url": "https://www.mmbusticket.com/main/tripResultsFragment?sourceId=Yangon&destId=Kyaikto&date=2026-12-30&numSeats=1&isForeigner=false&vehicleType=express",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "既存のヤンゴン→チャイトー（MMBusTicketとShwe Mandalar、2026-12-30発）",
+       "url": "https://shwemandalarexpress.com.mm/buses/Yangon/Kyaikto?departureDate=2026-12-30&passenger=local&seat=1",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "不明",
+     "flag": "new",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [],
+      "source": []
+     },
+     "verification_evidence": [
+      {
+       "name": "MMBusTicket「Yangon→Kyaikto」（2026-12-30発の予約掲載）",
+       "url": "https://www.mmbusticket.com/main/tripResultsFragment?sourceId=Yangon&destId=Kyaikto&date=2026-12-30&numSeats=1&isForeigner=false&vehicleType=express"
+      },
+      {
+       "name": "既存のヤンゴン→チャイトー（MMBusTicketとShwe Mandalar、2026-12-30発）",
+       "url": "https://shwemandalarexpress.com.mm/buses/Yangon/Kyaikto?departureDate=2026-12-30&passenger=local&seat=1"
+      }
+     ],
+     "stops": [],
+     "boarding_stops": []
+    },
+    {
+     "title": "列車（チャイトー駅まで・公式時刻表）",
+     "steps": [
+      {
+       "from": "ヤンゴン",
+       "to": "チャイトー駅",
+       "mode": "列車",
+       "fare": "81列車 オーディナリー 4,000／アッパー 7,000チャット。83列車 ファースト 9,000／アッパー 13,000チャット",
+       "time": "81列車は約3時間56分。83列車は約3時間11分",
+       "depart": "ヤンゴン中央駅"
+      }
+     ],
+     "fare": "81列車 オーディナリー 4,000／アッパー 7,000チャット。83列車 ファースト 9,000／アッパー 13,000チャット",
+     "time": "81列車は約3時間56分。83列車は約3時間11分",
+     "departure": "ヤンゴン中央駅",
+     "notes": [
+      "公式時刻表（2026-12-29更新）：81列車 ヤンゴン07:30発、チャイトー（ကျိုက်ထို）11:26着。83列車 05:00発、08:11着。",
+      "公式運賃表：ヤンゴン→チャイトー 81列車 オーディナリー 4,000／アッパー 7,000チャット。83列車 ファースト 9,000／アッパー 13,000チャット。",
+      "列車はチャイトー駅までです。ゴールデンロックへは駅からの続きがあります。続きの今の料金は新しく確認できていません。",
+      "公式時刻表と公式運賃表は同じミャンマー鉄道の情報です。不明として追加します。料金・時間は目安です。"
+     ],
+     "sources": [
+      {
+       "name": "Myanma Railways 公式 列車時刻表 ヤンゴン〜モーラミャイン（2026-12-29更新）",
+       "url": "https://www.railways.gov.mm/train-schedule?section=ygn-mlm&view=grid&lang=en",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "Myanma Railways 公式 旅客運賃表",
+       "url": "https://www.railways.gov.mm/fares?lang=en",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "不明",
+     "flag": "new",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [
+       "外国人には安全上の理由で列車の切符を売っていないとの報告があります（Seat61）。買う前に確認してください。"
+      ],
+      "source": []
+     },
+     "verification_evidence": [
+      {
+       "name": "Myanma Railways 公式 列車時刻表 ヤンゴン〜モーラミャイン（2026-12-29更新）",
+       "url": "https://www.railways.gov.mm/train-schedule?section=ygn-mlm&view=grid&lang=en"
+      },
+      {
+       "name": "Myanma Railways 公式 旅客運賃表",
+       "url": "https://www.railways.gov.mm/fares?lang=en"
+      },
+      {
+       "name": "The Man in Seat 61「Train travel in Myanmar」（2024年1月8日以降更新なし。2026年の注意書きあり）",
+       "url": "https://www.seat61.com/Burma.htm"
+      }
+     ],
+     "stops": [],
+     "boarding_stops": [],
+     "foreigner_note": {
+      "text": "外国人には安全上の理由で列車の切符を売っていないとの報告があります（Seat61）。買う前に確認してください。",
+      "sources": [
+       {
+        "name": "The Man in Seat 61「Train travel in Myanmar」（2024年1月8日以降更新なし。2026年の注意書きあり）",
+        "url": "https://www.seat61.com/Burma.htm"
+       }
+      ],
+      "verification_status": "不明",
+      "checked": "2026-12-29"
+     }
     }
    ]
   },
@@ -4994,6 +5140,64 @@
        "checked": "2026-12-29"
       }
      ]
+    },
+    {
+     "title": "高速バス（ヤンゴン→チャイトー。キンプンへは乗り換え）",
+     "steps": [
+      {
+       "from": "ヤンゴン",
+       "to": "チャイトー",
+       "mode": "バス",
+       "fare": "20,000〜30,000チャット",
+       "time": "約4時間（便による）",
+       "depart": "ヤンゴン"
+      }
+     ],
+     "fare": "20,000〜30,000チャット",
+     "time": "約4時間（便による）",
+     "departure": "ヤンゴン",
+     "notes": [
+      "2026-12-30発のMMBusTicketに、ヤンゴン→チャイトーのバスが8便あります。例：07:00発 Shwe Ohe Express 20,000チャット、チャイトー着予定11:00、約4時間。料金は20,000〜30,000チャットです。既存のヤンゴン→チャイトーは、MMBusTicketとShwe Mandalarの掲載で運行確認になっています。キンプンやゴールデンロックまでは、チャイトーからの続きの料金と便は新しく確認できていません。古い案内では、チャイトーからキンプンへ乗り合いピックアップがありました。料金・時間は目安です。",
+      "掲載はチャイトーまでです。キンプン到着の運行確認にはしていません。",
+      "払い戻し：Shwe Mandalar の公式FAQでは、買った切符は払い戻しも変更もできません。天候・不可抗力・自然災害でバス自体が運休したときだけ払い戻しです（確認日 2026-12-29）。"
+     ],
+     "sources": [
+      {
+       "name": "MMBusTicket「Yangon→Kyaikto」（2026-12-30発の予約掲載）",
+       "url": "https://www.mmbusticket.com/main/tripResultsFragment?sourceId=Yangon&destId=Kyaikto&date=2026-12-30&numSeats=1&isForeigner=false&vehicleType=express",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "既存のヤンゴン→チャイトー（MMBusTicketとShwe Mandalar、2026-12-30発）",
+       "url": "https://shwemandalarexpress.com.mm/buses/Yangon/Kyaikto?departureDate=2026-12-30&passenger=local&seat=1",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "不明",
+     "flag": "new",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [],
+      "source": []
+     },
+     "verification_evidence": [
+      {
+       "name": "MMBusTicket「Yangon→Kyaikto」（2026-12-30発の予約掲載）",
+       "url": "https://www.mmbusticket.com/main/tripResultsFragment?sourceId=Yangon&destId=Kyaikto&date=2026-12-30&numSeats=1&isForeigner=false&vehicleType=express"
+      },
+      {
+       "name": "既存のヤンゴン→チャイトー（MMBusTicketとShwe Mandalar、2026-12-30発）",
+       "url": "https://shwemandalarexpress.com.mm/buses/Yangon/Kyaikto?departureDate=2026-12-30&passenger=local&seat=1"
+      }
+     ],
+     "stops": [],
+     "boarding_stops": []
     }
    ]
   },
@@ -5051,6 +5255,12 @@
        "url": "https://en.wikivoyage.org/wiki/Bago_(Myanmar)"
       }
      ]
+    }
+   ],
+   "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-29"
     }
    ]
   },
@@ -5584,6 +5794,12 @@
        "url": "https://en.wikivoyage.org/wiki/Kyaiktiyo"
       }
      ]
+    }
+   ],
+   "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-29"
     }
    ]
   },
@@ -6209,6 +6425,10 @@
      },
      "date": "2016年初め（記事の記載）",
      "checked": "2026-12-29"
+    },
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-29"
     }
    ]
   },
@@ -6340,6 +6560,12 @@
       "stop_ye_bus"
      ]
     }
+   ],
+   "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-29"
+    }
    ]
   },
   {
@@ -6397,6 +6623,12 @@
        "url": "https://en.wikivoyage.org/wiki/Kyaikkami"
       }
      ]
+    }
+   ],
+   "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-29"
     }
    ]
   },
@@ -8788,6 +9020,12 @@
       }
      ]
     }
+   ],
+   "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-29"
+    }
    ]
   },
   {
@@ -9192,6 +9430,12 @@
        "url": "https://en.wikivoyage.org/wiki/Kalaw"
       }
      ]
+    }
+   ],
+   "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-29"
     }
    ]
   },
@@ -10377,6 +10621,10 @@
      },
      "date": "2026-02-11",
      "checked": "2026-12-29"
+    },
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-29"
     }
    ],
    "operator_phones": [
@@ -11476,6 +11724,12 @@
       }
      ]
     }
+   ],
+   "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-29"
+    }
    ]
   },
   {
@@ -11769,6 +12023,10 @@
      },
      "date": "2026-08-15",
      "checked": "2026-12-29"
+    },
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-29"
     }
    ]
   },
@@ -11955,7 +12213,13 @@
     }
    ],
    "flag": "new",
-   "region": "ヤンゴン地域"
+   "region": "ヤンゴン地域",
+   "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-29"
+    }
+   ]
   },
   {
    "from": "pathein",
@@ -12030,7 +12294,13 @@
     }
    ],
    "flag": "new",
-   "region": "エーヤワディ地域"
+   "region": "エーヤワディ地域",
+   "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-29"
+    }
+   ]
   },
   {
    "from": "ngathaingchaung",
@@ -12084,7 +12354,13 @@
     }
    ],
    "flag": "new",
-   "region": "エーヤワディ地域"
+   "region": "エーヤワディ地域",
+   "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-29"
+    }
+   ]
   },
   {
    "from": "pathein",
@@ -12144,7 +12420,13 @@
     }
    ],
    "flag": "new",
-   "region": "エーヤワディ地域"
+   "region": "エーヤワディ地域",
+   "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-29"
+    }
+   ]
   },
   {
    "from": "hinthada",
@@ -12221,7 +12503,13 @@
     }
    ],
    "flag": "new",
-   "region": "エーヤワディ地域"
+   "region": "エーヤワディ地域",
+   "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-29"
+    }
+   ]
   },
   {
    "from": "bago",
@@ -12352,6 +12640,82 @@
       "verification_status": "不明",
       "checked": "2026-12-29"
      }
+    },
+    {
+     "title": "列車（公式時刻表・バゴー→モーラミャイン）",
+     "steps": [
+      {
+       "from": "バゴー",
+       "to": "モーラミャイン",
+       "mode": "列車",
+       "fare": "81列車 オーディナリー 5,000〜6,000／アッパー 9,000〜10,000チャット。83列車 ファースト 12,000／アッパー 17,000チャット",
+       "time": "81列車は約6時間49分。83列車は約4時間49分",
+       "depart": "バゴー駅"
+      }
+     ],
+     "fare": "81列車 オーディナリー 5,000〜6,000／アッパー 9,000〜10,000チャット。83列車 ファースト 12,000／アッパー 17,000チャット",
+     "time": "81列車は約6時間49分。83列車は約4時間49分",
+     "departure": "バゴー駅",
+     "notes": [
+      "公式時刻表（2026-12-29更新）：81列車 バゴー09:01発、モーラミャイン15:50着。83列車 バゴー06:11発、モーラミャイン11:00着。",
+      "公式運賃表：バゴー→モーラミャイン 81列車 オーディナリー 5,000または6,000チャット、アッパー 9,000または10,000チャット。83列車 ファースト 12,000／アッパー 17,000チャット。",
+      "公式時刻表と公式運賃表は同じミャンマー鉄道の情報です。不明として追加します。料金・時間は目安です。"
+     ],
+     "sources": [
+      {
+       "name": "Myanma Railways 公式 列車時刻表 ヤンゴン〜モーラミャイン（2026-12-29更新）",
+       "url": "https://www.railways.gov.mm/train-schedule?section=ygn-mlm&view=grid&lang=en",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "Myanma Railways 公式 旅客運賃表",
+       "url": "https://www.railways.gov.mm/fares?lang=en",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "不明",
+     "flag": "new",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [
+       "外国人には安全上の理由で列車の切符を売っていないとの報告があります（Seat61）。買う前に確認してください。"
+      ],
+      "source": []
+     },
+     "verification_evidence": [
+      {
+       "name": "Myanma Railways 公式 列車時刻表 ヤンゴン〜モーラミャイン（2026-12-29更新）",
+       "url": "https://www.railways.gov.mm/train-schedule?section=ygn-mlm&view=grid&lang=en"
+      },
+      {
+       "name": "Myanma Railways 公式 旅客運賃表",
+       "url": "https://www.railways.gov.mm/fares?lang=en"
+      },
+      {
+       "name": "The Man in Seat 61「Train travel in Myanmar」（2024年1月8日以降更新なし。2026年の注意書きあり）",
+       "url": "https://www.seat61.com/Burma.htm"
+      }
+     ],
+     "stops": [],
+     "boarding_stops": [],
+     "forward_only": true,
+     "foreigner_note": {
+      "text": "外国人には安全上の理由で列車の切符を売っていないとの報告があります（Seat61）。買う前に確認してください。",
+      "sources": [
+       {
+        "name": "The Man in Seat 61「Train travel in Myanmar」（2024年1月8日以降更新なし。2026年の注意書きあり）",
+        "url": "https://www.seat61.com/Burma.htm"
+       }
+      ],
+      "verification_status": "不明",
+      "checked": "2026-12-29"
+     }
     }
    ],
    "flag": "new",
@@ -12416,7 +12780,13 @@
     }
    ],
    "flag": "new",
-   "region": "バゴー地域"
+   "region": "バゴー地域",
+   "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-29"
+    }
+   ]
   },
   {
    "from": "bago",
@@ -12477,7 +12847,13 @@
     }
    ],
    "flag": "new",
-   "region": "バゴー地域"
+   "region": "バゴー地域",
+   "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-29"
+    }
+   ]
   },
   {
    "from": "bago",
@@ -12590,6 +12966,82 @@
       }
      ],
      "stops": [],
+     "foreigner_note": {
+      "text": "外国人には安全上の理由で列車の切符を売っていないとの報告があります（Seat61）。買う前に確認してください。",
+      "sources": [
+       {
+        "name": "The Man in Seat 61「Train travel in Myanmar」（2024年1月8日以降更新なし。2026年の注意書きあり）",
+        "url": "https://www.seat61.com/Burma.htm"
+       }
+      ],
+      "verification_status": "不明",
+      "checked": "2026-12-29"
+     }
+    },
+    {
+     "title": "列車（公式時刻表・バゴー→ネピドー）",
+     "steps": [
+      {
+       "from": "バゴー",
+       "to": "ネピドー",
+       "mode": "列車",
+       "fare": "3列車 ファースト 16,000／アッパー 23,000チャット",
+       "time": "3列車は約4時間13分",
+       "depart": "バゴー駅"
+      }
+     ],
+     "fare": "3列車 ファースト 16,000／アッパー 23,000チャット",
+     "time": "3列車は約4時間13分",
+     "departure": "バゴー駅",
+     "notes": [
+      "公式時刻表（2026-12-29更新）：3列車 バゴー07:04発、ネピドー11:17着。5列車 バゴー08:04発、ネピドー12:17着。",
+      "公式運賃表：バゴー→ネピドー 3列車 ファースト 16,000／アッパー 23,000チャット。",
+      "公式時刻表と公式運賃表は同じミャンマー鉄道の情報です。不明として追加します。料金・時間は目安です。"
+     ],
+     "sources": [
+      {
+       "name": "Myanma Railways 公式 列車時刻表 ヤンゴン〜マンダレー（2026-12-29更新）",
+       "url": "https://www.railways.gov.mm/train-schedule?section=ygn-mdy&view=grid&lang=en",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "Myanma Railways 公式 旅客運賃表",
+       "url": "https://www.railways.gov.mm/fares?lang=en",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "不明",
+     "flag": "new",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [
+       "外国人には安全上の理由で列車の切符を売っていないとの報告があります（Seat61）。買う前に確認してください。"
+      ],
+      "source": []
+     },
+     "verification_evidence": [
+      {
+       "name": "Myanma Railways 公式 列車時刻表 ヤンゴン〜マンダレー（2026-12-29更新）",
+       "url": "https://www.railways.gov.mm/train-schedule?section=ygn-mdy&view=grid&lang=en"
+      },
+      {
+       "name": "Myanma Railways 公式 旅客運賃表",
+       "url": "https://www.railways.gov.mm/fares?lang=en"
+      },
+      {
+       "name": "The Man in Seat 61「Train travel in Myanmar」（2024年1月8日以降更新なし。2026年の注意書きあり）",
+       "url": "https://www.seat61.com/Burma.htm"
+      }
+     ],
+     "stops": [],
+     "boarding_stops": [],
+     "forward_only": true,
      "foreigner_note": {
       "text": "外国人には安全上の理由で列車の切符を売っていないとの報告があります（Seat61）。買う前に確認してください。",
       "sources": [
@@ -13114,7 +13566,13 @@
     }
    ],
    "flag": "new",
-   "region": "モン州"
+   "region": "モン州",
+   "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-29"
+    }
+   ]
   },
   {
    "from": "dawei",
@@ -13255,7 +13713,13 @@
     }
    ],
    "flag": "new",
-   "region": "タニンダーリ地域"
+   "region": "タニンダーリ地域",
+   "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-29"
+    }
+   ]
   },
   {
    "from": "myeik",
@@ -13379,7 +13843,13 @@
     }
    ],
    "flag": "new",
-   "region": "タニンダーリ地域"
+   "region": "タニンダーリ地域",
+   "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-29"
+    }
+   ]
   },
   {
    "from": "dawei",
@@ -13441,7 +13911,13 @@
     }
    ],
    "flag": "new",
-   "region": "タニンダーリ地域"
+   "region": "タニンダーリ地域",
+   "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-29"
+    }
+   ]
   },
   {
    "from": "myeik",
@@ -13503,7 +13979,13 @@
     }
    ],
    "flag": "new",
-   "region": "タニンダーリ地域"
+   "region": "タニンダーリ地域",
+   "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-29"
+    }
+   ]
   },
   {
    "from": "yangon",
@@ -13938,7 +14420,13 @@
     }
    ],
    "flag": "new",
-   "region": "カイン（カレン）州"
+   "region": "カイン（カレン）州",
+   "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-29"
+    }
+   ]
   },
   {
    "from": "mawlamyine",
@@ -14046,7 +14534,13 @@
     }
    ],
    "flag": "new",
-   "region": "カイン（カレン）州"
+   "region": "カイン（カレン）州",
+   "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-29"
+    }
+   ]
   },
   {
    "from": "yangon",
@@ -14219,7 +14713,13 @@
     }
    ],
    "flag": "new",
-   "region": "カイン（カレン）州"
+   "region": "カイン（カレン）州",
+   "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-29"
+    }
+   ]
   },
   {
    "from": "kyaiktiyo",
@@ -14273,7 +14773,13 @@
     }
    ],
    "flag": "new",
-   "region": "モン州"
+   "region": "モン州",
+   "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-29"
+    }
+   ]
   },
   {
    "from": "magway",
@@ -14371,7 +14877,13 @@
     }
    ],
    "flag": "new",
-   "region": "マグウェ地域"
+   "region": "マグウェ地域",
+   "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-29"
+    }
+   ]
   },
   {
    "from": "pyay",
@@ -14543,7 +15055,13 @@
     }
    ],
    "flag": "new",
-   "region": "マグウェ地域"
+   "region": "マグウェ地域",
+   "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-29"
+    }
+   ]
   },
   {
    "from": "mandalay",
@@ -14596,7 +15114,13 @@
     }
    ],
    "flag": "new",
-   "region": "マンダレー地域"
+   "region": "マンダレー地域",
+   "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-29"
+    }
+   ]
   },
   {
    "from": "kyaukpadaung",
@@ -14649,7 +15173,13 @@
     }
    ],
    "flag": "new",
-   "region": "マンダレー地域"
+   "region": "マンダレー地域",
+   "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-29"
+    }
+   ]
   },
   {
    "from": "bagan",
@@ -14748,7 +15278,13 @@
     }
    ],
    "flag": "correction",
-   "region": "マンダレー地域"
+   "region": "マンダレー地域",
+   "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-29"
+    }
+   ]
   },
   {
    "from": "taunggyi",
@@ -14803,7 +15339,13 @@
     }
    ],
    "flag": "new",
-   "region": "シャン州"
+   "region": "シャン州",
+   "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-29"
+    }
+   ]
   },
   {
    "from": "mandalay",
@@ -14877,7 +15419,13 @@
     }
    ],
    "flag": "new",
-   "region": "ザガイン地域"
+   "region": "ザガイン地域",
+   "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-29"
+    }
+   ]
   },
   {
    "from": "mandalay",
@@ -14931,7 +15479,13 @@
     }
    ],
    "flag": "new",
-   "region": "ザガイン地域"
+   "region": "ザガイン地域",
+   "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-29"
+    }
+   ]
   },
   {
    "from": "yangon",
@@ -14997,7 +15551,13 @@
     }
    ],
    "flag": "new",
-   "region": "ザガイン地域"
+   "region": "ザガイン地域",
+   "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-29"
+    }
+   ]
   },
   {
    "from": "monywa",
@@ -15488,7 +16048,13 @@
     }
    ],
    "flag": "new",
-   "region": "ザガイン地域"
+   "region": "ザガイン地域",
+   "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-29"
+    }
+   ]
   },
   {
    "from": "katha",
@@ -15552,7 +16118,13 @@
     }
    ],
    "flag": "new",
-   "region": "カチン州"
+   "region": "カチン州",
+   "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-29"
+    }
+   ]
   },
   {
    "from": "myitkyina",
@@ -15676,7 +16248,13 @@
     }
    ],
    "flag": "new",
-   "region": "カチン州"
+   "region": "カチン州",
+   "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-29"
+    }
+   ]
   },
   {
    "from": "myitkyina",
@@ -16252,7 +16830,13 @@
     }
    ],
    "flag": "new",
-   "region": "シャン州"
+   "region": "シャン州",
+   "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-29"
+    }
+   ]
   },
   {
    "from": "thazi",
@@ -16333,7 +16917,13 @@
     }
    ],
    "flag": "new",
-   "region": "シャン州"
+   "region": "シャン州",
+   "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-29"
+    }
+   ]
   },
   {
    "from": "kalaw",
@@ -16434,7 +17024,13 @@
     }
    ],
    "flag": "new",
-   "region": "シャン州"
+   "region": "シャン州",
+   "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-29"
+    }
+   ]
   },
   {
    "from": "thazi",
@@ -16506,7 +17102,13 @@
     }
    ],
    "flag": "new",
-   "region": "シャン州"
+   "region": "シャン州",
+   "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-29"
+    }
+   ]
   },
   {
    "from": "kalaw",
@@ -16751,7 +17353,13 @@
     }
    ],
    "flag": "correction",
-   "region": "シャン州"
+   "region": "シャン州",
+   "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-29"
+    }
+   ]
   },
   {
    "from": "sittwe",
@@ -18929,6 +19537,10 @@
      },
      "date": "2017-10-02",
      "checked": "2026-12-29"
+    },
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-29"
     }
    ]
   },
@@ -19321,6 +19933,10 @@
      },
      "date": "2026-05-11",
      "checked": "2026-12-29"
+    },
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-29"
     }
    ]
   },
@@ -19393,6 +20009,10 @@
       "url": "https://www.travelfish.org/transport/burma_myanmar/yangon_and_surrounds/bago_region/taungoo/all"
      },
      "date": "日付なし",
+     "checked": "2026-12-29"
+    },
+    {
+     "text_ja": "2025年以降の情報が見つからない",
      "checked": "2026-12-29"
     }
    ]
@@ -19467,6 +20087,10 @@
       "url": "https://www.travelfish.org/transport/burma_myanmar/yangon_and_surrounds/bago_region/taungoo/all"
      },
      "date": "日付なし",
+     "checked": "2026-12-29"
+    },
+    {
+     "text_ja": "2025年以降の情報が見つからない",
      "checked": "2026-12-29"
     }
    ]
@@ -19554,6 +20178,10 @@
       "url": "https://monnews.org/2026/02/11/bus-companies-refuse-tickets-without-recommendation-letters-from-conflict-areas/"
      },
      "date": "2026-02-11",
+     "checked": "2026-12-29"
+    },
+    {
+     "text_ja": "2025年以降の情報が見つからない",
      "checked": "2026-12-29"
     },
     {
@@ -19653,6 +20281,12 @@
       "stop_mandalay_thiri_mandala"
      ]
     }
+   ],
+   "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-29"
+    }
    ]
   },
   {
@@ -19718,6 +20352,12 @@
      "stops": [
       "stop_nyaung_u_local_bus"
      ]
+    }
+   ],
+   "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-29"
     }
    ]
   },
@@ -19786,6 +20426,12 @@
       "stop_nyaung_u_local_bus"
      ]
     }
+   ],
+   "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-29"
+    }
    ]
   },
   {
@@ -19853,6 +20499,81 @@
      "stops": [
       "stop_mawlamyine_bus"
      ]
+    },
+    {
+     "title": "列車（公式時刻表・モーラミャイン→タトン）",
+     "steps": [
+      {
+       "from": "モーラミャイン",
+       "to": "タトン",
+       "mode": "列車",
+       "fare": "82列車 オーディナリー 2,000／アッパー 3,000チャット。84列車 ファースト 4,000／アッパー 5,000チャット",
+       "time": "82列車は約1時間56分。84列車は約1時間22分",
+       "depart": "モーラミャイン駅"
+      }
+     ],
+     "fare": "82列車 オーディナリー 2,000／アッパー 3,000チャット。84列車 ファースト 4,000／アッパー 5,000チャット",
+     "time": "82列車は約1時間56分。84列車は約1時間22分",
+     "departure": "モーラミャイン駅",
+     "notes": [
+      "公式時刻表（2026-12-29更新）：82列車 モーラミャイン07:30発、タトン09:26着。84列車 モーラミャイン12:00発、タトン13:22着。",
+      "公式運賃表：モーラミャイン→タトン 82列車 オーディナリー 2,000／アッパー 3,000チャット。84列車 ファースト 4,000／アッパー 5,000チャット。",
+      "公式時刻表と公式運賃表は同じミャンマー鉄道の情報です。不明として追加します。料金・時間は目安です。"
+     ],
+     "sources": [
+      {
+       "name": "Myanma Railways 公式 列車時刻表 ヤンゴン〜モーラミャイン（2026-12-29更新）",
+       "url": "https://www.railways.gov.mm/train-schedule?section=ygn-mlm&view=grid&lang=en",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "Myanma Railways 公式 旅客運賃表",
+       "url": "https://www.railways.gov.mm/fares?lang=en",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "不明",
+     "flag": "new",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [
+       "外国人には安全上の理由で列車の切符を売っていないとの報告があります（Seat61）。買う前に確認してください。"
+      ],
+      "source": []
+     },
+     "verification_evidence": [
+      {
+       "name": "Myanma Railways 公式 列車時刻表 ヤンゴン〜モーラミャイン（2026-12-29更新）",
+       "url": "https://www.railways.gov.mm/train-schedule?section=ygn-mlm&view=grid&lang=en"
+      },
+      {
+       "name": "Myanma Railways 公式 旅客運賃表",
+       "url": "https://www.railways.gov.mm/fares?lang=en"
+      },
+      {
+       "name": "The Man in Seat 61「Train travel in Myanmar」（2024年1月8日以降更新なし。2026年の注意書きあり）",
+       "url": "https://www.seat61.com/Burma.htm"
+      }
+     ],
+     "stops": [],
+     "boarding_stops": [],
+     "foreigner_note": {
+      "text": "外国人には安全上の理由で列車の切符を売っていないとの報告があります（Seat61）。買う前に確認してください。",
+      "sources": [
+       {
+        "name": "The Man in Seat 61「Train travel in Myanmar」（2024年1月8日以降更新なし。2026年の注意書きあり）",
+        "url": "https://www.seat61.com/Burma.htm"
+       }
+      ],
+      "verification_status": "不明",
+      "checked": "2026-12-29"
+     }
     }
    ]
   },
@@ -19921,6 +20642,81 @@
      "stops": [
       "stop_mawlamyine_bus"
      ]
+    },
+    {
+     "title": "列車（公式時刻表・モーラミャイン→チャイトー）",
+     "steps": [
+      {
+       "from": "モーラミャイン",
+       "to": "チャイトー",
+       "mode": "列車",
+       "fare": "82列車 オーディナリー 4,000／アッパー 6,000チャット。84列車 ファースト 7,000／アッパー 10,000チャット",
+       "time": "82列車は約3時間53分。84列車は約2時間41分",
+       "depart": "モーラミャイン駅"
+      }
+     ],
+     "fare": "82列車 オーディナリー 4,000／アッパー 6,000チャット。84列車 ファースト 7,000／アッパー 10,000チャット",
+     "time": "82列車は約3時間53分。84列車は約2時間41分",
+     "departure": "モーラミャイン駅",
+     "notes": [
+      "公式時刻表（2026-12-29更新）：82列車 モーラミャイン07:30発、チャイトー11:23着。84列車 モーラミャイン12:00発、チャイトー14:41着。",
+      "公式運賃表：モーラミャイン→チャイトー 82列車 オーディナリー 4,000／アッパー 6,000チャット。84列車 ファースト 7,000／アッパー 10,000チャット。",
+      "公式時刻表と公式運賃表は同じミャンマー鉄道の情報です。不明として追加します。料金・時間は目安です。"
+     ],
+     "sources": [
+      {
+       "name": "Myanma Railways 公式 列車時刻表 ヤンゴン〜モーラミャイン（2026-12-29更新）",
+       "url": "https://www.railways.gov.mm/train-schedule?section=ygn-mlm&view=grid&lang=en",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "Myanma Railways 公式 旅客運賃表",
+       "url": "https://www.railways.gov.mm/fares?lang=en",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "不明",
+     "flag": "new",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [
+       "外国人には安全上の理由で列車の切符を売っていないとの報告があります（Seat61）。買う前に確認してください。"
+      ],
+      "source": []
+     },
+     "verification_evidence": [
+      {
+       "name": "Myanma Railways 公式 列車時刻表 ヤンゴン〜モーラミャイン（2026-12-29更新）",
+       "url": "https://www.railways.gov.mm/train-schedule?section=ygn-mlm&view=grid&lang=en"
+      },
+      {
+       "name": "Myanma Railways 公式 旅客運賃表",
+       "url": "https://www.railways.gov.mm/fares?lang=en"
+      },
+      {
+       "name": "The Man in Seat 61「Train travel in Myanmar」（2024年1月8日以降更新なし。2026年の注意書きあり）",
+       "url": "https://www.seat61.com/Burma.htm"
+      }
+     ],
+     "stops": [],
+     "boarding_stops": [],
+     "foreigner_note": {
+      "text": "外国人には安全上の理由で列車の切符を売っていないとの報告があります（Seat61）。買う前に確認してください。",
+      "sources": [
+       {
+        "name": "The Man in Seat 61「Train travel in Myanmar」（2024年1月8日以降更新なし。2026年の注意書きあり）",
+        "url": "https://www.seat61.com/Burma.htm"
+       }
+      ],
+      "verification_status": "不明",
+      "checked": "2026-12-29"
+     }
     }
    ]
   },
@@ -19989,6 +20785,81 @@
      "stops": [
       "stop_mawlamyine_bus"
      ]
+    },
+    {
+     "title": "列車（公式時刻表・モーラミャイン→バゴー）",
+     "steps": [
+      {
+       "from": "モーラミャイン",
+       "to": "バゴー",
+       "mode": "列車",
+       "fare": "82列車 オーディナリー 6,000／アッパー 10,000チャット。84列車 ファースト 12,000／アッパー 17,000チャット",
+       "time": "82列車は約6時間32分。84列車は約4時間45分",
+       "depart": "モーラミャイン駅"
+      }
+     ],
+     "fare": "82列車 オーディナリー 6,000／アッパー 10,000チャット。84列車 ファースト 12,000／アッパー 17,000チャット",
+     "time": "82列車は約6時間32分。84列車は約4時間45分",
+     "departure": "モーラミャイン駅",
+     "notes": [
+      "公式時刻表（2026-12-29更新）：82列車 モーラミャイン07:30発、バゴー14:02着。84列車 モーラミャイン12:00発、バゴー16:45着。",
+      "公式運賃表：モーラミャイン→バゴー 82列車 オーディナリー 6,000／アッパー 10,000チャット。84列車 ファースト 12,000／アッパー 17,000チャット。",
+      "公式時刻表と公式運賃表は同じミャンマー鉄道の情報です。不明として追加します。料金・時間は目安です。"
+     ],
+     "sources": [
+      {
+       "name": "Myanma Railways 公式 列車時刻表 ヤンゴン〜モーラミャイン（2026-12-29更新）",
+       "url": "https://www.railways.gov.mm/train-schedule?section=ygn-mlm&view=grid&lang=en",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "Myanma Railways 公式 旅客運賃表",
+       "url": "https://www.railways.gov.mm/fares?lang=en",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "不明",
+     "flag": "new",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [
+       "外国人には安全上の理由で列車の切符を売っていないとの報告があります（Seat61）。買う前に確認してください。"
+      ],
+      "source": []
+     },
+     "verification_evidence": [
+      {
+       "name": "Myanma Railways 公式 列車時刻表 ヤンゴン〜モーラミャイン（2026-12-29更新）",
+       "url": "https://www.railways.gov.mm/train-schedule?section=ygn-mlm&view=grid&lang=en"
+      },
+      {
+       "name": "Myanma Railways 公式 旅客運賃表",
+       "url": "https://www.railways.gov.mm/fares?lang=en"
+      },
+      {
+       "name": "The Man in Seat 61「Train travel in Myanmar」（2024年1月8日以降更新なし。2026年の注意書きあり）",
+       "url": "https://www.seat61.com/Burma.htm"
+      }
+     ],
+     "stops": [],
+     "boarding_stops": [],
+     "foreigner_note": {
+      "text": "外国人には安全上の理由で列車の切符を売っていないとの報告があります（Seat61）。買う前に確認してください。",
+      "sources": [
+       {
+        "name": "The Man in Seat 61「Train travel in Myanmar」（2024年1月8日以降更新なし。2026年の注意書きあり）",
+        "url": "https://www.seat61.com/Burma.htm"
+       }
+      ],
+      "verification_status": "不明",
+      "checked": "2026-12-29"
+     }
     }
    ]
   },
@@ -20468,7 +21339,12 @@
      "stops": []
     }
    ],
-   "tips": []
+   "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-29"
+    }
+   ]
   },
   {
    "from": "myaungmya",
@@ -20563,7 +21439,12 @@
      ]
     }
    ],
-   "tips": []
+   "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-29"
+    }
+   ]
   },
   {
    "from": "pathein",
@@ -20698,7 +21579,12 @@
      "stops": []
     }
    ],
-   "tips": []
+   "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-29"
+    }
+   ]
   },
   {
    "from": "yangon",
@@ -21790,7 +22676,12 @@
      "stops": []
     }
    ],
-   "tips": []
+   "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-29"
+    }
+   ]
   },
   {
    "from": "yangon",
@@ -21874,6 +22765,10 @@
      },
      "checked": "2026-12-29",
      "date": "2025-05-30"
+    },
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-29"
     }
    ]
   },
@@ -23638,6 +24533,82 @@
       "verification_status": "不明",
       "checked": "2026-12-29"
      }
+    },
+    {
+     "title": "列車（公式時刻表・マンダレー→チャウッセー）",
+     "steps": [
+      {
+       "from": "マンダレー",
+       "to": "チャウッセー",
+       "mode": "列車",
+       "fare": "4列車 ファースト 3,000／アッパー 4,000チャット",
+       "time": "約55分",
+       "depart": "マンダレー駅"
+      }
+     ],
+     "fare": "4列車 ファースト 3,000／アッパー 4,000チャット",
+     "time": "約55分",
+     "departure": "マンダレー駅",
+     "notes": [
+      "公式時刻表（2026-12-29更新）：4列車 マンダレー06:00発、チャウッセー（ကျောက်ဆည်）06:55着。",
+      "公式運賃表：マンダレー→チャウッセー 4列車 ファースト 3,000／アッパー 4,000チャット。",
+      "公式時刻表と公式運賃表は同じミャンマー鉄道の情報です。不明として追加します。料金・時間は目安です。"
+     ],
+     "sources": [
+      {
+       "name": "Myanma Railways 公式 列車時刻表 ヤンゴン〜マンダレー（2026-12-29更新）",
+       "url": "https://www.railways.gov.mm/train-schedule?section=ygn-mdy&view=grid&lang=en",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "Myanma Railways 公式 旅客運賃表",
+       "url": "https://www.railways.gov.mm/fares?lang=en",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "不明",
+     "flag": "new",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [
+       "外国人には安全上の理由で列車の切符を売っていないとの報告があります（Seat61）。買う前に確認してください。"
+      ],
+      "source": []
+     },
+     "verification_evidence": [
+      {
+       "name": "Myanma Railways 公式 列車時刻表 ヤンゴン〜マンダレー（2026-12-29更新）",
+       "url": "https://www.railways.gov.mm/train-schedule?section=ygn-mdy&view=grid&lang=en"
+      },
+      {
+       "name": "Myanma Railways 公式 旅客運賃表",
+       "url": "https://www.railways.gov.mm/fares?lang=en"
+      },
+      {
+       "name": "The Man in Seat 61「Train travel in Myanmar」（2024年1月8日以降更新なし。2026年の注意書きあり）",
+       "url": "https://www.seat61.com/Burma.htm"
+      }
+     ],
+     "stops": [],
+     "boarding_stops": [],
+     "forward_only": true,
+     "foreigner_note": {
+      "text": "外国人には安全上の理由で列車の切符を売っていないとの報告があります（Seat61）。買う前に確認してください。",
+      "sources": [
+       {
+        "name": "The Man in Seat 61「Train travel in Myanmar」（2024年1月8日以降更新なし。2026年の注意書きあり）",
+        "url": "https://www.seat61.com/Burma.htm"
+       }
+      ],
+      "verification_status": "不明",
+      "checked": "2026-12-29"
+     }
     }
    ],
    "tips": []
@@ -24953,7 +25924,12 @@
      "stops": []
     }
    ],
-   "tips": []
+   "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-29"
+    }
+   ]
   },
   {
    "from": "mandalay",
@@ -25253,6 +26229,10 @@
    ],
    "tips": [
     {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-29"
+    },
+    {
      "text_ja": "GNLM（2026年8月13日）：マンダレー〜マダヤの列車は2019年8月以降止まっており、当時は祭りの期間（8月19日〜9月1日）だけテェゼー〜マダヤ間を運行する計画でした。現在の運行と、マダヤ行き1,000チャットという料金は確認中です。",
      "source": {
       "name": "GNLM「Thayezay-Madaya train to resume during Taungpyone Festival」（2026-08-13）",
@@ -25366,7 +26346,12 @@
      "stops": []
     }
    ],
-   "tips": []
+   "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-29"
+    }
+   ]
   },
   {
    "from": "mandalay",
@@ -25447,7 +26432,12 @@
      "stops": []
     }
    ],
-   "tips": []
+   "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-29"
+    }
+   ]
   },
   {
    "from": "magway",
@@ -25513,7 +26503,12 @@
      "stops": []
     }
    ],
-   "tips": []
+   "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-29"
+    }
+   ]
   },
   {
    "from": "ye_u",
@@ -25598,7 +26593,12 @@
      "stops": []
     }
    ],
-   "tips": []
+   "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-29"
+    }
+   ]
   },
   {
    "from": "ye_u",
@@ -25664,6 +26664,10 @@
     }
    ],
    "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-29"
+    },
     {
      "text_ja": "2026年12月、シュエボ〜マンダレー道路が一時閉鎖され、12月28日時点でも再開していないとの警告が出ています。シュエボを通ってマンダレー方面へ向かう場合も、出発前に道路の状況を確認してください。",
      "source": {
@@ -25740,7 +26744,12 @@
      "stops": []
     }
    ],
-   "tips": []
+   "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-29"
+    }
+   ]
   },
   {
    "from": "monywa",
@@ -25824,7 +26833,12 @@
      "stops": []
     }
    ],
-   "tips": []
+   "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-29"
+    }
+   ]
   },
   {
    "from": "chauk",
@@ -25890,7 +26904,12 @@
      "stops": []
     }
    ],
-   "tips": []
+   "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-29"
+    }
+   ]
   },
   {
    "from": "yangon",
@@ -28204,7 +29223,12 @@
      "stops": []
     }
    ],
-   "tips": []
+   "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-29"
+    }
+   ]
   },
   {
    "from": "yangon",
@@ -28483,7 +29507,12 @@
      "stops": []
     }
    ],
-   "tips": []
+   "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-29"
+    }
+   ]
   },
   {
    "from": "yangon",
@@ -29923,7 +30952,12 @@
      "stops": []
     }
    ],
-   "tips": []
+   "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-29"
+    }
+   ]
   },
   {
    "from": "mandalay",
@@ -29986,7 +31020,12 @@
      "stops": []
     }
    ],
-   "tips": []
+   "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-29"
+    }
+   ]
   },
   {
    "from": "nyaung_shwe",
@@ -30246,7 +31285,12 @@
      "stops": []
     }
    ],
-   "tips": []
+   "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-29"
+    }
+   ]
   },
   {
    "from": "yangon",
@@ -30308,7 +31352,12 @@
      "stops": []
     }
    ],
-   "tips": []
+   "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-29"
+    }
+   ]
   },
   {
    "from": "yangon",
@@ -30382,6 +31431,102 @@
       "verification_status": "不明",
       "checked": "2026-12-29"
      }
+    },
+    {
+     "title": "列車（公式時刻表・タイッヂー）",
+     "steps": [
+      {
+       "from": "ヤンゴン",
+       "to": "タイッヂー",
+       "mode": "列車",
+       "fare": "61列車 オーディナリー 2,000／アッパー 3,000／寝台 4,000チャット。71列車 オーディナリー 2,000／アッパー 3,000チャット",
+       "time": "61列車は約1時間37分。71列車は約2時間15分",
+       "depart": "ヤンゴン中央駅"
+      }
+     ],
+     "fare": "61列車 オーディナリー 2,000／アッパー 3,000／寝台 4,000チャット。71列車 オーディナリー 2,000／アッパー 3,000チャット",
+     "time": "61列車は約1時間37分。71列車は約2時間15分",
+     "departure": "ヤンゴン中央駅",
+     "notes": [
+      "公式時刻表（2026-12-29更新）：61列車 ヤンゴン16:15発、タイッヂー（တိုက်ကြီး）17:52着。71列車 11:00発、13:15着。73列車 05:30発、06:57着。",
+      "公式運賃表：ヤンゴン→タイッヂー 61列車 オーディナリー 2,000／アッパー 3,000／寝台 4,000チャット。71列車 オーディナリー 2,000／アッパー 3,000チャット。",
+      "GNLM（2026年11月13日）は、ヤンゴン〜バガンの寝台列車61列車が2026年11月20日から運行を始めると報じています。公式時刻表では61列車がタイッヂーに止まります。2つの独立した日付つき情報なので、運行確認にしました。",
+      "料金・時間は目安です。"
+     ],
+     "sources": [
+      {
+       "name": "Myanma Railways 公式 列車時刻表 ヤンゴン〜バガン（2026-12-29更新）",
+       "url": "https://www.railways.gov.mm/train-schedule?section=ygn-bgn&view=grid&lang=en",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "Myanma Railways 公式 列車時刻表 ヤンゴン〜ピィ（2026-12-29更新）",
+       "url": "https://www.railways.gov.mm/train-schedule?section=ygn-pyay&view=grid&lang=en",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "Myanma Railways 公式 旅客運賃表",
+       "url": "https://www.railways.gov.mm/fares?lang=en",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "Global New Light of Myanmar「Yangon - Bagan Sleeper Train to begin operating on 20 November」（2026年11月13日）",
+       "url": "https://www.gnlm.com.mm/yangon-bagan-sleeper-train-to-begin-operating-on-20-november/",
+       "checked": "2026-12-29",
+       "date": "2026-11-13"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "運行確認",
+     "flag": "new",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [
+       "外国人には安全上の理由で列車の切符を売っていないとの報告があります（Seat61）。買う前に確認してください。"
+      ],
+      "source": []
+     },
+     "verification_evidence": [
+      {
+       "name": "Myanma Railways 公式 列車時刻表 ヤンゴン〜バガン（2026-12-29更新）",
+       "url": "https://www.railways.gov.mm/train-schedule?section=ygn-bgn&view=grid&lang=en"
+      },
+      {
+       "name": "Myanma Railways 公式 列車時刻表 ヤンゴン〜ピィ（2026-12-29更新）",
+       "url": "https://www.railways.gov.mm/train-schedule?section=ygn-pyay&view=grid&lang=en"
+      },
+      {
+       "name": "Myanma Railways 公式 旅客運賃表",
+       "url": "https://www.railways.gov.mm/fares?lang=en"
+      },
+      {
+       "name": "Global New Light of Myanmar「Yangon - Bagan Sleeper Train to begin operating on 20 November」（2026年11月13日）",
+       "url": "https://www.gnlm.com.mm/yangon-bagan-sleeper-train-to-begin-operating-on-20-november/"
+      },
+      {
+       "name": "The Man in Seat 61「Train travel in Myanmar」（2024年1月8日以降更新なし。2026年の注意書きあり）",
+       "url": "https://www.seat61.com/Burma.htm"
+      }
+     ],
+     "stops": [],
+     "boarding_stops": [],
+     "foreigner_note": {
+      "text": "外国人には安全上の理由で列車の切符を売っていないとの報告があります（Seat61）。買う前に確認してください。",
+      "sources": [
+       {
+        "name": "The Man in Seat 61「Train travel in Myanmar」（2024年1月8日以降更新なし。2026年の注意書きあり）",
+        "url": "https://www.seat61.com/Burma.htm"
+       }
+      ],
+      "verification_status": "不明",
+      "checked": "2026-12-29"
+     }
     }
    ],
    "tips": []
@@ -30444,7 +31589,12 @@
      "stops": []
     }
    ],
-   "tips": []
+   "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-29"
+    }
+   ]
   },
   {
    "from": "yangon",
@@ -30505,7 +31655,12 @@
      "stops": []
     }
    ],
-   "tips": []
+   "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-29"
+    }
+   ]
   },
   {
    "from": "pyay",
@@ -30581,7 +31736,12 @@
      }
     }
    ],
-   "tips": []
+   "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-29"
+    }
+   ]
   },
   {
    "from": "pathein",
@@ -30674,7 +31834,12 @@
      ]
     }
    ],
-   "tips": []
+   "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-29"
+    }
+   ]
   },
   {
    "from": "yangon",
