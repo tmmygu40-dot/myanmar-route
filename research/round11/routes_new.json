@@ -1,0 +1,492 @@
+{
+  "meta": {
+    "title": "ミャンマー路線 追加調査データ 第11弾（行き方なしの町）",
+    "checked": "2026-12-29",
+    "note": "料金・時間はすべて目安。既存の運休・危険の表示は解除しない。",
+    "preserve_direction": true
+  },
+  "places": [],
+  "stops": [],
+  "routes": [
+    {
+      "from": "yangon",
+      "to": "kyangin",
+      "both": false,
+      "flag": "new",
+      "options": [
+        {
+          "title": "高速バス（MMBusTicketの掲載・Ayar Thitsar）",
+          "steps": [
+            {
+              "from": "ヤンゴン",
+              "to": "チャンギン",
+              "mode": "バス",
+              "fare": "40,000チャット",
+              "time": "約10時間（16:00発は約15時間30分）",
+              "depart": "ヤンゴン ダゴンエーヤー方面（便による）"
+            }
+          ],
+          "fare": "40,000チャット",
+          "time": "約10時間（16:00発は約15時間30分）",
+          "departure": "ヤンゴン ダゴンエーヤー方面（便による）",
+          "notes": [
+            "2026-12-30発の掲載は6便、いずれも Ayar Thitsar、40,000チャット。06:00、07:30、09:00、12:00発など。",
+            "経路はダゴンエーヤー、ダニュビュー、ザ lun、ヒンタダ、ミャナウン経由の便と、ピィ経由の便があります。",
+            "パテイン→チャンギンは、同じ日の検索で便が見つかりませんでした。",
+            "外国人不可や国民登録証（NRC）の表示があります。便ごとに確認してください。"
+          ],
+          "caution": "外国人不可や国民登録証（NRC）の表示があります。便ごとに確認してください。",
+          "sources": [
+            {
+              "name": "MMBusTicket「Yangon→Kyangin」（2026-12-30発の予約掲載）",
+              "url": "https://www.mmbusticket.com/main/search?sourceId=Yangon&destinationId=Kyangin&departureDate=2026-12-30&numberOfSeats=1&isForeigner=false&searchType=express",
+              "checked": "2026-12-29",
+              "date": "2026-12-29"
+            }
+          ],
+          "status": "目安",
+          "checked": "2026-12-29",
+          "verification_status": "不明",
+          "ticket": {
+            "where_to_buy": null,
+            "how": null,
+            "advance_needed": null,
+            "notes": [
+              "切符の買い方は未確認です。"
+            ],
+            "source": []
+          },
+          "boarding_stops": [],
+          "verification_evidence": [
+            {
+              "name": "MMBusTicket「Yangon→Kyangin」（2026-12-30発の予約掲載）",
+              "url": "https://www.mmbusticket.com/main/search?sourceId=Yangon&destinationId=Kyangin&departureDate=2026-12-30&numberOfSeats=1&isForeigner=false&searchType=express",
+              "checked": "2026-12-29",
+              "date": "2026-12-29"
+            }
+          ]
+        }
+      ],
+      "tips": []
+    },
+    {
+      "from": "yangon",
+      "to": "tharrawaddy",
+      "both": false,
+      "flag": "new",
+      "options": [
+        {
+          "title": "新しいエアコン列車 DEMU（73列車）の途中駅",
+          "steps": [
+            {
+              "from": "ヤンゴン",
+              "to": "タヤワディ",
+              "mode": "列車",
+              "fare": "タヤワディまでの料金は記事に記載なし",
+              "time": "タヤワディまでの所要時間は記事に記載なし",
+              "depart": "ヤンゴン中央駅 5:30発（73列車）"
+            }
+          ],
+          "fare": "タヤワディまでの料金は記事に記載なし",
+          "time": "タヤワディまでの所要時間は記事に記載なし",
+          "departure": "ヤンゴン中央駅 5:30発（73列車）",
+          "notes": [
+            "Eleven Media（2026年8月1日）は、ヤンゴン〜ピィのDEMUが2026年7月31日に始まり、途中でタヤワディ（Thayarwady）に停まると書いています。73列車はヤンゴン中央駅を5:30に出て、ピィに11:30に着きます。",
+            "記事の料金はヤンゴン〜ピィ全体で、アッパー20,000チャット、ファースト15,000チャットです。タヤワディまでの料金ではありません。",
+            "記事は確認日（2026-12-29）から90日より前なので、古い情報です。",
+            "MMBusTicketのヤンゴン→タヤワディは、以前の検索でエラーになり、便の有無は分かりませんでした。"
+          ],
+          "caution": null,
+          "sources": [
+            {
+              "name": "Eleven Media「Modern air-conditioned DEMU train begins service on Yangon–Pyay railway line」（2026年8月1日）",
+              "url": "https://elevenmyanmar.com/news/modern-air-conditioned-demu-train-begins-service-on-yangon-pyay-railway-line",
+              "checked": "2026-12-29",
+              "date": "2026-08-01"
+            }
+          ],
+          "status": "目安",
+          "checked": "2026-12-29",
+          "verification_status": "古い情報",
+          "ticket": {
+            "where_to_buy": null,
+            "how": null,
+            "advance_needed": null,
+            "notes": [
+              "切符の買い方は未確認です。"
+            ],
+            "source": []
+          },
+          "boarding_stops": [],
+          "verification_evidence": [
+            {
+              "name": "Eleven Media「Modern air-conditioned DEMU train begins service on Yangon–Pyay railway line」（2026年8月1日）",
+              "url": "https://elevenmyanmar.com/news/modern-air-conditioned-demu-train-begins-service-on-yangon-pyay-railway-line",
+              "checked": "2026-12-29",
+              "date": "2026-08-01"
+            }
+          ]
+        }
+      ],
+      "tips": []
+    },
+    {
+      "from": "yangon",
+      "to": "paungde",
+      "both": false,
+      "flag": "new",
+      "options": [
+        {
+          "title": "新しいエアコン列車 DEMU（73列車）の途中駅",
+          "steps": [
+            {
+              "from": "ヤンゴン",
+              "to": "パウンデー",
+              "mode": "列車",
+              "fare": "パウンデーまでの料金は記事に記載なし",
+              "time": "パウンデーまでの所要時間は記事に記載なし",
+              "depart": "ヤンゴン中央駅 5:30発（73列車）"
+            }
+          ],
+          "fare": "パウンデーまでの料金は記事に記載なし",
+          "time": "パウンデーまでの所要時間は記事に記載なし",
+          "departure": "ヤンゴン中央駅 5:30発（73列車）",
+          "notes": [
+            "Eleven Media（2026年8月1日）は、ヤンゴン〜ピィのDEMUの途中停車駅にパウンデー（Paungde）を挙げています。73列車はヤンゴン中央駅5:30発です。",
+            "記事の料金はヤンゴン〜ピィ全体の料金で、パウンデーまでの料金ではありません。",
+            "記事は確認日から90日より前なので、古い情報です。",
+            "MMBusTicketの2026-12-30発、ヤンゴン→パウンデーでは便が見つかりませんでした。"
+          ],
+          "caution": null,
+          "sources": [
+            {
+              "name": "Eleven Media「Modern air-conditioned DEMU train begins service on Yangon–Pyay railway line」（2026年8月1日）",
+              "url": "https://elevenmyanmar.com/news/modern-air-conditioned-demu-train-begins-service-on-yangon-pyay-railway-line",
+              "checked": "2026-12-29",
+              "date": "2026-08-01"
+            }
+          ],
+          "status": "目安",
+          "checked": "2026-12-29",
+          "verification_status": "古い情報",
+          "ticket": {
+            "where_to_buy": null,
+            "how": null,
+            "advance_needed": null,
+            "notes": [
+              "切符の買い方は未確認です。"
+            ],
+            "source": []
+          },
+          "boarding_stops": [],
+          "verification_evidence": [
+            {
+              "name": "Eleven Media「Modern air-conditioned DEMU train begins service on Yangon–Pyay railway line」（2026年8月1日）",
+              "url": "https://elevenmyanmar.com/news/modern-air-conditioned-demu-train-begins-service-on-yangon-pyay-railway-line",
+              "checked": "2026-12-29",
+              "date": "2026-08-01"
+            }
+          ]
+        }
+      ],
+      "tips": []
+    },
+    {
+      "from": "mandalay",
+      "to": "mingun",
+      "both": false,
+      "flag": "new",
+      "options": [
+        {
+          "title": "フェリー（マンダレーから）",
+          "steps": [
+            {
+              "from": "マンダレー",
+              "to": "ミングォン",
+              "mode": "船",
+              "fare": "5,000チャット（往復込み、記載時点）",
+              "time": "行きは約1時間",
+              "depart": null
+            }
+          ],
+          "fare": "5,000チャット（往復込み、記載時点）",
+          "time": "行きは約1時間",
+          "departure": null,
+          "notes": [
+            "Wikivoyageのマンダレーのページでは、ミングォンへの半日ツアーは、マンダレーのフェリーに9:30に乗り、10:30にミングォンに着くとあります。フェリーは1日1便で、1人5,000チャット（往復込み）とあります。",
+            "ページの更新日は確認できていません。古い案内の可能性があります。",
+            "ミングォンはザガイン地域なので、別の入場料5,000チャットがかかることがある、とも書かれています。"
+          ],
+          "caution": null,
+          "sources": [
+            {
+              "name": "Wikivoyage「Mandalay」（ミングォンへのフェリー）",
+              "url": "https://en.wikivoyage.org/wiki/Mandalay",
+              "checked": "2026-12-29"
+            }
+          ],
+          "status": "目安",
+          "checked": "2026-12-29",
+          "verification_status": "古い情報",
+          "ticket": {
+            "where_to_buy": null,
+            "how": null,
+            "advance_needed": null,
+            "notes": [
+              "切符の買い方は未確認です。"
+            ],
+            "source": []
+          },
+          "boarding_stops": [],
+          "verification_evidence": [
+            {
+              "name": "Wikivoyage「Mandalay」（ミングォンへのフェリー）",
+              "url": "https://en.wikivoyage.org/wiki/Mandalay",
+              "checked": "2026-12-29"
+            }
+          ]
+        }
+      ],
+      "tips": []
+    },
+    {
+      "from": "mandalay",
+      "to": "inwa",
+      "both": false,
+      "flag": "new",
+      "options": [
+        {
+          "title": "ピックアップまたはタクシー＋ボート（アマラプラ経由）",
+          "steps": [
+            {
+              "from": "マンダレー",
+              "to": "インワ",
+              "mode": "ピックアップ・タクシー＋船",
+              "fare": "ピックアップ 片道500チャット／タクシー マンダレー〜アマラプラ 片道10,000チャット前後",
+              "time": "ピックアップでアマラプラまで約40分（渋滞がなければ）",
+              "depart": null
+            }
+          ],
+          "fare": "ピックアップ 片道500チャット／タクシー マンダレー〜アマラプラ 片道10,000チャット前後",
+          "time": "ピックアップでアマラプラまで約40分（渋滞がなければ）",
+          "departure": null,
+          "notes": [
+            "2019年の記事（2021年更新）では、マンダレーからインワへは、タクシー、バイクタクシー、ピックアップでアマラプラ側へ行き、馬車で回る場合はボートで川を渡るとあります。",
+            "アマラプラ方面のピックアップは、30番通りと84番通りの交差点付近から出る、とあります。ボート乗り場までは行かず、途中で降りて徒歩約15分です。",
+            "バイクタクシーなら橋を渡ってインワへ行ける場合がある、とあります。往復と観光込みで20,000〜30,000チャットという幅も書かれています。",
+            "記事は古いので、今の料金とは違う可能性があります。"
+          ],
+          "caution": null,
+          "sources": [
+            {
+              "name": "ぐちをぐろーぶ「マンダレー市内からインワへの行き方」（2019年、2021年12月9日更新）",
+              "url": "https://guchiwo-globe.com/myanmar/mandalay-inwa-access/",
+              "checked": "2026-12-29",
+              "date": "2021-12-09"
+            }
+          ],
+          "status": "目安",
+          "checked": "2026-12-29",
+          "verification_status": "古い情報",
+          "ticket": {
+            "where_to_buy": null,
+            "how": null,
+            "advance_needed": null,
+            "notes": [
+              "切符の買い方は未確認です。"
+            ],
+            "source": []
+          },
+          "boarding_stops": [],
+          "verification_evidence": [
+            {
+              "name": "ぐちをぐろーぶ「マンダレー市内からインワへの行き方」（2019年、2021年12月9日更新）",
+              "url": "https://guchiwo-globe.com/myanmar/mandalay-inwa-access/",
+              "checked": "2026-12-29",
+              "date": "2021-12-09"
+            }
+          ]
+        }
+      ],
+      "tips": []
+    },
+    {
+      "from": "nyaung_shwe",
+      "to": "inthein",
+      "both": false,
+      "flag": "new",
+      "options": [
+        {
+          "title": "ボート（インレー湖）",
+          "steps": [
+            {
+              "from": "ニャウンシュエ",
+              "to": "インディン",
+              "mode": "船",
+              "fare": "料金は記載なし",
+              "time": "帰りは約1時間〜1時間30分",
+              "depart": null
+            }
+          ],
+          "fare": "料金は記載なし",
+          "time": "帰りは約1時間〜1時間30分",
+          "departure": null,
+          "notes": [
+            "Wikivoyageのインレー湖のページでは、インディン（Indein）からニャウンシュエへ戻るボートは1時間、または1時間30分とあります。",
+            "料金は書かれていません。ページの更新日も確認できていません。",
+            "自転車で行く道の説明もありますが、帰りのボートの時間だけが書かれています。"
+          ],
+          "caution": null,
+          "sources": [
+            {
+              "name": "Wikivoyage「Inle Lake」（インディン）",
+              "url": "https://en.wikivoyage.org/wiki/Inle_Lake",
+              "checked": "2026-12-29"
+            }
+          ],
+          "status": "目安",
+          "checked": "2026-12-29",
+          "verification_status": "不明",
+          "ticket": {
+            "where_to_buy": null,
+            "how": null,
+            "advance_needed": null,
+            "notes": [
+              "切符の買い方は未確認です。"
+            ],
+            "source": []
+          },
+          "boarding_stops": [],
+          "verification_evidence": [
+            {
+              "name": "Wikivoyage「Inle Lake」（インディン）",
+              "url": "https://en.wikivoyage.org/wiki/Inle_Lake",
+              "checked": "2026-12-29"
+            }
+          ]
+        }
+      ],
+      "tips": []
+    },
+    {
+      "from": "dawei",
+      "to": "maungmagan",
+      "both": false,
+      "flag": "new",
+      "options": [
+        {
+          "title": "タクシー・バイクタクシー",
+          "steps": [
+            {
+              "from": "ダウェイ",
+              "to": "マウンマガンビーチ",
+              "mode": "タクシー",
+              "fare": "料金は記載なし",
+              "time": "約20〜30分",
+              "depart": null
+            }
+          ],
+          "fare": "料金は記載なし",
+          "time": "約20〜30分",
+          "departure": null,
+          "notes": [
+            "myanmar.comの案内では、マウンマガンビーチはダウェイの西、約12kmで、タクシーかバイクで20〜30分とあります。",
+            "料金は書かれていません。ページの日付も確認できていません。"
+          ],
+          "caution": null,
+          "sources": [
+            {
+              "name": "myanmar.com「Maungmagan Beach Travel Guide」",
+              "url": "https://myanmar.com/travel/maungmagan-beach/",
+              "checked": "2026-12-29"
+            }
+          ],
+          "status": "目安",
+          "checked": "2026-12-29",
+          "verification_status": "不明",
+          "ticket": {
+            "where_to_buy": null,
+            "how": null,
+            "advance_needed": null,
+            "notes": [
+              "切符の買い方は未確認です。"
+            ],
+            "source": []
+          },
+          "boarding_stops": [],
+          "verification_evidence": [
+            {
+              "name": "myanmar.com「Maungmagan Beach Travel Guide」",
+              "url": "https://myanmar.com/travel/maungmagan-beach/",
+              "checked": "2026-12-29"
+            }
+          ]
+        }
+      ],
+      "tips": []
+    },
+    {
+      "from": "mawlamyine",
+      "to": "setse",
+      "both": false,
+      "flag": "new",
+      "options": [
+        {
+          "title": "ローカルバス（タンビューザヤまで）＋タクシーか徒歩",
+          "steps": [
+            {
+              "from": "モーラミャイン",
+              "to": "セッセービーチ",
+              "mode": "バス＋タクシー",
+              "fare": "バス 約1,000チャット（記載時点）",
+              "time": "バス 約45分＋タンビューザヤから徒歩約20分",
+              "depart": null
+            }
+          ],
+          "fare": "バス 約1,000チャット（記載時点）",
+          "time": "バス 約45分＋タンビューザヤから徒歩約20分",
+          "departure": null,
+          "notes": [
+            "Evendoの案内では、モーラミャインのメインバスターミナルからタンビューザヤ行きのローカルバスがあり、料金はおよそ1,000チャット、約45分とあります。",
+            "タンビューザヤからセッセービーチまでは、短いタクシーか徒歩約20分、とあります。",
+            "ページの日付は確認できていません。料金は古い可能性があります。"
+          ],
+          "caution": null,
+          "sources": [
+            {
+              "name": "Evendo「SET SAE Beach Travel Guide」",
+              "url": "https://evendo.com/locations/myanmar-burma/lower-myanmar/attraction/set-sae-beach",
+              "checked": "2026-12-29"
+            }
+          ],
+          "status": "目安",
+          "checked": "2026-12-29",
+          "verification_status": "不明",
+          "ticket": {
+            "where_to_buy": null,
+            "how": null,
+            "advance_needed": null,
+            "notes": [
+              "切符の買い方は未確認です。"
+            ],
+            "source": []
+          },
+          "boarding_stops": [],
+          "verification_evidence": [
+            {
+              "name": "Evendo「SET SAE Beach Travel Guide」",
+              "url": "https://evendo.com/locations/myanmar-burma/lower-myanmar/attraction/set-sae-beach",
+              "checked": "2026-12-29"
+            }
+          ]
+        }
+      ],
+      "tips": []
+    }
+  ],
+  "corrections_to_existing": [],
+  "verification_log": [],
+  "common_problems": [],
+  "option_updates": [],
+  "route_phone_updates": []
+}
