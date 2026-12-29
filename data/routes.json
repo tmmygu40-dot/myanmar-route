@@ -26520,6 +26520,515 @@
     }
    ],
    "tips": []
+  },
+  {
+   "from": "yangon",
+   "to": "kawhmu",
+   "both": false,
+   "flag": "new",
+   "options": [
+    {
+     "title": "ダラへフェリー＋道路（YBSの記載あり）",
+     "steps": [
+      {
+       "from": "ヤンゴン",
+       "to": "ダラ",
+       "mode": "フェリー",
+       "fare": "既存の案内では1人400チャット（目安）",
+       "time": "約10分",
+       "depart": "パンソーダン桟橋"
+      },
+      {
+       "from": "ダラ",
+       "to": "コーフムー",
+       "mode": "道路（バス・車）",
+       "fare": "この区間の料金は記載なし",
+       "time": "記載なし",
+       "depart": null
+      }
+     ],
+     "fare": "ダラまでのフェリーは既存案内で1人400チャット。コーフムーまでの料金は記載なし",
+     "time": "フェリーは約10分。コーフムーまでの時間は記載なし",
+     "departure": "パンソーダン桟橋からダラへ",
+     "notes": [
+      "ミャンマー語版Wikipediaは、コーフムーへはヤンゴンの対岸ダラから道路で行ける、と書いています。トゥワンテ方面の道から、クンチャンゴンやデーダェ方面へ分かれる道の上にあります。",
+      "Global New Light of Myanmar（2023年1月4日）は、YBSの新しい路線がクンチャンゴン、コーフムー、トゥワンテ、ダラの4郡で始まり、YBS 47〜50がラインタヤー、ダラ、コーフムー、クンチャンゴンの郡で走っている、と伝えました。朝6:30、7:00、7:30、8:00の1日4便、とあります。どの番号がコーフムーまで行くかは、この記事だけでは分かりません。",
+      "2023年の記事なので古い情報です。今も同じ便があるかは未確認です。",
+      "2026年2月にヤンゴンとダラを結ぶ橋が開いた、という案内があります。橋を使うバスの今の料金は未確認です。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "ミャンマー語版Wikipedia「ကော့မှူးမြို့」（日付なし）",
+       "url": "https://my.wikipedia.org/wiki/ကော့မှူးမြို့",
+       "checked": "2026-12-29"
+      },
+      {
+       "name": "Global New Light of Myanmar「YBS lines expanded to 4 townships including Kungyangon, Kawhmu」（2023-01-04）",
+       "url": "https://www.gnlm.com.mm/ybs-lines-expanded-to-4-townships-including-kungyangon-kawhmu/",
+       "checked": "2026-12-29",
+       "date": "2023-01-04"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "古い情報",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [
+       "切符の買い方は未確認です。"
+      ],
+      "source": []
+     },
+     "boarding_stops": [],
+     "verification_evidence": [
+      {
+       "name": "ミャンマー語版Wikipedia「ကော့မှူးမြို့」（日付なし）",
+       "url": "https://my.wikipedia.org/wiki/ကော့မှူးမြို့",
+       "checked": "2026-12-29"
+      },
+      {
+       "name": "Global New Light of Myanmar「YBS lines expanded to 4 townships including Kungyangon, Kawhmu」（2023-01-04）",
+       "url": "https://www.gnlm.com.mm/ybs-lines-expanded-to-4-townships-including-kungyangon-kawhmu/",
+       "checked": "2026-12-29",
+       "date": "2023-01-04"
+      }
+     ],
+     "flag": "new",
+     "stops": []
+    }
+   ],
+   "tips": []
+  },
+  {
+   "from": "yangon",
+   "to": "kungyangon",
+   "both": false,
+   "flag": "new",
+   "options": [
+    {
+     "title": "YBSバス（2023年の拡張）",
+     "steps": [
+      {
+       "from": "ヤンゴン",
+       "to": "クンチャンゴン",
+       "mode": "バス（YBS）",
+       "fare": "料金は記事に記載なし",
+       "time": "所要時間は記事に記載なし",
+       "depart": null
+      }
+     ],
+     "fare": "料金は記事に記載なし",
+     "time": "所要時間は記事に記載なし",
+     "departure": null,
+     "notes": [
+      "Global New Light of Myanmar（2023年1月4日）は、YBSの新しい路線がクンチャンゴン、コーフムー、トゥワンテ、ダラの4郡へ広がったと伝えました。運行は San Waila 社で、朝6:30、7:00、7:30、8:00の1日4便です。",
+      "YBS 47、48、49、50が、ラインタヤー、ダラ、コーフムー、クンチャンゴンの郡で走っている、とあります。クンチャンゴン行きの番号と乗り場は、この記事だけでは分かりません。",
+      "2023年の記事なので古い情報です。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "Global New Light of Myanmar「YBS lines expanded to 4 townships including Kungyangon, Kawhmu」（2023-01-04）",
+       "url": "https://www.gnlm.com.mm/ybs-lines-expanded-to-4-townships-including-kungyangon-kawhmu/",
+       "checked": "2026-12-29",
+       "date": "2023-01-04"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "古い情報",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [
+       "切符の買い方は未確認です。"
+      ],
+      "source": []
+     },
+     "boarding_stops": [],
+     "verification_evidence": [
+      {
+       "name": "Global New Light of Myanmar「YBS lines expanded to 4 townships including Kungyangon, Kawhmu」（2023-01-04）",
+       "url": "https://www.gnlm.com.mm/ybs-lines-expanded-to-4-townships-including-kungyangon-kawhmu/",
+       "checked": "2026-12-29",
+       "date": "2023-01-04"
+      }
+     ],
+     "flag": "new",
+     "stops": []
+    }
+   ],
+   "tips": []
+  },
+  {
+   "from": "yangon",
+   "to": "taikkyi",
+   "both": false,
+   "flag": "new",
+   "options": [
+    {
+     "title": "ヤンゴン〜ピィ鉄道・道路の途中（駅あり）",
+     "steps": [
+      {
+       "from": "ヤンゴン",
+       "to": "タイッヂー",
+       "mode": "列車または道路",
+       "fare": "タイッヂーまでの料金は記載なし",
+       "time": "記載なし",
+       "depart": null
+      }
+     ],
+     "fare": "タイッヂーまでの料金は記載なし",
+     "time": "記載なし",
+     "departure": null,
+     "notes": [
+      "ミャンマー語版Wikipediaは、タイッヂーがヤンゴン〜ピィの鉄道と道路の上にある、と書いています。1877年に駅ができたとあります。",
+      "2026年7月に始まったヤンゴン〜ピィの新しいエアコン列車（DEMU）の途中停車駅の一覧には、タイッヂーは出ていません。今の列車が停まるかは未確認です。",
+      "料金と時刻は見つかっていません。日付のない百科事典の記載なので、古い情報として載せます。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "ミャンマー語版Wikipedia「တိုက်ကြီးမြို့」（日付なし）",
+       "url": "https://my.wikipedia.org/wiki/တိုက်ကြီးမြို့",
+       "checked": "2026-12-29"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "古い情報",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [
+       "切符の買い方は未確認です。",
+       "外国人には安全上の理由で列車の切符を売っていないとの報告があります（Seat61）。買う前に確認してください。"
+      ],
+      "source": []
+     },
+     "boarding_stops": [],
+     "verification_evidence": [
+      {
+       "name": "ミャンマー語版Wikipedia「တိုက်ကြီးမြို့」（日付なし）",
+       "url": "https://my.wikipedia.org/wiki/တိုက်ကြီးမြို့",
+       "checked": "2026-12-29"
+      },
+      {
+       "name": "The Man in Seat 61「Train travel in Myanmar」（2024年1月8日以降更新なし。2026年の注意書きあり）",
+       "url": "https://www.seat61.com/Burma.htm"
+      }
+     ],
+     "flag": "new",
+     "stops": [],
+     "foreigner_note": {
+      "text": "外国人には安全上の理由で列車の切符を売っていないとの報告があります（Seat61）。買う前に確認してください。",
+      "sources": [
+       {
+        "name": "The Man in Seat 61「Train travel in Myanmar」（2024年1月8日以降更新なし。2026年の注意書きあり）",
+        "url": "https://www.seat61.com/Burma.htm"
+       }
+      ],
+      "verification_status": "不明",
+      "checked": "2026-12-29"
+     }
+    }
+   ],
+   "tips": []
+  },
+  {
+   "from": "thanlyin",
+   "to": "thongwa",
+   "both": false,
+   "flag": "new",
+   "options": [
+    {
+     "title": "道路（タンリンから東へ）",
+     "steps": [
+      {
+       "from": "タンリン",
+       "to": "トンワ",
+       "mode": "車・バス",
+       "fare": "料金は記載なし",
+       "time": "記載なし",
+       "depart": null
+      }
+     ],
+     "fare": "料金は記載なし",
+     "time": "記載なし",
+     "departure": null,
+     "notes": [
+      "ミャンマー語版Wikipediaは、トンワがタンリンの東、陸路で22マイルにあり、車が行き来している、と書いています。",
+      "1928〜1931年にバゴーからカヤンを経てトンワまで鉄道が延びましたが、第二次世界大戦中に壊された、とあります。今の鉄道ではありません。",
+      "ヤンゴンからタンリンへは、既存の市内バスの案内があります。料金は記載なし。日付のない記載なので古い情報です。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "ミャンマー語版Wikipedia「သုံးခွမြို့」（日付なし）",
+       "url": "https://my.wikipedia.org/wiki/သုံးခွမြို့",
+       "checked": "2026-12-29"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "古い情報",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [
+       "切符の買い方は未確認です。"
+      ],
+      "source": []
+     },
+     "boarding_stops": [],
+     "verification_evidence": [
+      {
+       "name": "ミャンマー語版Wikipedia「သုံးခွမြို့」（日付なし）",
+       "url": "https://my.wikipedia.org/wiki/သုံးခွမြို့",
+       "checked": "2026-12-29"
+      }
+     ],
+     "flag": "new",
+     "stops": []
+    }
+   ],
+   "tips": []
+  },
+  {
+   "from": "yangon",
+   "to": "kayan",
+   "both": false,
+   "flag": "new",
+   "options": [
+    {
+     "title": "小型船・モーターボート（古い記載）",
+     "steps": [
+      {
+       "from": "ヤンゴン",
+       "to": "カヤン近くのピインカン村の船着き場",
+       "mode": "船",
+       "fare": "料金は記載なし",
+       "time": "記載なし",
+       "depart": null
+      }
+     ],
+     "fare": "料金は記載なし",
+     "time": "記載なし",
+     "departure": null,
+     "notes": [
+      "ミャンマー語版Wikipediaは、ヤンゴンからカヤンへ毎日、小さな蒸気船やモーターボートが行く、と書いています。",
+      "川が浅くなったため町までは着けず、近くのピインカン村を船着き場にしている、とあります。",
+      "日付のない記載で、今も運航しているかは未確認です。古い情報です。",
+      "バゴー〜カヤンの鉄道は第二次世界大戦中に壊された、ともあります。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "ミャンマー語版Wikipedia「ခရမ်းမြို့」（日付なし）",
+       "url": "https://my.wikipedia.org/wiki/ခရမ်းမြို့",
+       "checked": "2026-12-29"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "古い情報",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [
+       "切符の買い方は未確認です。"
+      ],
+      "source": []
+     },
+     "boarding_stops": [],
+     "verification_evidence": [
+      {
+       "name": "ミャンマー語版Wikipedia「ခရမ်းမြို့」（日付なし）",
+       "url": "https://my.wikipedia.org/wiki/ခရမ်းမြို့",
+       "checked": "2026-12-29"
+      }
+     ],
+     "flag": "new",
+     "stops": []
+    }
+   ],
+   "tips": []
+  },
+  {
+   "from": "pyay",
+   "to": "shwedaung",
+   "both": false,
+   "flag": "new",
+   "options": [
+    {
+     "title": "道路・鉄道（ピィの南）",
+     "steps": [
+      {
+       "from": "ピィ",
+       "to": "シュエダウ",
+       "mode": "バス・車または列車",
+       "fare": "料金は記載なし",
+       "time": "記載なし",
+       "depart": null
+      }
+     ],
+     "fare": "料金は記載なし",
+     "time": "記載なし",
+     "departure": null,
+     "notes": [
+      "ミャンマー語版Wikipediaは、シュエダウがピィの南9マイル、ヤンゴン〜ピィの道路上にある、と書いています。道路と鉄道で行き来できる、ともあります。",
+      "ヤンゴンからは169マイル、とあります。",
+      "料金と時刻は見つかっていません。日付のない記載なので古い情報です。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "ミャンマー語版Wikipedia「ရွှေတောင်မြို့」（日付なし）",
+       "url": "https://my.wikipedia.org/wiki/ရွှေတောင်မြို့",
+       "checked": "2026-12-29"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "古い情報",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [
+       "切符の買い方は未確認です。",
+       "外国人には安全上の理由で列車の切符を売っていないとの報告があります（Seat61）。買う前に確認してください。"
+      ],
+      "source": []
+     },
+     "boarding_stops": [],
+     "verification_evidence": [
+      {
+       "name": "ミャンマー語版Wikipedia「ရွှေတောင်မြို့」（日付なし）",
+       "url": "https://my.wikipedia.org/wiki/ရွှေတောင်မြို့",
+       "checked": "2026-12-29"
+      },
+      {
+       "name": "The Man in Seat 61「Train travel in Myanmar」（2024年1月8日以降更新なし。2026年の注意書きあり）",
+       "url": "https://www.seat61.com/Burma.htm"
+      }
+     ],
+     "flag": "new",
+     "stops": [],
+     "foreigner_note": {
+      "text": "外国人には安全上の理由で列車の切符を売っていないとの報告があります（Seat61）。買う前に確認してください。",
+      "sources": [
+       {
+        "name": "The Man in Seat 61「Train travel in Myanmar」（2024年1月8日以降更新なし。2026年の注意書きあり）",
+        "url": "https://www.seat61.com/Burma.htm"
+       }
+      ],
+      "verification_status": "不明",
+      "checked": "2026-12-29"
+     }
+    }
+   ],
+   "tips": []
+  },
+  {
+   "from": "pathein",
+   "to": "kyaunggon",
+   "both": false,
+   "flag": "new",
+   "options": [
+    {
+     "title": "船（パテインとの水路）",
+     "steps": [
+      {
+       "from": "パテイン",
+       "to": "チャウンゴン",
+       "mode": "船",
+       "fare": "料金は記載なし",
+       "time": "記載なし",
+       "depart": null
+      }
+     ],
+     "fare": "料金は記載なし",
+     "time": "記載なし",
+     "departure": null,
+     "notes": [
+      "ミャンマー語版Wikipediaは、チャウンゴンは鉄道の町ではないが、パテインと水路の船でつながっている、と書いています。",
+      "道路では、ヒンタダからチャウンゴンまで約60マイルで、ジョンピョー、イェキャウン、アタッチなどを通る、とあります。",
+      "料金と時刻は見つかっていません。日付のない記載なので古い情報です。今の船の運航は未確認です。"
+     ],
+     "caution": "IWT（国営）のデルタの旅客航路は運休です。この行き方の運行会社や、民間の船が今も走っているかは確認できていません。",
+     "sources": [
+      {
+       "name": "ミャンマー語版Wikipedia「ကျောင်းကုန်းမြို့」（日付なし）",
+       "url": "https://my.wikipedia.org/wiki/ကျောင်းကုန်းမြို့",
+       "checked": "2026-12-29"
+      },
+      {
+       "name": "IWT公式（ミャンマー語）デルタ部門ページ（2026-12-28 更新）",
+       "url": "https://www.iwt.gov.mm/my/delta_division"
+      },
+      {
+       "name": "IWT公式（英語）Myitwa (Delta) Division 時刻表（2026-12-28 更新）",
+       "url": "https://www.iwt.gov.mm/en/delta_division"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "古い情報",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [
+       "切符の買い方は未確認です。"
+      ],
+      "source": []
+     },
+     "boarding_stops": [],
+     "verification_evidence": [
+      {
+       "name": "ミャンマー語版Wikipedia「ကျောင်းကုန်းမြို့」（日付なし）",
+       "url": "https://my.wikipedia.org/wiki/ကျောင်းကုန်းမြို့",
+       "checked": "2026-12-29"
+      },
+      {
+       "name": "IWT公式（ミャンマー語）デルタ部門ページ（2026-12-28 更新）",
+       "url": "https://www.iwt.gov.mm/my/delta_division"
+      },
+      {
+       "name": "IWT公式（英語）Myitwa (Delta) Division 時刻表（2026-12-28 更新）",
+       "url": "https://www.iwt.gov.mm/en/delta_division"
+      }
+     ],
+     "flag": "new",
+     "stops": [],
+     "corrections": [
+      {
+       "text": "IWT（国営）のデルタの旅客航路は運休です。この行き方の運行会社や、民間の船が今も走っているかは確認できていません。 詳しくはデルタの国営の船の案内を確認してください。",
+       "verification_status": "古い情報",
+       "sources": [
+        {
+         "name": "IWT公式（ミャンマー語）デルタ部門ページ（2026-12-28 更新）",
+         "url": "https://www.iwt.gov.mm/my/delta_division"
+        },
+        {
+         "name": "IWT公式（英語）Myitwa (Delta) Division 時刻表（2026-12-28 更新）",
+         "url": "https://www.iwt.gov.mm/en/delta_division"
+        }
+       ],
+       "checked": "2026-12-29"
+      }
+     ]
+    }
+   ],
+   "tips": []
   }
  ],
  "stops": [
