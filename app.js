@@ -589,6 +589,9 @@
     var op = item.op, l = item.leg, p = P(selectedId), lines = [];
     function srcName(s) { return typeof s === "string" ? s : (s.name || "") + (s.url ? " " + s.url : ""); }
     lines.push("【ミャンマー路線】" + nameOf(l[0]) + " → " + nameOf(l[1]));
+    [l[0], l[1]].filter(function (v, i, a) { return a.indexOf(v) === i && isApprox(P(v)); }).forEach(function (pid) {
+      lines.push(nameOf(pid) + "：地図上の位置はおおよそです。");
+    });
     if (l[0] !== originId || l[1] !== selectedId) lines.push("最終的な行き先：" + nameOf(originId) + " → " + nameOf(selectedId));
     lines.push("行き方：" + op.title);
     lines.push("運行状況：" + statusText(op));
@@ -716,6 +719,7 @@
       "古い情報": "古い情報です。今は変わっている可能性があります。",
       "不明": "今も運行しているかは確認できていません。"
     }[st] || "";
+    if (op.official_listed && st === "不明") desc = "IWT公式には運航しているフェリーとして載っています。出発前に確認してください。";
     if (desc) h += '<span class="vdesc">' + esc(desc) + "</span>";
     h += "</div>";
     if (oldSourceText(op)) h += '<div class="source-year">' + esc(oldSourceText(op)) + "</div>";
@@ -876,6 +880,28 @@
     if (lineLayer) { map.removeLayer(lineLayer); lineLayer = null; }
   }
 
+  function isApprox(p) { return !!(p && (p.coord_approx || p.coord_note)); }
+  function approxNote(p) {
+    return isApprox(p) ? '<span class="approx-note">位置はおおよそ</span>' : "";
+  }
+  function deltaNoticeHtml(p) {
+    var n = DATA.delta_notice;
+    if (!n || !p) return "";
+    var o = P(originId);
+    function relevant(x) {
+      return x && (x.region === "エーヤワディ地域" || ["dalah", "twante", "khanaungto"].indexOf(x.id) >= 0);
+    }
+    if (!relevant(p) && !relevant(o)) return "";
+    var h = '<details class="tips delta-notice"><summary>' + esc(n.title) + "（旅客航路は運休）</summary>";
+    h += "<p>" + esc(n.text) + "</p><ul>";
+    (n.ferries || []).forEach(function (f) {
+      h += "<li>" + esc(f.name) + "：料金 " + esc(f.fare) + "（目安）</li>";
+    });
+    h += "</ul><p class=\"small\">ランティット〜カナウントーは、英語ページでは一時運休と表示されています。出発前に確認してください。</p>";
+    h += evidenceLinks(n.sources) + '<div class="small">私たちが調べた日：' + esc(n.checked) + "</div></details>";
+    return h;
+  }
+
   function showPlace(id) {
     var p = P(id);
     if (!p) return;
@@ -884,8 +910,12 @@
     copyItems = [];
     driverItems = [];
     var h = '<div class="place-title"><h2>' + esc(p.ja) + '</h2><span class="my">' + esc(p.my) + '</span><span class="en">' + esc(p.en) + "</span></div>";
-    h += '<div class="meta">' + esc(p.region) + "　" + esc(kindLabel(p.kind)) + "</div>";
+    h += '<div class="meta">' + esc(p.region) + "　" + esc(kindLabel(p.kind)) + approxNote(p) + "</div>";
+    if (P(originId) && originId !== id && isApprox(P(originId))) {
+      h += '<div class="small approx-note">出発地（' + esc(nameOf(originId)) + '）：位置はおおよそです。</div>';
+    }
     if (p.caution) h += '<div class="caution">⚠ ' + esc(p.caution) + "</div>";
+    h += deltaNoticeHtml(p);
 
     if (id === originId) {
       h += '<div class="unknown-box">ここは出発地です。行き先を地図で押してください。</div>';
@@ -986,7 +1016,7 @@
     }).addTo(map);
     DATA.places.forEach(function (p) {
       var m = L.marker([p.lat, p.lng], { title: p.ja, alt: p.ja }).addTo(map);
-      m.bindTooltip(p.ja, { permanent: true, direction: "right", offset: [6, 0], className: "lbl" });
+      m.bindTooltip(esc(p.ja) + approxNote(p), { permanent: true, direction: "right", offset: [6, 0], className: "lbl" });
       m.on("click", function () { showPlace(p.id); });
       markers[p.id] = m;
     });
@@ -1032,7 +1062,7 @@
       var res = searchPlaces(inp.value);
       if (!inp.value.trim()) { ul.hidden = true; return; }
       ul.innerHTML = res.length ? res.map(function (p) {
-        return '<li data-id="' + esc(p.id) + '">' + esc(p.ja) + "<small>" + esc(p.en) + "　" + esc(p.region) + "</small></li>";
+        return '<li data-id="' + esc(p.id) + '">' + esc(p.ja) + "<small>" + esc(p.en) + "　" + esc(p.region) + "</small>" + approxNote(p) + "</li>";
       }).join("") : '<li>見つかりませんでした。<br><small>ひらがな・カタカナ・英語でも探せます（例：ぐえさうん、Ngwe Saung）。下の一覧から選ぶこともできます。</small></li>';
       ul.hidden = false;
     }

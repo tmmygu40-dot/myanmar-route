@@ -70,14 +70,162 @@ def stop_kind(s):
         return "train"
     return "bus"
 
+DELTA_CORRECTION = "デルタ方面の船全般（ヤンゴン〜デルタの町）"
+
+def apply_delta_correction(d, c, checked):
+    """IWT（国営）のデルタ部門だけの訂正。民間の船や道路の行き方まで運休にはしない。"""
+    sources = [e for e in (evidence(x) for x in c.get("sources", [])) if e]
+    places = {p["id"]: p for p in d["places"]}
+    notice = c["issue"]
+    d["delta_notice"] = {
+        "title": "デルタの国営の船（IWT）について",
+        "text": notice,
+        "sources": copy.deepcopy(sources),
+        "checked": checked,
+        "ferries": [
+            {"name": "パンソーダン〜ダラ", "fare": "1人 400チャット"},
+            {"name": "ワダン〜ダラ（車両フェリー）", "fare": "1人 300チャット"},
+            {"name": "ランティット〜カナウントー", "fare": "1人 300チャット"},
+        ],
+    }
+
+    def attach(op, text, status):
+        entry = {"text": text, "verification_status": status,
+                 "sources": copy.deepcopy(sources), "checked": checked}
+        op.setdefault("corrections", []).append(entry)
+        add_evidence(op, sources)
+        for e in sources:
+            if not any((s.get("url") if isinstance(s, dict) else s) == e["url"] for s in op.setdefault("sources", [])):
+                op["sources"].append(e)
+        op["checked"] = checked
+
+    def route(a, b):
+        for r in d["routes"]:
+            if (r["from"], r["to"]) == (a, b):
+                return r
+        raise SystemExit("デルタの訂正対象が見つかりません: " + a + " -> " + b)
+
+    def is_delta(pid):
+        p = places.get(pid) or {}
+        return p.get("region") == "エーヤワディ地域" or pid in ("twante",)
+
+    for r in d["routes"]:
+        if not (is_delta(r["from"]) or is_delta(r["to"])):
+            continue
+        for op in r["options"]:
+            ms = modes(op)
+            text = json.dumps([op.get("title"), ms, op.get("notes")], ensure_ascii=False)
+            water_steps = [m for m in ms if any(w in m for w in ("船", "フェリー", "ボート"))]
+            if not water_steps:
+                continue
+            # トゥワンテ行きは、運航中のパンソーダン〜ダラのフェリーを使う
+            if (r["from"], r["to"]) == ("yangon", "twante") and any(
+                    "パンソーダン" in (st.get("from") or "") for st in op.get("steps", [])):
+                continue
+            only_water = all(m in ("船", "フェリー", "ボート") or "IWT" in m for m in ms)
+            mentions_iwt = "IWT" in text or "国営" in text
+            if only_water and mentions_iwt:
+                reason = "IWT（国営）のデルタの旅客航路は運休です。" + notice
+                op["title"] = op["title"].replace("（古い記述）", "")
+                if "運休" not in op["title"]:
+                    op["title"] = "国営（IWT）の船（現在運休）"
+                op["verification_status"] = "運休/危険"
+                attach(op, reason, "運休/危険")
+                op["warning_reasons"] = [reason]
+            else:
+                # 道路と船、または運営会社が分からない船は、全体を運休にしない
+                msg = "IWT（国営）のデルタの旅客航路は運休です。この行き方の運行会社や、民間の船が今も走っているかは確認できていません。"
+                attach(op, msg + " 詳しくはデルタの国営の船の案内を確認してください。", op.get("verification_status") or "不明")
+                op["caution"] = ((op.get("caution") + " ") if op.get("caution") else "") + msg
+
+    # ダラ〜トゥワンテ：ダラまでのフェリー料金だけ更新
+    for r in d["routes"]:
+        if (r["from"], r["to"]) == ("yangon", "twante"):
+            for op in r["options"]:
+                for s in op.get("steps", []):
+                    if "パンソーダン" in (s.get("from") or "") and s.get("to") == "ダラ":
+                        s["fare"] = "1人 400チャット"
+                        op["fare"] = "フェリー 1人 400チャット ＋ ピックアップ 300チャット"
+                        attach(op, "パンソーダン〜ダラのフェリーは、IWT公式（ミャンマー語、2026-12-28更新）では1人400チャットです（目安）。以前の資料の往復4,000チャットとは大きく違います。ピックアップの料金は古い情報です。", "古い情報")
+
+    dala = route("yangon", "dalah")
+    official = next((o for o in dala["options"] if "IWT" in o.get("title", "")), None)
+    if official is None:
+        raise SystemExit("パンソーダン〜ダラの公式フェリーが見つかりません")
+    official["title"] = "フェリー（パンソーダン〜ダラ）"
+    official["fare"] = "1人 400チャット"
+    official["steps"][0]["fare"] = official["fare"]
+    official["notes"] = [n for n in official.get("notes", []) if not n.startswith("料金は公式ページに記載がありません")]
+    official["notes"].append("料金はIWT公式（ミャンマー語、2026-12-28更新）の1人あたりの料金です（目安）。")
+    official["official_listed"] = True
+    attach(official, "IWT公式（ミャンマー語、2026-12-28更新）によると、デルタ部門が今運航しているフェリー3路線のひとつです。", "運行確認")
+
+    for op in dala["options"]:
+        if op is not official and any("パンソーダン" in (s.get("from") or "") for s in op.get("steps", [])):
+            op["title"] = "フェリー（古い料金の情報）"
+            attach(op, "この往復4,000チャットは古い資料の料金です。IWT公式（ミャンマー語、2026-12-28更新）では、パンソーダン〜ダラは1人400チャットです（目安）。", "古い情報")
+
+    vehicle = {
+        "title": "車両フェリー（ワダン〜ダラ）",
+        "steps": [{"from": "ヤンゴン（ワダン船着き場）", "to": "ダラ", "mode": "車両フェリー",
+                   "fare": "1人 300チャット", "time": None, "depart": "ワダン船着き場"}],
+        "fare": "1人 300チャット",
+        "time": None,
+        "departure": "ワダン船着き場",
+        "notes": [
+            "IWT公式（ミャンマー語、2026-12-28更新）によると、毎日12便です。",
+            "1人300チャットは人の運賃です（目安）。車などを載せる場合は別に料金がかかります。",
+            "ワダン船着き場の地図上の位置は確認できていません。",
+        ],
+        "caution": None,
+        "sources": copy.deepcopy(sources),
+        "status": "目安",
+        "checked": checked,
+        "verification_status": "不明",
+        "verification_evidence": copy.deepcopy(sources),
+        "ticket": normalize_ticket(None),
+        "stops": [],
+        "boarding_stops": [],
+        "flag": "correction",
+        "official_listed": True,
+    }
+    dala["options"].append(vehicle)
+    dala["options"].remove(official)
+    dala["options"].insert(0, official)
+    dala["options"].remove(vehicle)
+    dala["options"].insert(1, vehicle)
+
+    kh = route("yangon", "khanaungto")["options"][0]
+    kh["title"] = "フェリー（ランティット〜カナウントー）"
+    kh["fare"] = "1人 300チャット"
+    kh["steps"][0]["fare"] = kh["fare"]
+    kh["verification_status"] = "不明"
+    kh.pop("warning_reasons", None)
+    kh["corrections"] = [x for x in kh.get("corrections", []) if x.get("verification_status") not in ("運休", "運休/危険")]
+    kh["notes"] = ["IWT公式（ミャンマー語、2026-12-28更新）：毎日1便（週末を除く）。料金は1人300チャットです（目安）。"]
+    kh["caution"] = "公式ページの説明が食い違っています。IWTのミャンマー語ページは、このフェリーを運航中の3路線に入れていますが、同じ日（2026-12-28）の英語ページには「一時運休」と書かれています。出発前に必ず確認してください。"
+    attach(kh, "IWT公式（ミャンマー語）では、運航しているフェリー3路線のひとつです。料金は1人300チャット（目安）。", "不明")
+
+    for st in d.get("stops", []):
+        if st["id"] == "stop_yangon_lanthit_jetty":
+            st["serves"] = "カナウントー行きフェリー（公式ページで説明が食い違い、要確認）。IWTのデルタの旅客航路は運休。"
+
 def main():
     d = load(PATH)
     rnew = load(RESEARCH)
     # 第3弾（data/research/round3/routes_new.json）があれば、第2弾のあとに続けて統合する
-    ROUND3 = os.path.join(BASE, "data", "research", "round3", "routes_new.json")
+    # 第3弾以降（data/research/roundN/routes_new.json）を番号順に続けて統合する
     rounds = [rnew]
-    if len(sys.argv) <= 1 and os.path.exists(ROUND3):
-        rounds.append(load(ROUND3))
+    if len(sys.argv) <= 1:
+        research_dir = os.path.join(BASE, "data", "research")
+        numbered = []
+        for name in os.listdir(research_dir):
+            m = re.fullmatch(r"round([0-9]+)", name)
+            p = os.path.join(research_dir, name, "routes_new.json")
+            if m and os.path.exists(p):
+                numbered.append((int(m.group(1)), p))
+        rounds.extend(load(p) for _, p in sorted(numbered))
+    delta_corrections = []
     if d["meta"].get("research_merged"):
         raise SystemExit("統合済みです。最初から作り直すには python3 build_data.py && python3 enrich_data.py を実行してください。")
     problems = []
@@ -97,11 +245,19 @@ def main():
                     if p.get("lat") is not None and p.get("lng") is not None:
                         old["lat"], old["lng"] = p["lat"], p["lng"]
                         old["coord_source"] = p.get("coord_source")
+                        if p.get("coord_note"):
+                            old["coord_note"] = p["coord_note"]
+                            old["coord_approx"] = True
+                        else:
+                            old.pop("coord_note", None)
+                            old.pop("coord_approx", None)
                 elif p.get("coord_source") and not old.get("coord_source"):
                     old["research_coord_source"] = p["coord_source"]
             else:
                 if p.get("lat") is None or p.get("lng") is None:
                     raise SystemExit("座標のない場所: " + p["id"])
+                if p.get("coord_note"):
+                    p["coord_approx"] = True
                 d["places"].append(p)
                 places[p["id"]] = p
 
@@ -201,6 +357,9 @@ def main():
             spec = c["route"]
             if spec.startswith("列車全般"):
                 foreign = c
+                continue
+            if spec == DELTA_CORRECTION:
+                delta_corrections.append((copy.deepcopy(c), checked))
                 continue
             hits = []
             for r in existing_routes:
@@ -428,6 +587,10 @@ def main():
     if problems:
         d["common_problems"] = problems
 
+    for c, checked_delta in delta_corrections:
+        apply_delta_correction(d, c, checked_delta)
+        applied += 1
+
     # 既存の路線に「よくある困りごと」（tips）を付ける
     TIPS = os.path.join(BASE, "data", "research", "round3", "tips_round3.json")
     if os.path.exists(TIPS):
@@ -443,7 +606,7 @@ def main():
                     if t not in cur:
                         cur.append(t)
     d["meta"]["reportEmail"] = "info@nekopoke.jp"
-    d["meta"]["version"] = "1.2"
+    d["meta"]["version"] = "1.3"
     d["meta"]["research_merged"] = True
     with open(PATH, "w", encoding="utf-8") as f:
         json.dump(d, f, ensure_ascii=False, indent=1)

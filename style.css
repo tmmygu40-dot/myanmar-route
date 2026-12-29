@@ -199,3 +199,7 @@ dialog a.btn.secondary{color:var(--green)}
 .search input{padding-right:64px}
 .search input:not(:placeholder-shown){padding-right:10px}
 .search input:not(:placeholder-shown)~.search-my{display:none}
+
+/* 郡・郡区の代表点を使っている町 */
+.approx-note { display: inline-block; margin-left: 6px; font-size: 11px; font-weight: 400; color: #555; line-height: 1.4; }
+.delta-notice ul { padding-left: 1.3em; }

@@ -1,7 +1,7 @@
 {
  "meta": {
   "title": "ミャンマー路線",
-  "version": "1.2",
+  "version": "1.3",
   "checked": "2026-12-29",
   "disclaimer": "料金・所要時間はすべて「目安」です。出典の多くは数年前の情報で、今は変わっている可能性があります。出発前に現地のバス会社・駅・ホテルで必ず確認してください。",
   "safety": "外務省の危険情報（2026年12月24日）：ヤンゴン地域とネピドー首都特別区はレベル1「十分注意してください」。それ以外の多くの地域はレベル2「不要不急の渡航は止めてください」。ラカイン州の一部、ミヤワディ地区、戒厳令が出ている55地区などはレベル3「渡航は止めてください（渡航中止勧告）」です。出かける前に最新の情報を確認してください。",
@@ -1281,6 +1281,409 @@
    ],
    "coord_source": "OpenStreetMap Nominatim: place=city 'Meiktila'（node 26576223）",
    "flag": "new"
+  },
+  {
+   "id": "wakema",
+   "ja": "ワケーマ",
+   "my": "ဝါးခယ်မမြို့",
+   "en": "Wakema",
+   "lat": 16.604462,
+   "lng": 95.177714,
+   "kind": "town",
+   "region": "エーヤワディ地域",
+   "aliases": [
+    "Wakema"
+   ],
+   "flag": "new",
+   "coord_source": "OpenStreetMap Nominatim: node 26576177 「ဝါးခယ်မ, ဝါးခယ်မမြို့နယ်, မြောင်းမြခရိုင်, ဧရာဝတီတိုင်းဒေသကြီး, 10201, မြန်မာ」"
+  },
+  {
+   "id": "myaungmya",
+   "ja": "ミャウンミャ",
+   "my": "မြောင်းမြမြို့",
+   "en": "Myaungmya",
+   "lat": 16.620208,
+   "lng": 95.119788,
+   "kind": "town",
+   "region": "エーヤワディ地域",
+   "aliases": [
+    "Myaungmya"
+   ],
+   "flag": "new",
+   "coord_source": "OpenStreetMap Nominatim: relation 5996535 「မြောင်းမြခရိုင်, ဧရာဝတီတိုင်းဒေသကြီး, မြန်မာ」",
+   "coord_note": "Nominatimの結果が町そのものではなく郡・郡区の代表点。町の中心とは少しずれる可能性あり。",
+   "coord_approx": true
+  },
+  {
+   "id": "pantanaw",
+   "ja": "パンタノー",
+   "my": "ပန်းတနော်မြို့",
+   "en": "Pantanaw",
+   "lat": 16.983109,
+   "lng": 95.466618,
+   "kind": "town",
+   "region": "エーヤワディ地域",
+   "aliases": [
+    "Pantanaw"
+   ],
+   "flag": "new",
+   "coord_source": "OpenStreetMap Nominatim: way 660111191 「ပန်းတနော်မြို့, မအူပင်ခရိုင်, ဧရာဝတီတိုင်းဒေသကြီး, 10171, မြန်မာ」"
+  },
+  {
+   "id": "kyaunggon",
+   "ja": "チャウンゴン",
+   "my": "ကျောင်းကုန်းမြို့",
+   "en": "Kyaunggon",
+   "lat": 17.057613,
+   "lng": 95.187736,
+   "kind": "town",
+   "region": "エーヤワディ地域",
+   "aliases": [
+    "Kyaunggon"
+   ],
+   "flag": "new",
+   "coord_source": "OpenStreetMap Nominatim: relation 5996672 「ကျောင်းကုန်းမြို့နယ်, ကျုံပျော်ခရိုင်, ဧရာဝတီတိုင်းဒေသကြီး, မြန်မာ」",
+   "coord_note": "Nominatimの結果が町そのものではなく郡・郡区の代表点。町の中心とは少しずれる可能性あり。",
+   "coord_approx": true
+  },
+  {
+   "id": "einme",
+   "ja": "エインメ",
+   "my": "အိမ်မဲမြို့",
+   "en": "Einme",
+   "lat": 16.891584,
+   "lng": 95.179468,
+   "kind": "town",
+   "region": "エーヤワディ地域",
+   "aliases": [
+    "Einme"
+   ],
+   "flag": "new",
+   "coord_source": "OpenStreetMap Nominatim: node 6437668085 「အိမ်မဲ, အိမ်မဲမြို့နယ်, မြောင်းမြခရိုင်, ဧရာဝတီတိုင်းဒေသကြီး, 10191, မြန်မာ」"
+  },
+  {
+   "id": "myanaung",
+   "ja": "ミャナウン",
+   "my": "မြန်အောင်မြို့",
+   "en": "Myanaung",
+   "lat": 18.073337,
+   "lng": 95.156549,
+   "kind": "town",
+   "region": "エーヤワディ地域",
+   "aliases": [
+    "Myanaung"
+   ],
+   "flag": "new",
+   "coord_source": "OpenStreetMap Nominatim: relation 16731327 「မြန်အောင်ခရိုင်, ဧရာဝတီတိုင်းဒေသကြီး, မြန်မာ」",
+   "coord_note": "Nominatimの結果が町そのものではなく郡・郡区の代表点。町の中心とは少しずれる可能性あり。",
+   "coord_approx": true
+  },
+  {
+   "id": "kyangin",
+   "ja": "チャンギン",
+   "my": "ကြံခင်းမြို့",
+   "en": "Kyangin",
+   "lat": 18.339157,
+   "lng": 95.242545,
+   "kind": "town",
+   "region": "エーヤワディ地域",
+   "aliases": [
+    "Kyangin"
+   ],
+   "flag": "new",
+   "coord_source": "OpenStreetMap Nominatim: way 1320145846 「ကြံခင်း, ကြံခင်းမြို့နယ်, မြန်အောင်ခရိုင်, ဧရာဝတီတိုင်းဒေသကြီး, 10031, မြန်မာ」"
+  },
+  {
+   "id": "kyaiklat",
+   "ja": "チャイクラッ",
+   "my": "ကျိုက်လတ်မြို့",
+   "en": "Kyaiklat",
+   "lat": 16.443384,
+   "lng": 95.725683,
+   "kind": "town",
+   "region": "エーヤワディ地域",
+   "aliases": [
+    "Kyaiklat"
+   ],
+   "flag": "new",
+   "coord_source": "OpenStreetMap Nominatim: node 26576219 「ကျိုက်လတ်မြို့, ကျိုက်လတ်မြို့နယ်, ဖျာပုံခရိုင်, ဧရာဝတီတိုင်းဒေသကြီး, မြန်မာ」"
+  },
+  {
+   "id": "dedaye",
+   "ja": "デーダェ",
+   "my": "ဒေးဒရဲမြို့",
+   "en": "Dedaye",
+   "lat": 16.409051,
+   "lng": 95.885273,
+   "kind": "town",
+   "region": "エーヤワディ地域",
+   "aliases": [
+    "Dedaye"
+   ],
+   "flag": "new",
+   "coord_source": "OpenStreetMap Nominatim: node 5033337581 「ဒေးဒရဲမြို့, ဒေးဒရဲမြို့နယ်, ဖျာပုံခရိုင်, ဧရာဝတီတိုင်းဒေသကြီး, 10261, မြန်မာ」"
+  },
+  {
+   "id": "ngapudaw",
+   "ja": "ガプドー",
+   "my": "ငပုတောမြို့",
+   "en": "Ngapudaw",
+   "lat": 16.343254,
+   "lng": 94.421002,
+   "kind": "town",
+   "region": "エーヤワディ地域",
+   "aliases": [
+    "Ngapudaw"
+   ],
+   "flag": "new",
+   "coord_source": "OpenStreetMap Nominatim: relation 5996771 「ငပုတောမြို့နယ်, ပုသိမ်ခရိုင်, ဧရာဝတီတိုင်းဒေသကြီး, မြန်မာ」",
+   "coord_note": "Nominatimの結果が町そのものではなく郡・郡区の代表点。町の中心とは少しずれる可能性あり。",
+   "coord_approx": true
+  },
+  {
+   "id": "nyaunglebin",
+   "ja": "ニャウンレビン",
+   "my": "ညောင်လေးပင်မြို့",
+   "en": "Nyaunglebin",
+   "lat": 17.912001,
+   "lng": 96.746924,
+   "kind": "town",
+   "region": "バゴー地域",
+   "aliases": [
+    "Nyaunglebin"
+   ],
+   "flag": "new",
+   "coord_source": "OpenStreetMap Nominatim: relation 5996776 「ညောင်လေးပင်မြို့နယ, ပဲခူးခရိုင်, ပဲခူးတိုင်းဒေသကြီး, 08031, မြန်မာ」"
+  },
+  {
+   "id": "pyu",
+   "ja": "ピュー",
+   "my": "ဖြူးမြို့",
+   "en": "Pyu / Phyu",
+   "lat": 18.530825,
+   "lng": 96.26625,
+   "kind": "town",
+   "region": "バゴー地域",
+   "aliases": [
+    "Pyu / Phyu"
+   ],
+   "flag": "new",
+   "coord_source": "OpenStreetMap Nominatim: relation 5996800 「ဖြူးမြို့နယ်, တောင်ငူခရိုင်, ပဲခူးတိုင်းဒေသကြီး, မြန်မာ」",
+   "coord_note": "Nominatimの結果が町そのものではなく郡・郡区の代表点。町の中心とは少しずれる可能性あり。",
+   "coord_approx": true
+  },
+  {
+   "id": "penwegon",
+   "ja": "ペンウェゴン",
+   "my": "ပဲနွယ်ကုန်း",
+   "en": "Penwegon",
+   "lat": 18.222708,
+   "lng": 96.568855,
+   "kind": "town",
+   "region": "バゴー地域",
+   "aliases": [
+    "Penwegon"
+   ],
+   "flag": "new",
+   "coord_source": "OpenStreetMap Nominatim: node 4828452177 「ပဲနွယ်ကုန်း, ကျောက်တံခါးမြို့နယ်, ပဲခူးခရိုင်, ပဲခူးတိုင်းဒေသကြီး, 11181, မြန်မာ」"
+  },
+  {
+   "id": "kyauktaga",
+   "ja": "チャウッタガー",
+   "my": "ကျောက်တံခါး",
+   "en": "Kyauktaga",
+   "lat": 18.195677,
+   "lng": 96.390493,
+   "kind": "town",
+   "region": "バゴー地域",
+   "aliases": [
+    "Kyauktaga"
+   ],
+   "flag": "new",
+   "coord_source": "OpenStreetMap Nominatim: relation 5996669 「ကျောက်တံခါးမြို့နယ်, ပဲခူးခရိုင်, ပဲခူးတိုင်းဒေသကြီး, 11181, မြန်မာ」",
+   "coord_note": "Nominatimの結果が町そのものではなく郡・郡区の代表点。町の中心とは少しずれる可能性あり。",
+   "coord_approx": true
+  },
+  {
+   "id": "daik_u",
+   "ja": "ダイクー",
+   "my": "ဒိုက်ဦး",
+   "en": "Daik-U",
+   "lat": 17.772007,
+   "lng": 96.575393,
+   "kind": "town",
+   "region": "バゴー地域",
+   "aliases": [
+    "Daik-U"
+   ],
+   "flag": "new",
+   "coord_source": "OpenStreetMap Nominatim: relation 5996596 「ဒိုက်ဦးမြို့နယ်, ပဲခူးခရိုင်, ပဲခူးတိုင်းဒေသကြီး, မြန်မာ」",
+   "coord_note": "Nominatimの結果が町そのものではなく郡・郡区の代表点。町の中心とは少しずれる可能性あり。",
+   "coord_approx": true
+  },
+  {
+   "id": "letpadan",
+   "ja": "レパダン",
+   "my": "လက်ပံတန်းမြို့",
+   "en": "Letpadan",
+   "lat": 17.870907,
+   "lng": 95.863377,
+   "kind": "town",
+   "region": "バゴー地域",
+   "aliases": [
+    "Letpadan"
+   ],
+   "flag": "new",
+   "coord_source": "OpenStreetMap Nominatim: relation 5996690 「လက်ပတန်းမြို့နယ, သာယာဝတီခရိုင်, ပဲခူးတိုင်းဒေသကြီး, 08271, မြန်မာ」"
+  },
+  {
+   "id": "tharrawaddy",
+   "ja": "タヤワディ",
+   "my": "သာယာဝတီမြို့",
+   "en": "Tharrawaddy",
+   "lat": 18.128294,
+   "lng": 95.76785,
+   "kind": "town",
+   "region": "バゴー地域",
+   "aliases": [
+    "Tharrawaddy"
+   ],
+   "flag": "new",
+   "coord_source": "OpenStreetMap Nominatim: relation 5996559 「သာယာဝတီခရိုင်, ပဲခူးတိုင်းဒေသကြီး, မြန်မာ」",
+   "coord_note": "Nominatimの結果が町そのものではなく郡・郡区の代表点。町の中心とは少しずれる可能性あり。",
+   "coord_approx": true
+  },
+  {
+   "id": "paungde",
+   "ja": "パウンデー",
+   "my": "ပေါင်းတည်",
+   "en": "Paungde",
+   "lat": 18.636663,
+   "lng": 95.632183,
+   "kind": "town",
+   "region": "バゴー地域",
+   "aliases": [
+    "Paungde"
+   ],
+   "flag": "new",
+   "coord_source": "OpenStreetMap Nominatim: relation 5996797 「ပေါင်းတည်မြို့နယ်, ပဲခူးတိုင်းဒေသကြီး, မြန်မာ」",
+   "coord_note": "Nominatimの結果が町そのものではなく郡・郡区の代表点。町の中心とは少しずれる可能性あり。",
+   "coord_approx": true
+  },
+  {
+   "id": "shwedaung",
+   "ja": "シュエダウ",
+   "my": "ရွှေတောင်",
+   "en": "Shwedaung",
+   "lat": 18.561327,
+   "lng": 95.171742,
+   "kind": "town",
+   "region": "バゴー地域",
+   "aliases": [
+    "Shwedaung"
+   ],
+   "flag": "new",
+   "coord_source": "OpenStreetMap Nominatim: relation 5996826 「ရွှေတောင်မြို့နယ်, ပဲခူးတိုင်းဒေသကြီး, မြန်မာ」",
+   "coord_note": "Nominatimの結果が町そのものではなく郡・郡区の代表点。町の中心とは少しずれる可能性あり。",
+   "coord_approx": true
+  },
+  {
+   "id": "kawhmu",
+   "ja": "コーフムー",
+   "my": "ကော့မှူးမြို့",
+   "en": "Kawhmu",
+   "lat": 16.540769,
+   "lng": 96.109265,
+   "kind": "town",
+   "region": "ヤンゴン地域",
+   "aliases": [
+    "Kawhmu"
+   ],
+   "flag": "new",
+   "coord_source": "OpenStreetMap Nominatim: relation 5996645 「ကော့မှူးမြို့နယ်, တွံတေးခရိုင်, ရန်ကုန်တိုင်းဒေသကြီး, 11353, မြန်မာ」",
+   "coord_note": "Nominatimの結果が町そのものではなく郡・郡区の代表点。町の中心とは少しずれる可能性あり。",
+   "coord_approx": true
+  },
+  {
+   "id": "kungyangon",
+   "ja": "クンチャンゴン",
+   "my": "ကွမ်းခြံကုန်းမြို့",
+   "en": "Kungyangon",
+   "lat": 16.434719,
+   "lng": 96.109195,
+   "kind": "town",
+   "region": "ヤンゴン地域",
+   "aliases": [
+    "Kungyangon"
+   ],
+   "flag": "new",
+   "coord_source": "OpenStreetMap Nominatim: relation 5996654 「ကွမ်းခြံကုန်းမြို့နယ်, တွံတေးခရိုင်, ရန်ကုန်တိုင်းဒေသကြီး, မြန်မာ」",
+   "coord_note": "Nominatimの結果が町そのものではなく郡・郡区の代表点。町の中心とは少しずれる可能性あり。",
+   "coord_approx": true
+  },
+  {
+   "id": "thongwa",
+   "ja": "トンワ",
+   "my": "သုံးခွမြို့",
+   "en": "Thongwa",
+   "lat": 16.760844,
+   "lng": 96.523719,
+   "kind": "town",
+   "region": "ヤンゴン地域",
+   "aliases": [
+    "Thongwa"
+   ],
+   "flag": "new",
+   "coord_source": "OpenStreetMap Nominatim: node 26576215 「သုံးခွ, သုံးခွမြို့နယ်, သန်လျင်ခရိုင်, ရန်ကုန်တိုင်းဒေသကြီး, 11311, မြန်မာ」"
+  },
+  {
+   "id": "kayan",
+   "ja": "カヤン",
+   "my": "ခရမ်းမြို့",
+   "en": "Kayan",
+   "lat": 16.905556,
+   "lng": 96.563056,
+   "kind": "town",
+   "region": "ヤンゴン地域",
+   "aliases": [
+    "Kayan"
+   ],
+   "flag": "new",
+   "coord_source": "OpenStreetMap Nominatim: relation 5996649 「ခရမ်းမြို့နယ်, သန်လျင်ခရိုင်, ရန်ကုန်တိုင်းဒေသကြီး, မြန်မာ」",
+   "coord_note": "Nominatimの結果が町そのものではなく郡・郡区の代表点。町の中心とは少しずれる可能性あり。",
+   "coord_approx": true
+  },
+  {
+   "id": "hmawbi",
+   "ja": "モービー",
+   "my": "မှော်ဘီမြို့",
+   "en": "Hmawbi",
+   "lat": 17.098158,
+   "lng": 96.040578,
+   "kind": "town",
+   "region": "ヤンゴン地域",
+   "aliases": [
+    "Hmawbi"
+   ],
+   "flag": "new",
+   "coord_source": "OpenStreetMap Nominatim: relation 5996616 「မှော်ဘီမြို့နယ်, မှော်ဘီခရိုင်, ရန်ကုန်တိုင်းဒေသကြီး, မြန်မာ」",
+   "coord_note": "Nominatimの結果が町そのものではなく郡・郡区の代表点。町の中心とは少しずれる可能性あり。",
+   "coord_approx": true
+  },
+  {
+   "id": "taikkyi",
+   "ja": "タイッヂー",
+   "my": "တိုက်ကြီးမြို့",
+   "en": "Taikkyi",
+   "lat": 17.314259,
+   "lng": 95.956839,
+   "kind": "town",
+   "region": "ヤンゴン地域",
+   "aliases": [
+    "Taikkyi"
+   ],
+   "flag": "new",
+   "coord_source": "OpenStreetMap Nominatim: node 5470851823 「Taikkyi ( Ah Hta Ka ), West Myopart Street, ဈေးရပ်ကွက်, တိုက်ကြီး, တိုက်ကြီးမြို့နယ်, တိုက်ကြီးခရိုင်, ရန်ကုန်တိုင်းဒေသကြီး, မြန်မာ」"
   }
  ],
  "routes": [
@@ -7430,7 +7833,7 @@
        "from": "ヤンゴン（パンソーダン船着き場）",
        "to": "ダラ",
        "mode": "フェリー",
-       "fare": "往復 4,000チャット",
+       "fare": "1人 400チャット",
        "time": "約10分",
        "depart": "ストランド通りのパンソーダン船着き場"
       },
@@ -7442,7 +7845,7 @@
        "time": "約40分"
       }
      ],
-     "fare": "フェリー往復 4,000チャット ＋ ピックアップ 300チャット",
+     "fare": "フェリー 1人 400チャット ＋ ピックアップ 300チャット",
      "time": "約1時間",
      "departure": "パンソーダン船着き場（ストランド通り）",
      "notes": [
@@ -7455,6 +7858,14 @@
       {
        "name": "Wikivoyage「Twante」",
        "url": "https://en.wikivoyage.org/wiki/Twante"
+      },
+      {
+       "name": "IWT公式（ミャンマー語）デルタ部門ページ（2026-12-28 更新）",
+       "url": "https://www.iwt.gov.mm/my/delta_division"
+      },
+      {
+       "name": "IWT公式（英語）Myitwa (Delta) Division 時刻表（2026-12-28 更新）",
+       "url": "https://www.iwt.gov.mm/en/delta_division"
       }
      ],
      "status": "目安",
@@ -7472,6 +7883,14 @@
       {
        "name": "Wikivoyage「Twante」",
        "url": "https://en.wikivoyage.org/wiki/Twante"
+      },
+      {
+       "name": "IWT公式（ミャンマー語）デルタ部門ページ（2026-12-28 更新）",
+       "url": "https://www.iwt.gov.mm/my/delta_division"
+      },
+      {
+       "name": "IWT公式（英語）Myitwa (Delta) Division 時刻表（2026-12-28 更新）",
+       "url": "https://www.iwt.gov.mm/en/delta_division"
       }
      ],
      "corrections": [
@@ -7482,6 +7901,21 @@
         {
          "name": "Wikivoyage「Twante」",
          "url": "https://en.wikivoyage.org/wiki/Twante"
+        }
+       ],
+       "checked": "2026-12-29"
+      },
+      {
+       "text": "パンソーダン〜ダラのフェリーは、IWT公式（ミャンマー語、2026-12-28更新）では1人400チャットです（目安）。以前の資料の往復4,000チャットとは大きく違います。ピックアップの料金は古い情報です。",
+       "verification_status": "古い情報",
+       "sources": [
+        {
+         "name": "IWT公式（ミャンマー語）デルタ部門ページ（2026-12-28 更新）",
+         "url": "https://www.iwt.gov.mm/my/delta_division"
+        },
+        {
+         "name": "IWT公式（英語）Myitwa (Delta) Division 時刻表（2026-12-28 更新）",
+         "url": "https://www.iwt.gov.mm/en/delta_division"
         }
        ],
        "checked": "2026-12-29"
@@ -7496,72 +7930,33 @@
    "both": true,
    "options": [
     {
-     "title": "フェリー",
+     "title": "フェリー（パンソーダン〜ダラ）",
      "steps": [
       {
        "from": "ヤンゴン（パンソーダン船着き場）",
        "to": "ダラ",
        "mode": "フェリー",
-       "fare": "往復 4,000チャット",
-       "time": "約10分",
-       "depart": "ストランド通りのパンソーダン船着き場"
-      }
-     ],
-     "fare": "往復 4,000チャット",
-     "time": "約10分",
-     "departure": "パンソーダン船着き場（ストランド通り）",
-     "notes": [
-      "古い情報です（出典の記事は数年前のもの）。今の料金・時刻とは違う可能性があります。"
-     ],
-     "caution": null,
-     "sources": [
-      {
-       "name": "Wikivoyage「Twante」",
-       "url": "https://en.wikivoyage.org/wiki/Twante"
-      }
-     ],
-     "status": "目安",
-     "checked": "2026-12-29",
-     "ticket": {
-      "where_to_buy": null,
-      "how": null,
-      "advance_needed": null,
-      "notes": [],
-      "source": []
-     },
-     "stops": [],
-     "verification_status": "古い情報",
-     "verification_evidence": [
-      {
-       "name": "Wikivoyage「Twante」",
-       "url": "https://en.wikivoyage.org/wiki/Twante"
-      }
-     ]
-    },
-    {
-     "title": "フェリー（IWT公式時刻表）",
-     "steps": [
-      {
-       "from": "ヤンゴン（パンソーダン船着き場）",
-       "to": "ダラ",
-       "mode": "フェリー",
-       "fare": null,
+       "fare": "1人 400チャット",
        "time": "約10分",
        "depart": "パンソーダン船着き場"
       }
      ],
-     "fare": null,
+     "fare": "1人 400チャット",
      "time": "約10分",
      "departure": "パンソーダン船着き場",
      "notes": [
       "IWT公式：毎日41便。パンソーダン発 6:00〜19:00は20分おき、最終19:45。ダラ発は5:30〜19:00。",
-      "料金は公式ページに記載がありません。別の出典では往復4,000チャットとされています。"
+      "料金はIWT公式（ミャンマー語、2026-12-28更新）の1人あたりの料金です（目安）。"
      ],
      "caution": null,
      "sources": [
       {
        "name": "ミャンマー内陸水運公社（IWT）公式「Myitwa (Delta) Division 時刻表（ページ日付 2026-12-28）」",
        "url": "https://www.iwt.gov.mm/en/delta_division"
+      },
+      {
+       "name": "IWT公式（ミャンマー語）デルタ部門ページ（2026-12-28 更新）",
+       "url": "https://www.iwt.gov.mm/my/delta_division"
       }
      ],
      "status": "目安",
@@ -7588,6 +7983,10 @@
       {
        "name": "ミャンマー内陸水運公社（IWT）公式「Myitwa (Delta) Division 時刻表（ページ日付 2026-12-28）」",
        "url": "https://www.iwt.gov.mm/en/delta_division"
+      },
+      {
+       "name": "IWT公式（ミャンマー語）デルタ部門ページ（2026-12-28 更新）",
+       "url": "https://www.iwt.gov.mm/my/delta_division"
       }
      ],
      "stops": [
@@ -7595,6 +7994,156 @@
      ],
      "reverse_stops": [
       "stop_dala_jetty"
+     ],
+     "official_listed": true,
+     "corrections": [
+      {
+       "text": "IWT公式（ミャンマー語、2026-12-28更新）によると、デルタ部門が今運航しているフェリー3路線のひとつです。",
+       "verification_status": "運行確認",
+       "sources": [
+        {
+         "name": "IWT公式（ミャンマー語）デルタ部門ページ（2026-12-28 更新）",
+         "url": "https://www.iwt.gov.mm/my/delta_division"
+        },
+        {
+         "name": "IWT公式（英語）Myitwa (Delta) Division 時刻表（2026-12-28 更新）",
+         "url": "https://www.iwt.gov.mm/en/delta_division"
+        }
+       ],
+       "checked": "2026-12-29"
+      }
+     ]
+    },
+    {
+     "title": "車両フェリー（ワダン〜ダラ）",
+     "steps": [
+      {
+       "from": "ヤンゴン（ワダン船着き場）",
+       "to": "ダラ",
+       "mode": "車両フェリー",
+       "fare": "1人 300チャット",
+       "time": null,
+       "depart": "ワダン船着き場"
+      }
+     ],
+     "fare": "1人 300チャット",
+     "time": null,
+     "departure": "ワダン船着き場",
+     "notes": [
+      "IWT公式（ミャンマー語、2026-12-28更新）によると、毎日12便です。",
+      "1人300チャットは人の運賃です（目安）。車などを載せる場合は別に料金がかかります。",
+      "ワダン船着き場の地図上の位置は確認できていません。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "IWT公式（ミャンマー語）デルタ部門ページ（2026-12-28 更新）",
+       "url": "https://www.iwt.gov.mm/my/delta_division"
+      },
+      {
+       "name": "IWT公式（英語）Myitwa (Delta) Division 時刻表（2026-12-28 更新）",
+       "url": "https://www.iwt.gov.mm/en/delta_division"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "不明",
+     "verification_evidence": [
+      {
+       "name": "IWT公式（ミャンマー語）デルタ部門ページ（2026-12-28 更新）",
+       "url": "https://www.iwt.gov.mm/my/delta_division"
+      },
+      {
+       "name": "IWT公式（英語）Myitwa (Delta) Division 時刻表（2026-12-28 更新）",
+       "url": "https://www.iwt.gov.mm/en/delta_division"
+      }
+     ],
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [],
+      "source": []
+     },
+     "stops": [],
+     "boarding_stops": [],
+     "flag": "correction",
+     "official_listed": true
+    },
+    {
+     "title": "フェリー（古い料金の情報）",
+     "steps": [
+      {
+       "from": "ヤンゴン（パンソーダン船着き場）",
+       "to": "ダラ",
+       "mode": "フェリー",
+       "fare": "往復 4,000チャット",
+       "time": "約10分",
+       "depart": "ストランド通りのパンソーダン船着き場"
+      }
+     ],
+     "fare": "往復 4,000チャット",
+     "time": "約10分",
+     "departure": "パンソーダン船着き場（ストランド通り）",
+     "notes": [
+      "古い情報です（出典の記事は数年前のもの）。今の料金・時刻とは違う可能性があります。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "Wikivoyage「Twante」",
+       "url": "https://en.wikivoyage.org/wiki/Twante"
+      },
+      {
+       "name": "IWT公式（ミャンマー語）デルタ部門ページ（2026-12-28 更新）",
+       "url": "https://www.iwt.gov.mm/my/delta_division"
+      },
+      {
+       "name": "IWT公式（英語）Myitwa (Delta) Division 時刻表（2026-12-28 更新）",
+       "url": "https://www.iwt.gov.mm/en/delta_division"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [],
+      "source": []
+     },
+     "stops": [],
+     "verification_status": "古い情報",
+     "verification_evidence": [
+      {
+       "name": "Wikivoyage「Twante」",
+       "url": "https://en.wikivoyage.org/wiki/Twante"
+      },
+      {
+       "name": "IWT公式（ミャンマー語）デルタ部門ページ（2026-12-28 更新）",
+       "url": "https://www.iwt.gov.mm/my/delta_division"
+      },
+      {
+       "name": "IWT公式（英語）Myitwa (Delta) Division 時刻表（2026-12-28 更新）",
+       "url": "https://www.iwt.gov.mm/en/delta_division"
+      }
+     ],
+     "corrections": [
+      {
+       "text": "この往復4,000チャットは古い資料の料金です。IWT公式（ミャンマー語、2026-12-28更新）では、パンソーダン〜ダラは1人400チャットです（目安）。",
+       "verification_status": "古い情報",
+       "sources": [
+        {
+         "name": "IWT公式（ミャンマー語）デルタ部門ページ（2026-12-28 更新）",
+         "url": "https://www.iwt.gov.mm/my/delta_division"
+        },
+        {
+         "name": "IWT公式（英語）Myitwa (Delta) Division 時刻表（2026-12-28 更新）",
+         "url": "https://www.iwt.gov.mm/en/delta_division"
+        }
+       ],
+       "checked": "2026-12-29"
+      }
      ]
     }
    ]
@@ -7675,32 +8224,36 @@
    "both": true,
    "options": [
     {
-     "title": "フェリー（現在運休）",
+     "title": "フェリー（ランティット〜カナウントー）",
      "steps": [
       {
        "from": "ヤンゴン（ランティット船着き場）",
        "to": "カナウントー",
        "mode": "フェリー",
-       "fare": null,
+       "fare": "1人 300チャット",
        "time": null
       }
      ],
-     "fare": null,
+     "fare": "1人 300チャット",
      "time": null,
      "departure": "ランティット（モータン）船着き場",
      "notes": [
-      "IWT公式：Yangon-Khanaungto は毎日1便（週末除く）だったが、「Services routes are temporarily closed.」（一時運休）と表示（ページ日付 2026-12-28）。"
+      "IWT公式（ミャンマー語、2026-12-28更新）：毎日1便（週末を除く）。料金は1人300チャットです（目安）。"
      ],
-     "caution": null,
+     "caution": "公式ページの説明が食い違っています。IWTのミャンマー語ページは、このフェリーを運航中の3路線に入れていますが、同じ日（2026-12-28）の英語ページには「一時運休」と書かれています。出発前に必ず確認してください。",
      "sources": [
       {
        "name": "ミャンマー内陸水運公社（IWT）公式「Myitwa (Delta) Division（2026-12-28）」",
        "url": "https://www.iwt.gov.mm/en/delta_division"
+      },
+      {
+       "name": "IWT公式（ミャンマー語）デルタ部門ページ（2026-12-28 更新）",
+       "url": "https://www.iwt.gov.mm/my/delta_division"
       }
      ],
      "status": "目安",
      "checked": "2026-12-29",
-     "verification_status": "運休/危険",
+     "verification_status": "不明",
      "ticket": {
       "where_to_buy": null,
       "how": null,
@@ -7714,11 +8267,29 @@
       {
        "name": "ミャンマー内陸水運公社（IWT）公式「Myitwa (Delta) Division（2026-12-28）」",
        "url": "https://www.iwt.gov.mm/en/delta_division"
+      },
+      {
+       "name": "IWT公式（ミャンマー語）デルタ部門ページ（2026-12-28 更新）",
+       "url": "https://www.iwt.gov.mm/my/delta_division"
       }
      ],
      "stops": [],
-     "warning_reasons": [
-      "IWT公式：Yangon-Khanaungto は毎日1便（週末除く）だったが、「Services routes are temporarily closed.」（一時運休）と表示（ページ日付 2026-12-28）。"
+     "corrections": [
+      {
+       "text": "IWT公式（ミャンマー語）では、運航しているフェリー3路線のひとつです。料金は1人300チャット（目安）。",
+       "verification_status": "不明",
+       "sources": [
+        {
+         "name": "IWT公式（ミャンマー語）デルタ部門ページ（2026-12-28 更新）",
+         "url": "https://www.iwt.gov.mm/my/delta_division"
+        },
+        {
+         "name": "IWT公式（英語）Myitwa (Delta) Division 時刻表（2026-12-28 更新）",
+         "url": "https://www.iwt.gov.mm/en/delta_division"
+        }
+       ],
+       "checked": "2026-12-29"
+      }
      ]
     }
    ],
@@ -12832,11 +13403,19 @@
       "船はヤンゴンやデルタの村と結ぶ主な手段で、およそ3〜8米ドル。多くは早朝に出る。",
       "Take Your Backpack は内容があいまいな部分がある旅行サイト。料金はチャットではなく米ドルで書かれている。目安として扱い、現地で確認してください。"
      ],
-     "caution": null,
+     "caution": "IWT（国営）のデルタの旅客航路は運休です。この行き方の運行会社や、民間の船が今も走っているかは確認できていません。",
      "sources": [
       {
        "name": "Take Your Backpack「Backpacking in Bogale」（2026年12月14日更新）",
        "url": "https://www.takeyourbackpack.com/backpacking-in-myanmar/visit-bogale/"
+      },
+      {
+       "name": "IWT公式（ミャンマー語）デルタ部門ページ（2026-12-28 更新）",
+       "url": "https://www.iwt.gov.mm/my/delta_division"
+      },
+      {
+       "name": "IWT公式（英語）Myitwa (Delta) Division 時刻表（2026-12-28 更新）",
+       "url": "https://www.iwt.gov.mm/en/delta_division"
       }
      ],
      "status": "目安",
@@ -12860,9 +13439,34 @@
       {
        "name": "Take Your Backpack「Backpacking in Bogale」（2026年12月14日更新）",
        "url": "https://www.takeyourbackpack.com/backpacking-in-myanmar/visit-bogale/"
+      },
+      {
+       "name": "IWT公式（ミャンマー語）デルタ部門ページ（2026-12-28 更新）",
+       "url": "https://www.iwt.gov.mm/my/delta_division"
+      },
+      {
+       "name": "IWT公式（英語）Myitwa (Delta) Division 時刻表（2026-12-28 更新）",
+       "url": "https://www.iwt.gov.mm/en/delta_division"
       }
      ],
-     "stops": []
+     "stops": [],
+     "corrections": [
+      {
+       "text": "IWT（国営）のデルタの旅客航路は運休です。この行き方の運行会社や、民間の船が今も走っているかは確認できていません。 詳しくはデルタの国営の船の案内を確認してください。",
+       "verification_status": "不明",
+       "sources": [
+        {
+         "name": "IWT公式（ミャンマー語）デルタ部門ページ（2026-12-28 更新）",
+         "url": "https://www.iwt.gov.mm/my/delta_division"
+        },
+        {
+         "name": "IWT公式（英語）Myitwa (Delta) Division 時刻表（2026-12-28 更新）",
+         "url": "https://www.iwt.gov.mm/en/delta_division"
+        }
+       ],
+       "checked": "2026-12-29"
+      }
+     ]
     }
    ],
    "flag": "new",
@@ -12950,11 +13554,19 @@
       "出典は「船と道路で行ける長い日帰り」とだけ書いている。料金・時間は不明。",
       "Take Your Backpack は内容があいまいな部分がある旅行サイト。料金はチャットではなく米ドルで書かれている。目安として扱い、現地で確認してください。"
      ],
-     "caution": null,
+     "caution": "IWT（国営）のデルタの旅客航路は運休です。この行き方の運行会社や、民間の船が今も走っているかは確認できていません。",
      "sources": [
       {
        "name": "Take Your Backpack「Backpacking in Bogale」（2026年12月14日更新）",
        "url": "https://www.takeyourbackpack.com/backpacking-in-myanmar/visit-bogale/"
+      },
+      {
+       "name": "IWT公式（ミャンマー語）デルタ部門ページ（2026-12-28 更新）",
+       "url": "https://www.iwt.gov.mm/my/delta_division"
+      },
+      {
+       "name": "IWT公式（英語）Myitwa (Delta) Division 時刻表（2026-12-28 更新）",
+       "url": "https://www.iwt.gov.mm/en/delta_division"
       }
      ],
      "status": "目安",
@@ -12973,9 +13585,34 @@
       {
        "name": "Take Your Backpack「Backpacking in Bogale」（2026年12月14日更新）",
        "url": "https://www.takeyourbackpack.com/backpacking-in-myanmar/visit-bogale/"
+      },
+      {
+       "name": "IWT公式（ミャンマー語）デルタ部門ページ（2026-12-28 更新）",
+       "url": "https://www.iwt.gov.mm/my/delta_division"
+      },
+      {
+       "name": "IWT公式（英語）Myitwa (Delta) Division 時刻表（2026-12-28 更新）",
+       "url": "https://www.iwt.gov.mm/en/delta_division"
       }
      ],
-     "stops": []
+     "stops": [],
+     "corrections": [
+      {
+       "text": "IWT（国営）のデルタの旅客航路は運休です。この行き方の運行会社や、民間の船が今も走っているかは確認できていません。 詳しくはデルタの国営の船の案内を確認してください。",
+       "verification_status": "不明",
+       "sources": [
+        {
+         "name": "IWT公式（ミャンマー語）デルタ部門ページ（2026-12-28 更新）",
+         "url": "https://www.iwt.gov.mm/my/delta_division"
+        },
+        {
+         "name": "IWT公式（英語）Myitwa (Delta) Division 時刻表（2026-12-28 更新）",
+         "url": "https://www.iwt.gov.mm/en/delta_division"
+        }
+       ],
+       "checked": "2026-12-29"
+      }
+     ]
     }
    ],
    "flag": "new",
@@ -15044,6 +15681,1040 @@
      ]
     }
    ]
+  },
+  {
+   "from": "pathein",
+   "to": "myaungmya",
+   "both": true,
+   "flag": "new",
+   "options": [
+    {
+     "title": "バス",
+     "steps": [
+      {
+       "from": "パテイン（川から半ブロック、消防署の向かいの乗り場）",
+       "to": "ミャウンミャ",
+       "mode": "バス",
+       "fare": null,
+       "time": "約2時間",
+       "depart": "6:30発の予定だが9:30になることもある"
+      }
+     ],
+     "fare": null,
+     "time": "約2時間",
+     "departure": "パテインの消防署の向かい（川から半ブロック）",
+     "notes": [
+      "切符は出発の30分前に買う、と出典に記載。",
+      "帰りのミャウンミャ発は15:00。早めに切符を買わないと、通路の真ん中のプラスチックの椅子になることがある。",
+      "バイクタクシーなら片道およそ7,000チャット。",
+      "古い情報です（出典の日付が古いか不明）。今の運行・料金とは違う可能性があります。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "Wikivoyage「Pathein」（日付なし・古い情報）",
+       "url": "https://en.wikivoyage.org/wiki/Pathein"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "古い情報",
+     "ticket": {
+      "where_to_buy": "パテインの乗り場（消防署の向かい）",
+      "how": "出発の30分前に買う",
+      "advance_needed": null,
+      "notes": [
+       "料金は出典に書かれていない。"
+      ],
+      "source": [
+       {
+        "name": "Wikivoyage「Pathein」（日付なし・古い情報）",
+        "url": "https://en.wikivoyage.org/wiki/Pathein"
+       }
+      ]
+     },
+     "boarding_stops": [],
+     "verification_evidence": [
+      {
+       "name": "Wikivoyage「Pathein」（日付なし・古い情報）",
+       "url": "https://en.wikivoyage.org/wiki/Pathein"
+      }
+     ],
+     "flag": "new",
+     "stops": []
+    }
+   ],
+   "tips": []
+  },
+  {
+   "from": "myaungmya",
+   "to": "wakema",
+   "both": true,
+   "flag": "new",
+   "options": [
+    {
+     "title": "道路または船（詳細不明）",
+     "steps": [
+      {
+       "from": "ミャウンミャ",
+       "to": "ワケーマ",
+       "mode": "道路・船",
+       "fare": null,
+       "time": null,
+       "depart": null
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [
+      "ミャンマー語版ウィキペディアは、ミャウンミャがワケーマ・エインメ・パテイン・マウビン・ヤンゴンと水路と道路の両方でつながっている、とだけ書いている。便・料金・時間は書かれていない。",
+      "古い情報です（出典の日付が古いか不明）。今の運行・料金とは違う可能性があります。"
+     ],
+     "caution": "IWT（国営）のデルタの旅客航路は運休です。この行き方の運行会社や、民間の船が今も走っているかは確認できていません。",
+     "sources": [
+      {
+       "name": "ミャンマー語版ウィキペディア「မြောင်းမြမြို့」（日付なし・古い記述）",
+       "url": "https://my.wikipedia.org/wiki/%E1%80%99%E1%80%BC%E1%80%B1%E1%80%AC%E1%80%84%E1%80%BA%E1%80%B8%E1%80%99%E1%80%BC%E1%80%99%E1%80%BC%E1%80%AD%E1%80%AF%E1%80%B7"
+      },
+      {
+       "name": "IWT公式（ミャンマー語）デルタ部門ページ（2026-12-28 更新）",
+       "url": "https://www.iwt.gov.mm/my/delta_division"
+      },
+      {
+       "name": "IWT公式（英語）Myitwa (Delta) Division 時刻表（2026-12-28 更新）",
+       "url": "https://www.iwt.gov.mm/en/delta_division"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "古い情報",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [
+       "切符の買い方は情報未確認。"
+      ],
+      "source": [
+       {
+        "name": "ミャンマー語版ウィキペディア「မြောင်းမြမြို့」（日付なし・古い記述）",
+        "url": "https://my.wikipedia.org/wiki/%E1%80%99%E1%80%BC%E1%80%B1%E1%80%AC%E1%80%84%E1%80%BA%E1%80%B8%E1%80%99%E1%80%BC%E1%80%99%E1%80%BC%E1%80%AD%E1%80%AF%E1%80%B7"
+       }
+      ]
+     },
+     "boarding_stops": [],
+     "verification_evidence": [
+      {
+       "name": "ミャンマー語版ウィキペディア「မြောင်းမြမြို့」（日付なし・古い記述）",
+       "url": "https://my.wikipedia.org/wiki/%E1%80%99%E1%80%BC%E1%80%B1%E1%80%AC%E1%80%84%E1%80%BA%E1%80%B8%E1%80%99%E1%80%BC%E1%80%99%E1%80%BC%E1%80%AD%E1%80%AF%E1%80%B7"
+      },
+      {
+       "name": "IWT公式（ミャンマー語）デルタ部門ページ（2026-12-28 更新）",
+       "url": "https://www.iwt.gov.mm/my/delta_division"
+      },
+      {
+       "name": "IWT公式（英語）Myitwa (Delta) Division 時刻表（2026-12-28 更新）",
+       "url": "https://www.iwt.gov.mm/en/delta_division"
+      }
+     ],
+     "flag": "new",
+     "stops": [],
+     "corrections": [
+      {
+       "text": "IWT（国営）のデルタの旅客航路は運休です。この行き方の運行会社や、民間の船が今も走っているかは確認できていません。 詳しくはデルタの国営の船の案内を確認してください。",
+       "verification_status": "古い情報",
+       "sources": [
+        {
+         "name": "IWT公式（ミャンマー語）デルタ部門ページ（2026-12-28 更新）",
+         "url": "https://www.iwt.gov.mm/my/delta_division"
+        },
+        {
+         "name": "IWT公式（英語）Myitwa (Delta) Division 時刻表（2026-12-28 更新）",
+         "url": "https://www.iwt.gov.mm/en/delta_division"
+        }
+       ],
+       "checked": "2026-12-29"
+      }
+     ]
+    }
+   ],
+   "tips": []
+  },
+  {
+   "from": "pathein",
+   "to": "wakema",
+   "both": true,
+   "flag": "new",
+   "options": [
+    {
+     "title": "ミニバス",
+     "steps": [
+      {
+       "from": "パテイン",
+       "to": "ワケーマ",
+       "mode": "ミニバス",
+       "fare": "およそ3〜6米ドル",
+       "time": "3〜4時間",
+       "depart": null
+      }
+     ],
+     "fare": "およそ3〜6米ドル",
+     "time": "3〜4時間",
+     "departure": null,
+     "notes": [
+      "Take Your Backpack は内容があいまいな旅行サイト。料金はチャットではなく米ドルで書かれている。目安として扱い、現地で確認してください。",
+      "ワケーマとパテイン・ヤンゴンなどを結ぶミニバス・乗り合いピックアップは、満員になると出発し、ほとんどが朝に出る、とも書かれている。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "Take Your Backpack「Wakema」（2026-12-14 更新。内容があいまいな旅行サイト）",
+       "url": "https://www.takeyourbackpack.com/backpacking-in-myanmar/visit-wakema/"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "不明",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [
+       "切符の買い方は情報未確認。"
+      ],
+      "source": [
+       {
+        "name": "Take Your Backpack「Wakema」（2026-12-14 更新。内容があいまいな旅行サイト）",
+        "url": "https://www.takeyourbackpack.com/backpacking-in-myanmar/visit-wakema/"
+       }
+      ]
+     },
+     "boarding_stops": [],
+     "verification_evidence": [
+      {
+       "name": "Take Your Backpack「Wakema」（2026-12-14 更新。内容があいまいな旅行サイト）",
+       "url": "https://www.takeyourbackpack.com/backpacking-in-myanmar/visit-wakema/"
+      }
+     ],
+     "flag": "new",
+     "stops": []
+    }
+   ],
+   "tips": [
+    {
+     "text_ja": "ワケーマのクリークの船は、満員になると出発する（時刻表どおりではない）と地元の人が話していた、と出典にあります。前の晩に出発を聞いておくとよいそうです。",
+     "source": {
+      "name": "Take Your Backpack「Wakema」（2026-12-14 更新。内容があいまいな旅行サイト）",
+      "url": "https://www.takeyourbackpack.com/backpacking-in-myanmar/visit-wakema/"
+     },
+     "date": "2026-12-14",
+     "checked": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "from": "myanaung",
+   "to": "hinthada",
+   "both": true,
+   "flag": "new",
+   "options": [
+    {
+     "title": "急行バス",
+     "steps": [
+      {
+       "from": "ミャナウン",
+       "to": "ヒンタダ",
+       "mode": "急行バス",
+       "fare": null,
+       "time": null,
+       "depart": null
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [
+      "ミャンマー語版ウィキペディア：ミャナウンからヒンタダ・パテイン・ヤンゴン・ピィへ急行バスが走っている。料金・時間は書かれていない。",
+      "ミャナウンはパテイン〜チャンギン鉄道の駅でもある。",
+      "古い情報です（出典の日付が古いか不明）。今の運行・料金とは違う可能性があります。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "ミャンマー語版ウィキペディア「မြန်အောင်မြို့」（日付なし）",
+       "url": "https://my.wikipedia.org/wiki/%E1%80%99%E1%80%BC%E1%80%94%E1%80%BA%E1%80%A1%E1%80%B1%E1%80%AC%E1%80%84%E1%80%BA%E1%80%99%E1%80%BC%E1%80%AD%E1%80%AF%E1%80%B7"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "古い情報",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [
+       "切符の買い方は情報未確認。"
+      ],
+      "source": [
+       {
+        "name": "ミャンマー語版ウィキペディア「မြန်အောင်မြို့」（日付なし）",
+        "url": "https://my.wikipedia.org/wiki/%E1%80%99%E1%80%BC%E1%80%94%E1%80%BA%E1%80%A1%E1%80%B1%E1%80%AC%E1%80%84%E1%80%BA%E1%80%99%E1%80%BC%E1%80%AD%E1%80%AF%E1%80%B7"
+       }
+      ]
+     },
+     "boarding_stops": [],
+     "verification_evidence": [
+      {
+       "name": "ミャンマー語版ウィキペディア「မြန်အောင်မြို့」（日付なし）",
+       "url": "https://my.wikipedia.org/wiki/%E1%80%99%E1%80%BC%E1%80%94%E1%80%BA%E1%80%A1%E1%80%B1%E1%80%AC%E1%80%84%E1%80%BA%E1%80%99%E1%80%BC%E1%80%AD%E1%80%AF%E1%80%B7"
+      }
+     ],
+     "flag": "new",
+     "stops": []
+    }
+   ],
+   "tips": []
+  },
+  {
+   "from": "yangon",
+   "to": "myanaung",
+   "both": true,
+   "flag": "new",
+   "options": [
+    {
+     "title": "急行バス",
+     "steps": [
+      {
+       "from": "ヤンゴン",
+       "to": "ミャナウン",
+       "mode": "急行バス",
+       "fare": null,
+       "time": null,
+       "depart": null
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [
+      "ミャンマー語版ウィキペディア：ミャナウンからヤンゴンへ急行バスが走っている。乗り場・料金・時間は書かれていない。",
+      "古い情報です（出典の日付が古いか不明）。今の運行・料金とは違う可能性があります。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "ミャンマー語版ウィキペディア「မြန်အောင်မြို့」（日付なし）",
+       "url": "https://my.wikipedia.org/wiki/%E1%80%99%E1%80%BC%E1%80%94%E1%80%BA%E1%80%A1%E1%80%B1%E1%80%AC%E1%80%84%E1%80%BA%E1%80%99%E1%80%BC%E1%80%AD%E1%80%AF%E1%80%B7"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "古い情報",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [
+       "切符の買い方は情報未確認。"
+      ],
+      "source": [
+       {
+        "name": "ミャンマー語版ウィキペディア「မြန်အောင်မြို့」（日付なし）",
+        "url": "https://my.wikipedia.org/wiki/%E1%80%99%E1%80%BC%E1%80%94%E1%80%BA%E1%80%A1%E1%80%B1%E1%80%AC%E1%80%84%E1%80%BA%E1%80%99%E1%80%BC%E1%80%AD%E1%80%AF%E1%80%B7"
+       }
+      ]
+     },
+     "boarding_stops": [],
+     "verification_evidence": [
+      {
+       "name": "ミャンマー語版ウィキペディア「မြန်အောင်မြို့」（日付なし）",
+       "url": "https://my.wikipedia.org/wiki/%E1%80%99%E1%80%BC%E1%80%94%E1%80%BA%E1%80%A1%E1%80%B1%E1%80%AC%E1%80%84%E1%80%BA%E1%80%99%E1%80%BC%E1%80%AD%E1%80%AF%E1%80%B7"
+      }
+     ],
+     "flag": "new",
+     "stops": []
+    }
+   ],
+   "tips": []
+  },
+  {
+   "from": "bogale",
+   "to": "kyaiklat",
+   "both": true,
+   "flag": "new",
+   "options": [
+    {
+     "title": "国営（IWT）の船（現在運休）",
+     "steps": [
+      {
+       "from": "ボガレ",
+       "to": "チャイクラッ",
+       "mode": "船",
+       "fare": null,
+       "time": null,
+       "depart": null
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [
+      "ミャンマー語版ウィキペディア：ヤンゴン〜モーラミャインジュンのIWT（国営）の船がボガレを通り、チャイクラッに寄る。ピャポン・ボガレへは1日おきのIWTの船と民間の船がある。",
+      "ただしIWT公式（2026-12-28更新）のミャンマー語ページは、デルタ部門は今は航路を運航しておらず、フェリー3路線だけを運航していると書いている。国営の船は今は期待できない可能性が高い。民間の船が今も走っているかは未確認。",
+      "古い情報です（出典の日付が古いか不明）。今の運行・料金とは違う可能性があります。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "ミャンマー語版ウィキペディア「ဘိုကလေးမြို့」（日付なし・古い記述）",
+       "url": "https://my.wikipedia.org/wiki/%E1%80%98%E1%80%AD%E1%80%AF%E1%80%80%E1%80%9C%E1%80%B1%E1%80%B8%E1%80%99%E1%80%BC%E1%80%AD%E1%80%AF%E1%80%B7"
+      },
+      {
+       "name": "IWT公式（ミャンマー語）デルタ部門ページ（2026-12-28 更新）",
+       "url": "https://www.iwt.gov.mm/my/delta_division"
+      },
+      {
+       "name": "IWT公式（英語）Myitwa (Delta) Division 時刻表（2026-12-28 更新）",
+       "url": "https://www.iwt.gov.mm/en/delta_division"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "運休/危険",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [
+       "切符の買い方は情報未確認。"
+      ],
+      "source": [
+       {
+        "name": "ミャンマー語版ウィキペディア「ဘိုကလေးမြို့」（日付なし・古い記述）",
+        "url": "https://my.wikipedia.org/wiki/%E1%80%98%E1%80%AD%E1%80%AF%E1%80%80%E1%80%9C%E1%80%B1%E1%80%B8%E1%80%99%E1%80%BC%E1%80%AD%E1%80%AF%E1%80%B7"
+       }
+      ]
+     },
+     "boarding_stops": [],
+     "verification_evidence": [
+      {
+       "name": "ミャンマー語版ウィキペディア「ဘိုကလေးမြို့」（日付なし・古い記述）",
+       "url": "https://my.wikipedia.org/wiki/%E1%80%98%E1%80%AD%E1%80%AF%E1%80%80%E1%80%9C%E1%80%B1%E1%80%B8%E1%80%99%E1%80%BC%E1%80%AD%E1%80%AF%E1%80%B7"
+      },
+      {
+       "name": "IWT公式（ミャンマー語）デルタ部門ページ（2026-12-28 更新）",
+       "url": "https://www.iwt.gov.mm/my/delta_division"
+      },
+      {
+       "name": "IWT公式（英語）Myitwa (Delta) Division 時刻表（2026-12-28 更新）",
+       "url": "https://www.iwt.gov.mm/en/delta_division"
+      }
+     ],
+     "flag": "new",
+     "stops": [],
+     "corrections": [
+      {
+       "text": "IWT（国営）のデルタの旅客航路は運休です。IWT公式のミャンマー語デルタ部門ページ（2026-12-28更新）：デルタ部門は今は航路（長距離の船）を運航しておらず、フェリー3路線（パンソーダン〜ダラ 400チャット、ワダン〜ダラの車両フェリー 300チャット、ランティッ〜カナウントー 300チャット）だけを運航している。英語ページにはヤンゴン〜チョンマネー（118マイル、2週間に1回土曜）の記載もあるが、ミャンマー語の説明と食い違う。デルタの町への国営の船は期待しないほうがよい。民間の船は別。",
+       "verification_status": "運休/危険",
+       "sources": [
+        {
+         "name": "IWT公式（ミャンマー語）デルタ部門ページ（2026-12-28 更新）",
+         "url": "https://www.iwt.gov.mm/my/delta_division"
+        },
+        {
+         "name": "IWT公式（英語）Myitwa (Delta) Division 時刻表（2026-12-28 更新）",
+         "url": "https://www.iwt.gov.mm/en/delta_division"
+        }
+       ],
+       "checked": "2026-12-29"
+      }
+     ],
+     "warning_reasons": [
+      "IWT（国営）のデルタの旅客航路は運休です。IWT公式のミャンマー語デルタ部門ページ（2026-12-28更新）：デルタ部門は今は航路（長距離の船）を運航しておらず、フェリー3路線（パンソーダン〜ダラ 400チャット、ワダン〜ダラの車両フェリー 300チャット、ランティッ〜カナウントー 300チャット）だけを運航している。英語ページにはヤンゴン〜チョンマネー（118マイル、2週間に1回土曜）の記載もあるが、ミャンマー語の説明と食い違う。デルタの町への国営の船は期待しないほうがよい。民間の船は別。"
+     ]
+    }
+   ],
+   "tips": []
+  },
+  {
+   "from": "einme",
+   "to": "pathein",
+   "both": true,
+   "flag": "new",
+   "options": [
+    {
+     "title": "国営（IWT）の船（現在運休）",
+     "steps": [
+      {
+       "from": "エインメ",
+       "to": "パテイン",
+       "mode": "船",
+       "fare": null,
+       "time": null,
+       "depart": null
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [
+      "ミャンマー語版ウィキペディア：エインメからパテイン・チャウンゴン・チョンピョー・ワケーマ・ミャウンミャ、モーラミャインジュン・ニャウンドン・マウビン・ヤンゴンへ、IWTの船や民間の船で行き来していた。",
+      "IWT公式（2026-12-28更新）はデルタ部門の航路は今は運航していないとしている。民間の船が今も走っているかは未確認。",
+      "道路ではエインメ〜チャウンゴンの道路がある。",
+      "古い情報です（出典の日付が古いか不明）。今の運行・料金とは違う可能性があります。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "ミャンマー語版ウィキペディア「အိမ်မဲမြို့」（日付なし・古い記述）",
+       "url": "https://my.wikipedia.org/wiki/%E1%80%A1%E1%80%AD%E1%80%99%E1%80%BA%E1%80%99%E1%80%B2%E1%80%99%E1%80%BC%E1%80%AD%E1%80%AF%E1%80%B7"
+      },
+      {
+       "name": "IWT公式（ミャンマー語）デルタ部門ページ（2026-12-28 更新）",
+       "url": "https://www.iwt.gov.mm/my/delta_division"
+      },
+      {
+       "name": "IWT公式（英語）Myitwa (Delta) Division 時刻表（2026-12-28 更新）",
+       "url": "https://www.iwt.gov.mm/en/delta_division"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "運休/危険",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [
+       "切符の買い方は情報未確認。"
+      ],
+      "source": [
+       {
+        "name": "ミャンマー語版ウィキペディア「အိမ်မဲမြို့」（日付なし・古い記述）",
+        "url": "https://my.wikipedia.org/wiki/%E1%80%A1%E1%80%AD%E1%80%99%E1%80%BA%E1%80%99%E1%80%B2%E1%80%99%E1%80%BC%E1%80%AD%E1%80%AF%E1%80%B7"
+       }
+      ]
+     },
+     "boarding_stops": [],
+     "verification_evidence": [
+      {
+       "name": "ミャンマー語版ウィキペディア「အိမ်မဲမြို့」（日付なし・古い記述）",
+       "url": "https://my.wikipedia.org/wiki/%E1%80%A1%E1%80%AD%E1%80%99%E1%80%BA%E1%80%99%E1%80%B2%E1%80%99%E1%80%BC%E1%80%AD%E1%80%AF%E1%80%B7"
+      },
+      {
+       "name": "IWT公式（ミャンマー語）デルタ部門ページ（2026-12-28 更新）",
+       "url": "https://www.iwt.gov.mm/my/delta_division"
+      },
+      {
+       "name": "IWT公式（英語）Myitwa (Delta) Division 時刻表（2026-12-28 更新）",
+       "url": "https://www.iwt.gov.mm/en/delta_division"
+      }
+     ],
+     "flag": "new",
+     "stops": [],
+     "corrections": [
+      {
+       "text": "IWT（国営）のデルタの旅客航路は運休です。IWT公式のミャンマー語デルタ部門ページ（2026-12-28更新）：デルタ部門は今は航路（長距離の船）を運航しておらず、フェリー3路線（パンソーダン〜ダラ 400チャット、ワダン〜ダラの車両フェリー 300チャット、ランティッ〜カナウントー 300チャット）だけを運航している。英語ページにはヤンゴン〜チョンマネー（118マイル、2週間に1回土曜）の記載もあるが、ミャンマー語の説明と食い違う。デルタの町への国営の船は期待しないほうがよい。民間の船は別。",
+       "verification_status": "運休/危険",
+       "sources": [
+        {
+         "name": "IWT公式（ミャンマー語）デルタ部門ページ（2026-12-28 更新）",
+         "url": "https://www.iwt.gov.mm/my/delta_division"
+        },
+        {
+         "name": "IWT公式（英語）Myitwa (Delta) Division 時刻表（2026-12-28 更新）",
+         "url": "https://www.iwt.gov.mm/en/delta_division"
+        }
+       ],
+       "checked": "2026-12-29"
+      }
+     ],
+     "warning_reasons": [
+      "IWT（国営）のデルタの旅客航路は運休です。IWT公式のミャンマー語デルタ部門ページ（2026-12-28更新）：デルタ部門は今は航路（長距離の船）を運航しておらず、フェリー3路線（パンソーダン〜ダラ 400チャット、ワダン〜ダラの車両フェリー 300チャット、ランティッ〜カナウントー 300チャット）だけを運航している。英語ページにはヤンゴン〜チョンマネー（118マイル、2週間に1回土曜）の記載もあるが、ミャンマー語の説明と食い違う。デルタの町への国営の船は期待しないほうがよい。民間の船は別。"
+     ]
+    }
+   ],
+   "tips": []
+  },
+  {
+   "from": "dedaye",
+   "to": "pyapon",
+   "both": true,
+   "flag": "new",
+   "options": [
+    {
+     "title": "ピックアップ・ミニバス",
+     "steps": [
+      {
+       "from": "デーダェ",
+       "to": "ピャポン",
+       "mode": "ピックアップ・ミニバス",
+       "fare": null,
+       "time": null,
+       "depart": "満員になると出発、ほとんど朝"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": "満員になると出発、ほとんど朝",
+     "notes": [
+      "Take Your Backpack：ピックアップやミニバスがデーダェとピャポン、その先のヤンゴンを結ぶ。ヤンゴンまで3〜5時間、3〜7米ドル（道路とフェリーの状況による）。",
+      "内容があいまいな旅行サイトなので目安として扱う。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "Take Your Backpack「Dedaye」（内容があいまいな旅行サイト）",
+       "url": "https://www.takeyourbackpack.com/backpacking-in-myanmar/visit-dedaye/"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "不明",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [
+       "切符の買い方は情報未確認。"
+      ],
+      "source": [
+       {
+        "name": "Take Your Backpack「Dedaye」（内容があいまいな旅行サイト）",
+        "url": "https://www.takeyourbackpack.com/backpacking-in-myanmar/visit-dedaye/"
+       }
+      ]
+     },
+     "boarding_stops": [],
+     "verification_evidence": [
+      {
+       "name": "Take Your Backpack「Dedaye」（内容があいまいな旅行サイト）",
+       "url": "https://www.takeyourbackpack.com/backpacking-in-myanmar/visit-dedaye/"
+      }
+     ],
+     "flag": "new",
+     "stops": []
+    }
+   ],
+   "tips": []
+  },
+  {
+   "from": "mandalay",
+   "to": "pyu",
+   "both": true,
+   "flag": "new",
+   "options": [
+    {
+     "title": "長距離バスの途中下車（マンダレー→バゴー便）",
+     "steps": [
+      {
+       "from": "マンダレー（チャンミャシュエピィ・ハイウェイ・ステーション）",
+       "to": "ピュー",
+       "mode": "長距離バス",
+       "fare": null,
+       "time": null,
+       "depart": "16:00"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": "マンダレー チャンミャシュエピィ・ハイウェイ・ステーション",
+     "notes": [
+      "Shwe Mandalar Express のマンダレー→バゴー便（2026-12-30発、16:00発、スタンダード、チャンミャシュエピィ・ハイウェイ・ステーション発）。経路：マンダレー〜メイクテーラ〜（高速道路）〜ピュー〜ペンウェゴン〜チャウッタガー〜ニャウンレビン〜ダイクー〜パヤーヂー〜バゴー〜ヤンゴン。マンダレー〜バゴーの料金は45,000〜50,000チャット。途中の町までの料金は表示されていない。",
+      "反対向きのバゴー→マンダレー便（2026-12-30発、16:30発、バゴー・ハイウェイ・バスステーション発）の経路には、ダイクー〜ピュンタザー〜チャウッタガー〜ペンウェゴン〜ピューが含まれる。バゴー〜マンダレーの料金は45,000〜50,000チャット。",
+      "途中の町で乗れるか、途中までの切符を売っているかは表示されていない（ヤンゴン発で途中の町を行き先にした検索では「便なし」と出た）。乗る前にバス会社に確認が必要。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "Shwe Mandalar Express 予約サイト検索結果 Mandalay→Bago（2026-12-30 発、2026-12-29 確認）",
+       "url": "https://shwemandalarexpress.com.mm/"
+      },
+      {
+       "name": "Shwe Mandalar Express 予約サイト検索結果 Bago→Mandalay（2026-12-30 発、2026-12-29 確認）",
+       "url": "https://shwemandalarexpress.com.mm/"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "不明",
+     "ticket": {
+      "where_to_buy": "Shwe Mandalar Express の予約サイト、またはバス会社の窓口",
+      "how": null,
+      "advance_needed": null,
+      "notes": [
+       "途中の町までの切符の買い方は情報未確認。"
+      ],
+      "source": [
+       {
+        "name": "Shwe Mandalar Express 予約サイト検索結果 Mandalay→Bago（2026-12-30 発、2026-12-29 確認）",
+        "url": "https://shwemandalarexpress.com.mm/"
+       }
+      ]
+     },
+     "boarding_stops": [],
+     "verification_evidence": [
+      {
+       "name": "Shwe Mandalar Express 予約サイト検索結果 Mandalay→Bago（2026-12-30 発、2026-12-29 確認）",
+       "url": "https://shwemandalarexpress.com.mm/"
+      },
+      {
+       "name": "Shwe Mandalar Express 予約サイト検索結果 Bago→Mandalay（2026-12-30 発、2026-12-29 確認）",
+       "url": "https://shwemandalarexpress.com.mm/"
+      }
+     ],
+     "flag": "new",
+     "stops": []
+    }
+   ],
+   "tips": []
+  },
+  {
+   "from": "mandalay",
+   "to": "penwegon",
+   "both": true,
+   "flag": "new",
+   "options": [
+    {
+     "title": "長距離バスの途中下車（マンダレー→バゴー便）",
+     "steps": [
+      {
+       "from": "マンダレー（チャンミャシュエピィ・ハイウェイ・ステーション）",
+       "to": "ペンウェゴン",
+       "mode": "長距離バス",
+       "fare": null,
+       "time": null,
+       "depart": "16:00"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": "マンダレー チャンミャシュエピィ・ハイウェイ・ステーション",
+     "notes": [
+      "Shwe Mandalar Express のマンダレー→バゴー便（2026-12-30発、16:00発、スタンダード、チャンミャシュエピィ・ハイウェイ・ステーション発）。経路：マンダレー〜メイクテーラ〜（高速道路）〜ピュー〜ペンウェゴン〜チャウッタガー〜ニャウンレビン〜ダイクー〜パヤーヂー〜バゴー〜ヤンゴン。マンダレー〜バゴーの料金は45,000〜50,000チャット。途中の町までの料金は表示されていない。",
+      "反対向きのバゴー→マンダレー便（2026-12-30発、16:30発、バゴー・ハイウェイ・バスステーション発）の経路には、ダイクー〜ピュンタザー〜チャウッタガー〜ペンウェゴン〜ピューが含まれる。バゴー〜マンダレーの料金は45,000〜50,000チャット。",
+      "途中の町で乗れるか、途中までの切符を売っているかは表示されていない（ヤンゴン発で途中の町を行き先にした検索では「便なし」と出た）。乗る前にバス会社に確認が必要。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "Shwe Mandalar Express 予約サイト検索結果 Mandalay→Bago（2026-12-30 発、2026-12-29 確認）",
+       "url": "https://shwemandalarexpress.com.mm/"
+      },
+      {
+       "name": "Shwe Mandalar Express 予約サイト検索結果 Bago→Mandalay（2026-12-30 発、2026-12-29 確認）",
+       "url": "https://shwemandalarexpress.com.mm/"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "不明",
+     "ticket": {
+      "where_to_buy": "Shwe Mandalar Express の予約サイト、またはバス会社の窓口",
+      "how": null,
+      "advance_needed": null,
+      "notes": [
+       "途中の町までの切符の買い方は情報未確認。"
+      ],
+      "source": [
+       {
+        "name": "Shwe Mandalar Express 予約サイト検索結果 Mandalay→Bago（2026-12-30 発、2026-12-29 確認）",
+        "url": "https://shwemandalarexpress.com.mm/"
+       }
+      ]
+     },
+     "boarding_stops": [],
+     "verification_evidence": [
+      {
+       "name": "Shwe Mandalar Express 予約サイト検索結果 Mandalay→Bago（2026-12-30 発、2026-12-29 確認）",
+       "url": "https://shwemandalarexpress.com.mm/"
+      },
+      {
+       "name": "Shwe Mandalar Express 予約サイト検索結果 Bago→Mandalay（2026-12-30 発、2026-12-29 確認）",
+       "url": "https://shwemandalarexpress.com.mm/"
+      }
+     ],
+     "flag": "new",
+     "stops": []
+    }
+   ],
+   "tips": []
+  },
+  {
+   "from": "mandalay",
+   "to": "kyauktaga",
+   "both": true,
+   "flag": "new",
+   "options": [
+    {
+     "title": "長距離バスの途中下車（マンダレー→バゴー便）",
+     "steps": [
+      {
+       "from": "マンダレー（チャンミャシュエピィ・ハイウェイ・ステーション）",
+       "to": "チャウッタガー",
+       "mode": "長距離バス",
+       "fare": null,
+       "time": null,
+       "depart": "16:00"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": "マンダレー チャンミャシュエピィ・ハイウェイ・ステーション",
+     "notes": [
+      "Shwe Mandalar Express のマンダレー→バゴー便（2026-12-30発、16:00発、スタンダード、チャンミャシュエピィ・ハイウェイ・ステーション発）。経路：マンダレー〜メイクテーラ〜（高速道路）〜ピュー〜ペンウェゴン〜チャウッタガー〜ニャウンレビン〜ダイクー〜パヤーヂー〜バゴー〜ヤンゴン。マンダレー〜バゴーの料金は45,000〜50,000チャット。途中の町までの料金は表示されていない。",
+      "反対向きのバゴー→マンダレー便（2026-12-30発、16:30発、バゴー・ハイウェイ・バスステーション発）の経路には、ダイクー〜ピュンタザー〜チャウッタガー〜ペンウェゴン〜ピューが含まれる。バゴー〜マンダレーの料金は45,000〜50,000チャット。",
+      "途中の町で乗れるか、途中までの切符を売っているかは表示されていない（ヤンゴン発で途中の町を行き先にした検索では「便なし」と出た）。乗る前にバス会社に確認が必要。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "Shwe Mandalar Express 予約サイト検索結果 Mandalay→Bago（2026-12-30 発、2026-12-29 確認）",
+       "url": "https://shwemandalarexpress.com.mm/"
+      },
+      {
+       "name": "Shwe Mandalar Express 予約サイト検索結果 Bago→Mandalay（2026-12-30 発、2026-12-29 確認）",
+       "url": "https://shwemandalarexpress.com.mm/"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "不明",
+     "ticket": {
+      "where_to_buy": "Shwe Mandalar Express の予約サイト、またはバス会社の窓口",
+      "how": null,
+      "advance_needed": null,
+      "notes": [
+       "途中の町までの切符の買い方は情報未確認。"
+      ],
+      "source": [
+       {
+        "name": "Shwe Mandalar Express 予約サイト検索結果 Mandalay→Bago（2026-12-30 発、2026-12-29 確認）",
+        "url": "https://shwemandalarexpress.com.mm/"
+       }
+      ]
+     },
+     "boarding_stops": [],
+     "verification_evidence": [
+      {
+       "name": "Shwe Mandalar Express 予約サイト検索結果 Mandalay→Bago（2026-12-30 発、2026-12-29 確認）",
+       "url": "https://shwemandalarexpress.com.mm/"
+      },
+      {
+       "name": "Shwe Mandalar Express 予約サイト検索結果 Bago→Mandalay（2026-12-30 発、2026-12-29 確認）",
+       "url": "https://shwemandalarexpress.com.mm/"
+      }
+     ],
+     "flag": "new",
+     "stops": []
+    }
+   ],
+   "tips": []
+  },
+  {
+   "from": "mandalay",
+   "to": "nyaunglebin",
+   "both": true,
+   "flag": "new",
+   "options": [
+    {
+     "title": "長距離バスの途中下車（マンダレー→バゴー便）",
+     "steps": [
+      {
+       "from": "マンダレー（チャンミャシュエピィ・ハイウェイ・ステーション）",
+       "to": "ニャウンレビン",
+       "mode": "長距離バス",
+       "fare": null,
+       "time": null,
+       "depart": "16:00"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": "マンダレー チャンミャシュエピィ・ハイウェイ・ステーション",
+     "notes": [
+      "Shwe Mandalar Express のマンダレー→バゴー便（2026-12-30発、16:00発、スタンダード、チャンミャシュエピィ・ハイウェイ・ステーション発）。経路：マンダレー〜メイクテーラ〜（高速道路）〜ピュー〜ペンウェゴン〜チャウッタガー〜ニャウンレビン〜ダイクー〜パヤーヂー〜バゴー〜ヤンゴン。マンダレー〜バゴーの料金は45,000〜50,000チャット。途中の町までの料金は表示されていない。",
+      "反対向きのバゴー→マンダレー便（2026-12-30発、16:30発、バゴー・ハイウェイ・バスステーション発）の経路には、ダイクー〜ピュンタザー〜チャウッタガー〜ペンウェゴン〜ピューが含まれる。バゴー〜マンダレーの料金は45,000〜50,000チャット。",
+      "途中の町で乗れるか、途中までの切符を売っているかは表示されていない（ヤンゴン発で途中の町を行き先にした検索では「便なし」と出た）。乗る前にバス会社に確認が必要。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "Shwe Mandalar Express 予約サイト検索結果 Mandalay→Bago（2026-12-30 発、2026-12-29 確認）",
+       "url": "https://shwemandalarexpress.com.mm/"
+      },
+      {
+       "name": "Shwe Mandalar Express 予約サイト検索結果 Bago→Mandalay（2026-12-30 発、2026-12-29 確認）",
+       "url": "https://shwemandalarexpress.com.mm/"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "不明",
+     "ticket": {
+      "where_to_buy": "Shwe Mandalar Express の予約サイト、またはバス会社の窓口",
+      "how": null,
+      "advance_needed": null,
+      "notes": [
+       "途中の町までの切符の買い方は情報未確認。"
+      ],
+      "source": [
+       {
+        "name": "Shwe Mandalar Express 予約サイト検索結果 Mandalay→Bago（2026-12-30 発、2026-12-29 確認）",
+        "url": "https://shwemandalarexpress.com.mm/"
+       }
+      ]
+     },
+     "boarding_stops": [],
+     "verification_evidence": [
+      {
+       "name": "Shwe Mandalar Express 予約サイト検索結果 Mandalay→Bago（2026-12-30 発、2026-12-29 確認）",
+       "url": "https://shwemandalarexpress.com.mm/"
+      },
+      {
+       "name": "Shwe Mandalar Express 予約サイト検索結果 Bago→Mandalay（2026-12-30 発、2026-12-29 確認）",
+       "url": "https://shwemandalarexpress.com.mm/"
+      }
+     ],
+     "flag": "new",
+     "stops": []
+    }
+   ],
+   "tips": []
+  },
+  {
+   "from": "mandalay",
+   "to": "daik_u",
+   "both": true,
+   "flag": "new",
+   "options": [
+    {
+     "title": "長距離バスの途中下車（マンダレー→バゴー便）",
+     "steps": [
+      {
+       "from": "マンダレー（チャンミャシュエピィ・ハイウェイ・ステーション）",
+       "to": "ダイクー",
+       "mode": "長距離バス",
+       "fare": null,
+       "time": null,
+       "depart": "16:00"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": "マンダレー チャンミャシュエピィ・ハイウェイ・ステーション",
+     "notes": [
+      "Shwe Mandalar Express のマンダレー→バゴー便（2026-12-30発、16:00発、スタンダード、チャンミャシュエピィ・ハイウェイ・ステーション発）。経路：マンダレー〜メイクテーラ〜（高速道路）〜ピュー〜ペンウェゴン〜チャウッタガー〜ニャウンレビン〜ダイクー〜パヤーヂー〜バゴー〜ヤンゴン。マンダレー〜バゴーの料金は45,000〜50,000チャット。途中の町までの料金は表示されていない。",
+      "反対向きのバゴー→マンダレー便（2026-12-30発、16:30発、バゴー・ハイウェイ・バスステーション発）の経路には、ダイクー〜ピュンタザー〜チャウッタガー〜ペンウェゴン〜ピューが含まれる。バゴー〜マンダレーの料金は45,000〜50,000チャット。",
+      "途中の町で乗れるか、途中までの切符を売っているかは表示されていない（ヤンゴン発で途中の町を行き先にした検索では「便なし」と出た）。乗る前にバス会社に確認が必要。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "Shwe Mandalar Express 予約サイト検索結果 Mandalay→Bago（2026-12-30 発、2026-12-29 確認）",
+       "url": "https://shwemandalarexpress.com.mm/"
+      },
+      {
+       "name": "Shwe Mandalar Express 予約サイト検索結果 Bago→Mandalay（2026-12-30 発、2026-12-29 確認）",
+       "url": "https://shwemandalarexpress.com.mm/"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "不明",
+     "ticket": {
+      "where_to_buy": "Shwe Mandalar Express の予約サイト、またはバス会社の窓口",
+      "how": null,
+      "advance_needed": null,
+      "notes": [
+       "途中の町までの切符の買い方は情報未確認。"
+      ],
+      "source": [
+       {
+        "name": "Shwe Mandalar Express 予約サイト検索結果 Mandalay→Bago（2026-12-30 発、2026-12-29 確認）",
+        "url": "https://shwemandalarexpress.com.mm/"
+       }
+      ]
+     },
+     "boarding_stops": [],
+     "verification_evidence": [
+      {
+       "name": "Shwe Mandalar Express 予約サイト検索結果 Mandalay→Bago（2026-12-30 発、2026-12-29 確認）",
+       "url": "https://shwemandalarexpress.com.mm/"
+      },
+      {
+       "name": "Shwe Mandalar Express 予約サイト検索結果 Bago→Mandalay（2026-12-30 発、2026-12-29 確認）",
+       "url": "https://shwemandalarexpress.com.mm/"
+      }
+     ],
+     "flag": "new",
+     "stops": []
+    }
+   ],
+   "tips": []
+  },
+  {
+   "from": "yangon",
+   "to": "letpadan",
+   "both": true,
+   "flag": "new",
+   "options": [
+    {
+     "title": "バス",
+     "steps": [
+      {
+       "from": "ヤンゴン",
+       "to": "レパダン",
+       "mode": "バス",
+       "fare": "およそ3〜6米ドル",
+       "time": "3〜4時間",
+       "depart": "早朝から"
+      }
+     ],
+     "fare": "およそ3〜6米ドル",
+     "time": "3〜4時間",
+     "departure": "早朝から",
+     "notes": [
+      "Take Your Backpack は内容があいまいな旅行サイト。料金は米ドル。",
+      "レパダンはヤンゴン〜ピィ線とピィ〜パテイン方面の鉄道の分岐駅（ミャンマー語版ウィキペディア）。列車の時刻・料金は未確認。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "Take Your Backpack「Letpadan」（内容があいまいな旅行サイト）",
+       "url": "https://www.takeyourbackpack.com/backpacking-in-myanmar/visit-letpadan/"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "不明",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [
+       "切符の買い方は情報未確認。"
+      ],
+      "source": [
+       {
+        "name": "Take Your Backpack「Letpadan」（内容があいまいな旅行サイト）",
+        "url": "https://www.takeyourbackpack.com/backpacking-in-myanmar/visit-letpadan/"
+       }
+      ]
+     },
+     "boarding_stops": [],
+     "verification_evidence": [
+      {
+       "name": "Take Your Backpack「Letpadan」（内容があいまいな旅行サイト）",
+       "url": "https://www.takeyourbackpack.com/backpacking-in-myanmar/visit-letpadan/"
+      }
+     ],
+     "flag": "new",
+     "stops": []
+    }
+   ],
+   "tips": []
   }
  ],
  "stops": [
@@ -15196,7 +16867,7 @@
    "city": "yangon",
    "kind": "boat",
    "type": "stop",
-   "serves": "カナウントー行きフェリー（運休中）、ピィ・デルタ方面の船",
+   "serves": "カナウントー行きフェリー（公式ページで説明が食い違い、要確認）。IWTのデルタの旅客航路は運休。",
    "source": {
     "name": "ミャンマー内陸水運公社（IWT）公式「Delta Division」",
     "url": "https://www.iwt.gov.mm/en/delta_division1"
@@ -15685,5 +17356,34 @@
    "title_ja": "南へ向かう通過バスは途中の町で乗せないことがある",
    "applies_to": "モーラミャイン・イェー・ダウェイ・ミェイク方面"
   }
- ]
+ ],
+ "delta_notice": {
+  "title": "デルタの国営の船（IWT）について",
+  "text": "IWT公式のミャンマー語デルタ部門ページ（2026-12-28更新）：デルタ部門は今は航路（長距離の船）を運航しておらず、フェリー3路線（パンソーダン〜ダラ 400チャット、ワダン〜ダラの車両フェリー 300チャット、ランティッ〜カナウントー 300チャット）だけを運航している。英語ページにはヤンゴン〜チョンマネー（118マイル、2週間に1回土曜）の記載もあるが、ミャンマー語の説明と食い違う。デルタの町への国営の船は期待しないほうがよい。民間の船は別。",
+  "sources": [
+   {
+    "name": "IWT公式（ミャンマー語）デルタ部門ページ（2026-12-28 更新）",
+    "url": "https://www.iwt.gov.mm/my/delta_division"
+   },
+   {
+    "name": "IWT公式（英語）Myitwa (Delta) Division 時刻表（2026-12-28 更新）",
+    "url": "https://www.iwt.gov.mm/en/delta_division"
+   }
+  ],
+  "checked": "2026-12-29",
+  "ferries": [
+   {
+    "name": "パンソーダン〜ダラ",
+    "fare": "1人 400チャット"
+   },
+   {
+    "name": "ワダン〜ダラ（車両フェリー）",
+    "fare": "1人 300チャット"
+   },
+   {
+    "name": "ランティット〜カナウントー",
+    "fare": "1人 300チャット"
+   }
+  ]
+ }
 }
