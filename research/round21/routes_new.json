@@ -1,0 +1,826 @@
+{
+ "meta": {
+  "title": "ミャンマー路線 追加調査データ 第21弾（旅行記とターミナル案内）",
+  "checked": "2026-12-29",
+  "note": "古い情報だけの路線に、2025〜2026年の旅行案内や記事を新しい行き方として足す。古い行き方は残す。運休・危険は触らない。",
+  "preserve_direction": true
+ },
+ "places": [
+  {
+   "id": "mawtinsun",
+   "ja": "モーティンソン",
+   "my": "မော်တင်စွန်း",
+   "en": "Mawtinsun",
+   "kind": "town",
+   "region": "エーヤワディ地域",
+   "aliases": [
+    "Mawtinsun",
+    "Mawtinsoon",
+    "Maw Tin Sun",
+    "モーティンソン"
+   ],
+   "lat": 15.9548598,
+   "lng": 94.2435778,
+   "coord_source": "OpenStreetMap node 4732404900 「Mahā Makuṭaraṁsī Myat Maw Tin Pagoda」",
+   "coord_checked": "2026-12-29"
+  }
+ ],
+ "stops": [],
+ "routes": [
+  {
+   "from": "bagan",
+   "to": "mount_popa",
+   "both": true,
+   "flag": "new",
+   "options": [
+    {
+     "title": "乗り合いピックアップ・タクシー（2026年の案内）",
+     "steps": [
+      {
+       "from": "バガン（ニャウンウー）",
+       "to": "ポッパ山",
+       "mode": "乗り合いピックアップ・タクシー",
+       "fare": "この案内にはチャットの料金なし",
+       "time": "約1時間30分",
+       "depart": "バガン"
+      }
+     ],
+     "fare": "この案内にはチャットの料金なし",
+     "time": "約1時間30分",
+     "departure": "バガン",
+     "notes": [
+      "Take Your Backpack（2026年12月15日更新）は、バガンからポッパ山へ乗り合いピックアップやタクシーで約1時間30分、と書いています。",
+      "BootsnAll（2026年10月4日）も、ポッパ山は約50km南東、道路で約90分の日帰り、と書いています。",
+      "2つの独立した案内が、90日以内に同じくらいの所要時間を書いているので、運行確認にしました。料金は新しいチャットの数字が見つからないので書いていません。",
+      "DVB（2026年5月21日）は、バガン〜ポッパ道路で誘拐や強盗があったと報じています。出かける前に現地で安全を確認してください。",
+      "料金・時間は目安です。"
+     ],
+     "sources": [
+      {
+       "name": "Take Your Backpack「Mount Popa National Park Guide」（2026年12月15日更新）",
+       "url": "https://www.takeyourbackpack.com/backpacking-in-myanmar/visit-mount-popa/",
+       "checked": "2026-12-29",
+       "date": "2026-12-15"
+      },
+      {
+       "name": "BootsnAll「Bagan Travel Guide」（2026年10月4日）",
+       "url": "https://www.bootsnall.com/myanmar/bagan",
+       "checked": "2026-12-29",
+       "date": "2026-10-04"
+      },
+      {
+       "name": "DVB「Rising crime threatens tourism in Bagan’s UNESCO World Heritage Site」（2026年5月21日）",
+       "url": "https://english.dvb.no/rising-crime-threatens-tourism-in-bagans-unesco-world-heritage-site/",
+       "checked": "2026-12-29",
+       "date": "2026-05-21"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "運行確認",
+     "flag": "new"
+    }
+   ]
+  },
+  {
+   "from": "mandalay",
+   "to": "mingun",
+   "both": false,
+   "flag": "new",
+   "options": [
+    {
+     "title": "船（マンダレーからミングォン）",
+     "steps": [
+      {
+       "from": "マンダレー",
+       "to": "ミングォン",
+       "mode": "船",
+       "fare": "Danana GO!（2026年4月26日）では約5,000チャット。12月の案内には料金なし",
+       "time": "約1時間",
+       "depart": "マンダレーの船着き場"
+      }
+     ],
+     "fare": "Danana GO!（2026年4月26日）では約5,000チャット。12月の案内には料金なし",
+     "time": "約1時間",
+     "departure": "マンダレーの船着き場",
+     "notes": [
+      "Tastes from the Road（2026年12月27日更新）は、ミングォンへは船で約1時間、と書いています。",
+      "Danana GO!（2026年4月26日）は、西の船着き場（26丁目付近）から朝9:00ごろ出発、45〜60分、船賃は1人約5,000チャット、と書いています。4月の情報は90日より前です。",
+      "12月の案内は1つなので、不明として追加します。料金・時間は目安です。"
+     ],
+     "sources": [
+      {
+       "name": "Tastes from the Road「The Real Guide to Mandalay, Myanmar」（2026年12月27日更新）",
+       "url": "https://www.tastesfromtheroad.com/post/real-guide-mandalay-myanmar",
+       "checked": "2026-12-29",
+       "date": "2026-12-27"
+      },
+      {
+       "name": "Danana GO!「Mingun Travel Guide 2026」（2026年4月26日）",
+       "url": "https://dananago.com/myanmar/mandalay/mingun/",
+       "checked": "2026-12-29",
+       "date": "2026-04-26"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "不明",
+     "flag": "new"
+    }
+   ]
+  },
+  {
+   "from": "mandalay",
+   "to": "inwa",
+   "both": false,
+   "flag": "new",
+   "options": [
+    {
+     "title": "車＋小さなフェリー（インワ）",
+     "steps": [
+      {
+       "from": "マンダレー",
+       "to": "インワ",
+       "mode": "車＋フェリー",
+       "fare": "料金の記載なし",
+       "time": "車で向かったあと小さなフェリー",
+       "depart": "マンダレー"
+      }
+     ],
+     "fare": "料金の記載なし",
+     "time": "車で向かったあと小さなフェリー",
+     "departure": "マンダレー",
+     "notes": [
+      "Tastes from the Road（2026年12月27日更新）は、インワへは車と小さなフェリーで行く、と書いています。インワの中は馬車、ともあります。",
+      "料金は書かれていません。出典は1つなので不明です。"
+     ],
+     "sources": [
+      {
+       "name": "Tastes from the Road「The Real Guide to Mandalay, Myanmar」（2026年12月27日更新）",
+       "url": "https://www.tastesfromtheroad.com/post/real-guide-mandalay-myanmar",
+       "checked": "2026-12-29",
+       "date": "2026-12-27"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "不明",
+     "flag": "new"
+    }
+   ]
+  },
+  {
+   "from": "yangon",
+   "to": "twante",
+   "both": false,
+   "flag": "new",
+   "options": [
+    {
+     "title": "フェリー（パンソーダン→ダラ）＋YBSバス（ダラ→トゥワンテ）",
+     "steps": [
+      {
+       "from": "ヤンゴン（パンソーダン船着き場）",
+       "to": "トゥワンテ",
+       "mode": "フェリー＋YBSバス",
+       "fare": "船は1人400チャット。動画の説明では交通費の合計5,000チャット",
+       "time": "船は近い。バスの時間は動画になし",
+       "depart": "パンソーダン船着き場"
+      }
+     ],
+     "fare": "船は1人400チャット。動画の説明では交通費の合計5,000チャット",
+     "time": "船は近い。バスの時間は動画になし",
+     "departure": "パンソーダン船着き場",
+     "notes": [
+      "2026年9月6日公開の旅行動画です。パンソーダン船着き場からダラへ船で渡り、ダラからトゥワンテ行きのYBSバスに乗り、終点のシュエサンドー・パゴダまで行く、と話しています。",
+      "船は1人400チャット。船は約20分おき。ダラからヤンゴンへ戻る最終便は夜7時、と聞いた、と話しています。",
+      "動画の説明では、ヤンゴンからトゥワンテまでの交通費は5,000チャットです。",
+      "ラインタヤー側からトゥワンテ橋を渡る行き方もある、とも話しています。",
+      "出典は1つなので不明です。料金・時間は目安です。"
+     ],
+     "sources": [
+      {
+       "name": "YouTube「Yangon to Twante Day Trip」（A Traveling Journal、2026年9月6日公開）",
+       "url": "https://www.youtube.com/watch?v=22KaRlQKA54",
+       "checked": "2026-12-29",
+       "date": "2026-09-06"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "不明",
+     "flag": "new"
+    }
+   ]
+  },
+  {
+   "from": "yangon",
+   "to": "thanlyin",
+   "both": false,
+   "flag": "new",
+   "options": [
+    {
+     "title": "フェリーまたは橋（ヤンゴン→タンリン）",
+     "steps": [
+      {
+       "from": "ヤンゴン（パンソーダン）",
+       "to": "タンリン",
+       "mode": "フェリー・バス・タクシー",
+       "fare": "料金の記載なし",
+       "time": "時間の記載なし",
+       "depart": "パンソーダン"
+      }
+     ],
+     "fare": "料金の記載なし",
+     "time": "時間の記載なし",
+     "departure": "パンソーダン",
+     "notes": [
+      "TravelDojo（2026年10月18日更新）は、パンソーダンからヤンゴン〜タンリンの定期フェリーがある、道路ではタンリン橋を使う、と書いています。",
+      "市内からはタクシー、バス、フェリーでタンリンへ行く、ともあります。料金は書かれていません。",
+      "出典は1つなので不明です。"
+     ],
+     "sources": [
+      {
+       "name": "TravelDojo「Thanlyin Travel Guide 2026」（2026年10月18日更新）",
+       "url": "https://www.traveldojo.com/thanlyin/",
+       "checked": "2026-12-29",
+       "date": "2026-10-18"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "不明",
+     "flag": "new"
+    }
+   ]
+  },
+  {
+   "from": "bago",
+   "to": "kyaiktiyo",
+   "both": true,
+   "flag": "new",
+   "options": [
+    {
+     "title": "バス・乗り合いタクシー（バゴー→キンプン）",
+     "steps": [
+      {
+       "from": "バゴー",
+       "to": "キンプン（チャイティーヨーのふもと）",
+       "mode": "バス・乗り合いタクシー",
+       "fare": "バゴーまたはヤンゴンからキンプンまで 8〜15米ドル（案内の記載）",
+       "time": "時間の記載なし",
+       "depart": "バゴー"
+      }
+     ],
+     "fare": "バゴーまたはヤンゴンからキンプンまで 8〜15米ドル（案内の記載）",
+     "time": "時間の記載なし",
+     "departure": "バゴー",
+     "notes": [
+      "Take Your Backpack（2026年12月23日更新）は、キンプンへはバゴーまたはヤンゴンからバスか乗り合いタクシー、片道の交通費は8〜15米ドル、と書いています。",
+      "キンプンから山頂近くまではトラックです。ゴールデンロックそのものまでの新しい料金ではありません。",
+      "出典は1つなので不明です。料金は目安です。"
+     ],
+     "sources": [
+      {
+       "name": "Take Your Backpack「Kyaiktiyo Pagoda (Golden Rock) Guide」（2026年12月23日更新）",
+       "url": "https://www.takeyourbackpack.com/backpacking-in-myanmar/visit-kyaiktiyo-pagoda-golden-rock/",
+       "checked": "2026-12-29",
+       "date": "2026-12-23"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "不明",
+     "flag": "new"
+    }
+   ]
+  },
+  {
+   "from": "heho",
+   "to": "nyaung_shwe",
+   "both": true,
+   "flag": "new",
+   "options": [
+    {
+     "title": "タクシー（ヘーホー空港→ニャウンシュエ）",
+     "steps": [
+      {
+       "from": "ヘーホー空港",
+       "to": "ニャウンシュエ",
+       "mode": "タクシー",
+       "fare": "約25,000〜35,000チャット（案内が引用した目安）",
+       "time": "約45〜60分",
+       "depart": "ヘーホー空港"
+      }
+     ],
+     "fare": "約25,000〜35,000チャット（案内が引用した目安）",
+     "time": "約45〜60分",
+     "departure": "ヘーホー空港",
+     "notes": [
+      "Way4i（2026年7月17日）は、ヘーホー空港からニャウンシュエまでタクシー、乗り合い、ホテル送迎があるとし、Kupiの目安として25,000〜35,000チャット、と書いています。料金は先に決めるよう勧めています。",
+      "Kupiの案内も、ニャウンシュエまで約45〜60分、約25,000〜35,000チャット、と書いています。日付はページで確認できていません。",
+      "2026年7月の案内なので、不明として追加します。料金・時間は目安です。"
+     ],
+     "sources": [
+      {
+       "name": "Way4i「Taunggyi Transport Hub」（2026年7月17日）",
+       "url": "https://way4i.com/taunggyi-transport-hub/",
+       "checked": "2026-12-29",
+       "date": "2026-07-17"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "不明",
+     "flag": "new"
+    }
+   ]
+  },
+  {
+   "from": "dawei",
+   "to": "myeik",
+   "both": true,
+   "flag": "new",
+   "options": [
+    {
+     "title": "高速船（ダウェイ〜ミェイク）",
+     "steps": [
+      {
+       "from": "ダウェイ",
+       "to": "ミェイク",
+       "mode": "高速船",
+       "fare": "1人 200,000チャット",
+       "time": "約5時間",
+       "depart": "ダウェイ"
+      }
+     ],
+     "fare": "1人 200,000チャット",
+     "time": "約5時間",
+     "departure": "ダウェイ",
+     "notes": [
+      "Eleven Media（2026年4月24日）は、4月の第3週から、高速船 Express 999 がミェイク〜ダウェイを結ぶ、と報じています。週1回、潮の具合で日程が決まるとあります。",
+      "料金は1人200,000チャット、所要時間は約5時間です。",
+      "2026年4月の情報で、90日より前です。その後も続いているかは、今回は確認できていません。不明として追加します。",
+      "同じころ、ダウェイ〜ミェイクの道路が戦闘で通れない、という報道もあります。道路の古い行き方の表示は変えていません。",
+      "料金・時間は目安です。"
+     ],
+     "sources": [
+      {
+       "name": "Eleven Media「Rising demand for water travel drives expansion of coastal fast vessel services」（2026年4月24日）",
+       "url": "https://elevenmyanmar.com/news/rising-demand-for-water-travel-drives-expansion-of-coastal-fast-vessel-services",
+       "checked": "2026-12-29",
+       "date": "2026-04-24"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "不明",
+     "flag": "new"
+    }
+   ]
+  },
+  {
+   "from": "myeik",
+   "to": "kawthaung",
+   "both": true,
+   "flag": "new",
+   "options": [
+    {
+     "title": "高速船（ミェイク〜コータウン）",
+     "steps": [
+      {
+       "from": "ミェイク",
+       "to": "コータウン",
+       "mode": "高速船",
+       "fare": "1人 300,000チャット",
+       "time": "約6時間",
+       "depart": "ミェイク"
+      }
+     ],
+     "fare": "1人 300,000チャット",
+     "time": "約6時間",
+     "departure": "ミェイク",
+     "notes": [
+      "Eleven Media（2026年4月24日）は、高速船 Express 555 がミェイク〜コータウンを結ぶ、と報じています。週1回、潮の具合で日程が決まるとあります。",
+      "料金は1人300,000チャット、所要時間は約6時間です。",
+      "2026年4月の情報で、90日より前です。その後も続いているかは、今回は確認できていません。不明として追加します。料金・時間は目安です。"
+     ],
+     "sources": [
+      {
+       "name": "Eleven Media「Rising demand for water travel drives expansion of coastal fast vessel services」（2026年4月24日）",
+       "url": "https://elevenmyanmar.com/news/rising-demand-for-water-travel-drives-expansion-of-coastal-fast-vessel-services",
+       "checked": "2026-12-29",
+       "date": "2026-04-24"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "不明",
+     "flag": "new"
+    }
+   ]
+  },
+  {
+   "from": "kalaw",
+   "to": "shwenyaung",
+   "both": true,
+   "flag": "new",
+   "options": [
+    {
+     "title": "観光列車（カロー〜シュエニャウン、貸し切りの案内）",
+     "steps": [
+      {
+       "from": "カロー",
+       "to": "シュエニャウン",
+       "mode": "列車",
+       "fare": "料金の記載なし",
+       "time": "時間の記載なし",
+       "depart": "カロー駅"
+      }
+     ],
+     "fare": "料金の記載なし",
+     "time": "時間の記載なし",
+     "departure": "カロー駅",
+     "notes": [
+      "Eleven Media（2026年2月19日）は、2026年2月14日にカロー〜アウンバン〜ヘーホー〜シュエニャウンの往復観光列車が、貸し切りの特別列車として走り、民間ツアーの47人が乗った、と報じています。",
+      "普通の毎日の列車として確認できたわけではありません。駅長を通して貸し切りを手配する、とあります。",
+      "2026年2月の情報です。不明として追加します。"
+     ],
+     "sources": [
+      {
+       "name": "Eleven Media「Sightseeing train routes on PyinOoLwin–Goteik, Kalaw–Shwenyaung and Taunggyi–Pawmu sectors attract many passengers in February」（2026年2月19日）",
+       "url": "https://elevenmyanmar.com/news/sightseeing-train-routes-on-pyinoolwin-goteik-kalaw-shwenyaung-and-taunggyi-pawmu-sectors",
+       "checked": "2026-12-29",
+       "date": "2026-02-19"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "不明",
+     "flag": "new"
+    }
+   ]
+  },
+  {
+   "from": "pathein",
+   "to": "mawtinsun",
+   "both": false,
+   "flag": "new",
+   "options": [
+    {
+     "title": "船（パテイン港→モーティンソン）",
+     "steps": [
+      {
+       "from": "パテイン港",
+       "to": "モーティンソン",
+       "mode": "船",
+       "fare": "祭り期間の案内では1人 12,000〜40,000または50,000チャット",
+       "time": "夕方6時発、翌午前1時ごろ着（別の記事は午前1時30分ごろ）",
+       "depart": "パテイン港 18:00"
+      }
+     ],
+     "fare": "祭り期間の案内では1人 12,000〜40,000または50,000チャット",
+     "time": "夕方6時発、翌午前1時ごろ着（別の記事は午前1時30分ごろ）",
+     "departure": "パテイン港 18:00",
+     "notes": [
+      "Myanmar Digital News（2026年2月28日）は、普段はパテイン港を午後6時に出て、モーティンソンに午前1時に着く、と書いています。祭りは2026年2月16日から3月2日まで、とあります。",
+      "Global New Light of Myanmar（2026年2月22日）は、船はたいてい午後6時に出て午前1時30分ごろ着く、と書いています。パテイン港からカマウモー港へ高速船で行き、そこから車でパゴダへ行く、ともあります。",
+      "GNLMの料金は、2人部屋・3人部屋などの種類により1人12,000〜40,000チャット、または50,000チャットです。",
+      "2つの記事は2026年2月で、確認日の90日より前です。不明として追加します。料金・時間は目安です。"
+     ],
+     "sources": [
+      {
+       "name": "Myanmar Digital News「Boat services expanded for Mawtinsun Pagoda festival pilgrims」（2026年2月28日）",
+       "url": "https://mdn.gov.mm/en/boat-services-expanded-mawtinsun-pagoda-festival-pilgrims",
+       "checked": "2026-12-29",
+       "date": "2026-02-28"
+      },
+      {
+       "name": "Global New Light of Myanmar「Tourist surge expected at Mawtinsun Pagoda Festival」（2026年2月22日）",
+       "url": "https://www.gnlm.com.mm/tourist-surge-expected-at-mawtinsun-pagoda-festival-fast-ferries-to-run-daily-on-taboung-full-moon/",
+       "checked": "2026-12-29",
+       "date": "2026-02-22"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "不明",
+     "flag": "new"
+    }
+   ]
+  },
+  {
+   "from": "monywa",
+   "to": "taungdwingyi",
+   "both": false,
+   "flag": "new",
+   "options": [
+    {
+     "title": "ハイラックス（モンユワ→タウンドウィンジー）",
+     "steps": [
+      {
+       "from": "モンユワ",
+       "to": "タウンドウィンジー",
+       "mode": "ハイラックス",
+       "fare": "料金の記載なし",
+       "time": "時間の記載なし",
+       "depart": "モンユワ"
+      }
+     ],
+     "fare": "料金の記載なし",
+     "time": "時間の記載なし",
+     "departure": "モンユワ",
+     "notes": [
+      "ハットリくん確認。Facebook投稿（2026年11月1日）では、モンユワ→タウンドウィンジーのハイラックスが2026年11月4日から運行する、とあります。",
+      "時刻・料金・電話は読み取れませんでした。Facebookの投稿なので、不明のままです。"
+     ],
+     "sources": [
+      {
+       "name": "ハットリくん確認：Facebook投稿（2026年11月1日）。モンユワ→タウンドウィンジーのハイラックス、2026年11月4日から運行",
+       "url": "https://www.facebook.com/aye.nyein.163338/posts/pfbid0326DiZ1wYRLLYguqfdwmo4EwCc8wLp4XBHwS2X9Ax5Agxf6fU9EhQtSaF48HUzcvVl",
+       "checked": "2026-12-29",
+       "date": "2026-11-01"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "不明",
+     "flag": "new"
+    }
+   ]
+  },
+  {
+   "from": "dawei",
+   "to": "maungmagan",
+   "both": false,
+   "flag": "new",
+   "options": [
+    {
+     "title": "乗り合いピックアップ・バイクタクシー（ダウェイ→マウンマガン）",
+     "steps": [
+      {
+       "from": "ダウェイ",
+       "to": "マウンマガンビーチ",
+       "mode": "乗り合いピックアップ・バイクタクシー",
+       "fare": "料金の記載なし",
+       "time": "約30〜40分",
+       "depart": "ダウェイ"
+      }
+     ],
+     "fare": "料金の記載なし",
+     "time": "約30〜40分",
+     "departure": "ダウェイ",
+     "notes": [
+      "ハットリくん確認。Take Your Backpack（2026年12月14日更新）は、ダウェイからマウンマガンへ乗り合いピックアップかバイクタクシーで約30〜40分、と書いています。",
+      "出典は1つなので不明です。時間は目安です。"
+     ],
+     "sources": [
+      {
+       "name": "ハットリくん確認：Take Your Backpack「Maungmagan Beach」（2026年12月14日更新）",
+       "url": "https://www.takeyourbackpack.com/backpacking-in-myanmar/visit-maungmagan-beach/",
+       "checked": "2026-12-29",
+       "date": "2026-12-14"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "不明",
+     "flag": "new"
+    }
+   ]
+  },
+  {
+   "from": "yangon",
+   "to": "hakha",
+   "both": false,
+   "flag": "new",
+   "options": [
+    {
+     "title": "迂回バス（ヤンゴン〜モンユワ〜ガンゴー〜ハカ〜カレー）※危険",
+     "steps": [
+      {
+       "from": "ヤンゴン",
+       "to": "ハカ方面（カレーへの迂回）",
+       "mode": "バス",
+       "fare": "400,000チャット",
+       "time": "3泊4日",
+       "depart": "18:00発"
+      }
+     ],
+     "fare": "400,000チャット",
+     "time": "3泊4日",
+     "departure": "18:00発",
+     "notes": [
+      "ハットリくん確認。Facebook投稿（2026年12月3日）では、12月6日からヤンゴン〜モンユワ〜ガンゴー〜ハカ〜カレーの迂回バスがあり、料金400,000チャット、3泊4日、18時発、とあります。",
+      "チン州を通る道です。安全な行き方としては載せません。危険の表示のままです。",
+      "Facebookの投稿なので、内容は不明として扱い、危険の表示は外しません。"
+     ],
+     "sources": [
+      {
+       "name": "ハットリくん確認：Facebook投稿（2026年12月3日）。ヤンゴン〜モンユワ〜ガンゴー〜ハカ〜カレーの迂回バス",
+       "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0cxGQhmJP2hD6CqQtwaS3v9RxgjRq7sa7giV9mwkanzYbJTTSWXDFkXHVJQ4yZJCkl&id=100064792443756",
+       "checked": "2026-12-29",
+       "date": "2026-12-03"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "運休/危険",
+     "flag": "new",
+     "caution": "チン州を通る迂回バスです。危険な地域を通るため、安全な行き方ではありません。",
+     "warning_reasons": [
+      "チン州を通る迂回バスです。危険な地域を通るため、安全な行き方ではありません。"
+     ],
+     "corrections": [
+      {
+       "text": "チン州を通る迂回バスです。危険な地域を通るため、安全な行き方ではありません。",
+       "verification_status": "運休/危険",
+       "sources": [
+        {
+         "name": "ハットリくん確認：Facebook投稿（2026年12月3日）。ヤンゴン〜モンユワ〜ガンゴー〜ハカ〜カレーの迂回バス",
+         "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0cxGQhmJP2hD6CqQtwaS3v9RxgjRq7sa7giV9mwkanzYbJTTSWXDFkXHVJQ4yZJCkl&id=100064792443756",
+         "checked": "2026-12-29",
+         "date": "2026-12-03"
+        }
+       ],
+       "checked": "2026-12-29"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "corrections_to_existing": [],
+ "verification_log": [],
+ "common_problems": [
+  {
+   "id": "terminal_aung_mingalar",
+   "title_ja": "ターミナル案内：アウンミンガラー（ヤンゴン）",
+   "text_ja": "ヤンゴンの長距離バスターミナルです。マンダレー、バガン、ネピドー、タウンジー、インレー方面の夜行バスが多く、モーラミャイン方面は朝の便があります。案内にある会社はJJ Express、Elite、Mandalar Minnなどです。市内中心部（スーレー）からタクシーやGrabで60〜90分、約15,000〜20,000チャット（目安）。Famous Travellerのヤンゴン→タウンジーは、アウンミンガラー発、タウンジーのエーダヤー着です。市内バス36番・200チャットという案内は、このページでは確認できませんでした。215路線・1,566台という2026年3月の数字も、今回は確認できていません。2025年8月27日のGNLMは、約120路線・490台と書いています。",
+   "source": {
+    "name": "Arrivals Desk「Aung Mingalar Bus Station」（2026年10月30日更新）",
+    "url": "https://arrivalsdesk.com/en/myanmar/bus-stations-ports/aung-mingalar-bus-station/",
+    "checked": "2026-12-29",
+    "date": "2026-10-30"
+   },
+   "date": "2026-10-30",
+   "checked": "2026-12-29",
+   "applies_to": "ヤンゴン発の北・東方面の長距離バス"
+  },
+  {
+   "id": "terminal_dagon_ayeyar",
+   "title_ja": "ターミナル案内：ダゴン・エーヤー（ラインタヤー、ヤンゴン）",
+   "text_ja": "デルタ方面・パテイン方面の長距離バスが使うターミナルです。DVB（2026年4月2日）は、ラインタヤーの長距離バスターミナルに触れていて、ヤンゴン〜パテインの運賃は普段12,000チャットから、2026年3月の第2週以降は25,000チャットになった、切符は3〜5日前に買う必要がある、と書いています。103路線・724台という数字は、今回は確認できていません。",
+   "source": {
+    "name": "DVB「ရန်ကုန်-ပုသိမ် ယာဉ်စီးခဈေး တက်လာသဖြင့် ခရီးသွားများ အခက်ကြုံ」（2026年4月2日）",
+    "url": "https://burmese.dvb.no/post/968538",
+    "checked": "2026-12-29",
+    "date": "2026-04-02"
+   },
+   "date": "2026-04-02",
+   "checked": "2026-12-29",
+   "applies_to": "ヤンゴン発のパテイン・デルタ方面"
+  },
+  {
+   "id": "terminal_kywe_se_kan",
+   "title_ja": "ターミナル案内：チェーセーカン（チャンミャターズィ、マンダレー）",
+   "text_ja": "Shwe Mandalar公式予約の2026年12月30日発の掲載では、マンダレー→ヤンゴンの便が「Chan Mya Shwe Pyi Highway Station」から出ています。16:00発のスタンダードは45,000〜50,000チャットです。ピィヂーマッシンは別のターミナルではなく、チェーセーカンの場所の呼び名、というハットリくんの整理です。ほかの会社が同じターミナルを使うことと、ティーリマンダレーの2026年情報は、今回は確認できていません。",
+   "source": {
+    "name": "Shwe Mandalar公式予約 マンダレー→ヤンゴン（2026年12月30日発の掲載）",
+    "url": "https://shwemandalarexpress.com.mm/buses/Mandalay/Yangon?departureDate=2026-12-30&passenger=local&seat=1",
+    "checked": "2026-12-29",
+    "date": "2026-12-30"
+   },
+   "date": "2026-12-30",
+   "checked": "2026-12-29",
+   "applies_to": "マンダレー発の長距離バス"
+  },
+  {
+   "id": "terminal_aye_thar_yar",
+   "title_ja": "ターミナル案内：エーダヤー（タウンジー）",
+   "text_ja": "Famous Traveller公式の経路詳細（2026年10月23日発のページ）では、ヤンゴンのアウンミンガラーを19:00に出て、タウンジーのエーダヤーに着く便があります。所要13時間、60,000チャット、売り切れ表示でした。2026年12月30日発の一覧では、ヤンゴン→タウンジーの20:00発VIP（ニャウンシュエ）が70,000チャットで、こちらもアウンミンガラー発です。",
+   "source": {
+    "name": "Famous Traveller公式予約 ヤンゴン→タウンジー（アウンミンガラー発、エーダヤー着）",
+    "url": "https://famoustravellerinternational.com/bus/route-details/615/184383/Yangon/Taunggyi?departureDate=2026-10-23&passenger=local&seat=1&tabKey=sector_68R5Rz3nC0TM",
+    "checked": "2026-12-29",
+    "date": "2026-10-23"
+   },
+   "date": "2026-10-23",
+   "checked": "2026-12-29",
+   "applies_to": "ヤンゴン〜タウンジーのバス"
+  },
+  {
+   "id": "terminal_unknown",
+   "title_ja": "ターミナル案内：2026年の情報が見つからない所",
+   "text_ja": "ティーラワ側の長距離ターミナル、モーラミャイン・パテイン・マグウェの地元ターミナルは、2026年の情報が見つかりませんでした。会社ごとの乗り場番号も、見つかった資料にはありません。分かる範囲は、ターミナル名、方面、主な会社です。ピィの到着は「Pyay Highway Bus Station」という案内がありましたが、ページを開けず確認できませんでした。",
+   "source": {
+    "name": "Arrivals Desk「Aung Mingalar Bus Station」（2026年10月30日更新）",
+    "url": "https://arrivalsdesk.com/en/myanmar/bus-stations-ports/aung-mingalar-bus-station/",
+    "checked": "2026-12-29",
+    "date": "2026-10-30"
+   },
+   "date": "2026-10-30",
+   "checked": "2026-12-29",
+   "applies_to": "ターミナル全般"
+  },
+  {
+   "id": "scam_ticket",
+   "title_ja": "切符の詐欺に注意",
+   "text_ja": "ネットに出ている番号へ送金するチケット詐欺の投稿があります。公式の窓口か公式アプリで払ってください。知らない番号には送らないでください。ハットリくん確認。Facebookの投稿なので不明です。",
+   "source": {
+    "name": "ハットリくん確認：Facebook投稿（2026年10月24日）ヤンゴン〜タウンジーのチケット詐欺",
+    "url": "https://www.facebook.com/tinaungmoe123/posts/pfbid02ssBk7Qrxua9w2QzoVdbsdhZNvU7L7q4MbgkgWdjszqb1UuYWBT9pNJ9tZMdPXjf6l",
+    "checked": "2026-12-29",
+    "date": "2026-10-24"
+   },
+   "date": "2026-10-24",
+   "checked": "2026-12-29",
+   "applies_to": "長距離バスの切符"
+  },
+  {
+   "id": "scam_mandalar",
+   "title_ja": "会社名を使ったチケット詐欺",
+   "text_ja": "Mandalar Minの名前を使ったチケット詐欺で、105,000チャットを失った、という投稿があります。公式窓口以外では払わないでください。ハットリくん確認。Facebookの投稿なので不明です。",
+   "source": {
+    "name": "ハットリくん確認：Facebook投稿（2026年3月3日）Mandalar Min名義のチケット詐欺",
+    "url": "https://www.facebook.com/shwe.yee.101358/posts/pfbid04A11Bpj2ouQaPtmqCzcv1c5dRKz9bsixKfLyzEHStfYMrjrezZwZZFoJJvD116gxl",
+    "checked": "2026-12-29",
+    "date": "2026-03-03"
+   },
+   "date": "2026-03-03",
+   "checked": "2026-12-29",
+   "applies_to": "長距離バスの切符"
+  },
+  {
+   "id": "pay_before_info",
+   "title_ja": "時刻を聞く前に支払いを求められることがある",
+   "text_ja": "マンダレーのMandalar Minカウンターで、時刻表を見る前にKPayでの支払いを求められた、という投稿があります。ハットリくん確認。Facebookの投稿なので不明です。",
+   "source": {
+    "name": "ハットリくん確認：Facebook投稿（2026年10月15日）時刻表の前に支払い要求",
+    "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02U7VgowCqT6Sp1QU6PNUdzS4LSnWQDNbJdY66bDtnVXEJoyhDLW8394mTXFaxeC4Yl&id=61595043039243",
+    "checked": "2026-12-29",
+    "date": "2026-10-15"
+   },
+   "date": "2026-10-15",
+   "checked": "2026-12-29",
+   "applies_to": "マンダレーのバス窓口"
+  },
+  {
+   "id": "bago_center",
+   "title_ja": "バゴーではバスが市の中心に入らないことがある",
+   "text_ja": "ヤンゴン〜バゴーのバスは市の中心に入らず、ピックアップや三輪に乗り換える、という投稿があります。ハットリくん確認。Facebookの投稿なので不明です。",
+   "source": {
+    "name": "ハットリくん確認：Facebook投稿（2026年7月12日）ヤンゴン〜バゴー",
+    "url": "https://www.facebook.com/groups/396119681225734/permalink/2276862213151462/",
+    "checked": "2026-12-29",
+    "date": "2026-07-12"
+   },
+   "date": "2026-07-12",
+   "checked": "2026-12-29",
+   "applies_to": "ヤンゴン〜バゴー"
+  },
+  {
+   "id": "foreigner_counter",
+   "title_ja": "電話では大丈夫でも、窓口で外国人を断ることがある",
+   "text_ja": "ヤンゴン〜バゴーで、電話では大丈夫と言われたのに、窓口で外国人を断られた、という投稿があります。ハットリくん確認。Facebookの投稿なので不明です。",
+   "source": {
+    "name": "ハットリくん確認：Facebookグループ投稿（2026年1月31日）外国人の窓口拒否",
+    "url": "https://www.facebook.com/groups/753280981443923/permalink/25126091607069521/",
+    "checked": "2026-12-29",
+    "date": "2026-01-31"
+   },
+   "date": "2026-01-31",
+   "checked": "2026-12-29",
+   "applies_to": "ヤンゴン〜バゴー"
+  },
+  {
+   "id": "cargo_delay",
+   "title_ja": "荷物の積み込みで何時間も遅れることがある",
+   "text_ja": "マンダレー行きのバスが、荷物をたくさん積んだため何時間も遅れた、という投稿があります。ハットリくん確認。Facebookの投稿なので不明です。",
+   "source": {
+    "name": "ハットリくん確認：Facebook投稿（2026年11月15日）貨物積載による遅延",
+    "url": "https://www.facebook.com/pyayewa.panwaithi/posts/pfbid02LADCRSzLoCWWnCbhsiwR8LUK76fWzHHfMnrVJBJBySXAJUBP9nxAyJpWRV4WWLmVl",
+    "checked": "2026-12-29",
+    "date": "2026-11-15"
+   },
+   "date": "2026-11-15",
+   "checked": "2026-12-29",
+   "applies_to": "マンダレー行きのバス"
+  },
+  {
+   "id": "departure_unknown",
+   "title_ja": "出発時刻が分からないことがある",
+   "text_ja": "モーラミャイン〜ヤンゴンで、出発時刻が分からない、という投稿があります。ハットリくん確認。Facebookの投稿なので不明です。",
+   "source": {
+    "name": "ハットリくん確認：Facebookグループ投稿（2026年12月12日）出発時刻が分からない",
+    "url": "https://www.facebook.com/groups/692984985234256/permalink/1655286692337409/",
+    "checked": "2026-12-29",
+    "date": "2026-12-12"
+   },
+   "date": "2026-12-12",
+   "checked": "2026-12-29",
+   "applies_to": "モーラミャイン〜ヤンゴン"
+  }
+ ],
+ "option_updates": [],
+ "route_phone_updates": []
+}
