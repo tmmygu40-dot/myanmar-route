@@ -116,3 +116,19 @@
 - 6 チン・カヤー：外国人は普通に行けない（各国が渡航中止）。ロイコーは陸路一部再開報道あり、12/29にも攻撃報道。ハカは道使えず出入り制限。→危険バッジ維持。
 - 7 FBグループ：実在確認7つ（例「長距離バスゲートを探す・チケットを探す」約57,000人）。MMBusTicket公式ページも稼働。グループ名・URLの一覧は未受領。
 - 8 電話：Shwe Mandalar 09765461126〜092228735（公式サイトFAQ、と主張。番号の範囲表記が不自然なので要確認）。JJ Express、Famous Traveller、Myat Mandalar Tun、Eliteは「前に公式ページから取得済み」とのことだが、こちらは未受領。
+
+## ハットリくん追加：FBグループ7つと電話番号（2026-12-29 19:56受領・次のGOで各ページ確認）
+FBグループ（情報集め用、アプリには載せない）：
+1. အဝေးပြေး ကားဂိတ်ရှာမယ်၊ ကားလက်မှတ်ရှာမယ် https://facebook.com/groups/829391174360310/
+2. ကားလက်မှတ် နဲ့ ခရီးသွားဝန်ဆောင်မှု https://facebook.com/groups/1694186790735573/
+3. အောင်မဂ်လာအဝေးပြေး ကားဂိတ်များနှင့် လက်မှတ်အရောင်းဌာန https://facebook.com/groups/1206440520162612/
+4. မန္တလေးကားဂိတ်များ နှင့် ကားလက်မှတ်ဖြတ်လိုသူများ https://facebook.com/groups/566593868856032/
+5. မြဝတီကားလက်မှတ်အရောင်းဌာန https://facebook.com/groups/3800929363467866/
+6. ပုဂံခရီးသွားမယ်လည်မယ် https://facebook.com/groups/1872145289848666/
+7. မြန်မာပြည်တွင်း ခရီးသွားဝန်ဆောင်မှု လုပ်ငန်း https://facebook.com/groups/748386819442668/
+電話番号（公式ページで要再確認してから掲載）：
+- JJ Express：+95 9772823000／09-977181230 https://www.jjexpress.net/contact_us
+- Famous Traveller：099788113366 https://famoustravellerinternational.com/contact
+- Myat Mandalar Tun：09 2050907／09 2050919（ヤンゴン窓口） https://www.myatmandalartun.com/form/contact.html
+- Elite Express：09 977 838 311 公式FB投稿 https://www.facebook.com/Elite.Express.Com.Mm/posts/pfbid0C8eJLe8xg2sPPYD7T6SNRkF66eHKLcDrg3DN37oXP3ffAmJnNPhTJTbJKiQiqy7il
+- Shwe Mandalar：FAQに「Phone: 09765461126 ~ 092228735」（2番号を〜でつないだ表記、本数不明） https://shwemandalar.official-crystal.com/faqs ※公式ドメイン shwemandalarexpress.com.mm と違うので公式か要確認
