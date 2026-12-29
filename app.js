@@ -132,7 +132,7 @@
       var st = x.stop;
       var m = L.marker([st.lat, st.lng], {
         title: st.name,
-        icon: L.divIcon({ className: "", html: '<div class="stop-pin">🚏</div>', iconSize: [36, 36], iconAnchor: [18, 18] })
+        icon: L.divIcon({ className: "", html: '<div class="stop-pin stop-' + esc(st.kind || "bus") + '">' + (st.kind === "train" ? "🚉" : "🚌") + "</div>", iconSize: [36, 36], iconAnchor: [18, 18] })
       }).addTo(map);
       m.bindPopup("<b>" + esc(st.name) + "</b><br>" + esc(nameOf(x.leg[0])) + " → " + esc(nameOf(x.leg[1])) + "（" + esc(x.title) + "）<br><a href=\"" + esc(gmapsDir(null, null, st)) + "\" target=\"_blank\" rel=\"noopener\">Googleマップで見る</a>");
       stopMarkers.push(m);
@@ -150,7 +150,7 @@
   function nearestHtml(id) {
     var list = routeStops(id);
     if (!list.length) return "";
-    return '<div class="nearest"><button type="button" class="btn" id="nearBtn" data-dest="' + esc(id) + '">📍 今いる場所から近い乗り場</button><p class="small">押すと、スマホが現在地を使ってよいか聞いてきます。「許可」すると今いる場所から近い順に乗り場を出します。許可しない場合や使えない場合は、出発地（' + esc(nameOf(originId)) + '）から近い順に出します。</p><div id="nearOut"></div></div>';
+    return '<div class="nearest"><button type="button" class="btn" id="nearBtn" data-dest="' + esc(id) + '">📍 今いる場所から近い乗り場</button><p class="small">押すと、スマホが現在地を使ってよいか聞いてきます。「許可」すると今いる場所から近い順に乗り場を出します。許可しない場合や使えない場合は、出発地（' + esc(nameOf(originId)) + '）から近い順に出します。現在地はこの画面の中で距離を計算するだけで、どこにも送りません。</p><div id="nearOut"></div></div>';
   }
   function showNearest(dest, lat, lng, label, fromLatLng) {
     var list = routeStops(dest).map(function (x) {
