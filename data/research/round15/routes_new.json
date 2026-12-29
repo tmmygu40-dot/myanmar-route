@@ -1,0 +1,706 @@
+{
+ "meta": {
+  "title": "ミャンマー路線 追加調査データ 第15弾（列車と船）",
+  "checked": "2026-12-29",
+  "note": "料金・時間はすべて目安。既存の運休・危険の表示は解除しない。古い行き方は消さない。",
+  "preserve_direction": true
+ },
+ "places": [],
+ "stops": [],
+ "routes": [
+  {
+   "from": "yangon",
+   "to": "mandalay",
+   "both": false,
+   "flag": "new",
+   "options": [
+    {
+     "title": "列車（公式時刻表のエアコン急行など）",
+     "steps": [
+      {
+       "from": "ヤンゴン",
+       "to": "マンダレー",
+       "mode": "列車",
+       "fare": "エアコン急行（3・5・9列車）アッパー 48,000チャット／ファースト 34,000チャット。11列車はオーディナリー 16,000／アッパー 27,000／エアコンアッパー 45,000チャット",
+       "time": "エアコン急行は約10時間。11列車は約14時間30分",
+       "depart": null
+      }
+     ],
+     "fare": "エアコン急行（3・5・9列車）アッパー 48,000チャット／ファースト 34,000チャット。11列車はオーディナリー 16,000／アッパー 27,000／エアコンアッパー 45,000チャット",
+     "time": "エアコン急行は約10時間。11列車は約14時間30分",
+     "departure": "ヤンゴン中央駅",
+     "notes": [
+      "公式時刻表（2026-12-29更新）：3列車 06:00発 16:00着、5列車 07:00発 17:00着、9列車 08:30発 18:30着。11列車 05:30発 20:00着。",
+      "公式運賃表の全区間料金です。途中駅までの料金は駅で確認してください。",
+      "GNLM（2026年10月23日）も、ヤンゴン〜マンダレー線の旅客列車があると書いています。",
+      "以前から載っている列車の古い料金は消していません。",
+      "オンラインで買った切符で乗るときは、携帯の電子切符と国民登録証（NRC）の原本が必要、という2026年10月23日の案内があります。外国人の扱いは駅で確認してください。",
+      "料金・時刻は目安です。"
+     ],
+     "caution": "オンラインで買った切符で乗るときは、携帯の電子切符と国民登録証（NRC）の原本が必要、という2026年10月23日の案内があります。外国人の扱いは駅で確認してください。",
+     "sources": [
+      {
+       "name": "Myanma Railways 公式 列車時刻表（2026-12-29更新）",
+       "url": "https://www.railways.gov.mm/train-schedule?lang=en",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "Myanma Railways 公式 旅客運賃表",
+       "url": "https://www.railways.gov.mm/fares?lang=en",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "Global New Light of Myanmar「Yangon-Bagan railway service resumes after being paused for more than a year」（2026年10月23日）",
+       "url": "https://www.gnlm.com.mm/yangon-bagan-railway-service-resumes-after-being-paused-for-more-than-a-year/",
+       "checked": "2026-12-29",
+       "date": "2026-10-23"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "運行確認",
+     "ticket": {
+      "where_to_buy": "駅、または公式のオンライン切符（ORTP）",
+      "how": null,
+      "advance_needed": null,
+      "notes": [
+       "切符の買い方の細部は未確認です。"
+      ],
+      "source": []
+     },
+     "boarding_stops": [],
+     "verification_evidence": [
+      {
+       "name": "Myanma Railways 公式 列車時刻表（2026-12-29更新）",
+       "url": "https://www.railways.gov.mm/train-schedule?lang=en",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "Myanma Railways 公式 旅客運賃表",
+       "url": "https://www.railways.gov.mm/fares?lang=en",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "Global New Light of Myanmar「Yangon-Bagan railway service resumes after being paused for more than a year」（2026年10月23日）",
+       "url": "https://www.gnlm.com.mm/yangon-bagan-railway-service-resumes-after-being-paused-for-more-than-a-year/",
+       "checked": "2026-12-29",
+       "date": "2026-10-23"
+      }
+     ]
+    }
+   ],
+   "tips": []
+  },
+  {
+   "from": "yangon",
+   "to": "naypyidaw",
+   "both": false,
+   "flag": "new",
+   "options": [
+    {
+     "title": "列車（公式時刻表・ヤンゴン〜ネピドー）",
+     "steps": [
+      {
+       "from": "ヤンゴン",
+       "to": "ネピドー",
+       "mode": "列車",
+       "fare": "アッパー 28,000チャット／ファースト 19,000チャット",
+       "time": "約5時間",
+       "depart": null
+      }
+     ],
+     "fare": "アッパー 28,000チャット／ファースト 19,000チャット",
+     "time": "約5時間",
+     "departure": "ヤンゴン中央駅",
+     "notes": [
+      "公式時刻表（2026-12-29更新）：7列車 12:30発 17:30着、31列車 10:00発 15:00着。どちらも約5時間。",
+      "2026年10月23日の報道では、タディンジュ期間にヤンゴン〜ネピドーの臨時列車があったとされています。",
+      "以前の「約9時間」という列車の記載とは、所要時間が違います。古い記載は消していません。",
+      "オンラインで買った切符で乗るときは、携帯の電子切符と国民登録証（NRC）の原本が必要、という2026年10月23日の案内があります。外国人の扱いは駅で確認してください。",
+      "料金・時刻は目安です。"
+     ],
+     "caution": "オンラインで買った切符で乗るときは、携帯の電子切符と国民登録証（NRC）の原本が必要、という2026年10月23日の案内があります。外国人の扱いは駅で確認してください。",
+     "sources": [
+      {
+       "name": "Myanma Railways 公式 列車時刻表（2026-12-29更新）",
+       "url": "https://www.railways.gov.mm/train-schedule?lang=en",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "Myanma Railways 公式 旅客運賃表",
+       "url": "https://www.railways.gov.mm/fares?lang=en",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "Myanmar Tech Press「Myanmar Railways Drops Paper Ticket Exchange for Thadingyut」（2026年10月23日、Eleven Mediaの報道を紹介）",
+       "url": "https://en.myanmartechpress.com/myanmar-rail-eticket-ortp-thadingyut/",
+       "checked": "2026-12-29",
+       "date": "2026-10-23"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "運行確認",
+     "ticket": {
+      "where_to_buy": "駅、または公式のオンライン切符（ORTP）",
+      "how": null,
+      "advance_needed": null,
+      "notes": [
+       "切符の買い方の細部は未確認です。"
+      ],
+      "source": []
+     },
+     "boarding_stops": [],
+     "verification_evidence": [
+      {
+       "name": "Myanma Railways 公式 列車時刻表（2026-12-29更新）",
+       "url": "https://www.railways.gov.mm/train-schedule?lang=en",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "Myanma Railways 公式 旅客運賃表",
+       "url": "https://www.railways.gov.mm/fares?lang=en",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "Myanmar Tech Press「Myanmar Railways Drops Paper Ticket Exchange for Thadingyut」（2026年10月23日、Eleven Mediaの報道を紹介）",
+       "url": "https://en.myanmartechpress.com/myanmar-rail-eticket-ortp-thadingyut/",
+       "checked": "2026-12-29",
+       "date": "2026-10-23"
+      }
+     ]
+    }
+   ],
+   "tips": []
+  },
+  {
+   "from": "mawlamyine",
+   "to": "yangon",
+   "both": false,
+   "flag": "new",
+   "options": [
+    {
+     "title": "列車（公式時刻表・モーラミャイン→ヤンゴン）",
+     "steps": [
+      {
+       "from": "モーラミャイン",
+       "to": "ヤンゴン",
+       "mode": "列車",
+       "fare": "83・84列車（DEMU）アッパー 22,000チャット／ファースト 16,000チャット。82列車はアッパー 12,000〜13,000チャット／オーディナリー 7,000〜8,000チャット",
+       "time": "DEMUは約6時間。82列車は約8時間30分",
+       "depart": null
+      }
+     ],
+     "fare": "83・84列車（DEMU）アッパー 22,000チャット／ファースト 16,000チャット。82列車はアッパー 12,000〜13,000チャット／オーディナリー 7,000〜8,000チャット",
+     "time": "DEMUは約6時間。82列車は約8時間30分",
+     "departure": "モーラミャイン駅",
+     "notes": [
+      "公式時刻表（2026-12-29更新）：84列車 モーラミャイン 12:00発 ヤンゴン 18:00着、約6時間。82列車 07:30発 16:00着、約8時間30分。",
+      "GNLM（2026年10月23日）も、ヤンゴン〜モーラミャイン線の旅客列車があると書いています。",
+      "以前から載っている北行き列車の古い時刻は消していません。",
+      "オンラインで買った切符で乗るときは、携帯の電子切符と国民登録証（NRC）の原本が必要、という2026年10月23日の案内があります。外国人の扱いは駅で確認してください。",
+      "料金・時刻は目安です。"
+     ],
+     "caution": "オンラインで買った切符で乗るときは、携帯の電子切符と国民登録証（NRC）の原本が必要、という2026年10月23日の案内があります。外国人の扱いは駅で確認してください。",
+     "sources": [
+      {
+       "name": "Myanma Railways 公式 列車時刻表（2026-12-29更新）",
+       "url": "https://www.railways.gov.mm/train-schedule?lang=en",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "Myanma Railways 公式 旅客運賃表",
+       "url": "https://www.railways.gov.mm/fares?lang=en",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "Global New Light of Myanmar「Yangon-Bagan railway service resumes after being paused for more than a year」（2026年10月23日）",
+       "url": "https://www.gnlm.com.mm/yangon-bagan-railway-service-resumes-after-being-paused-for-more-than-a-year/",
+       "checked": "2026-12-29",
+       "date": "2026-10-23"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "運行確認",
+     "ticket": {
+      "where_to_buy": "駅、または公式のオンライン切符（ORTP）",
+      "how": null,
+      "advance_needed": null,
+      "notes": [
+       "切符の買い方の細部は未確認です。"
+      ],
+      "source": []
+     },
+     "boarding_stops": [],
+     "verification_evidence": [
+      {
+       "name": "Myanma Railways 公式 列車時刻表（2026-12-29更新）",
+       "url": "https://www.railways.gov.mm/train-schedule?lang=en",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "Myanma Railways 公式 旅客運賃表",
+       "url": "https://www.railways.gov.mm/fares?lang=en",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "Global New Light of Myanmar「Yangon-Bagan railway service resumes after being paused for more than a year」（2026年10月23日）",
+       "url": "https://www.gnlm.com.mm/yangon-bagan-railway-service-resumes-after-being-paused-for-more-than-a-year/",
+       "checked": "2026-12-29",
+       "date": "2026-10-23"
+      }
+     ]
+    }
+   ],
+   "tips": []
+  },
+  {
+   "from": "yangon",
+   "to": "pyay",
+   "both": false,
+   "flag": "new",
+   "options": [
+    {
+     "title": "普通の急行（公式時刻表・71列車）",
+     "steps": [
+      {
+       "from": "ヤンゴン",
+       "to": "ピィ",
+       "mode": "列車",
+       "fare": "アッパー 12,000チャット／オーディナリー 7,000チャット",
+       "time": "約8時間30分",
+       "depart": null
+      }
+     ],
+     "fare": "アッパー 12,000チャット／オーディナリー 7,000チャット",
+     "time": "約8時間30分",
+     "departure": "ヤンゴン中央駅",
+     "notes": [
+      "公式時刻表（2026-12-29更新）：71列車 ヤンゴン 11:00発 ピィ 19:30着、約8時間30分。帰り72列車はピィ 09:00発 ヤンゴン 17:10着。",
+      "同じ公式時刻表に、DEMUの73列車 05:30発もあります。DEMUはすでに運行確認として載っています。",
+      "71・72列車を別に確かめた2つ目の日付つき出典は、今回は見つかっていません。不明として追加します。",
+      "以前の古い普通列車の料金は消していません。",
+      "料金・時刻は目安です。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "Myanma Railways 公式 列車時刻表（2026-12-29更新）",
+       "url": "https://www.railways.gov.mm/train-schedule?lang=en",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "Myanma Railways 公式 旅客運賃表",
+       "url": "https://www.railways.gov.mm/fares?lang=en",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "不明",
+     "ticket": {
+      "where_to_buy": "駅、または公式のオンライン切符（ORTP）",
+      "how": null,
+      "advance_needed": null,
+      "notes": [
+       "切符の買い方の細部は未確認です。"
+      ],
+      "source": []
+     },
+     "boarding_stops": [],
+     "verification_evidence": [
+      {
+       "name": "Myanma Railways 公式 列車時刻表（2026-12-29更新）",
+       "url": "https://www.railways.gov.mm/train-schedule?lang=en",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "Myanma Railways 公式 旅客運賃表",
+       "url": "https://www.railways.gov.mm/fares?lang=en",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      }
+     ]
+    }
+   ],
+   "tips": []
+  },
+  {
+   "from": "yangon",
+   "to": "bago",
+   "both": false,
+   "flag": "new",
+   "options": [
+    {
+     "title": "列車（公式時刻表の途中駅・バゴー）",
+     "steps": [
+      {
+       "from": "ヤンゴン",
+       "to": "バゴー",
+       "mode": "列車",
+       "fare": "エアコン急行 アッパー 6,000チャット／ファースト 4,000チャット（ヤンゴン〜バゴー）",
+       "time": "約1時間",
+       "depart": null
+      }
+     ],
+     "fare": "エアコン急行 アッパー 6,000チャット／ファースト 4,000チャット（ヤンゴン〜バゴー）",
+     "time": "約1時間",
+     "departure": "ヤンゴン中央駅",
+     "notes": [
+      "公式時刻表（2026-12-29更新）のヤンゴン〜マンダレー線で、3列車はヤンゴン 06:00発、バゴー 07:04着です。",
+      "公式運賃表のヤンゴン〜バゴーは、アッパー 6,000チャット、ファースト 4,000チャットです。",
+      "出典は公式サイトだけなので、不明として追加します。",
+      "以前から載っている列車の古い料金は消していません。",
+      "料金・時刻は目安です。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "Myanma Railways 公式 列車時刻表（2026-12-29更新）",
+       "url": "https://www.railways.gov.mm/train-schedule?lang=en",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "Myanma Railways 公式 旅客運賃表",
+       "url": "https://www.railways.gov.mm/fares?lang=en",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "不明",
+     "ticket": {
+      "where_to_buy": "駅、または公式のオンライン切符（ORTP）",
+      "how": null,
+      "advance_needed": null,
+      "notes": [
+       "切符の買い方の細部は未確認です。"
+      ],
+      "source": []
+     },
+     "boarding_stops": [],
+     "verification_evidence": [
+      {
+       "name": "Myanma Railways 公式 列車時刻表（2026-12-29更新）",
+       "url": "https://www.railways.gov.mm/train-schedule?lang=en",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "Myanma Railways 公式 旅客運賃表",
+       "url": "https://www.railways.gov.mm/fares?lang=en",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      }
+     ]
+    }
+   ],
+   "tips": []
+  },
+  {
+   "from": "yangon",
+   "to": "taungoo",
+   "both": false,
+   "flag": "new",
+   "options": [
+    {
+     "title": "列車（公式時刻表の途中駅・タウンングー）",
+     "steps": [
+      {
+       "from": "ヤンゴン",
+       "to": "タウンングー",
+       "mode": "列車",
+       "fare": "エアコン急行 アッパー 20,000チャット／ファースト 14,000チャット（ヤンゴン〜タウンングー）",
+       "time": "約3時間20分",
+       "depart": null
+      }
+     ],
+     "fare": "エアコン急行 アッパー 20,000チャット／ファースト 14,000チャット（ヤンゴン〜タウンングー）",
+     "time": "約3時間20分",
+     "departure": "ヤンゴン中央駅",
+     "notes": [
+      "公式時刻表（2026-12-29更新）のヤンゴン〜マンダレー線で、3列車はヤンゴン 06:00発、タウンングー 09:24着です。",
+      "公式運賃表のヤンゴン〜タウンングーは、アッパー 20,000チャット、ファースト 14,000チャットです。",
+      "出典は公式サイトだけなので、不明として追加します。",
+      "以前から載っている列車の古い情報は消していません。",
+      "料金・時刻は目安です。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "Myanma Railways 公式 列車時刻表（2026-12-29更新）",
+       "url": "https://www.railways.gov.mm/train-schedule?lang=en",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "Myanma Railways 公式 旅客運賃表",
+       "url": "https://www.railways.gov.mm/fares?lang=en",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "不明",
+     "ticket": {
+      "where_to_buy": "駅、または公式のオンライン切符（ORTP）",
+      "how": null,
+      "advance_needed": null,
+      "notes": [
+       "切符の買い方の細部は未確認です。"
+      ],
+      "source": []
+     },
+     "boarding_stops": [],
+     "verification_evidence": [
+      {
+       "name": "Myanma Railways 公式 列車時刻表（2026-12-29更新）",
+       "url": "https://www.railways.gov.mm/train-schedule?lang=en",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "Myanma Railways 公式 旅客運賃表",
+       "url": "https://www.railways.gov.mm/fares?lang=en",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      }
+     ]
+    }
+   ],
+   "tips": []
+  },
+  {
+   "from": "yangon",
+   "to": "tharrawaddy",
+   "both": false,
+   "flag": "new",
+   "options": [
+    {
+     "title": "列車（公式運賃表・タヤワディ）",
+     "steps": [
+      {
+       "from": "ヤンゴン",
+       "to": "タヤワディ",
+       "mode": "列車",
+       "fare": "DEMU 73列車 アッパー 9,000チャット／ファースト 7,000チャット（ヤンゴン〜タヤワディ）",
+       "time": "途中駅までの所要時間は運賃表になし",
+       "depart": null
+      }
+     ],
+     "fare": "DEMU 73列車 アッパー 9,000チャット／ファースト 7,000チャット（ヤンゴン〜タヤワディ）",
+     "time": "途中駅までの所要時間は運賃表になし",
+     "departure": "ヤンゴン中央駅",
+     "notes": [
+      "公式運賃表のDEMU 73列車で、ヤンゴン〜タヤワディ（သာယာဝတီ）はアッパー 9,000チャット、ファースト 7,000チャットです。",
+      "公式時刻表（2026-12-29更新）に、ヤンゴン〜ピィ線の列車が載っています。",
+      "出典は公式サイトだけなので、不明として追加します。",
+      "以前の「料金は記事に記載なし」という記載は消していません。",
+      "料金は目安です。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "Myanma Railways 公式 旅客運賃表",
+       "url": "https://www.railways.gov.mm/fares?lang=en",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "Myanma Railways 公式 列車時刻表（2026-12-29更新）",
+       "url": "https://www.railways.gov.mm/train-schedule?lang=en",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "不明",
+     "ticket": {
+      "where_to_buy": "駅、または公式のオンライン切符（ORTP）",
+      "how": null,
+      "advance_needed": null,
+      "notes": [
+       "切符の買い方の細部は未確認です。"
+      ],
+      "source": []
+     },
+     "boarding_stops": [],
+     "verification_evidence": [
+      {
+       "name": "Myanma Railways 公式 旅客運賃表",
+       "url": "https://www.railways.gov.mm/fares?lang=en",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "Myanma Railways 公式 列車時刻表（2026-12-29更新）",
+       "url": "https://www.railways.gov.mm/train-schedule?lang=en",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      }
+     ]
+    }
+   ],
+   "tips": []
+  },
+  {
+   "from": "yangon",
+   "to": "paungde",
+   "both": false,
+   "flag": "new",
+   "options": [
+    {
+     "title": "列車（公式運賃表・パウンデー）",
+     "steps": [
+      {
+       "from": "ヤンゴン",
+       "to": "パウンデー",
+       "mode": "列車",
+       "fare": "DEMU 73列車 アッパー 17,000チャット／ファースト 12,000チャット（ヤンゴン〜パウンデー）",
+       "time": "途中駅までの所要時間は運賃表になし",
+       "depart": null
+      }
+     ],
+     "fare": "DEMU 73列車 アッパー 17,000チャット／ファースト 12,000チャット（ヤンゴン〜パウンデー）",
+     "time": "途中駅までの所要時間は運賃表になし",
+     "departure": "ヤンゴン中央駅",
+     "notes": [
+      "公式運賃表のDEMU 73列車で、ヤンゴン〜パウンデーはアッパー 17,000チャット、ファースト 12,000チャットです。",
+      "公式時刻表（2026-12-29更新）に、ヤンゴン〜ピィ線の列車が載っています。",
+      "出典は公式サイトだけなので、不明として追加します。",
+      "以前の「料金は記事に記載なし」という記載は消していません。",
+      "料金は目安です。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "Myanma Railways 公式 旅客運賃表",
+       "url": "https://www.railways.gov.mm/fares?lang=en",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "Myanma Railways 公式 列車時刻表（2026-12-29更新）",
+       "url": "https://www.railways.gov.mm/train-schedule?lang=en",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "不明",
+     "ticket": {
+      "where_to_buy": "駅、または公式のオンライン切符（ORTP）",
+      "how": null,
+      "advance_needed": null,
+      "notes": [
+       "切符の買い方の細部は未確認です。"
+      ],
+      "source": []
+     },
+     "boarding_stops": [],
+     "verification_evidence": [
+      {
+       "name": "Myanma Railways 公式 旅客運賃表",
+       "url": "https://www.railways.gov.mm/fares?lang=en",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "Myanma Railways 公式 列車時刻表（2026-12-29更新）",
+       "url": "https://www.railways.gov.mm/train-schedule?lang=en",
+       "checked": "2026-12-29",
+       "date": "2026-12-29"
+      }
+     ]
+    }
+   ],
+   "tips": []
+  },
+  {
+   "from": "yangon",
+   "to": "khanaungto",
+   "both": false,
+   "flag": "new",
+   "options": [
+    {
+     "title": "フェリー（IWT公式・ランティット〜カナウントー）",
+     "steps": [
+      {
+       "from": "ヤンゴン",
+       "to": "カナウントー",
+       "mode": "フェリー",
+       "fare": "料金は公式の運航表に記載なし",
+       "time": "所要時間は公式の運航表に記載なし",
+       "depart": null
+      }
+     ],
+     "fare": "料金は公式の運航表に記載なし",
+     "time": "所要時間は公式の運航表に記載なし",
+     "departure": "ランティット",
+     "notes": [
+      "IWT公式のデルタ部門運航表（2026-12-28掲載）に、ヤンゴン〜カナウントーは毎日1往復、週末を除く、とあります。乗り場はランティットです。",
+      "出典は公式サイト1つなので、不明のままです。",
+      "以前から載っているフェリーの記載は消していません。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "Inland Water Transport 公式 デルタ部門の運航表（2026-12-28掲載）",
+       "url": "https://www.iwt.gov.mm/en/delta_division",
+       "checked": "2026-12-29",
+       "date": "2026-12-28"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-29",
+     "verification_status": "不明",
+     "ticket": {
+      "where_to_buy": "駅、または公式のオンライン切符（ORTP）",
+      "how": null,
+      "advance_needed": null,
+      "notes": [
+       "切符の買い方の細部は未確認です。"
+      ],
+      "source": []
+     },
+     "boarding_stops": [],
+     "verification_evidence": [
+      {
+       "name": "Inland Water Transport 公式 デルタ部門の運航表（2026-12-28掲載）",
+       "url": "https://www.iwt.gov.mm/en/delta_division",
+       "checked": "2026-12-29",
+       "date": "2026-12-28"
+      }
+     ]
+    }
+   ],
+   "tips": []
+  }
+ ],
+ "corrections_to_existing": [],
+ "verification_log": [],
+ "common_problems": [],
+ "option_updates": [],
+ "route_phone_updates": []
+}
