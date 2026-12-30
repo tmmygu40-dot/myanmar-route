@@ -176,3 +176,8 @@ if __name__ == "__main__" and os.path.exists(_apply23):
 _apply23b = os.path.join(BASE, "data", "research", "round23b", "apply_round23b.py")
 if __name__ == "__main__" and os.path.exists(_apply23b):
     subprocess.run([sys.executable, _apply23b], check=True)
+
+# 第23弾追記：Facebookで新しい投稿がなかった22路線への注記。
+_apply23c = os.path.join(BASE, "data", "research", "round23c", "apply_round23c.py")
+if __name__ == "__main__" and os.path.exists(_apply23c):
+    subprocess.run([sys.executable, _apply23c], check=True)
