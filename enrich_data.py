@@ -206,3 +206,8 @@ if __name__ == "__main__" and os.path.exists(_apply24h):
 _apply24i = os.path.join(BASE, "data", "research", "round24i", "apply_round24i.py")
 if __name__ == "__main__" and os.path.exists(_apply24i):
     subprocess.run([sys.executable, _apply24i], check=True)
+
+# APIボブ磨き：会社別の外国人カードを高速バスカードにまとめる。
+_apply25bob = os.path.join(BASE, "data", "research", "round25bob", "apply_round25bob.py")
+if __name__ == "__main__" and os.path.exists(_apply25bob):
+    subprocess.run([sys.executable, _apply25bob], check=True)

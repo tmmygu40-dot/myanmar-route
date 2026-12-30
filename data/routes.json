@@ -10361,7 +10361,22 @@
      ],
      "flag": "new",
      "stops": [],
-     "forward_only": true
+     "forward_only": true,
+     "foreigner_companies": [
+      {
+       "company": "OK Express",
+       "text": "外国人50,000／現地35,000チャット（目安・要確認）",
+       "sources": [
+        {
+         "name": "Easybook マンダレー→バガン（2026-12-21、ハットリくん調べ）",
+         "url": "https://www.easybook.com/bus/booking/mandalay-to-bagan",
+         "checked": "2026-12-30",
+         "date": "2026-12-21"
+        }
+       ],
+       "checked": "2026-12-30"
+      }
+     ]
     },
     {
      "title": "飛行機（Myanmar National Airlines・出発地未確認）",
@@ -10399,58 +10414,6 @@
        "url": "https://www.facebook.com/MyanmarNationalAirlines/posts/pfbid027BKp5HVqcLsdE4d5hHaj6R8XZuj9FxykxiGDuHtsdNsntCup2v9ugkSA5QEdzQS4l",
        "checked": "2026-12-30",
        "date": "2026-12-03"
-      }
-     ],
-     "status": "目安",
-     "checked": "2026-12-30",
-     "verification_status": "不明",
-     "flag": "new",
-     "ticket": {
-      "where_to_buy": null,
-      "how": null,
-      "advance_needed": null,
-      "notes": [],
-      "source": []
-     },
-     "stops": [],
-     "boarding_stops": []
-    },
-    {
-     "title": "OK Express（外国人と地元の人で料金が違う）",
-     "steps": [
-      {
-       "from": "マンダレー",
-       "to": "バガン（ニャウンウー）",
-       "mode": "バス",
-       "fare": "外国人 50,000チャット／地元の人 35,000チャット（目安）",
-       "time": "約5時間（目安）",
-       "depart": null
-      }
-     ],
-     "fare": "外国人 50,000チャット／地元の人 35,000チャット（目安）",
-     "time": "約5時間（目安）",
-     "departure": null,
-     "notes": [
-      "ハットリくん調べ（Easybook、2026-12-21）。",
-      "Easybookのページは、こちらからは開けませんでした。ハットリくんの記録として載せています。",
-      "料金・時間は目安です。行く前に現地で確認してください。確認日：2026-12-30。",
-      "マンダレー→バガン（ニャウンウー）についての情報です。反対向きの時刻や料金は現地で確認してください。"
-     ],
-     "caution": "外国人は50,000チャット、地元の人は35,000チャット（目安）。",
-     "sources": [
-      {
-       "name": "Easybook マンダレー→バガン（2026-12-21、ハットリくん調べ）",
-       "url": "https://www.easybook.com/bus/booking/mandalay-to-bagan",
-       "checked": "2026-12-30",
-       "date": "2026-12-21"
-      }
-     ],
-     "verification_evidence": [
-      {
-       "name": "Easybook マンダレー→バガン（2026-12-21、ハットリくん調べ）",
-       "url": "https://www.easybook.com/bus/booking/mandalay-to-bagan",
-       "checked": "2026-12-30",
-       "date": "2026-12-21"
       }
      ],
      "status": "目安",
@@ -31572,160 +31535,48 @@
       }
      ],
      "flag": "new",
-     "stops": []
-    },
-    {
-     "title": "高速バス（JJ・2026-12-31）",
-     "steps": [
-      {
-       "from": "ヤンゴン",
-       "to": "タウンジー",
-       "mode": "高速バス",
-       "fare": null,
-       "time": "約13時間（目安）",
-       "depart": null
-      }
-     ],
-     "fare": null,
-     "time": "約13時間（目安）",
-     "departure": null,
-     "notes": [
-      "ハットリくん調べ（Easybook、2026-12-31発）。外国人料金があります（金額不明）。",
-      "Easybookのページは、こちらからは開けませんでした。ハットリくんの記録として載せています。",
-      "料金・時間は目安です。行く前に現地で確認してください。確認日：2026-12-30。"
-     ],
-     "caution": "外国人料金があります（金額不明）。 予約時に確認してください。",
-     "sources": [
-      {
-       "name": "Easybook ヤンゴン→タウンジー（2026-12-31発、ハットリくん調べ）",
-       "url": "https://www.easybook.com/en-ph/bus/booking/yangon-to-taunggyi",
-       "checked": "2026-12-30",
-       "date": "2026-12-31"
-      }
-     ],
-     "verification_evidence": [
-      {
-       "name": "Easybook ヤンゴン→タウンジー（2026-12-31発、ハットリくん調べ）",
-       "url": "https://www.easybook.com/en-ph/bus/booking/yangon-to-taunggyi",
-       "checked": "2026-12-30",
-       "date": "2026-12-31"
-      }
-     ],
-     "status": "目安",
-     "checked": "2026-12-30",
-     "verification_status": "不明",
-     "flag": "new",
-     "ticket": {
-      "where_to_buy": null,
-      "how": null,
-      "advance_needed": null,
-      "notes": [],
-      "source": []
-     },
      "stops": [],
-     "boarding_stops": []
-    },
-    {
-     "title": "高速バス（Mandalar Minn・2026-12-31）",
-     "steps": [
+     "foreigner_companies": [
       {
-       "from": "ヤンゴン",
-       "to": "タウンジー",
-       "mode": "高速バス",
-       "fare": null,
-       "time": "約13時間（目安）",
-       "depart": null
-      }
-     ],
-     "fare": null,
-     "time": "約13時間（目安）",
-     "departure": null,
-     "notes": [
-      "ハットリくん調べ（Easybook、2026-12-31発）。外国人はForm Cが必要です。",
-      "Easybookのページは、こちらからは開けませんでした。ハットリくんの記録として載せています。",
-      "料金・時間は目安です。行く前に現地で確認してください。確認日：2026-12-30。"
-     ],
-     "caution": "外国人はForm Cが必要です。 予約時に確認してください。",
-     "sources": [
+       "company": "JJ Express",
+       "text": "外国人料金あり（金額は不明・要確認）",
+       "sources": [
+        {
+         "name": "Easybook ヤンゴン→タウンジー（2026-12-31発、ハットリくん調べ）",
+         "url": "https://www.easybook.com/en-ph/bus/booking/yangon-to-taunggyi",
+         "checked": "2026-12-30",
+         "date": "2026-12-31"
+        }
+       ],
+       "checked": "2026-12-30"
+      },
       {
-       "name": "Easybook ヤンゴン→タウンジー（2026-12-31発、ハットリくん調べ）",
-       "url": "https://www.easybook.com/en-ph/bus/booking/yangon-to-taunggyi",
-       "checked": "2026-12-30",
-       "date": "2026-12-31"
-      }
-     ],
-     "verification_evidence": [
+       "company": "Mandalar Minn",
+       "text": "外国人はForm Cが必要（要確認）",
+       "sources": [
+        {
+         "name": "Easybook ヤンゴン→タウンジー（2026-12-31発、ハットリくん調べ）",
+         "url": "https://www.easybook.com/en-ph/bus/booking/yangon-to-taunggyi",
+         "checked": "2026-12-30",
+         "date": "2026-12-31"
+        }
+       ],
+       "checked": "2026-12-30"
+      },
       {
-       "name": "Easybook ヤンゴン→タウンジー（2026-12-31発、ハットリくん調べ）",
-       "url": "https://www.easybook.com/en-ph/bus/booking/yangon-to-taunggyi",
-       "checked": "2026-12-30",
-       "date": "2026-12-31"
+       "company": "New Mandalar Tun",
+       "text": "外国人不可（要確認）",
+       "sources": [
+        {
+         "name": "Easybook ヤンゴン→タウンジー（2026-12-31発、ハットリくん調べ）",
+         "url": "https://www.easybook.com/en-ph/bus/booking/yangon-to-taunggyi",
+         "checked": "2026-12-30",
+         "date": "2026-12-31"
+        }
+       ],
+       "checked": "2026-12-30"
       }
-     ],
-     "status": "目安",
-     "checked": "2026-12-30",
-     "verification_status": "不明",
-     "flag": "new",
-     "ticket": {
-      "where_to_buy": null,
-      "how": null,
-      "advance_needed": null,
-      "notes": [],
-      "source": []
-     },
-     "stops": [],
-     "boarding_stops": []
-    },
-    {
-     "title": "高速バス（New Mandalar Tun・2026-12-31）",
-     "steps": [
-      {
-       "from": "ヤンゴン",
-       "to": "タウンジー",
-       "mode": "高速バス",
-       "fare": null,
-       "time": "約13時間（目安）",
-       "depart": null
-      }
-     ],
-     "fare": null,
-     "time": "約13時間（目安）",
-     "departure": null,
-     "notes": [
-      "ハットリくん調べ（Easybook、2026-12-31発）。外国人は乗れません。",
-      "Easybookのページは、こちらからは開けませんでした。ハットリくんの記録として載せています。",
-      "料金・時間は目安です。行く前に現地で確認してください。確認日：2026-12-30。"
-     ],
-     "caution": "外国人は乗れません。 予約時に確認してください。",
-     "sources": [
-      {
-       "name": "Easybook ヤンゴン→タウンジー（2026-12-31発、ハットリくん調べ）",
-       "url": "https://www.easybook.com/en-ph/bus/booking/yangon-to-taunggyi",
-       "checked": "2026-12-30",
-       "date": "2026-12-31"
-      }
-     ],
-     "verification_evidence": [
-      {
-       "name": "Easybook ヤンゴン→タウンジー（2026-12-31発、ハットリくん調べ）",
-       "url": "https://www.easybook.com/en-ph/bus/booking/yangon-to-taunggyi",
-       "checked": "2026-12-30",
-       "date": "2026-12-31"
-      }
-     ],
-     "status": "目安",
-     "checked": "2026-12-30",
-     "verification_status": "不明",
-     "flag": "new",
-     "ticket": {
-      "where_to_buy": null,
-      "how": null,
-      "advance_needed": null,
-      "notes": [],
-      "source": []
-     },
-     "stops": [],
-     "boarding_stops": []
+     ]
     }
    ],
    "tips": [
@@ -43799,109 +43650,35 @@
       "source": []
      },
      "stops": [],
-     "boarding_stops": []
-    },
-    {
-     "title": "高速バス（Shwe Aoe Si・外国人不可）",
-     "steps": [
+     "boarding_stops": [],
+     "foreigner_companies": [
       {
-       "from": "マンダレー",
-       "to": "ネピドー",
-       "mode": "高速バス",
-       "fare": null,
-       "time": null,
-       "depart": null
-      }
-     ],
-     "fare": null,
-     "time": null,
-     "departure": null,
-     "notes": [
-      "ハットリくん調べ（Facebook、2026-11-20）：Shwe Aoe Siは外国人は乗れません。",
-      "料金・時間は目安です。行く前に現地で確認してください。確認日：2026-12-30。",
-      "マンダレー→ネピドーについての情報です。反対向きの時刻や料金は現地で確認してください。"
-     ],
-     "caution": "外国人は乗れません。予約時に確認してください。",
-     "sources": [
+       "company": "Shwe Aoe Si",
+       "text": "外国人不可（要確認）",
+       "sources": [
+        {
+         "name": "Facebook投稿（2026-11-20、ハットリくん調べ、URLなし）",
+         "url": null,
+         "checked": "2026-12-30",
+         "date": "2026-11-20"
+        }
+       ],
+       "checked": "2026-12-30"
+      },
       {
-       "name": "Facebook投稿（2026-11-20、ハットリくん調べ、URLなし）",
-       "url": null,
-       "checked": "2026-12-30",
-       "date": "2026-11-20"
+       "company": "Shwe Mandalar",
+       "text": "外国人も同じ料金、という報告あり（金額は不明・要確認）",
+       "sources": [
+        {
+         "name": "Facebook投稿（2026-11-20、ハットリくん調べ、URLなし）",
+         "url": null,
+         "checked": "2026-12-30",
+         "date": "2026-11-20"
+        }
+       ],
+       "checked": "2026-12-30"
       }
-     ],
-     "verification_evidence": [
-      {
-       "name": "Facebook投稿（2026-11-20、ハットリくん調べ、URLなし）",
-       "url": null,
-       "checked": "2026-12-30",
-       "date": "2026-11-20"
-      }
-     ],
-     "status": "目安",
-     "checked": "2026-12-30",
-     "verification_status": "不明",
-     "flag": "new",
-     "ticket": {
-      "where_to_buy": null,
-      "how": null,
-      "advance_needed": null,
-      "notes": [],
-      "source": []
-     },
-     "stops": [],
-     "boarding_stops": []
-    },
-    {
-     "title": "高速バス（Shwe Mandalar・外国人同額）",
-     "steps": [
-      {
-       "from": "マンダレー",
-       "to": "ネピドー",
-       "mode": "高速バス",
-       "fare": null,
-       "time": null,
-       "depart": null
-      }
-     ],
-     "fare": null,
-     "time": null,
-     "departure": null,
-     "notes": [
-      "ハットリくん調べ（Facebook、2026-11-20）：Shwe Mandalarは外国人も同じ料金です。この会社の具体的な金額は不明です。",
-      "料金・時間は目安です。行く前に現地で確認してください。確認日：2026-12-30。",
-      "マンダレー→ネピドーについての情報です。反対向きの時刻や料金は現地で確認してください。"
-     ],
-     "caution": "外国人も同じ料金、という報告があります。予約時に確認してください。",
-     "sources": [
-      {
-       "name": "Facebook投稿（2026-11-20、ハットリくん調べ、URLなし）",
-       "url": null,
-       "checked": "2026-12-30",
-       "date": "2026-11-20"
-      }
-     ],
-     "verification_evidence": [
-      {
-       "name": "Facebook投稿（2026-11-20、ハットリくん調べ、URLなし）",
-       "url": null,
-       "checked": "2026-12-30",
-       "date": "2026-11-20"
-      }
-     ],
-     "status": "目安",
-     "checked": "2026-12-30",
-     "verification_status": "不明",
-     "flag": "new",
-     "ticket": {
-      "where_to_buy": null,
-      "how": null,
-      "advance_needed": null,
-      "notes": [],
-      "source": []
-     },
-     "stops": [],
-     "boarding_stops": []
+     ]
     }
    ]
   },

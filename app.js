@@ -18,6 +18,8 @@
   }
   function P(id) { return placesById[id]; }
   function nameOf(id) { var p = P(id); return p ? p.ja : id; }
+  function langName(p) { if (!p) return ""; var L = window.MRLang || "ja"; if (L === "en" && p.en) return p.en; if (L === "my" && p.my) return p.my; return p.ja; }
+  function dispName(id) { var p = P(id); return p ? langName(p) : id; }
 
   /* ---------- グラフ（路線をつなぐ） ---------- */
   var edges = {}; // edges[a][b] = [{route, reversed}]
@@ -212,7 +214,7 @@
         title: st.name,
         icon: L.divIcon({ className: "", html: '<div class="stop-pin stop-' + esc(st.kind || "bus") + '">' + (st.kind === "train" ? "🚉" : st.kind === "boat" ? "⛴️" : "🚌") + "</div>", iconSize: [36, 36], iconAnchor: [18, 18] })
       }).addTo(map);
-      m.bindPopup("<b>" + esc(st.name) + "</b><br>" + esc(nameOf(x.leg[0])) + " → " + esc(nameOf(x.leg[1])) + "（" + esc(x.title) + "）<br><a href=\"" + esc(gmapsDir(null, null, st)) + "\" target=\"_blank\" rel=\"noopener\">Googleマップで見る</a>");
+      m.bindPopup("<b>" + esc(st.name) + "</b><br>" + esc(dispName(x.leg[0])) + " → " + esc(dispName(x.leg[1])) + "（" + esc(x.title) + "）<br><a href=\"" + esc(gmapsDir(null, null, st)) + "\" target=\"_blank\" rel=\"noopener\">Googleマップで見る</a>");
       stopMarkers.push(m);
     });
   }
@@ -228,7 +230,7 @@
   function nearestHtml(id) {
     var list = routeStops(id);
     if (!list.length) return "";
-    return '<div class="nearest"><button type="button" class="btn" id="nearBtn" data-dest="' + esc(id) + '">📍 今いる場所から近い乗り場</button><p class="small near-help">押すと、スマホが現在地を使ってよいか聞いてきます。「許可」すると今いる場所から近い順に乗り場を出します。許可しない場合や使えない場合は、出発地（' + esc(nameOf(originId)) + '）から近い順に出します。現在地はこの画面の中で距離を計算するだけで、どこにも送りません。</p><div id="nearOut"></div></div>';
+    return '<div class="nearest"><button type="button" class="btn" id="nearBtn" data-dest="' + esc(id) + '">📍 今いる場所から近い乗り場</button><p class="small near-help">押すと、スマホが現在地を使ってよいか聞いてきます。「許可」すると今いる場所から近い順に乗り場を出します。許可しない場合や使えない場合は、出発地（' + esc(dispName(originId)) + '）から近い順に出します。現在地はこの画面の中で距離を計算するだけで、どこにも送りません。</p><div id="nearOut"></div></div>';
   }
   function showNearest(dest, lat, lng, label, fromLatLng) {
     var list = routeStops(dest).map(function (x) {
@@ -237,7 +239,7 @@
     var h = '<p class="meta">' + esc(label) + "からの距離（直線距離の目安）</p><ol class=\"near-list\">";
     list.forEach(function (r) {
       var st = r.x.stop;
-      h += "<li><b>" + esc(st.name) + "</b>（" + esc(nameOf(r.x.leg[0])) + " → " + esc(nameOf(r.x.leg[1])) + "：" + esc(r.x.title) + "）<br>約 " + fmtKm(r.d) +
+      h += "<li><b>" + esc(st.name) + "</b>（" + esc(dispName(r.x.leg[0])) + " → " + esc(dispName(r.x.leg[1])) + "：" + esc(r.x.title) + "）<br>約 " + fmtKm(r.d) +
         '　<a class="btn secondary small-btn" target="_blank" rel="noopener" href="' + esc(gmapsDir(fromLatLng ? lat : null, fromLatLng ? lng : null, st)) + '">Googleマップで道順を見る</a></li>';
     });
     h += "</ol>";
@@ -249,7 +251,7 @@
     var dest = btn.getAttribute("data-dest");
     var o = P(originId);
     var out = $("nearOut");
-    function fallback(msg) { showNearest(dest, o.lat, o.lng, msg + esc(o.ja) + "（出発地）", false); }
+    function fallback(msg) { showNearest(dest, o.lat, o.lng, msg + esc(langName(o)) + "（出発地）", false); }
     if (!navigator.geolocation) { fallback("この端末では現在地が使えないため、"); return; }
     if (out) out.innerHTML = '<p class="meta">現在地を調べています…</p>';
     navigator.geolocation.getCurrentPosition(function (pos) {
@@ -272,7 +274,7 @@
     if (rows.length < 1) return "";
     var h = '<div class="overview"><div class="meta">行き方の一覧（くわしくは下にあります）</div><table><thead><tr><th>行き方</th><th>料金（目安）</th><th>時間（目安）</th></tr></thead><tbody>';
     rows.forEach(function (r) {
-      var label = (path.legs.length > 1 ? esc(nameOf(r.leg[0])) + "→" + esc(nameOf(r.leg[1])) + "：" : "") + esc(r.op.title);
+      var label = (path.legs.length > 1 ? esc(dispName(r.leg[0])) + "→" + esc(dispName(r.leg[1])) + "：" : "") + esc(r.op.title);
       var ks = warningKinds(r.op);
       var rowClass = ks.length ? (ks.length === 1 && ks[0] === "suspended" ? "row-suspended" : "row-danger") : "";
       var sy = oldSourceText(r.op);
@@ -561,7 +563,7 @@
       var names = [o].concat(legs.map(function (l) { return l[1]; }));
       h += '<details class="alt-route"><summary>' + esc(names.map(nameOf).join(" → ")) + "</summary>";
       legs.forEach(function (l, i) {
-        h += '<h4>区間' + (i + 1) + "：" + esc(nameOf(l[0])) + " → " + esc(nameOf(l[1])) + "</h4>";
+        h += '<h4>区間' + (i + 1) + "：" + esc(dispName(l[0])) + " → " + esc(dispName(l[1])) + "</h4>";
         if (l[1] !== id && P(l[1]) && P(l[1]).caution) h += '<p class="caution">⚠ ' + esc(P(l[1]).caution) + "</p>";
         usableOptions(l[0], l[1]).forEach(function (x) { h += renderOption(x.op, l, x.route, true); });
       });
@@ -641,8 +643,8 @@
     });
     w.other.forEach(function (x) { lines.push("注意：" + x); });
     if (op.rule_note) lines.push(op.rule_note);
-    if (op.verification_status === "古い情報") lines.push("⚠ 古い情報です。今は変わっている可能性があります。" );
-    else if (op.verification_status === "不明" || !op.verification_status) lines.push("⚠ 今も運行しているかは確認できていません。");
+    if (op.verification_status === "古い情報") lines.push("⚠ 数年前の資料です。現在の料金・時刻とは異なる可能性があります。" );
+    else if (op.verification_status === "不明" || !op.verification_status) lines.push("⚠ 確認できた資料が少ないため、今も同じように運行しているかは分かりません。料金・時間は目安です。行く前に現地で確認してください。");
     if (op.caution && (op.verification_status !== "運休/危険" || (op.warning_reasons || []).indexOf(op.caution) < 0)) lines.push("⚠ " + op.caution);
     [l[0], l[1], selectedId].filter(function (v, i, a) { return a.indexOf(v) === i; }).forEach(function (pid) {
       if (pid !== l[0] && P(pid) && P(pid).caution) lines.push("⚠ " + nameOf(pid) + "：" + P(pid).caution);
@@ -651,6 +653,7 @@
       if ((op.warning_reasons || []).indexOf(c.text) < 0) lines.push("訂正・補足：" + c.text);
     });
     if (op.foreigner_note) lines.push("⚠ 外国人の列車の切符：" + op.foreigner_note.text);
+    foreignerCompaniesLines(op).forEach(function (x) { lines.push(x); });
     lines.push("料金：" + (op.fare ? op.fare + "（目安）" : "情報未確認"));
     lines.push("所要時間：" + (op.time ? op.time + "（目安）" : "情報未確認"));
     if (op.departure) lines.push("乗り場：" + op.departure);
@@ -756,8 +759,8 @@
     var h = '<div class="verification' + cls + '"><div>' + statusBadge(op);
     var desc = {
       "運行確認": "運行しているという資料があります（最新の運行は出発前に確認してください）。",
-      "古い情報": "古い情報です。今は変わっている可能性があります。",
-      "不明": "今も運行しているかは確認できていません。"
+      "古い情報": "数年前の資料です。現在の料金・時刻とは異なる可能性があります。",
+      "不明": "確認できた資料が少ないため、今も同じように運行しているかは分かりません。料金・時間は目安です。行く前に現地で確認してください。"
     }[st] || "";
     if (op.official_listed && st === "不明") desc = "IWT公式には運航しているフェリーとして載っています。出発前に確認してください。";
     if (desc) h += '<span class="vdesc">' + esc(desc) + "</span>";
@@ -784,6 +787,34 @@
     if (ev) h += "<details class=\"vdetails\"" + (danger ? " open" : "") + "><summary>確認の根拠（" + (op.verification_evidence && op.verification_evidence.length ? op.verification_evidence.length : (op.sources || []).length) + "件）</summary>" + ev + '<div class="small">私たちが調べた日：' + esc(op.checked || DATA.meta.checked) + "</div></details>";
     h += "</div>";
     return h;
+  }
+
+  function foreignerCompaniesHtml(op) {
+    var list = op.foreigner_companies || [];
+    if (!list.length) return "";
+    return '<div class="foreigner-companies"><b>会社ごとの外国人の扱い</b><ul>' + list.map(function (x) {
+      var src = (x.sources || []).map(function (s) {
+        var name = esc(s.name || "");
+        var link = s.url ? '<a href="' + esc(safeUrl(s.url)) + '" target="_blank" rel="noopener">' + name + "</a>" : name;
+        var dt = [];
+        if (s.date) dt.push("資料の日付 " + s.date);
+        if (s.checked) dt.push("調べた日 " + s.checked);
+        return link + (dt.length ? "（" + esc(dt.join("、")) + "）" : "");
+      }).join("、");
+      return "<li><b>" + esc(x.company) + "</b>：" + esc(x.text) + (src ? '<div class="small">出典：' + src + "</div>" : "") + "</li>";
+    }).join("") + "</ul></div>";
+  }
+  function foreignerCompaniesLines(op) {
+    var list = op.foreigner_companies || [];
+    if (!list.length) return [];
+    var out = ["会社ごとの外国人の扱い："];
+    list.forEach(function (x) {
+      out.push("・" + x.company + "：" + x.text);
+      (x.sources || []).forEach(function (s) {
+        out.push("   出典：" + (s.name || "") + (s.url ? " " + s.url : "") + (s.date ? "（資料の日付 " + s.date + "）" : "") + (s.checked ? "（調べた日 " + s.checked + "）" : ""));
+      });
+    });
+    return out;
   }
 
   function renderOption(op, leg, route, alternative) {
@@ -816,6 +847,7 @@
     if (op.caution && !(op.verification_status === "運休/危険" && (op.warning_reasons || []).indexOf(op.caution) >= 0)) h += '<div class="caution">⚠ ' + esc(op.caution) + "</div>";
     if (op.notes && op.notes.length) {
       h += '<ul class="notes">' + op.notes.map(function (n) { return "<li>" + esc(n) + "</li>"; }).join("") + "</ul>";
+    h += foreignerCompaniesHtml(op);
     }
     h += optionActions(item);
     if (op.sources && op.sources.length) {
@@ -855,7 +887,7 @@
   function commonProblemsHtml() {
     var list = DATA.common_problems || [];
     if (!list.length) return "";
-    var h = '<details class="tips common-problems"><summary>よくある困りごと（全体・' + list.length + '件）</summary>';
+    var h = '<details class="tips common-problems"><summary>よくある困りごと（全体・' + list.length + '件）<span class="small cp-hint">切符の詐欺・ターミナル案内あり</span></summary>';
     list.forEach(function (t) {
       h += '<div class="tip-item"><b>' + esc(t.title_ja || "") + "</b><p>" + esc(t.text_ja) + "</p>";
       if (t.applies_to) h += '<div class="small">関係する行き方：' + esc(t.applies_to) + "</div>";
@@ -867,7 +899,7 @@
   function renderLeg(a, b, idx, total) {
     var list = edges[a][b];
     var h = "";
-    if (total > 1) h += '<h3 class="leghead">区間' + (idx + 1) + "：" + esc(nameOf(a)) + " → " + esc(nameOf(b)) + "</h3>";
+    if (total > 1) h += '<h3 class="leghead">区間' + (idx + 1) + "：" + esc(dispName(a)) + " → " + esc(dispName(b)) + "</h3>";
     var seenRoutes = [];
     list.forEach(function (e) {
       e.route.options.forEach(function (op) {
@@ -885,7 +917,7 @@
   function chips(ids) {
     return '<div class="chips">' + ids.map(function (id) {
       var p = P(id);
-      return '<button type="button" class="chip' + (p.kind === "beach" ? " beach" : "") + '" data-id="' + esc(id) + '">' + esc(p.ja) + "</button>";
+      return '<button type="button" class="chip' + (p.kind === "beach" ? " beach" : "") + '" data-id="' + esc(id) + '">' + esc(langName(p)) + "</button>";
     }).join("") + "</div>";
   }
 
@@ -904,7 +936,7 @@
     selectedId = null;
     var o = P(originId);
     var rc = reachableFrom(originId);
-    var h = "<h2>" + esc(o.ja) + "から、どこへ行きますか？</h2>";
+    var h = "<h2>" + esc(langName(o)) + "から、どこへ行きますか？</h2>";
     h += '<p class="meta">地図の丸い印を押すか、上の検索で地名を入れてください。</p>';
     h += checkedLine();
     var feat = ["ngwe_saung", "chaung_tha", "pathein", "bago", "kyaiktiyo", "hpa_an", "mawlamyine", "nyaung_shwe", "kalaw", "bagan", "mandalay", "pyay"].filter(function (id) {
@@ -953,10 +985,10 @@
     viewItems = [];
     copyItems = [];
     driverItems = [];
-    var h = '<div class="place-title"><h2>' + esc(p.ja) + '</h2><span class="my">' + esc(p.my) + '</span><span class="en">' + esc(p.en) + "</span></div>";
+    var h = '<div class="place-title"><h2>' + esc(langName(p)) + '</h2><span class="my">' + esc(p.my) + '</span><span class="en">' + esc(p.en) + "</span></div>";
     h += '<div class="meta">' + esc(p.region) + "　" + esc(kindLabel(p.kind)) + approxNote(p) + "</div>";
     if (P(originId) && originId !== id && isApprox(P(originId))) {
-      h += '<div class="small approx-note">出発地（' + esc(nameOf(originId)) + '）：位置はおおよそです。</div>';
+      h += '<div class="small approx-note">出発地（' + esc(dispName(originId)) + '）：位置はおおよそです。</div>';
     }
     if (p.caution) h += '<div class="caution">⚠ ' + esc(p.caution) + "</div>";
     h += deltaNoticeHtml(p);
@@ -974,15 +1006,15 @@
       h += '<div class="unknown-box">ここは出発地です。行き先を地図で押してください。</div>';
     } else {
       var path = findPaths(originId, id);
-      h += '<p class="route-head"><b>' + esc(nameOf(originId)) + "</b> から <b>" + esc(p.ja) + "</b> への行き方</p>";
+      h += '<p class="route-head"><b>' + esc(dispName(originId)) + "</b> から <b>" + esc(langName(p)) + "</b> への行き方</p>";
       h += '<p class="report-actions route-report-top"><button type="button" class="btn secondary report-open route-report">この路線の間違いを報告</button></p>';
       h += checkedLine();
       if (!path) {
         h += '<div class="unknown-box"><span class="badge unknown">情報未確認</span><br>' + esc(DATA.meta.unknownNote) + "<br>わかっている情報が見つかりしだい追加します。</div>";
       } else {
         if (path.kind === "transfer") {
-          var viaNames = path.legs.slice(0, -1).map(function (l) { return nameOf(l[1]); });
-          h += '<p class="meta">乗り換え：' + esc([nameOf(originId)].concat(viaNames).concat([p.ja]).join(" → ")) + "</p>";
+          var viaNames = path.legs.slice(0, -1).map(function (l) { return dispName(l[1]); });
+          h += '<p class="meta">乗り換え：' + esc([dispName(originId)].concat(viaNames).concat([langName(p)]).join(" → ")) + "</p>";
         }
         var warnings = { suspended: [], dangerous: [], unknown: [] };
         path.legs.forEach(function (l) {
@@ -990,7 +1022,7 @@
             e.route.options.forEach(function (op) {
               var w = warningInfo(op);
               warningKinds(op).forEach(function (k) {
-                warnings[k].push(nameOf(l[0]) + " → " + nameOf(l[1]) + "（" + op.title + "）：" + w[k][0]);
+                warnings[k].push(dispName(l[0]) + " → " + dispName(l[1]) + "（" + op.title + "）：" + w[k][0]);
               });
             });
           });
@@ -1070,7 +1102,7 @@
     }).addTo(map);
     DATA.places.forEach(function (p) {
       var m = L.marker([p.lat, p.lng], { title: p.ja, alt: p.ja }).addTo(map);
-      m.bindTooltip(esc(p.ja) + approxNote(p), { permanent: true, direction: "right", offset: [6, 0], className: "lbl" });
+      m.bindTooltip(esc(langName(p)) + approxNote(p), { permanent: true, direction: "right", offset: [6, 0], className: "lbl" });
       m.on("click", function () { showPlace(p.id); });
       markers[p.id] = m;
     });
@@ -1116,7 +1148,7 @@
       var res = searchPlaces(inp.value);
       if (!inp.value.trim()) { ul.hidden = true; return; }
       ul.innerHTML = res.length ? res.map(function (p) {
-        return '<li data-id="' + esc(p.id) + '">' + esc(p.ja) + "<small>" + esc(p.en) + "　" + esc(p.region) + "</small>" + approxNote(p) + "</li>";
+        return '<li data-id="' + esc(p.id) + '">' + esc(langName(p)) + "<small>" + esc(p.en) + "　" + esc(p.region) + "</small>" + approxNote(p) + "</li>";
       }).join("") : '<li>見つかりませんでした。<br><small>ひらがな・カタカナ・英語でも探せます（例：ぐえさうん、Ngwe Saung）。下の一覧から選ぶこともできます。</small></li>';
       ul.hidden = false;
     }
@@ -1146,11 +1178,19 @@
   }
 
   /* ---------- 出発地 ---------- */
+  function setupOriginLabels() {
+    var sel = $("origin");
+    var ids = DATA.origins.slice();
+    DATA.places.forEach(function (p) { if (ids.indexOf(p.id) < 0 && neighbors(p.id).length) ids.push(p.id); });
+    sel.innerHTML = ids.map(function (id) { return '<option value="' + esc(id) + '">' + esc(dispName(id)) + "</option>"; }).join("");
+    sel.value = originId;
+  }
+
   function setupOrigin() {
     var sel = $("origin");
     var ids = DATA.origins.slice();
     DATA.places.forEach(function (p) { if (ids.indexOf(p.id) < 0 && neighbors(p.id).length) ids.push(p.id); });
-    sel.innerHTML = ids.map(function (id) { return '<option value="' + esc(id) + '">' + esc(nameOf(id)) + "</option>"; }).join("");
+    setupOriginLabels();
     sel.value = originId;
     sel.addEventListener("change", function () {
       originId = sel.value;
@@ -1326,7 +1366,11 @@
       var m = hash.match(/^(?:([a-z_]+)\/)?([a-z_]+)$/);
       if (m && m[1] && placesById[m[1]]) { originId = m[1]; $("origin").value = originId; }
       if (m && placesById[m[2]]) showPlace(m[2]); else showHome();
-      window.MR = { showPlace: showPlace, findPaths: findPaths, data: DATA };
+      window.MR = { showPlace: showPlace, findPaths: findPaths, data: DATA, refreshLang: function () {
+        setupOriginLabels();
+        Object.keys(markers).forEach(function (id) { var t = markers[id].getTooltip(); if (t) t.setContent(esc(langName(P(id))) + approxNote(P(id))); });
+        if (selectedId) showPlace(selectedId); else showHome();
+      } };
     }).catch(function (err) {
       $("panelBody").innerHTML = "<p>データを読み込めませんでした。通信を確かめて、ページを開き直してください。</p>";
       console.error(err);
