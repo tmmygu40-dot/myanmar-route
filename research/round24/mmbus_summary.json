@@ -1,0 +1,397 @@
+{
+ "thabaung": [
+  [
+   "Pathein",
+   "Thabaung",
+   "bad"
+  ],
+  [
+   "Yangon",
+   "Thabaung",
+   "bad"
+  ]
+ ],
+ "padaung": [
+  [
+   "Pyay",
+   "Padaung",
+   "none"
+  ],
+  [
+   "Yangon",
+   "Padaung",
+   "none"
+  ]
+ ],
+ "kawa": [
+  [
+   "Bago",
+   "Kawa",
+   "bad"
+  ],
+  [
+   "Yangon",
+   "Kawa",
+   "bad"
+  ]
+ ],
+ "thanatpin": [
+  [
+   "Bago",
+   "Thanatpin",
+   "bad"
+  ],
+  [
+   "Yangon",
+   "Thanatpin",
+   "bad"
+  ]
+ ],
+ "htantabin_bago": [
+  [
+   "Taungoo",
+   "Zigon(Htantabin)",
+   "none"
+  ],
+  [
+   "Yangon",
+   "Zigon(Htantabin)",
+   "none"
+  ]
+ ],
+ "mottama": [
+  [
+   "Mawlamyine",
+   "Moke Ta Ma",
+   "none"
+  ],
+  [
+   "Yangon",
+   "Moke Ta Ma",
+   "none"
+  ]
+ ],
+ "kyaikmaraw": [
+  [
+   "Mawlamyine",
+   "Kyaikmaraw",
+   "bad"
+  ],
+  [
+   "Yangon",
+   "Kyaikmaraw",
+   "bad"
+  ]
+ ],
+ "kyainseikgyi": [
+  [
+   "Hpa-An",
+   "Kyainseikgyi",
+   "none"
+  ],
+  [
+   "Mawlamyine",
+   "Kyainseikgyi",
+   "none"
+  ],
+  [
+   "Yangon",
+   "Kyainseikgyi",
+   "none"
+  ]
+ ],
+ "hlaingbwe": [
+  [
+   "Hpa-An",
+   "Hlaingbwe",
+   "bad"
+  ],
+  [
+   "Yangon",
+   "Hlaingbwe",
+   "bad"
+  ]
+ ],
+ "hpapun": [
+  [
+   "Hpa-An",
+   "Hpapun",
+   "bad"
+  ],
+  [
+   "Yangon",
+   "Hpapun",
+   "bad"
+  ]
+ ],
+ "tanintharyi_town": [
+  [
+   "Myeik",
+   "Tanintharyi",
+   "none"
+  ],
+  [
+   "Dawei",
+   "Tanintharyi",
+   "none"
+  ],
+  [
+   "Yangon",
+   "Tanintharyi",
+   "none"
+  ]
+ ],
+ "yebyu": [
+  [
+   "Dawei",
+   "Yebyu",
+   "bad"
+  ],
+  [
+   "Yangon",
+   "Yebyu",
+   "bad"
+  ]
+ ],
+ "thayetchaung": [
+  [
+   "Dawei",
+   "Thayetchaung",
+   "bad"
+  ],
+  [
+   "Yangon",
+   "Thayetchaung",
+   "bad"
+  ]
+ ],
+ "kyunsu": [
+  [
+   "Myeik",
+   "Kyunsu",
+   "bad"
+  ],
+  [
+   "Yangon",
+   "Kyunsu",
+   "bad"
+  ]
+ ],
+ "saw": [
+  [
+   "Magway",
+   "Saw",
+   "bad"
+  ],
+  [
+   "Yangon",
+   "Saw",
+   "bad"
+  ]
+ ],
+ "myaing": [
+  [
+   "Pakokku",
+   "Myaing",
+   "none"
+  ],
+  [
+   "Yangon",
+   "Myaing",
+   "none"
+  ]
+ ],
+ "yesagyo": [
+  [
+   "Pakokku",
+   "Yesagyo",
+   "none"
+  ],
+  [
+   "Yangon",
+   "Yesagyo",
+   "none"
+  ]
+ ],
+ "khin_u": [
+  [
+   "Shwebo",
+   "Khin-U",
+   "none"
+  ],
+  [
+   "Mandalay",
+   "Khin-U",
+   "none"
+  ],
+  [
+   "Yangon",
+   "Khin-U",
+   "none"
+  ]
+ ],
+ "wetlet": [
+  [
+   "Shwebo",
+   "Wetlet",
+   "bad"
+  ],
+  [
+   "Mandalay",
+   "Wetlet",
+   "bad"
+  ]
+ ],
+ "mawlaik": [
+  [
+   "Monywa",
+   "Mawlaik",
+   "other"
+  ],
+  [
+   "Yangon",
+   "Mawlaik",
+   "bad"
+  ]
+ ],
+ "yinmabin": [
+  [
+   "Monywa",
+   "Yin Mar Bin",
+   "none"
+  ],
+  [
+   "Mandalay",
+   "Yin Mar Bin",
+   "none"
+  ],
+  [
+   "Yangon",
+   "Yin Mar Bin",
+   "none"
+  ]
+ ],
+ "banmauk": [
+  [
+   "Katha",
+   "Banmauk",
+   "other"
+  ],
+  [
+   "Mandalay",
+   "Banmauk",
+   "none"
+  ],
+  [
+   "Yangon",
+   "Banmauk",
+   "none"
+  ]
+ ],
+ "thabeikkyin": [
+  [
+   "Mandalay",
+   "Thabeikkyin",
+   "other"
+  ],
+  [
+   "Yangon",
+   "Thabeikkyin",
+   "missing"
+  ]
+ ],
+ "patheingyi": [
+  [
+   "Mandalay",
+   "Patheingyi",
+   "missing"
+  ],
+  [
+   "Yangon",
+   "Patheingyi",
+   "missing"
+  ]
+ ],
+ "ngazun": [
+  [
+   "Mandalay",
+   "Ngazun",
+   "missing"
+  ],
+  [
+   "Mandalay",
+   "Nganzun",
+   "missing"
+  ],
+  [
+   "Yangon",
+   "Ngazun",
+   "missing"
+  ]
+ ],
+ "mong_nai": [
+  [
+   "Taunggyi",
+   "Mong Nai",
+   "missing"
+  ],
+  [
+   "Yangon",
+   "Mong Nai",
+   "missing"
+  ]
+ ],
+ "langkho": [
+  [
+   "Taunggyi",
+   "Langkho",
+   "missing"
+  ],
+  [
+   "Yangon",
+   "Langkho",
+   "missing"
+  ]
+ ],
+ "laihka": [
+  [
+   "Taunggyi",
+   "Laihka",
+   "missing"
+  ],
+  [
+   "Yangon",
+   "Laihka",
+   "missing"
+  ]
+ ],
+ "hsihseng": [
+  [
+   "Taunggyi",
+   "Hsihseng",
+   "missing"
+  ],
+  [
+   "Yangon",
+   "Hsihseng",
+   "missing"
+  ]
+ ],
+ "kyethi": [
+  [
+   "Taunggyi",
+   "Kyethi",
+   "missing"
+  ],
+  [
+   "Loilem",
+   "Kyethi",
+   "missing"
+  ],
+  [
+   "Yangon",
+   "Kyethi",
+   "missing"
+  ]
+ ]
+}

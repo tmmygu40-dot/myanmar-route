@@ -1,0 +1,1956 @@
+{
+ "thabaung": [
+  {
+   "place_id": 252084075,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 4345474856,
+   "lat": "17.0449935",
+   "lon": "94.8042624",
+   "category": "place",
+   "type": "town",
+   "place_rank": 18,
+   "importance": 0.16004500114442663,
+   "addresstype": "town",
+   "name": "သာပေါင်းမြို့",
+   "display_name": "သာပေါင်းမြို့, သာပေါင်းမြို့နယ်, ပုသိမ်ခရိုင်, ဧရာဝတီတိုင်းဒေသကြီး, မြန်မာ",
+   "address": {
+    "town": "သာပေါင်းမြို့",
+    "municipality": "သာပေါင်းမြို့နယ်",
+    "county": "ပုသိမ်ခရိုင်",
+    "state": "ဧရာဝတီတိုင်းဒေသကြီး",
+    "ISO3166-2-lvl4": "MM-07",
+    "country": "မြန်မာ",
+    "country_code": "mm"
+   },
+   "boundingbox": [
+    "17.0049935",
+    "17.0849935",
+    "94.7642624",
+    "94.8442624"
+   ]
+  },
+  {
+   "place_id": 252143187,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 4750140621,
+   "lat": "17.0368726",
+   "lon": "94.8041313",
+   "category": "amenity",
+   "type": "school",
+   "place_rank": 30,
+   "importance": 4.5001144426596745e-05,
+   "addresstype": "amenity",
+   "name": "thabaung",
+   "display_name": "thabaung, သာပေါင်းမြို့, သာပေါင်းမြို့နယ်, ပုသိမ်ခရိုင်, ဧရာဝတီတိုင်းဒေသကြီး, မြန်မာ",
+   "address": {
+    "amenity": "thabaung",
+    "town": "သာပေါင်းမြို့",
+    "municipality": "သာပေါင်းမြို့နယ်",
+    "county": "ပုသိမ်ခရိုင်",
+    "state": "ဧရာဝတီတိုင်းဒေသကြီး",
+    "ISO3166-2-lvl4": "MM-07",
+    "country": "မြန်မာ",
+    "country_code": "mm"
+   },
+   "boundingbox": [
+    "17.0368226",
+    "17.0369226",
+    "94.8040813",
+    "94.8041813"
+   ]
+  },
+  {
+   "place_id": 251946182,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 5996853,
+   "lat": "17.1807133",
+   "lon": "94.7555370",
+   "category": "boundary",
+   "type": "administrative",
+   "place_rank": 14,
+   "importance": 0.21337833447775995,
+   "addresstype": "municipality",
+   "name": "သာပေါင်းမြို့နယ်",
+   "display_name": "သာပေါင်းမြို့နယ်, ပုသိမ်ခရိုင်, ဧရာဝတီတိုင်းဒေသကြီး, မြန်မာ",
+   "address": {
+    "municipality": "သာပေါင်းမြို့နယ်",
+    "county": "ပုသိမ်ခရိုင်",
+    "state": "ဧရာဝတီတိုင်းဒေသကြီး",
+    "ISO3166-2-lvl4": "MM-07",
+    "country": "မြန်မာ",
+    "country_code": "mm"
+   },
+   "boundingbox": [
+    "16.8856684",
+    "17.4755232",
+    "94.4849920",
+    "95.0522901"
+   ]
+  }
+ ],
+ "padaung": [
+  {
+   "place_id": 251350697,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 4828213195,
+   "lat": "18.7179740",
+   "lon": "95.1535260",
+   "category": "place",
+   "type": "town",
+   "place_rank": 18,
+   "importance": 0.16004067368581673,
+   "addresstype": "town",
+   "name": "ပန်းတောင်း",
+   "display_name": "ပန်းတောင်း, ပန်းတောင်းမြို့နယ်, ပဲခူးတိုင်းဒေသကြီး, မြန်မာ",
+   "address": {
+    "town": "ပန်းတောင်း",
+    "municipality": "ပန်းတောင်းမြို့နယ်",
+    "state": "ပဲခူးတိုင်းဒေသကြီး",
+    "ISO3166-2-lvl4": "MM-02",
+    "country": "မြန်မာ",
+    "country_code": "mm"
+   },
+   "boundingbox": [
+    "18.6779740",
+    "18.7579740",
+    "95.1135260",
+    "95.1935260"
+   ]
+  }
+ ],
+ "kawa": [
+  {
+   "place_id": 239659799,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 5996644,
+   "lat": "17.0089034",
+   "lon": "96.5956641",
+   "category": "boundary",
+   "type": "administrative",
+   "place_rank": 14,
+   "importance": 0.31243468429384014,
+   "addresstype": "municipality",
+   "name": "ကဝမြို့နယ်",
+   "display_name": "ကဝမြို့နယ်, ပဲခူးခရိုင်, ပဲခူးတိုင်းဒေသကြီး, မြန်မာ",
+   "address": {
+    "municipality": "ကဝမြို့နယ်",
+    "county": "ပဲခူးခရိုင်",
+    "state": "ပဲခူးတိုင်းဒေသကြီး",
+    "ISO3166-2-lvl4": "MM-02",
+    "country": "မြန်မာ",
+    "country_code": "mm"
+   },
+   "boundingbox": [
+    "16.8287704",
+    "17.1912318",
+    "96.3752575",
+    "96.8504047"
+   ]
+  },
+  {
+   "place_id": 239889048,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 1290233958,
+   "lat": "17.0891732",
+   "lon": "96.4603044",
+   "category": "place",
+   "type": "town",
+   "place_rank": 18,
+   "importance": 0.16004075761043715,
+   "addresstype": "town",
+   "name": "ကဝ",
+   "display_name": "ကဝ, ကဝမြို့နယ်, ပဲခူးခရိုင်, ပဲခူးတိုင်းဒေသကြီး, 08015, မြန်မာ",
+   "address": {
+    "town": "ကဝ",
+    "municipality": "ကဝမြို့နယ်",
+    "county": "ပဲခူးခရိုင်",
+    "state": "ပဲခူးတိုင်းဒေသကြီး",
+    "ISO3166-2-lvl4": "MM-02",
+    "postcode": "08015",
+    "country": "မြန်မာ",
+    "country_code": "mm"
+   },
+   "boundingbox": [
+    "17.0491732",
+    "17.1291732",
+    "96.4203044",
+    "96.5003044"
+   ]
+  }
+ ],
+ "thanatpin": [
+  {
+   "place_id": 239596570,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 5996856,
+   "lat": "17.2509025",
+   "lon": "96.7207056",
+   "category": "boundary",
+   "type": "administrative",
+   "place_rank": 14,
+   "importance": 0.30093685344584264,
+   "addresstype": "municipality",
+   "name": "သနပ်ပင်မြို့နယ်",
+   "display_name": "သနပ်ပင်မြို့နယ်, ပဲခူးခရိုင်, ပဲခူးတိုင်းဒေသကြီး, မြန်မာ",
+   "address": {
+    "municipality": "သနပ်ပင်မြို့နယ်",
+    "county": "ပဲခူးခရိုင်",
+    "state": "ပဲခူးတိုင်းဒေသကြီး",
+    "ISO3166-2-lvl4": "MM-02",
+    "country": "မြန်မာ",
+    "country_code": "mm"
+   },
+   "boundingbox": [
+    "17.1094165",
+    "17.3926733",
+    "96.4842005",
+    "96.9472239"
+   ]
+  },
+  {
+   "place_id": 239592728,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 26576179,
+   "lat": "17.2932802",
+   "lon": "96.5786126",
+   "category": "place",
+   "type": "town",
+   "place_rank": 18,
+   "importance": 0.16273786379520622,
+   "addresstype": "town",
+   "name": "သနပ်ပင်",
+   "display_name": "သနပ်ပင်, သနပ်ပင်မြို့နယ်, ပဲခူးခရိုင်, ပဲခူးတိုင်းဒေသကြီး, မြန်မာ",
+   "address": {
+    "town": "သနပ်ပင်",
+    "municipality": "သနပ်ပင်မြို့နယ်",
+    "county": "ပဲခူးခရိုင်",
+    "state": "ပဲခူးတိုင်းဒေသကြီး",
+    "ISO3166-2-lvl4": "MM-02",
+    "country": "မြန်မာ",
+    "country_code": "mm"
+   },
+   "boundingbox": [
+    "17.2532802",
+    "17.3332802",
+    "96.5386126",
+    "96.6186126"
+   ]
+  }
+ ],
+ "htantabin_bago": [
+  {
+   "place_id": 239640257,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 4828224409,
+   "lat": "18.8423710",
+   "lon": "96.4877525",
+   "category": "place",
+   "type": "town",
+   "place_rank": 18,
+   "importance": 0.16004127946898603,
+   "addresstype": "town",
+   "name": "ထန်းတပင်",
+   "display_name": "ထန်းတပင်, ထန်းတပင်မြို့နယ်, တောင်ငူခရိုင်, ပဲခူးတိုင်းဒေသကြီး, မြန်မာ",
+   "address": {
+    "town": "ထန်းတပင်",
+    "municipality": "ထန်းတပင်မြို့နယ်",
+    "county": "တောင်ငူခရိုင်",
+    "state": "ပဲခူးတိုင်းဒေသကြီး",
+    "ISO3166-2-lvl4": "MM-02",
+    "country": "မြန်မာ",
+    "country_code": "mm"
+   },
+   "boundingbox": [
+    "18.8023710",
+    "18.8823710",
+    "96.4477525",
+    "96.5277525"
+   ]
+  },
+  {
+   "place_id": 239882725,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 5996628,
+   "lat": "18.7369250",
+   "lon": "96.5207990",
+   "category": "boundary",
+   "type": "administrative",
+   "place_rank": 14,
+   "importance": 0.10540294855860563,
+   "addresstype": "municipality",
+   "name": "ထန်းတပင်မြို့နယ်",
+   "display_name": "ထန်းတပင်မြို့နယ်, တောင်ငူခရိုင်, ပဲခူးတိုင်းဒေသကြီး, မြန်မာ",
+   "address": {
+    "municipality": "ထန်းတပင်မြို့နယ်",
+    "county": "တောင်ငူခရိုင်",
+    "state": "ပဲခူးတိုင်းဒေသကြီး",
+    "ISO3166-2-lvl4": "MM-02",
+    "country": "မြန်မာ",
+    "country_code": "mm"
+   },
+   "boundingbox": [
+    "18.5554127",
+    "18.9192344",
+    "96.4331090",
+    "96.6547650"
+   ]
+  }
+ ],
+ "mottama": [
+  {
+   "place_id": 238329509,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 26576145,
+   "lat": "16.5255057",
+   "lon": "97.6084052",
+   "category": "place",
+   "type": "town",
+   "place_rank": 18,
+   "importance": 0.41371448961733565,
+   "addresstype": "town",
+   "name": "မုတ္တမ",
+   "display_name": "မုတ္တမ, ပေါင်, သထုံခရိုင်, မွန်ပြည်နယ်, မြန်မာ",
+   "address": {
+    "town": "မုတ္တမ",
+    "municipality": "ပေါင်",
+    "county": "သထုံခရိုင်",
+    "state": "မွန်ပြည်နယ်",
+    "ISO3166-2-lvl4": "MM-15",
+    "country": "မြန်မာ",
+    "country_code": "mm"
+   },
+   "boundingbox": [
+    "16.4855057",
+    "16.5655057",
+    "97.5684052",
+    "97.6484052"
+   ]
+  }
+ ],
+ "kyaikmaraw": [
+  {
+   "place_id": 239935169,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 5713372050,
+   "lat": "16.3691190",
+   "lon": "97.7250556",
+   "category": "place",
+   "type": "town",
+   "place_rank": 18,
+   "importance": 0.2647815871063118,
+   "addresstype": "town",
+   "name": "ကျိုက်မရော",
+   "display_name": "ကျိုက်မရော, မော်လမြိုင်ခရိုင်, မွန်ပြည်နယ်, မြန်မာ",
+   "address": {
+    "town": "ကျိုက်မရော",
+    "municipality": "ကျိုက်မရော",
+    "county": "မော်လမြိုင်ခရိုင်",
+    "state": "မွန်ပြည်နယ်",
+    "ISO3166-2-lvl4": "MM-15",
+    "country": "မြန်မာ",
+    "country_code": "mm"
+   },
+   "boundingbox": [
+    "16.3291190",
+    "16.4091190",
+    "97.6850556",
+    "97.7650556"
+   ]
+  },
+  {
+   "place_id": 239806913,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 5996659,
+   "lat": "16.3460419",
+   "lon": "97.8538435",
+   "category": "boundary",
+   "type": "administrative",
+   "place_rank": 14,
+   "importance": 0.2961343492019334,
+   "addresstype": "municipality",
+   "name": "ကျိုက်မရော",
+   "display_name": "ကျိုက်မရော, မော်လမြိုင်ခရိုင်, မွန်ပြည်နယ်, 12071, မြန်မာ",
+   "address": {
+    "municipality": "ကျိုက်မရော",
+    "county": "မော်လမြိုင်ခရိုင်",
+    "state": "မွန်ပြည်နယ်",
+    "ISO3166-2-lvl4": "MM-15",
+    "postcode": "12071",
+    "country": "မြန်မာ",
+    "country_code": "mm"
+   },
+   "boundingbox": [
+    "16.1192329",
+    "16.5729836",
+    "97.6551296",
+    "98.1286109"
+   ]
+  }
+ ],
+ "kyainseikgyi": [
+  {
+   "place_id": 256684007,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 5996661,
+   "lat": "15.8393924",
+   "lon": "98.2222985",
+   "category": "boundary",
+   "type": "administrative",
+   "place_rank": 14,
+   "importance": 0.31243468429384014,
+   "addresstype": "municipality",
+   "name": "ကြာအင်းဆိပ်ကြီးမြို့နယ်",
+   "display_name": "ကြာအင်းဆိပ်ကြီးမြို့နယ်, ကြာအင်းဆိပ်ကြီးခရိုင်, ကရင်ပြည်နယ်, မြန်မာ",
+   "address": {
+    "municipality": "ကြာအင်းဆိပ်ကြီးမြို့နယ်",
+    "county": "ကြာအင်းဆိပ်ကြီးခရိုင်",
+    "state": "ကရင်ပြည်နယ်",
+    "ISO3166-2-lvl4": "MM-13",
+    "country": "မြန်မာ",
+    "country_code": "mm"
+   },
+   "boundingbox": [
+    "15.2200980",
+    "16.4584596",
+    "97.8131200",
+    "98.6107640"
+   ]
+  }
+ ],
+ "hlaingbwe": [
+  {
+   "place_id": 240747439,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 13455822790,
+   "lat": "17.1262648",
+   "lon": "97.8145321",
+   "category": "place",
+   "type": "city",
+   "place_rank": 16,
+   "importance": 0.18671166781109327,
+   "addresstype": "city",
+   "name": "လှိုင်းဘွဲမြို့",
+   "display_name": "လှိုင်းဘွဲမြို့, လှိုင်းဘွဲမြို့နယ်, ဘားအံခရိုင်, ကရင်ပြည်နယ်, မြန်မာ",
+   "address": {
+    "city": "လှိုင်းဘွဲမြို့",
+    "municipality": "လှိုင်းဘွဲမြို့နယ်",
+    "county": "ဘားအံခရိုင်",
+    "state": "ကရင်ပြည်နယ်",
+    "ISO3166-2-lvl4": "MM-13",
+    "country": "မြန်မာ",
+    "country_code": "mm"
+   },
+   "boundingbox": [
+    "16.9662648",
+    "17.2862648",
+    "97.6545321",
+    "97.9745321"
+   ]
+  },
+  {
+   "place_id": 240749432,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 5996613,
+   "lat": "17.2623068",
+   "lon": "97.9018726",
+   "category": "boundary",
+   "type": "administrative",
+   "place_rank": 14,
+   "importance": 0.3095991533582804,
+   "addresstype": "municipality",
+   "name": "လှိုင်းဘွဲမြို့နယ်",
+   "display_name": "လှိုင်းဘွဲမြို့နယ်, ဘားအံခရိုင်, ကရင်ပြည်နယ်, မြန်မာ",
+   "address": {
+    "municipality": "လှိုင်းဘွဲမြို့နယ်",
+    "county": "ဘားအံခရိုင်",
+    "state": "ကရင်ပြည်နယ်",
+    "ISO3166-2-lvl4": "MM-13",
+    "country": "မြန်မာ",
+    "country_code": "mm"
+   },
+   "boundingbox": [
+    "16.6784671",
+    "17.8462589",
+    "97.6032415",
+    "98.3231754"
+   ]
+  }
+ ],
+ "hpapun": [
+  {
+   "place_id": 238241788,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 13451962206,
+   "lat": "18.0644871",
+   "lon": "97.4443398",
+   "category": "place",
+   "type": "town",
+   "place_rank": 18,
+   "importance": 0.16005000152590218,
+   "addresstype": "town",
+   "name": "ဖာပွန်မြို့",
+   "display_name": "ဖာပွန်မြို့, ဖာပွန်မြို့နယ်, ဖာပွန်ခရိုင်, ကရင်ပြည်နယ်, မြန်မာ",
+   "address": {
+    "town": "ဖာပွန်မြို့",
+    "municipality": "ဖာပွန်မြို့နယ်",
+    "county": "ဖာပွန်ခရိုင်",
+    "state": "ကရင်ပြည်နယ်",
+    "ISO3166-2-lvl4": "MM-13",
+    "country": "မြန်မာ",
+    "country_code": "mm"
+   },
+   "boundingbox": [
+    "18.0244871",
+    "18.1044871",
+    "97.4043398",
+    "97.4843398"
+   ]
+  },
+  {
+   "place_id": 241190319,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 12963787437,
+   "lat": "18.0629297",
+   "lon": "97.4378885",
+   "category": "place",
+   "type": "village",
+   "place_rank": 19,
+   "importance": 0.14671666819256882,
+   "addresstype": "village",
+   "name": "ဖာပွန် (အနောက်)",
+   "display_name": "ဖာပွန် (အနောက်), ဖာပွန်မြို့နယ်, ဖာပွန်ခရိုင်, ကရင်ပြည်နယ်, မြန်မာ",
+   "address": {
+    "village": "ဖာပွန် (အနောက်)",
+    "municipality": "ဖာပွန်မြို့နယ်",
+    "county": "ဖာပွန်ခရိုင်",
+    "state": "ကရင်ပြည်နယ်",
+    "ISO3166-2-lvl4": "MM-13",
+    "country": "မြန်မာ",
+    "country_code": "mm"
+   },
+   "boundingbox": [
+    "18.0429297",
+    "18.0829297",
+    "97.4178885",
+    "97.4578885"
+   ]
+  },
+  {
+   "place_id": 238244244,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 5996504,
+   "lat": "18.0696367",
+   "lon": "97.4252947",
+   "category": "boundary",
+   "type": "administrative",
+   "place_rank": 12,
+   "importance": 0.3469896344052328,
+   "addresstype": "county",
+   "name": "ဖာပွန်ခရိုင်",
+   "display_name": "ဖာပွန်ခရိုင်, ကရင်ပြည်နယ်, မြန်မာ",
+   "address": {
+    "county": "ဖာပွန်ခရိုင်",
+    "state": "ကရင်ပြည်နယ်",
+    "ISO3166-2-lvl4": "MM-13",
+    "country": "မြန်မာ",
+    "country_code": "mm"
+   },
+   "boundingbox": [
+    "17.3280277",
+    "18.8101856",
+    "96.9310608",
+    "97.7665925"
+   ]
+  },
+  {
+   "place_id": 238249023,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 5996622,
+   "lat": "18.0696367",
+   "lon": "97.4252947",
+   "category": "boundary",
+   "type": "administrative",
+   "place_rank": 14,
+   "importance": 0.3022467077917196,
+   "addresstype": "municipality",
+   "name": "ဖာပွန်မြို့နယ်",
+   "display_name": "ဖာပွန်မြို့နယ်, ဖာပွန်ခရိုင်, ကရင်ပြည်နယ်, မြန်မာ",
+   "address": {
+    "municipality": "ဖာပွန်မြို့နယ်",
+    "county": "ဖာပွန်ခရိုင်",
+    "state": "ကရင်ပြည်နယ်",
+    "ISO3166-2-lvl4": "MM-13",
+    "country": "မြန်မာ",
+    "country_code": "mm"
+   },
+   "boundingbox": [
+    "17.3280277",
+    "18.8101856",
+    "96.9310608",
+    "97.7665925"
+   ]
+  }
+ ],
+ "tanintharyi_town": [
+  {
+   "place_id": 256985898,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 3811897987,
+   "lat": "12.0911435",
+   "lon": "99.0111487",
+   "category": "place",
+   "type": "town",
+   "place_rank": 18,
+   "importance": 0.31827171020639217,
+   "addresstype": "town",
+   "name": "တနင်္သာရီ",
+   "display_name": "တနင်္သာရီ, တနင်္သာရီမြို့နယ်, မြိတ်ခရိုင်, တနင်္သာရီတိုင်း, မြန်မာ",
+   "address": {
+    "town": "တနင်္သာရီ",
+    "municipality": "တနင်္သာရီမြို့နယ်",
+    "county": "မြိတ်ခရိုင်",
+    "state": "တနင်္သာရီတိုင်း",
+    "ISO3166-2-lvl4": "MM-05",
+    "country": "မြန်မာ",
+    "country_code": "mm"
+   },
+   "boundingbox": [
+    "12.0511435",
+    "12.1311435",
+    "98.9711487",
+    "99.0511487"
+   ]
+  }
+ ],
+ "yebyu": [
+  {
+   "place_id": 255144631,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 3812842936,
+   "lat": "14.2452257",
+   "lon": "98.2020030",
+   "category": "place",
+   "type": "town",
+   "place_rank": 18,
+   "importance": 0.21584611680957558,
+   "addresstype": "town",
+   "name": "ရေဖြူမြို့",
+   "display_name": "ရေဖြူမြို့, ရေဖြူမြို့နယ်, ထားဝယ်ခရိုင်, တနင်္သာရီတိုင်း, မြန်မာ",
+   "address": {
+    "town": "ရေဖြူမြို့",
+    "municipality": "ရေဖြူမြို့နယ်",
+    "county": "ထားဝယ်ခရိုင်",
+    "state": "တနင်္သာရီတိုင်း",
+    "ISO3166-2-lvl4": "MM-05",
+    "country": "မြန်မာ",
+    "country_code": "mm"
+   },
+   "boundingbox": [
+    "14.2052257",
+    "14.2852257",
+    "98.1620030",
+    "98.2420030"
+   ]
+  },
+  {
+   "place_id": 255136600,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 5996886,
+   "lat": "14.6360285",
+   "lon": "98.0013954",
+   "category": "boundary",
+   "type": "administrative",
+   "place_rank": 14,
+   "importance": 0.2782362227145218,
+   "addresstype": "municipality",
+   "name": "ရေဖြူမြို့နယ်",
+   "display_name": "ရေဖြူမြို့နယ်, ထားဝယ်ခရိုင်, တနင်္သာရီတိုင်း, မြန်မာ",
+   "address": {
+    "municipality": "ရေဖြူမြို့နယ်",
+    "county": "ထားဝယ်ခရိုင်",
+    "state": "တနင်္သာရီတိုင်း",
+    "ISO3166-2-lvl4": "MM-05",
+    "country": "မြန်မာ",
+    "country_code": "mm"
+   },
+   "boundingbox": [
+    "14.1684760",
+    "15.1036849",
+    "97.5682932",
+    "98.4391600"
+   ]
+  }
+ ],
+ "thayetchaung": [
+  {
+   "place_id": 257041055,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 5604276122,
+   "lat": "13.8872683",
+   "lon": "98.2582312",
+   "category": "tourism",
+   "type": "attraction",
+   "place_rank": 30,
+   "importance": 5.000152590214416e-05,
+   "addresstype": "tourism",
+   "name": "Thayetchaung",
+   "display_name": "Thayetchaung, NH1, မော်ရှိကုန်းရပ်ကွက်, သရက်ချောင်း, သရက်ချောင်းမြို့နယ်, ထားဝယ်ခရိုင်, တနင်္သာရီတိုင်း, မြန်မာ",
+   "address": {
+    "tourism": "Thayetchaung",
+    "road": "NH1",
+    "quarter": "မော်ရှိကုန်းရပ်ကွက်",
+    "town": "သရက်ချောင်း",
+    "municipality": "သရက်ချောင်းမြို့နယ်",
+    "county": "ထားဝယ်ခရိုင်",
+    "state": "တနင်္သာရီတိုင်း",
+    "ISO3166-2-lvl4": "MM-05",
+    "country": "မြန်မာ",
+    "country_code": "mm"
+   },
+   "boundingbox": [
+    "13.8872183",
+    "13.8873183",
+    "98.2581812",
+    "98.2582812"
+   ]
+  },
+  {
+   "place_id": 256928669,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 5996865,
+   "lat": "13.6561408",
+   "lon": "98.4217245",
+   "category": "boundary",
+   "type": "administrative",
+   "place_rank": 14,
+   "importance": 0.27236747457604304,
+   "addresstype": "municipality",
+   "name": "သရက်ချောင်းမြို့နယ်",
+   "display_name": "သရက်ချောင်းမြို့နယ်, ထားဝယ်ခရိုင်, တနင်္သာရီတိုင်း, မြန်မာ",
+   "address": {
+    "municipality": "သရက်ချောင်းမြို့နယ်",
+    "county": "ထားဝယ်ခရိုင်",
+    "state": "တနင်္သာရီတိုင်း",
+    "ISO3166-2-lvl4": "MM-05",
+    "country": "မြန်မာ",
+    "country_code": "mm"
+   },
+   "boundingbox": [
+    "13.2706613",
+    "14.0430392",
+    "97.5438392",
+    "98.6639358"
+   ]
+  }
+ ],
+ "kyunsu": [
+  {
+   "place_id": 256933444,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 7412835658,
+   "lat": "12.4784028",
+   "lon": "98.4578761",
+   "category": "place",
+   "type": "town",
+   "place_rank": 18,
+   "importance": 0.22697289548003588,
+   "addresstype": "town",
+   "name": "ကျွန်းစု",
+   "display_name": "ကျွန်းစု, ကျွန်းစုမြို့နယ်, မြိတ်ခရိုင်, တနင်္သာရီတိုင်း, မြန်မာ",
+   "address": {
+    "town": "ကျွန်းစု",
+    "municipality": "ကျွန်းစုမြို့နယ်",
+    "county": "မြိတ်ခရိုင်",
+    "state": "တနင်္သာရီတိုင်း",
+    "ISO3166-2-lvl4": "MM-05",
+    "country": "မြန်မာ",
+    "country_code": "mm"
+   },
+   "boundingbox": [
+    "12.4384028",
+    "12.5184028",
+    "98.4178761",
+    "98.4978761"
+   ]
+  },
+  {
+   "place_id": 256436479,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 5996677,
+   "lat": "12.1267742",
+   "lon": "98.0971538",
+   "category": "boundary",
+   "type": "administrative",
+   "place_rank": 14,
+   "importance": 0.2713361062662927,
+   "addresstype": "municipality",
+   "name": "ကျွန်းစုမြို့နယ်",
+   "display_name": "ကျွန်းစုမြို့နယ်, မြိတ်ခရိုင်, တနင်္သာရီတိုင်း, မြန်မာ",
+   "address": {
+    "municipality": "ကျွန်းစုမြို့နယ်",
+    "county": "မြိတ်ခရိုင်",
+    "state": "တနင်္သာရီတိုင်း",
+    "ISO3166-2-lvl4": "MM-05",
+    "country": "မြန်မာ",
+    "country_code": "mm"
+   },
+   "boundingbox": [
+    "11.4188291",
+    "12.8347468",
+    "97.2291888",
+    "98.9341235"
+   ]
+  }
+ ],
+ "saw": [
+  {
+   "place_id": 249542152,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 5996820,
+   "lat": "21.2097136",
+   "lon": "94.2039225",
+   "category": "boundary",
+   "type": "administrative",
+   "place_rank": 14,
+   "importance": 0.32173239253715025,
+   "addresstype": "municipality",
+   "name": "ဆော",
+   "display_name": "ဆော, ဂန့်ဂေါခရိုင်, မကွေးတိုင်းဒေသကြီး, မြန်မာ",
+   "address": {
+    "municipality": "ဆော",
+    "county": "ဂန့်ဂေါခရိုင်",
+    "state": "မကွေးတိုင်းဒေသကြီး",
+    "ISO3166-2-lvl4": "MM-03",
+    "country": "မြန်မာ",
+    "country_code": "mm"
+   },
+   "boundingbox": [
+    "20.8183717",
+    "21.6016027",
+    "94.0035785",
+    "94.3317461"
+   ]
+  },
+  {
+   "place_id": 251192313,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 293716923,
+   "lat": "21.1523995",
+   "lon": "94.1558364",
+   "category": "place",
+   "type": "town",
+   "place_rank": 18,
+   "importance": 0.2763378134411431,
+   "addresstype": "town",
+   "name": "ဆော",
+   "display_name": "ဆော, ဂန့်ဂေါခရိုင်, မကွေးတိုင်းဒေသကြီး, မြန်မာ",
+   "address": {
+    "town": "ဆော",
+    "municipality": "ဆော",
+    "county": "ဂန့်ဂေါခရိုင်",
+    "state": "မကွေးတိုင်းဒေသကြီး",
+    "ISO3166-2-lvl4": "MM-03",
+    "country": "မြန်မာ",
+    "country_code": "mm"
+   },
+   "boundingbox": [
+    "21.1494496",
+    "21.1599442",
+    "94.1494792",
+    "94.1580033"
+   ]
+  }
+ ],
+ "myaing": [
+  {
+   "place_id": 252818721,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 17729051,
+   "lat": "21.6081659",
+   "lon": "94.8586024",
+   "category": "place",
+   "type": "town",
+   "place_rank": 18,
+   "importance": 0.16004154345006483,
+   "addresstype": "town",
+   "name": "Myaing",
+   "display_name": "Myaing, မြိုင်, ပခုက္ကူခရိုင်, မကွေးတိုင်းဒေသကြီး, မြန်မာ",
+   "address": {
+    "town": "Myaing",
+    "municipality": "မြိုင်",
+    "county": "ပခုက္ကူခရိုင်",
+    "state": "မကွေးတိုင်းဒေသကြီး",
+    "ISO3166-2-lvl4": "MM-03",
+    "country": "မြန်မာ",
+    "country_code": "mm"
+   },
+   "boundingbox": [
+    "21.5971013",
+    "21.6191704",
+    "94.8456787",
+    "94.8719342"
+   ]
+  },
+  {
+   "place_id": 251197340,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 5996747,
+   "lat": "21.6278657",
+   "lon": "94.8518115",
+   "category": "boundary",
+   "type": "administrative",
+   "place_rank": 14,
+   "importance": 0.32592895108882386,
+   "addresstype": "municipality",
+   "name": "မြိုင်",
+   "display_name": "မြိုင်, ပခုက္ကူခရိုင်, မကွေးတိုင်းဒေသကြီး, မြန်မာ",
+   "address": {
+    "municipality": "မြိုင်",
+    "county": "ပခုက္ကူခရိုင်",
+    "state": "မကွေးတိုင်းဒေသကြီး",
+    "ISO3166-2-lvl4": "MM-03",
+    "country": "မြန်မာ",
+    "country_code": "mm"
+   },
+   "boundingbox": [
+    "21.3832017",
+    "21.8725489",
+    "94.5405132",
+    "95.1478999"
+   ]
+  },
+  {
+   "place_id": 249546288,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 4818592848,
+   "lat": "21.6125600",
+   "lon": "94.8543170",
+   "category": "place",
+   "type": "town",
+   "place_rank": 18,
+   "importance": 0.2853231881743613,
+   "addresstype": "town",
+   "name": "မြိုင်",
+   "display_name": "မြိုင်, ကြီးပင်ကန်, မြိုင်, ပခုက္ကူခရိုင်, မကွေးတိုင်းဒေသကြီး, မြန်မာ",
+   "address": {
+    "town": "မြိုင်",
+    "village": "ကြီးပင်ကန်",
+    "municipality": "မြိုင်",
+    "county": "ပခုက္ကူခရိုင်",
+    "state": "မကွေးတိုင်းဒေသကြီး",
+    "ISO3166-2-lvl4": "MM-03",
+    "country": "မြန်မာ",
+    "country_code": "mm"
+   },
+   "boundingbox": [
+    "21.5725600",
+    "21.6525600",
+    "94.8143170",
+    "94.8943170"
+   ]
+  }
+ ],
+ "yesagyo": [
+  {
+   "place_id": 248213017,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 5996890,
+   "lat": "21.6181651",
+   "lon": "95.1791209",
+   "category": "boundary",
+   "type": "administrative",
+   "place_rank": 14,
+   "importance": 0.31353539144981896,
+   "addresstype": "municipality",
+   "name": "ရေစကြို",
+   "display_name": "ရေစကြို, ပခုက္ကူခရိုင်, မကွေးတိုင်းဒေသကြီး, မြန်မာ",
+   "address": {
+    "municipality": "ရေစကြို",
+    "county": "ပခုက္ကူခရိုင်",
+    "state": "မကွေးတိုင်းဒေသကြီး",
+    "ISO3166-2-lvl4": "MM-03",
+    "country": "မြန်မာ",
+    "country_code": "mm"
+   },
+   "boundingbox": [
+    "21.3819651",
+    "21.8558224",
+    "95.0031939",
+    "95.3420187"
+   ]
+  },
+  {
+   "place_id": 251340685,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 653695292,
+   "lat": "21.6329490",
+   "lon": "95.2487324",
+   "category": "place",
+   "type": "town",
+   "place_rank": 18,
+   "importance": 0.2861574737770128,
+   "addresstype": "town",
+   "name": "ရေစကြို",
+   "display_name": "ရေစကြို, ပခုက္ကူခရိုင်, မကွေးတိုင်းဒေသကြီး, မြန်မာ",
+   "address": {
+    "town": "ရေစကြို",
+    "municipality": "ရေစကြို",
+    "county": "ပခုက္ကူခရိုင်",
+    "state": "မကွေးတိုင်းဒေသကြီး",
+    "ISO3166-2-lvl4": "MM-03",
+    "country": "မြန်မာ",
+    "country_code": "mm"
+   },
+   "boundingbox": [
+    "21.5929490",
+    "21.6729490",
+    "95.2087324",
+    "95.2887324"
+   ]
+  }
+ ],
+ "khin_u": [
+  {
+   "place_id": 249454494,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 2846578755,
+   "lat": "22.7715830",
+   "lon": "95.6217428",
+   "category": "place",
+   "type": "town",
+   "place_rank": 18,
+   "importance": 0.32221217881594816,
+   "addresstype": "town",
+   "name": "ခင်ဦး",
+   "display_name": "ခင်ဦး, ခင်ဦးမြို့နယ်, ရွှေဘိုခရိုင်, စစ်ကိုင်းတိုင်းဒေသကြီး, မြန်မာ",
+   "address": {
+    "town": "ခင်ဦး",
+    "municipality": "ခင်ဦးမြို့နယ်",
+    "county": "ရွှေဘိုခရိုင်",
+    "state": "စစ်ကိုင်းတိုင်းဒေသကြီး",
+    "ISO3166-2-lvl4": "MM-01",
+    "country": "မြန်မာ",
+    "country_code": "mm"
+   },
+   "boundingbox": [
+    "22.7315830",
+    "22.8115830",
+    "95.5817428",
+    "95.6617428"
+   ]
+  },
+  {
+   "place_id": 252068115,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 13456564452,
+   "lat": "22.7716866",
+   "lon": "95.6194891",
+   "category": "place",
+   "type": "town",
+   "place_rank": 18,
+   "importance": 0.1600435164415961,
+   "addresstype": "town",
+   "name": "ခင်ဦးမြို့",
+   "display_name": "ခင်ဦးမြို့, ခင်ဦးမြို့နယ်, ရွှေဘိုခရိုင်, စစ်ကိုင်းတိုင်းဒေသကြီး, မြန်မာ",
+   "address": {
+    "town": "ခင်ဦးမြို့",
+    "municipality": "ခင်ဦးမြို့နယ်",
+    "county": "ရွှေဘိုခရိုင်",
+    "state": "စစ်ကိုင်းတိုင်းဒေသကြီး",
+    "ISO3166-2-lvl4": "MM-01",
+    "country": "မြန်မာ",
+    "country_code": "mm"
+   },
+   "boundingbox": [
+    "22.7316866",
+    "22.8116866",
+    "95.5794891",
+    "95.6594891"
+   ]
+  },
+  {
+   "place_id": 249460390,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 12856940484,
+   "lat": "22.9421181",
+   "lon": "94.3116779",
+   "category": "place",
+   "type": "village",
+   "place_rank": 19,
+   "importance": 0.14671275272755013,
+   "addresstype": "village",
+   "name": "ခင်ဦး",
+   "display_name": "ခင်ဦး, မင်းကင်းမြို့နယ်, ကလေးခရိုင်, စစ်ကိုင်းတိုင်းဒေသကြီး, မြန်မာ",
+   "address": {
+    "village": "ခင်ဦး",
+    "municipality": "မင်းကင်းမြို့နယ်",
+    "county": "ကလေးခရိုင်",
+    "state": "စစ်ကိုင်းတိုင်းဒေသကြီး",
+    "ISO3166-2-lvl4": "MM-01",
+    "country": "မြန်မာ",
+    "country_code": "mm"
+   },
+   "boundingbox": [
+    "22.9221181",
+    "22.9621181",
+    "94.2916779",
+    "94.3316779"
+   ]
+  }
+ ],
+ "wetlet": [
+  {
+   "place_id": 251148600,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 2519918714,
+   "lat": "22.3680785",
+   "lon": "95.7880232",
+   "category": "place",
+   "type": "town",
+   "place_rank": 18,
+   "importance": 0.32221217881594816,
+   "addresstype": "town",
+   "name": "ဝက်လက်",
+   "display_name": "ဝက်လက်, ဝက်လက်မြို့နယ်, ရွှေဘိုခရိုင်, စစ်ကိုင်းတိုင်းဒေသကြီး, မြန်မာ",
+   "address": {
+    "town": "ဝက်လက်",
+    "municipality": "ဝက်လက်မြို့နယ်",
+    "county": "ရွှေဘိုခရိုင်",
+    "state": "စစ်ကိုင်းတိုင်းဒေသကြီး",
+    "ISO3166-2-lvl4": "MM-01",
+    "country": "မြန်မာ",
+    "country_code": "mm"
+   },
+   "boundingbox": [
+    "22.3280785",
+    "22.4080785",
+    "95.7480232",
+    "95.8280232"
+   ]
+  },
+  {
+   "place_id": 249497855,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 5996879,
+   "lat": "22.3483010",
+   "lon": "95.7730368",
+   "category": "boundary",
+   "type": "administrative",
+   "place_rank": 14,
+   "importance": 0.35499373245428756,
+   "addresstype": "municipality",
+   "name": "ဝက်လက်မြို့နယ်",
+   "display_name": "ဝက်လက်မြို့နယ်, ရွှေဘိုခရိုင်, စစ်ကိုင်းတိုင်းဒေသကြီး, မြန်မာ",
+   "address": {
+    "municipality": "ဝက်လက်မြို့နယ်",
+    "county": "ရွှေဘိုခရိုင်",
+    "state": "စစ်ကိုင်းတိုင်းဒေသကြီး",
+    "ISO3166-2-lvl4": "MM-01",
+    "country": "မြန်မာ",
+    "country_code": "mm"
+   },
+   "boundingbox": [
+    "22.1747481",
+    "22.5237953",
+    "95.5232572",
+    "96.0101492"
+   ]
+  }
+ ],
+ "mawlaik": [
+  {
+   "place_id": 251154977,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 5996707,
+   "lat": "23.6600096",
+   "lon": "94.5927046",
+   "category": "boundary",
+   "type": "administrative",
+   "place_rank": 14,
+   "importance": 0.3492426022163027,
+   "addresstype": "municipality",
+   "name": "မော်လိုက်မြို့နယ်",
+   "display_name": "မော်လိုက်မြို့နယ်, မော်လိုက်ခရိုင်, စစ်ကိုင်းတိုင်းဒေသကြီး, မြန်မာ",
+   "address": {
+    "municipality": "မော်လိုက်မြို့နယ်",
+    "county": "မော်လိုက်ခရိုင်",
+    "state": "စစ်ကိုင်းတိုင်းဒေသကြီး",
+    "ISO3166-2-lvl4": "MM-01",
+    "country": "မြန်မာ",
+    "country_code": "mm"
+   },
+   "boundingbox": [
+    "23.3109757",
+    "24.0130096",
+    "94.1875664",
+    "95.0201718"
+   ]
+  },
+  {
+   "place_id": 252890852,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 26576161,
+   "lat": "23.6333330",
+   "lon": "94.4166670",
+   "category": "place",
+   "type": "town",
+   "place_rank": 18,
+   "importance": 0.32363080181052895,
+   "addresstype": "town",
+   "name": "မော်လိုက်",
+   "display_name": "မော်လိုက်, မော်လိုက်မြို့နယ်, မော်လိုက်ခရိုင်, စစ်ကိုင်းတိုင်းဒေသကြီး, မြန်မာ",
+   "address": {
+    "town": "မော်လိုက်",
+    "municipality": "မော်လိုက်မြို့နယ်",
+    "county": "မော်လိုက်ခရိုင်",
+    "state": "စစ်ကိုင်းတိုင်းဒေသကြီး",
+    "ISO3166-2-lvl4": "MM-01",
+    "country": "မြန်မာ",
+    "country_code": "mm"
+   },
+   "boundingbox": [
+    "23.5933330",
+    "23.6733330",
+    "94.3766670",
+    "94.4566670"
+   ]
+  },
+  {
+   "place_id": 249468969,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 5996525,
+   "lat": "23.9472909",
+   "lon": "94.7567458",
+   "category": "boundary",
+   "type": "administrative",
+   "place_rank": 12,
+   "importance": 0.32221217881594816,
+   "addresstype": "county",
+   "name": "မော်လိုက်ခရိုင်",
+   "display_name": "မော်လိုက်ခရိုင်, စစ်ကိုင်းတိုင်းဒေသကြီး, 02061, မြန်မာ",
+   "address": {
+    "county": "မော်လိုက်ခရိုင်",
+    "state": "စစ်ကိုင်းတိုင်းဒေသကြီး",
+    "ISO3166-2-lvl4": "MM-01",
+    "postcode": "02061",
+    "country": "မြန်မာ",
+    "country_code": "mm"
+   },
+   "boundingbox": [
+    "23.3109757",
+    "24.5840511",
+    "94.1875664",
+    "95.3605615"
+   ]
+  }
+ ],
+ "yinmabin": [
+  {
+   "place_id": 251368949,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 5996891,
+   "lat": "22.1551590",
+   "lon": "94.8728696",
+   "category": "boundary",
+   "type": "administrative",
+   "place_rank": 14,
+   "importance": 0.3411720307708333,
+   "addresstype": "municipality",
+   "name": "ယင်းမာပင်မြို့နယ်",
+   "display_name": "ယင်းမာပင်မြို့နယ်, ယင်းမာပင်ခရိုင်, စစ်ကိုင်းတိုင်းဒေသကြီး, မြန်မာ",
+   "address": {
+    "municipality": "ယင်းမာပင်မြို့နယ်",
+    "county": "ယင်းမာပင်ခရိုင်",
+    "state": "စစ်ကိုင်းတိုင်းဒေသကြီး",
+    "ISO3166-2-lvl4": "MM-01",
+    "country": "မြန်မာ",
+    "country_code": "mm"
+   },
+   "boundingbox": [
+    "21.9913438",
+    "22.3187317",
+    "94.5969881",
+    "95.0873653"
+   ]
+  },
+  {
+   "place_id": 249696043,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 5996566,
+   "lat": "22.3091288",
+   "lon": "94.6922506",
+   "category": "boundary",
+   "type": "administrative",
+   "place_rank": 12,
+   "importance": 0.3263790596244939,
+   "addresstype": "county",
+   "name": "ယင်းမာပင်ခရိုင်",
+   "display_name": "ယင်းမာပင်ခရိုင်, စစ်ကိုင်းတိုင်းဒေသကြီး, မြန်မာ",
+   "address": {
+    "county": "ယင်းမာပင်ခရိုင်",
+    "state": "စစ်ကိုင်းတိုင်းဒေသကြီး",
+    "ISO3166-2-lvl4": "MM-01",
+    "country": "မြန်မာ",
+    "country_code": "mm"
+   },
+   "boundingbox": [
+    "21.7841373",
+    "22.8344433",
+    "94.2448623",
+    "95.1636296"
+   ]
+  },
+  {
+   "place_id": 248192679,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 4813718550,
+   "lat": "22.0777890",
+   "lon": "94.9001390",
+   "category": "place",
+   "type": "town",
+   "place_rank": 18,
+   "importance": 0.31776205367205024,
+   "addresstype": "town",
+   "name": "ယင်းမာပင်",
+   "display_name": "ယင်းမာပင်, ယင်းမာပင်မြို့နယ်, ယင်းမာပင်ခရိုင်, စစ်ကိုင်းတိုင်းဒေသကြီး, မြန်မာ",
+   "address": {
+    "town": "ယင်းမာပင်",
+    "municipality": "ယင်းမာပင်မြို့နယ်",
+    "county": "ယင်းမာပင်ခရိုင်",
+    "state": "စစ်ကိုင်းတိုင်းဒေသကြီး",
+    "ISO3166-2-lvl4": "MM-01",
+    "country": "မြန်မာ",
+    "country_code": "mm"
+   },
+   "boundingbox": [
+    "22.0377890",
+    "22.1177890",
+    "94.8601390",
+    "94.9401390"
+   ]
+  }
+ ],
+ "banmauk": [
+  {
+   "place_id": 240315542,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 5996575,
+   "lat": "24.5518645",
+   "lon": "95.7384080",
+   "category": "boundary",
+   "type": "administrative",
+   "place_rank": 14,
+   "importance": 0.3841981265934431,
+   "addresstype": "municipality",
+   "name": "ဗန်းမောက်မြို့နယ်",
+   "display_name": "ဗန်းမောက်မြို့နယ်, ကသာခရိုင်, စစ်ကိုင်းတိုင်းဒေသကြီး, မြန်မာ",
+   "address": {
+    "municipality": "ဗန်းမောက်မြို့နယ်",
+    "county": "ကသာခရိုင်",
+    "state": "စစ်ကိုင်းတိုင်းဒေသကြီး",
+    "ISO3166-2-lvl4": "MM-01",
+    "country": "မြန်မာ",
+    "country_code": "mm"
+   },
+   "boundingbox": [
+    "24.1438847",
+    "24.9599889",
+    "95.2847521",
+    "96.0326107"
+   ]
+  },
+  {
+   "place_id": 242483009,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 4358931894,
+   "lat": "24.4006009",
+   "lon": "95.8550392",
+   "category": "place",
+   "type": "town",
+   "place_rank": 18,
+   "importance": 0.36712697163315744,
+   "addresstype": "town",
+   "name": "ဗန်းမောက်",
+   "display_name": "ဗန်းမောက်, ဗန်းမောက်မြို့နယ်, ကသာခရိုင်, စစ်ကိုင်းတိုင်းဒေသကြီး, မြန်မာ",
+   "address": {
+    "town": "ဗန်းမောက်",
+    "municipality": "ဗန်းမောက်မြို့နယ်",
+    "county": "ကသာခရိုင်",
+    "state": "စစ်ကိုင်းတိုင်းဒေသကြီး",
+    "ISO3166-2-lvl4": "MM-01",
+    "country": "မြန်မာ",
+    "country_code": "mm"
+   },
+   "boundingbox": [
+    "24.3606009",
+    "24.4406009",
+    "95.8150392",
+    "95.8950392"
+   ]
+  }
+ ],
+ "thabeikkyin": [
+  {
+   "place_id": 240117863,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 5996854,
+   "lat": "23.1915774",
+   "lon": "96.0668223",
+   "category": "boundary",
+   "type": "administrative",
+   "place_rank": 14,
+   "importance": 0.32221217881594816,
+   "addresstype": "city_district",
+   "name": "သပိတ်ကျင်း",
+   "display_name": "သပိတ်ကျင်း, သပိတ်ကျင်းခရိုင်, မန္တလေးတိုင်း, မြန်မာ",
+   "address": {
+    "city_district": "သပိတ်ကျင်း",
+    "town": "သပိတ်ကျင်းခရိုင်",
+    "state": "မန္တလေးတိုင်း",
+    "ISO3166-2-lvl4": "MM-04",
+    "country": "မြန်မာ",
+    "country_code": "mm"
+   },
+   "boundingbox": [
+    "22.6986980",
+    "23.6838091",
+    "95.9028720",
+    "96.3925580"
+   ]
+  },
+  {
+   "place_id": 240275903,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 18738546,
+   "lat": "22.8855623",
+   "lon": "95.9752991",
+   "category": "boundary",
+   "type": "administrative",
+   "place_rank": 12,
+   "importance": 0.3090170114439377,
+   "addresstype": "town",
+   "name": "သပိတ်ကျင်းခရိုင်",
+   "display_name": "သပိတ်ကျင်းခရိုင်, မန္တလေးတိုင်း, 05091, မြန်မာ",
+   "address": {
+    "town": "သပိတ်ကျင်းခရိုင်",
+    "state": "မန္တလေးတိုင်း",
+    "ISO3166-2-lvl4": "MM-04",
+    "postcode": "05091",
+    "country": "မြန်မာ",
+    "country_code": "mm"
+   },
+   "boundingbox": [
+    "22.2948197",
+    "23.6838091",
+    "95.9001106",
+    "96.7163753"
+   ]
+  }
+ ],
+ "patheingyi": [
+  {
+   "place_id": 241372895,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 5996791,
+   "lat": "21.9886762",
+   "lon": "96.2138813",
+   "category": "boundary",
+   "type": "administrative",
+   "place_rank": 14,
+   "importance": 0.3436304091577327,
+   "addresstype": "neighbourhood",
+   "name": "ပုသိမ်ကြီး",
+   "display_name": "ပုသိမ်ကြီး, အောင်မြေသာစံခရိုင်, မန္တလေးမြို့, မန္တလေးတိုင်း, 05072, မြန်မာ",
+   "address": {
+    "neighbourhood": "ပုသိမ်ကြီး",
+    "suburb": "အောင်မြေသာစံခရိုင်",
+    "state_district": "မန္တလေးမြို့",
+    "state": "မန္တလေးတိုင်း",
+    "ISO3166-2-lvl4": "MM-04",
+    "postcode": "05072",
+    "country": "မြန်မာ",
+    "country_code": "mm"
+   },
+   "boundingbox": [
+    "21.8104451",
+    "22.1667454",
+    "96.0127428",
+    "96.3656959"
+   ]
+  },
+  {
+   "place_id": 240050757,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 4820843880,
+   "lat": "22.0125630",
+   "lon": "96.1543030",
+   "category": "place",
+   "type": "town",
+   "place_rank": 18,
+   "importance": 0.13618373728802152,
+   "addresstype": "town",
+   "name": "ပုသိမ်ကြီး",
+   "display_name": "ပုသိမ်ကြီး, မန္တလေးမြို့, မန္တလေးတိုင်း, 09585, မြန်မာ",
+   "address": {
+    "town": "ပုသိမ်ကြီး",
+    "state_district": "မန္တလေးမြို့",
+    "state": "မန္တလေးတိုင်း",
+    "ISO3166-2-lvl4": "MM-04",
+    "postcode": "09585",
+    "country": "မြန်မာ",
+    "country_code": "mm"
+   },
+   "boundingbox": [
+    "21.9725630",
+    "22.0525630",
+    "96.1143030",
+    "96.1943030"
+   ]
+  }
+ ],
+ "ngazun": [
+  {
+   "place_id": 250861086,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 5996772,
+   "lat": "21.7688509",
+   "lon": "95.5996341",
+   "category": "boundary",
+   "type": "administrative",
+   "place_rank": 14,
+   "importance": 0.34293738116529454,
+   "addresstype": "municipality",
+   "name": "ငါန်းဇွန်",
+   "display_name": "ငါန်းဇွန်, တံတားဦးခရိုင်, မန္တလေးတိုင်း, မြန်မာ",
+   "address": {
+    "municipality": "ငါန်းဇွန်",
+    "county": "တံတားဦးခရိုင်",
+    "state": "မန္တလေးတိုင်း",
+    "ISO3166-2-lvl4": "MM-04",
+    "country": "မြန်မာ",
+    "country_code": "mm"
+   },
+   "boundingbox": [
+    "21.6079208",
+    "21.9298494",
+    "95.4030365",
+    "95.8206192"
+   ]
+  },
+  {
+   "place_id": 251392382,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 4331161314,
+   "lat": "21.8981030",
+   "lon": "95.6877173",
+   "category": "place",
+   "type": "town",
+   "place_rank": 18,
+   "importance": 0.29892160108322774,
+   "addresstype": "town",
+   "name": "ငါန်းဇွန်",
+   "display_name": "ငါန်းဇွန်, တံတားဦးခရိုင်, မန္တလေးတိုင်း, မြန်မာ",
+   "address": {
+    "town": "ငါန်းဇွန်",
+    "municipality": "ငါန်းဇွန်",
+    "county": "တံတားဦးခရိုင်",
+    "state": "မန္တလေးတိုင်း",
+    "ISO3166-2-lvl4": "MM-04",
+    "country": "မြန်မာ",
+    "country_code": "mm"
+   },
+   "boundingbox": [
+    "21.8581030",
+    "21.9381030",
+    "95.6477173",
+    "95.7277173"
+   ]
+  }
+ ],
+ "mong_nai": [
+  {
+   "place_id": 238578157,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 5996734,
+   "lat": "20.6924379",
+   "lon": "98.1940000",
+   "category": "boundary",
+   "type": "administrative",
+   "place_rank": 14,
+   "importance": 0.3966620202275504,
+   "addresstype": "municipality",
+   "name": "မိုးနဲ",
+   "display_name": "မိုးနဲ, နမ့်စန်ခရိုင်, ရှမ်းပြည်နယ်, မြန်မာ",
+   "address": {
+    "municipality": "မိုးနဲ",
+    "county": "နမ့်စန်ခရိုင်",
+    "state": "ရှမ်းပြည်နယ်",
+    "ISO3166-2-lvl4": "MM-17",
+    "country": "မြန်မာ",
+    "country_code": "mm"
+   },
+   "boundingbox": [
+    "20.4153720",
+    "20.9681325",
+    "97.6364802",
+    "98.6313458"
+   ]
+  },
+  {
+   "place_id": 242376979,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 4165365833,
+   "lat": "20.5095040",
+   "lon": "97.8727339",
+   "category": "place",
+   "type": "town",
+   "place_rank": 18,
+   "importance": 0.38456813059540323,
+   "addresstype": "town",
+   "name": "မိုးနဲ",
+   "display_name": "မိုးနဲ, နမ့်စန်ခရိုင်, ရှမ်းပြည်နယ်, မြန်မာ",
+   "address": {
+    "town": "မိုးနဲ",
+    "municipality": "မိုးနဲ",
+    "county": "နမ့်စန်ခရိုင်",
+    "state": "ရှမ်းပြည်နယ်",
+    "ISO3166-2-lvl4": "MM-17",
+    "country": "မြန်မာ",
+    "country_code": "mm"
+   },
+   "boundingbox": [
+    "20.4695040",
+    "20.5495040",
+    "97.8327339",
+    "97.9127339"
+   ]
+  }
+ ],
+ "langkho": [
+  {
+   "place_id": 238500727,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 5996681,
+   "lat": "20.0868910",
+   "lon": "97.9593594",
+   "category": "boundary",
+   "type": "administrative",
+   "place_rank": 14,
+   "importance": 0.3965084667359966,
+   "addresstype": "municipality",
+   "name": "လင်းခေးမြို့နယ်",
+   "display_name": "လင်းခေးမြို့နယ်, လင်းခေးခရိုင်, ရှမ်းပြည်နယ်, မြန်မာ",
+   "address": {
+    "municipality": "လင်းခေးမြို့နယ်",
+    "county": "လင်းခေးခရိုင်",
+    "state": "ရှမ်းပြည်နယ်",
+    "ISO3166-2-lvl4": "MM-17",
+    "country": "မြန်မာ",
+    "country_code": "mm"
+   },
+   "boundingbox": [
+    "19.5757710",
+    "20.5978776",
+    "97.6388861",
+    "98.2875699"
+   ]
+  },
+  {
+   "place_id": 238582309,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 5996514,
+   "lat": "20.0872823",
+   "lon": "97.9653413",
+   "category": "boundary",
+   "type": "administrative",
+   "place_rank": 12,
+   "importance": 0.36107739355702545,
+   "addresstype": "county",
+   "name": "လင်းခေးခရိုင်",
+   "display_name": "လင်းခေးခရိုင်, ရှမ်းပြည်နယ်, မြန်မာ",
+   "address": {
+    "county": "လင်းခေးခရိုင်",
+    "state": "ရှမ်းပြည်နယ်",
+    "ISO3166-2-lvl4": "MM-17",
+    "country": "မြန်မာ",
+    "country_code": "mm"
+   },
+   "boundingbox": [
+    "19.5757710",
+    "20.5978776",
+    "97.3881150",
+    "98.6986521"
+   ]
+  },
+  {
+   "place_id": 240902491,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 3822714168,
+   "lat": "20.3438933",
+   "lon": "98.0057791",
+   "category": "place",
+   "type": "city",
+   "place_rank": 16,
+   "importance": 0.16273786379520622,
+   "addresstype": "city",
+   "name": "လင်းခေး",
+   "display_name": "လင်းခေး, လင်းခေးမြို့နယ်, လင်းခေးခရိုင်, ရှမ်းပြည်နယ်, မြန်မာ",
+   "address": {
+    "city": "လင်းခေး",
+    "municipality": "လင်းခေးမြို့နယ်",
+    "county": "လင်းခေးခရိုင်",
+    "state": "ရှမ်းပြည်နယ်",
+    "ISO3166-2-lvl4": "MM-17",
+    "country": "မြန်မာ",
+    "country_code": "mm"
+   },
+   "boundingbox": [
+    "20.1838933",
+    "20.5038933",
+    "97.8457791",
+    "98.1657791"
+   ]
+  }
+ ],
+ "laihka": [
+  {
+   "place_id": 237305231,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 5996680,
+   "lat": "21.2996687",
+   "lon": "97.7620961",
+   "category": "boundary",
+   "type": "administrative",
+   "place_rank": 14,
+   "importance": 0.39635455236634,
+   "addresstype": "municipality",
+   "name": "လဲချား",
+   "display_name": "လဲချား, လွိုင်လင်ခရိုင်, ရှမ်းပြည်နယ်, မြန်မာ",
+   "address": {
+    "municipality": "လဲချား",
+    "county": "လွိုင်လင်ခရိုင်",
+    "state": "ရှမ်းပြည်နယ်",
+    "ISO3166-2-lvl4": "MM-17",
+    "country": "မြန်မာ",
+    "country_code": "mm"
+   },
+   "boundingbox": [
+    "20.9979581",
+    "21.5991945",
+    "97.3973969",
+    "98.1353052"
+   ]
+  },
+  {
+   "place_id": 237281240,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 3808540559,
+   "lat": "21.2712786",
+   "lon": "97.6680857",
+   "category": "place",
+   "type": "city",
+   "place_rank": 16,
+   "importance": 0.3874552331902155,
+   "addresstype": "city",
+   "name": "လဲချား",
+   "display_name": "လဲချား, လွိုင်လင်ခရိုင်, ရှမ်းပြည်နယ်, မြန်မာ",
+   "address": {
+    "city": "လဲချား",
+    "municipality": "လဲချား",
+    "county": "လွိုင်လင်ခရိုင်",
+    "state": "ရှမ်းပြည်နယ်",
+    "ISO3166-2-lvl4": "MM-17",
+    "country": "မြန်မာ",
+    "country_code": "mm"
+   },
+   "boundingbox": [
+    "21.1112786",
+    "21.4312786",
+    "97.5080857",
+    "97.8280857"
+   ]
+  }
+ ],
+ "hsihseng": [
+  {
+   "place_id": 240512982,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 5996626,
+   "lat": "20.2427786",
+   "lon": "97.3063255",
+   "category": "boundary",
+   "type": "administrative",
+   "place_rank": 14,
+   "importance": 0.39965982201271655,
+   "addresstype": "municipality",
+   "name": "ဆီဆိုင်",
+   "display_name": "ဆီဆိုင်, ပအိုဝ်းကိုယ်ပိုင်အုပ်ချုပ်ခွင့်ရဒေသ, ရှမ်းပြည်နယ်, မြန်မာ",
+   "address": {
+    "municipality": "ဆီဆိုင်",
+    "county": "ပအိုဝ်းကိုယ်ပိုင်အုပ်ချုပ်ခွင့်ရဒေသ",
+    "state": "ရှမ်းပြည်နယ်",
+    "ISO3166-2-lvl4": "MM-17",
+    "country": "မြန်မာ",
+    "country_code": "mm"
+   },
+   "boundingbox": [
+    "19.8908518",
+    "20.5953414",
+    "97.1067912",
+    "97.4734322"
+   ]
+  },
+  {
+   "place_id": 240868770,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 4798636763,
+   "lat": "20.1606430",
+   "lon": "97.2528180",
+   "category": "place",
+   "type": "city",
+   "place_rank": 16,
+   "importance": 0.3586565232418998,
+   "addresstype": "city",
+   "name": "ဆီဆိုင်",
+   "display_name": "ဆီဆိုင်, ပအိုဝ်းကိုယ်ပိုင်အုပ်ချုပ်ခွင့်ရဒေသ, ရှမ်းပြည်နယ်, မြန်မာ",
+   "address": {
+    "city": "ဆီဆိုင်",
+    "municipality": "ဆီဆိုင်",
+    "county": "ပအိုဝ်းကိုယ်ပိုင်အုပ်ချုပ်ခွင့်ရဒေသ",
+    "state": "ရှမ်းပြည်နယ်",
+    "ISO3166-2-lvl4": "MM-17",
+    "country": "မြန်မာ",
+    "country_code": "mm"
+   },
+   "boundingbox": [
+    "20.0006430",
+    "20.3206430",
+    "97.0928180",
+    "97.4128180"
+   ]
+  }
+ ],
+ "kyethi": [
+  {
+   "place_id": 237812601,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 5996674,
+   "lat": "21.6770639",
+   "lon": "98.0565688",
+   "category": "boundary",
+   "type": "administrative",
+   "place_rank": 14,
+   "importance": 0.39696805131781304,
+   "addresstype": "municipality",
+   "name": "ကျေးသီး",
+   "display_name": "ကျေးသီး, မိုင်းရှူးခရိုင်, ရှမ်းပြည်နယ်, မြန်မာ",
+   "address": {
+    "municipality": "ကျေးသီး",
+    "county": "မိုင်းရှူးခရိုင်",
+    "state": "ရှမ်းပြည်နယ်",
+    "ISO3166-2-lvl4": "MM-17",
+    "country": "မြန်မာ",
+    "country_code": "mm"
+   },
+   "boundingbox": [
+    "21.2148333",
+    "22.1405387",
+    "97.6742223",
+    "98.3585102"
+   ]
+  },
+  {
+   "place_id": 238051452,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 3822714181,
+   "lat": "21.9286912",
+   "lon": "97.8205980",
+   "category": "place",
+   "type": "town",
+   "place_rank": 18,
+   "importance": 0.3874552331902155,
+   "addresstype": "town",
+   "name": "ကျေးသီး",
+   "display_name": "ကျေးသီး, မိုင်းရှူးခရိုင်, ရှမ်းပြည်နယ်, မြန်မာ",
+   "address": {
+    "town": "ကျေးသီး",
+    "municipality": "ကျေးသီး",
+    "county": "မိုင်းရှူးခရိုင်",
+    "state": "ရှမ်းပြည်နယ်",
+    "ISO3166-2-lvl4": "MM-17",
+    "country": "မြန်မာ",
+    "country_code": "mm"
+   },
+   "boundingbox": [
+    "21.8886912",
+    "21.9686912",
+    "97.7805980",
+    "97.8605980"
+   ]
+  }
+ ]
+}
