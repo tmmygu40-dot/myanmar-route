@@ -197,6 +197,7 @@
     ["料金・所要時間はすべて「目安」です。出典の多くは数年前の情報で、今は変わっている可能性があります。出発前に現地のバス会社・駅・ホテルで必ず確認してください。", "All fares and travel times are estimates. Many sources are several years old and may have changed. Before you leave, be sure to check with the local bus company, station or hotel.", "ခရီးစရိတ်နှင့် ကြာချိန်အားလုံးသည် \"ခန့်မှန်းချက်\" ဖြစ်ပါသည်။ အရင်းအမြစ်အများစုသည် လွန်ခဲ့သော နှစ်အနည်းငယ်က အချက်အလက်ဖြစ်ပြီး ယခု ပြောင်းလဲနေနိုင်ပါသည်။ မထွက်ခွာမီ ဒေသခံ ဘတ်စ်ကားကုမ္ပဏီ၊ ဘူတာ သို့မဟုတ် ဟိုတယ်တွင် မဖြစ်မနေ စစ်ဆေးပါ။"],
     ["この場所への行き方・料金・時間は、まだ信頼できる出典で確かめられていません。", "The route, fare and time to this place have not yet been confirmed with a reliable source.", "ဤနေရာသို့ သွားပုံ၊ ခရီးစရိတ်နှင့် အချိန်ကို ယုံကြည်ရသော အရင်းအမြစ်ဖြင့် မစစ်ဆေးရသေးပါ။"],
     ["（旅客航路は運休）", " (passenger boat service suspended)", " (ခရီးသည် ကူးတို့ ပြေးဆွဲမှု ရပ်ဆိုင်း)"],
+    ["プライバシーポリシー", "Privacy Policy", "ကိုယ်ရေးအချက်အလက် မူဝါဒ"],
     ["翻訳は確認中です。行き先ごとの詳しい説明は日本語のままです。", "The translation is being checked. Detailed notes for each route are still in Japanese.", "ဘာသာပြန်ကို စစ်ဆေးနေဆဲ ဖြစ်ပါသည်။ လမ်းကြောင်းတစ်ခုချင်းစီ၏ အသေးစိတ် ရှင်းလင်းချက်များသည် ဂျပန်ဘာသာအတိုင်း ဖြစ်ပါသည်။"]
   ];
   var EN = {}, MY = {};

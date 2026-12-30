@@ -1,6 +1,6 @@
 /* オフラインでも見られるようにする */
-var CACHE = "myanmar-route-v36";
-var FILES = ["./", "index.html", "style.css", "app.js", "manifest.webmanifest", "i18n.js", "icon.svg",
+var CACHE = "myanmar-route-v37";
+var FILES = ["./", "index.html", "style.css", "app.js", "manifest.webmanifest", "i18n.js", "icon.svg", "icons/icon-192.png", "icons/icon-512.png", "icons/apple-touch-icon-180.png", "privacy.html",
   "vendor/leaflet/leaflet.js", "vendor/leaflet/leaflet.css",
   "vendor/leaflet/images/marker-icon.png", "vendor/leaflet/images/marker-shadow.png",
   "data/routes.json"];
