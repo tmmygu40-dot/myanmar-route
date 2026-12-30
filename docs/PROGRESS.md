@@ -1,5 +1,12 @@
 ## 2026-12-30（日本時間）
 
+2026-12-30 10:39（日本時間）: Google Play 製品版に初回提出（1.0.0 / versionCode 1）。状態は「審査中」。エラー・警告なし。
+- 国・地域: 178（日本・ミャンマー含む全部）。管理対象の公開はオフ（審査が通れば自動で公開）。
+- アプリ署名は Google 管理。assetlinks.json に署名鍵の指紋（BC:8F…8D:31 と 5C:EA…EC:70）を追加（tmmygu40-dot.github.io 199fdd5）。
+- 次: 審査結果を待つ。来年は「不明」を減らす・村を追加。
+
+## 2026-12-30（日本時間）
+
 Google Play準備：提出前まで完了。
 - 署名済みAndroid版（TWA）：jp.nekopoke.myanmarroute、1.0.0、versionCode 1、targetSdk 36。Androidの元データは android/、ストア掲載文と画像は play/ に保存（c0fe74c）。署名鍵とパスワードは保存・アップロードしていない。
 - 公開用の tmmygu40-dot/tmmygu40-dot.github.io を作成（af79844）。https://tmmygu40-dot.github.io/.well-known/assetlinks.json は HTTP 200、application/json、リダイレクトなし。現在はアップロード用の鍵の指紋のみ登録。Play アプリ署名を使う場合は、Google Play のアプリ署名鍵の SHA-256 も追加が必要。
