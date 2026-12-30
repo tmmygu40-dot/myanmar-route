@@ -1,5 +1,15 @@
 ## 2026-12-30（日本時間）
 
+Google Play準備：提出前まで完了。
+- 署名済みAndroid版（TWA）：jp.nekopoke.myanmarroute、1.0.0、versionCode 1、targetSdk 36。Androidの元データは android/、ストア掲載文と画像は play/ に保存（c0fe74c）。署名鍵とパスワードは保存・アップロードしていない。
+- 公開用の tmmygu40-dot/tmmygu40-dot.github.io を作成（af79844）。https://tmmygu40-dot.github.io/.well-known/assetlinks.json は HTTP 200、application/json、リダイレクトなし。現在はアップロード用の鍵の指紋のみ登録。Play アプリ署名を使う場合は、Google Play のアプリ署名鍵の SHA-256 も追加が必要。
+- 既存の /myanmar-route/ とプライバシーポリシー、その他のプロジェクトサイトを確認。作成前後で応答は同じ。
+- 日本語・英語の掲載文と、ミャンマー語の簡単な説明を下書き。フィーチャーグラフィック1枚、公開中のアプリのスクリーンショット6枚を作成。ミャンマー語の文字表示を確認。
+- ストアへの提出・Play Console へのアップロードはしていない。兄貴の明示的な GO を待つ。
+- 表示上の気づき：英語・ミャンマー語の上部にある「翻訳は確認中」の案内が緑の背景で読みにくい。詳しい説明の一部は日本語のまま。狭い画面では下部のボタンが折り返す。
+
+## 2026-12-30（日本時間）
+
 ## APIボブ磨き（2026-12-30）
 
 - APIボブと9回相談（合計 約11.66円、1日300円以内）。お金不足のエラーなし。記録は docs/bob-discussion/brushup_2026-12-30/。
