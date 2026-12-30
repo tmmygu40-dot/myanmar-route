@@ -186,3 +186,8 @@ if __name__ == "__main__" and os.path.exists(_apply23c):
 _apply23d = os.path.join(BASE, "data", "research", "round23d", "apply_round23d.py")
 if __name__ == "__main__" and os.path.exists(_apply23d):
     subprocess.run([sys.executable, _apply23d], check=True)
+
+# 第23弾追記：ハットリくん調査F。
+_apply23e = os.path.join(BASE, "data", "research", "round23e", "apply_round23e.py")
+if __name__ == "__main__" and os.path.exists(_apply23e):
+    subprocess.run([sys.executable, _apply23e], check=True)

@@ -960,6 +960,15 @@
     }
     if (p.caution) h += '<div class="caution">⚠ ' + esc(p.caution) + "</div>";
     h += deltaNoticeHtml(p);
+    if (id !== originId && DATA.direction_cautions) {
+      DATA.direction_cautions.forEach(function (c) {
+        if (c.from === originId && c.to === id) {
+          h += '<div class="caution">⚠ ' + esc(c.text);
+          if (c.source) h += '（出典：' + (c.source.url ? '<a href="' + esc(safeUrl(c.source.url)) + '" target="_blank" rel="noopener">' + esc(c.source.name) + '</a>' : esc(c.source.name)) + '）';
+          h += '</div>';
+        }
+      });
+    }
 
     if (id === originId) {
       h += '<div class="unknown-box">ここは出発地です。行き先を地図で押してください。</div>';

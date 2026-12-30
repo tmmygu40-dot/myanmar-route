@@ -1,5 +1,5 @@
 /* オフラインでも見られるようにする */
-var CACHE = "myanmar-route-v32";
+var CACHE = "myanmar-route-v33";
 var FILES = ["./", "index.html", "style.css", "app.js", "manifest.webmanifest", "icon.svg",
   "vendor/leaflet/leaflet.js", "vendor/leaflet/leaflet.css",
   "vendor/leaflet/images/marker-icon.png", "vendor/leaflet/images/marker-shadow.png",

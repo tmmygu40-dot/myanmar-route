@@ -3438,6 +3438,17 @@
      "flag": "new",
      "stops": []
     }
+   ],
+   "tips": [
+    {
+     "text_ja": "注意：次の会社には外国人は乗れない便がある、と予約サイトに表示されていました（ハットリくん調べ、2026-12-30受け取り。各便の日付は不明）：JJ Express（Easybook）。予約サイトで確認してください。",
+     "source": {
+      "name": "ハットリくん調べ（MMBusTicket・Easybook、2026-12-30受け取り、各掲載日は不明）",
+      "url": null,
+      "checked": "2026-12-30"
+     },
+     "checked": "2026-12-30"
+    }
    ]
   },
   {
@@ -3505,25 +3516,25 @@
      ]
     },
     {
-     "title": "ハイエース（FB投稿・未確認）",
+     "title": "ハイエース（Star Palace Travelなど）",
      "steps": [
       {
        "from": "パテイン",
        "to": "グエサウンビーチ",
        "mode": "ハイエース",
        "fare": "35,000チャット（目安）",
-       "time": "記載なし",
+       "time": "約2時間",
        "depart": "パテイン 10:05発"
       }
      ],
      "fare": "35,000チャット（目安）",
-     "time": "記載なし",
+     "time": "約2時間",
      "departure": "パテイン 10:05発",
      "notes": [
-      "ハイエース、10:05発、35,000チャット（目安）。1人分か車1台分かは報告に書かれていません。",
-      "Facebook投稿（投稿日2026-11-06、ハットリくん調べ）1件の情報です。公開ページでは投稿の一部しか見られず、料金と時刻の詳細は裏付けが取れていないため、不明です。",
+      "ハイエース、10:05発、35,000チャット（目安）。Star Palace Travelの掲載でも同じです。",
       "料金・時間は目安です。確認日：2026-12-30。",
-      "パテイン出発の情報です。反対向きの時刻や料金は現地で確認してください。"
+      "パテイン出発の情報です。反対向きの時刻や料金は現地で確認してください。",
+      "2026年11月6日のFacebook投稿（ハットリくん調べ）と、Star Palace Travelの2026年12月20日発の予約ページで、出発時刻と料金が一致したため運行確認にしました。"
      ],
      "caution": null,
      "sources": [
@@ -3532,6 +3543,12 @@
        "url": "https://www.facebook.com/groups/506450303195868/permalink/2567196937121184/",
        "checked": "2026-12-30",
        "date": "2026-11-06"
+      },
+      {
+       "name": "Star Palace Travel 予約ページ（2026-12-20発）",
+       "url": "https://www.starpalacetravel.com/bus/route-details/99/2452/Pathein/Ngwe%20Saung?departureDate=2026-12-20&passenger=local&seat=1&tabKey=sector_R0ZorSvk78DL",
+       "checked": "2026-12-30",
+       "date": "2026-12-20"
       }
      ],
      "verification_evidence": [
@@ -3540,11 +3557,17 @@
        "url": "https://www.facebook.com/groups/506450303195868/permalink/2567196937121184/",
        "checked": "2026-12-30",
        "date": "2026-11-06"
+      },
+      {
+       "name": "Star Palace Travel 予約ページ（2026-12-20発）",
+       "url": "https://www.starpalacetravel.com/bus/route-details/99/2452/Pathein/Ngwe%20Saung?departureDate=2026-12-20&passenger=local&seat=1&tabKey=sector_R0ZorSvk78DL",
+       "checked": "2026-12-30",
+       "date": "2026-12-20"
       }
      ],
      "status": "目安",
      "checked": "2026-12-30",
-     "verification_status": "不明",
+     "verification_status": "運行確認",
      "flag": "new",
      "ticket": {
       "where_to_buy": null,
@@ -3952,6 +3975,17 @@
      "flag": "new",
      "stops": []
     }
+   ],
+   "tips": [
+    {
+     "text_ja": "注意：次の会社には外国人は乗れない便がある、と予約サイトに表示されていました（ハットリくん調べ、2026-12-30受け取り。各便の日付は不明）：JJ Express（Easybook）。予約サイトで確認してください。",
+     "source": {
+      "name": "ハットリくん調べ（MMBusTicket・Easybook、2026-12-30受け取り、各掲載日は不明）",
+      "url": null,
+      "checked": "2026-12-30"
+     },
+     "checked": "2026-12-30"
+    }
    ]
   },
   {
@@ -4307,6 +4341,15 @@
      },
      "date": "2026-04-02",
      "checked": "2026-12-29"
+    },
+    {
+     "text_ja": "注意：次の会社には外国人は乗れない便がある、と予約サイトに表示されていました（ハットリくん調べ、2026-12-30受け取り。各便の日付は不明）：JJ Express（Easybook）。予約サイトで確認してください。",
+     "source": {
+      "name": "ハットリくん調べ（MMBusTicket・Easybook、2026-12-30受け取り、各掲載日は不明）",
+      "url": null,
+      "checked": "2026-12-30"
+     },
+     "checked": "2026-12-30"
     }
    ]
   },
@@ -5103,7 +5146,19 @@
       "checked": "2026-12-29"
      }
     }
-   ]
+   ],
+   "tips": [
+    {
+     "text_ja": "注意：次の会社には外国人は乗れない便がある、と予約サイトに表示されていました（ハットリくん調べ、2026-12-30受け取り。各便の日付は不明）：Shwe Mandalar / Shwe Mandalay（MMBusTicket・Easybook）。予約サイトで確認してください。",
+     "source": {
+      "name": "ハットリくん調べ（MMBusTicket・Easybook、2026-12-30受け取り、各掲載日は不明）",
+      "url": null,
+      "checked": "2026-12-30"
+     },
+     "checked": "2026-12-30"
+    }
+   ],
+   "operator_phones": []
   },
   {
    "from": "yangon",
@@ -5286,7 +5341,19 @@
      "stops": [],
      "boarding_stops": []
     }
-   ]
+   ],
+   "tips": [
+    {
+     "text_ja": "注意：次の会社には外国人は乗れない便がある、と予約サイトに表示されていました（ハットリくん調べ、2026-12-30受け取り。各便の日付は不明）：Shwe Mandalar / Shwe Mandalay（MMBusTicket・Easybook）。予約サイトで確認してください。",
+     "source": {
+      "name": "ハットリくん調べ（MMBusTicket・Easybook、2026-12-30受け取り、各掲載日は不明）",
+      "url": null,
+      "checked": "2026-12-30"
+     },
+     "checked": "2026-12-30"
+    }
+   ],
+   "operator_phones": []
   },
   {
    "from": "bago",
@@ -5674,6 +5741,15 @@
      },
      "checked": "2026-12-29",
      "date": "2026-12-06"
+    },
+    {
+     "text_ja": "注意：次の会社には外国人は乗れない便がある、と予約サイトに表示されていました（ハットリくん調べ、2026-12-30受け取り。各便の日付は不明）：Shwe Mandalar / Shwe Mandalay（MMBusTicket・Easybook）。予約サイトで確認してください。",
+     "source": {
+      "name": "ハットリくん調べ（MMBusTicket・Easybook、2026-12-30受け取り、各掲載日は不明）",
+      "url": null,
+      "checked": "2026-12-30"
+     },
+     "checked": "2026-12-30"
     }
    ],
    "operator_phones": [
@@ -5702,6 +5778,30 @@
       "date": "2026-12-29"
      },
      "checked": "2026-12-29"
+    },
+    {
+     "operator": "Shwe Mandalar Express",
+     "label": "パアンの切符売り場",
+     "phone": "09-977181180",
+     "tel": "+959977181180",
+     "source": {
+      "name": "Shwe Mandalar Express 公式ページ",
+      "url": "https://shwemandalarexpress.com/",
+      "checked": "2026-12-30"
+     },
+     "checked": "2026-12-30"
+    },
+    {
+     "operator": "Shwe Mandalar Express",
+     "label": "パアンの切符売り場",
+     "phone": "09-788877858",
+     "tel": "+959788877858",
+     "source": {
+      "name": "Shwe Mandalar Express 公式ページ",
+      "url": "https://shwemandalarexpress.com/",
+      "checked": "2026-12-30"
+     },
+     "checked": "2026-12-30"
     }
    ]
   },
@@ -5924,13 +6024,60 @@
        "url": "https://en.wikivoyage.org/wiki/Kyaiktiyo"
       }
      ]
+    },
+    {
+     "title": "Yoe Yoe Layの直通便（不明）",
+     "steps": [
+      {
+       "from": "パアン",
+       "to": "チャイティーヨー（ゴールデンロック）",
+       "mode": "バス（Yoe Yoe Lay）",
+       "fare": null,
+       "time": null,
+       "depart": null
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [
+      "2026年11月2日、Ko LinnのページにYoe Yoe Layの直通便の告知が載りました。チャイティーヨー、タトン、モーラミャイン、パアンなどを通る毎日の路線です。時刻と料金は書かれていません。以前のFacebook報告は日付がないため不明です。",
+      "料金・時間は目安です。行く前に現地で確認してください。確認日：2026-12-30。",
+      "パアン→チャイティーヨー（ゴールデンロック）についての情報です。反対向きの時刻や料金は現地で確認してください。"
+     ],
+     "caution": "Yoe Yoe Layには外国人が乗れない便があります（MMBusTicket、2026年12月15日の便、ハットリくん調べ）。予約サイトで確認してください。",
+     "sources": [
+      {
+       "name": "Findglocal Ko Linn（Yoe Yoe Layの告知、2026-11-02）",
+       "url": "https://www.findglocal.com/MM/Yangon/164992800021885/Ko-Linn-%E1%80%A1%E1%80%B1%E1%80%AC%E1%80%84%E1%80%BA%E1%80%99%E1%80%82%E1%80%BA%E1%80%9C%E1%80%AC%E1%80%A1%E1%80%9D%E1%80%B8%E1%80%95%E1%80%BC%E1%80%B8%E1%80%80%E1%80%AC%E1%80%B8%E1%80%80%E1%80%BC%E1%80%AE%E1%80%B8%E1%80%9D%E1%80%84%E1%80%BA%E1%80%B8",
+       "checked": "2026-12-30",
+       "date": "2026-11-02"
+      }
+     ],
+     "verification_evidence": [
+      {
+       "name": "Findglocal Ko Linn（Yoe Yoe Layの告知、2026-11-02）",
+       "url": "https://www.findglocal.com/MM/Yangon/164992800021885/Ko-Linn-%E1%80%A1%E1%80%B1%E1%80%AC%E1%80%84%E1%80%BA%E1%80%99%E1%80%82%E1%80%BA%E1%80%9C%E1%80%AC%E1%80%A1%E1%80%9D%E1%80%B8%E1%80%95%E1%80%BC%E1%80%B8%E1%80%80%E1%80%AC%E1%80%B8%E1%80%80%E1%80%BC%E1%80%AE%E1%80%B8%E1%80%9D%E1%80%84%E1%80%BA%E1%80%B8",
+       "checked": "2026-12-30",
+       "date": "2026-11-02"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-30",
+     "verification_status": "不明",
+     "flag": "new",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [],
+      "source": []
+     },
+     "stops": [],
+     "boarding_stops": []
     }
    ],
    "tips": [
-    {
-     "text_ja": "2025年以降の情報が見つからない（ただし、ハットリくんのFacebook調査の報告はあります。未確認です）",
-     "checked": "2026-12-30"
-    },
     {
      "text_ja": "パアン→チャイティーヨー（ゴールデンロック）は運行している、というFacebook投稿の報告があります（ハットリくん調べ・不明・未確認）。料金と時刻は不明です。行く前に現地で確認してください。",
      "source": {
@@ -6361,6 +6508,15 @@
      },
      "date": "2026-11-01",
      "checked": "2026-12-29"
+    },
+    {
+     "text_ja": "注意：次の会社には外国人は乗れない便がある、と予約サイトに表示されていました（ハットリくん調べ、2026-12-30受け取り。各便の日付は不明）：Yar Zar Min（MMBusTicket）、Shwe Mandalar / Shwe Mandalay（MMBusTicket・Easybook）。予約サイトで確認してください。",
+     "source": {
+      "name": "ハットリくん調べ（MMBusTicket・Easybook、2026-12-30受け取り、各掲載日は不明）",
+      "url": null,
+      "checked": "2026-12-30"
+     },
+     "checked": "2026-12-30"
     }
    ],
    "operator_phones": [
@@ -6376,6 +6532,42 @@
       "date": "2026-12-29"
      },
      "checked": "2026-12-29"
+    },
+    {
+     "operator": "Shwe Mandalar Express",
+     "label": "モーラミャインの切符売り場",
+     "phone": "09-792401187",
+     "tel": "+959792401187",
+     "source": {
+      "name": "Shwe Mandalar Express 公式ページ",
+      "url": "https://shwemandalarexpress.com/",
+      "checked": "2026-12-30"
+     },
+     "checked": "2026-12-30"
+    },
+    {
+     "operator": "Shwe Mandalar Express",
+     "label": "モーラミャインの切符売り場",
+     "phone": "09-8703194",
+     "tel": "+9598703194",
+     "source": {
+      "name": "Shwe Mandalar Express 公式ページ",
+      "url": "https://shwemandalarexpress.com/",
+      "checked": "2026-12-30"
+     },
+     "checked": "2026-12-30"
+    },
+    {
+     "operator": "Shwe Mandalar Express",
+     "label": "モーラミャインの切符売り場",
+     "phone": "09-31193595",
+     "tel": "+95931193595",
+     "source": {
+      "name": "Shwe Mandalar Express 公式ページ",
+      "url": "https://shwemandalarexpress.com/",
+      "checked": "2026-12-30"
+     },
+     "checked": "2026-12-30"
     }
    ]
   },
@@ -6744,13 +6936,60 @@
      "stops": [
       "stop_ye_bus"
      ]
+    },
+    {
+     "title": "Khine Wadi（不明）",
+     "steps": [
+      {
+       "from": "イェー",
+       "to": "モーラミャイン",
+       "mode": "バス（Khine Wadi）",
+       "fare": null,
+       "time": null,
+       "depart": null
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [
+      "2026年7月2日のKhine Wadiの告知に、ヤンゴン→モーラミャイン→ムドン→タンビュザヤット→イェーのバスが載っています。ヤンゴン発は8:00、9:30、15:00、17:00（目安）で、イェーからモーラミャインへ行く方向の時刻と料金は不明です。",
+      "料金・時間は目安です。行く前に現地で確認してください。確認日：2026-12-30。",
+      "イェー→モーラミャインについての情報です。反対向きの時刻や料金は現地で確認してください。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "Findglocal Ko Linn（Khine Wadiの告知、2026-07-02）",
+       "url": "https://www.findglocal.com/MM/Yangon/164992800021885/Ko-Linn-%E1%80%A1%E1%80%B1%E1%80%AC%E1%80%84%E1%80%BA%E1%80%99%E1%80%82%E1%80%BA%E1%80%9C%E1%80%AC%E1%80%A1%E1%80%9D%E1%80%B8%E1%80%95%E1%80%BC%E1%80%B8%E1%80%80%E1%80%AC%E1%80%B8%E1%80%80%E1%80%BC%E1%80%AE%E1%80%B8%E1%80%9D%E1%80%84%E1%80%BA%E1%80%B8",
+       "checked": "2026-12-30",
+       "date": "2026-07-02"
+      }
+     ],
+     "verification_evidence": [
+      {
+       "name": "Findglocal Ko Linn（Khine Wadiの告知、2026-07-02）",
+       "url": "https://www.findglocal.com/MM/Yangon/164992800021885/Ko-Linn-%E1%80%A1%E1%80%B1%E1%80%AC%E1%80%84%E1%80%BA%E1%80%99%E1%80%82%E1%80%BA%E1%80%9C%E1%80%AC%E1%80%A1%E1%80%9D%E1%80%B8%E1%80%95%E1%80%BC%E1%80%B8%E1%80%80%E1%80%AC%E1%80%B8%E1%80%80%E1%80%BC%E1%80%AE%E1%80%B8%E1%80%9D%E1%80%84%E1%80%BA%E1%80%B8",
+       "checked": "2026-12-30",
+       "date": "2026-07-02"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-30",
+     "verification_status": "不明",
+     "flag": "new",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [],
+      "source": []
+     },
+     "stops": [],
+     "boarding_stops": []
     }
    ],
    "tips": [
-    {
-     "text_ja": "2025年以降の情報が見つからない（ただし、ハットリくんのFacebook調査の報告はあります。未確認です）",
-     "checked": "2026-12-30"
-    },
     {
      "text_ja": "イェー→モーラミャインは運行している、というFacebook投稿の報告があります（ハットリくん調べ・不明・未確認）。料金と時刻は不明です。行く前に現地で確認してください。",
      "source": {
@@ -7644,6 +7883,21 @@
      "checked": "2026-12-29",
      "date": "2026-07-25"
     }
+   ],
+   "operator_phones": [
+    {
+     "operator": "Famous Traveller Express",
+     "label": "ピィの切符売り場（この路線の運行とは別）",
+     "phone": "09-788009922",
+     "tel": "+959788009922",
+     "source": {
+      "name": "Famous Traveller 公式 切符売り場一覧",
+      "url": "https://famous-v2.official-crystal.com/page/our_stations",
+      "checked": "2026-12-30"
+     },
+     "checked": "2026-12-30",
+     "town_gate_only": true
+    }
    ]
   },
   {
@@ -8048,6 +8302,15 @@
      },
      "date": "2026-12-30",
      "checked": "2026-12-29"
+    },
+    {
+     "text_ja": "注意：次の会社には外国人は乗れない便がある、と予約サイトに表示されていました（ハットリくん調べ、2026-12-30受け取り。各便の日付は不明）：Shwe Mandalar / Shwe Mandalay（MMBusTicket・Easybook）。予約サイトで確認してください。",
+     "source": {
+      "name": "ハットリくん調べ（MMBusTicket・Easybook、2026-12-30受け取り、各掲載日は不明）",
+      "url": null,
+      "checked": "2026-12-30"
+     },
+     "checked": "2026-12-30"
     }
    ],
    "operator_phones": [
@@ -8127,6 +8390,138 @@
       "url": "https://famoustravellerinternational.com/contact",
       "checked": "2026-12-29"
      }
+    },
+    {
+     "operator": "Shwe Mandalar Express",
+     "label": "マンダレーの切符売り場",
+     "phone": "09-2028322",
+     "tel": "+9592028322",
+     "source": {
+      "name": "Shwe Mandalar Express 公式ページ",
+      "url": "https://shwemandalarexpress.com/",
+      "checked": "2026-12-30"
+     },
+     "checked": "2026-12-30"
+    },
+    {
+     "operator": "Shwe Mandalar Express",
+     "label": "マンダレーの切符売り場",
+     "phone": "09-91006424",
+     "tel": "+95991006424",
+     "source": {
+      "name": "Shwe Mandalar Express 公式ページ",
+      "url": "https://shwemandalarexpress.com/",
+      "checked": "2026-12-30"
+     },
+     "checked": "2026-12-30"
+    },
+    {
+     "operator": "Famous Traveller Express",
+     "label": "ヤンゴンの切符売り場",
+     "phone": "09-788006611",
+     "tel": "+959788006611",
+     "source": {
+      "name": "Famous Traveller 公式 切符売り場一覧",
+      "url": "https://famous-v2.official-crystal.com/page/our_stations",
+      "checked": "2026-12-30"
+     },
+     "checked": "2026-12-30"
+    },
+    {
+     "operator": "Famous Traveller Express",
+     "label": "ヤンゴンの切符売り場",
+     "phone": "09-788006622",
+     "tel": "+959788006622",
+     "source": {
+      "name": "Famous Traveller 公式 切符売り場一覧",
+      "url": "https://famous-v2.official-crystal.com/page/our_stations",
+      "checked": "2026-12-30"
+     },
+     "checked": "2026-12-30"
+    },
+    {
+     "operator": "Famous Traveller Express",
+     "label": "ヤンゴンの切符売り場",
+     "phone": "09-788006633",
+     "tel": "+959788006633",
+     "source": {
+      "name": "Famous Traveller 公式 切符売り場一覧",
+      "url": "https://famous-v2.official-crystal.com/page/our_stations",
+      "checked": "2026-12-30"
+     },
+     "checked": "2026-12-30"
+    },
+    {
+     "operator": "Famous Traveller Express",
+     "label": "ヤンゴンの切符売り場",
+     "phone": "09-788006644",
+     "tel": "+959788006644",
+     "source": {
+      "name": "Famous Traveller 公式 切符売り場一覧",
+      "url": "https://famous-v2.official-crystal.com/page/our_stations",
+      "checked": "2026-12-30"
+     },
+     "checked": "2026-12-30"
+    },
+    {
+     "operator": "Famous Traveller Express",
+     "label": "マンダレーの切符売り場",
+     "phone": "09-788770011",
+     "tel": "+959788770011",
+     "source": {
+      "name": "Famous Traveller 公式 切符売り場一覧",
+      "url": "https://famous-v2.official-crystal.com/page/our_stations",
+      "checked": "2026-12-30"
+     },
+     "checked": "2026-12-30"
+    },
+    {
+     "operator": "Famous Traveller Express",
+     "label": "マンダレーの切符売り場",
+     "phone": "09-788770022",
+     "tel": "+959788770022",
+     "source": {
+      "name": "Famous Traveller 公式 切符売り場一覧",
+      "url": "https://famous-v2.official-crystal.com/page/our_stations",
+      "checked": "2026-12-30"
+     },
+     "checked": "2026-12-30"
+    },
+    {
+     "operator": "Famous Traveller Express",
+     "label": "マンダレーの切符売り場",
+     "phone": "09-788770033",
+     "tel": "+959788770033",
+     "source": {
+      "name": "Famous Traveller 公式 切符売り場一覧",
+      "url": "https://famous-v2.official-crystal.com/page/our_stations",
+      "checked": "2026-12-30"
+     },
+     "checked": "2026-12-30"
+    },
+    {
+     "operator": "Famous Traveller Express",
+     "label": "マンダレーの切符売り場",
+     "phone": "09-788770044",
+     "tel": "+959788770044",
+     "source": {
+      "name": "Famous Traveller 公式 切符売り場一覧",
+      "url": "https://famous-v2.official-crystal.com/page/our_stations",
+      "checked": "2026-12-30"
+     },
+     "checked": "2026-12-30"
+    },
+    {
+     "operator": "Famous Traveller Express",
+     "label": "マンダレーの切符売り場",
+     "phone": "09-788770055",
+     "tel": "+959788770055",
+     "source": {
+      "name": "Famous Traveller 公式 切符売り場一覧",
+      "url": "https://famous-v2.official-crystal.com/page/our_stations",
+      "checked": "2026-12-30"
+     },
+     "checked": "2026-12-30"
     }
    ]
   },
@@ -8480,6 +8875,15 @@
      },
      "date": "2026-05-11",
      "checked": "2026-12-29"
+    },
+    {
+     "text_ja": "注意：次の会社には外国人は乗れない便がある、と予約サイトに表示されていました（ハットリくん調べ、2026-12-30受け取り。各便の日付は不明）：Shwe Mandalar / Shwe Mandalay（MMBusTicket・Easybook）。予約サイトで確認してください。",
+     "source": {
+      "name": "ハットリくん調べ（MMBusTicket・Easybook、2026-12-30受け取り、各掲載日は不明）",
+      "url": null,
+      "checked": "2026-12-30"
+     },
+     "checked": "2026-12-30"
     }
    ],
    "operator_phones": [
@@ -8843,6 +9247,26 @@
      },
      "date": "2026-11-01",
      "checked": "2026-12-29"
+    },
+    {
+     "text_ja": "注意：Tun Ayar Expressのバガン→ヤンゴンは外国人は乗れない、という報告があります（2026-12-28、Facebook）。予約サイトで確認してください。",
+     "source": {
+      "name": "Facebook投稿（2026-12-28、ハットリくん調べ）",
+      "url": "https://www.facebook.com/groups/2060835870803532/permalink/4840545616165863/",
+      "checked": "2026-12-30",
+      "date": "2026-12-28"
+     },
+     "checked": "2026-12-30",
+     "date": "2026-12-28"
+    },
+    {
+     "text_ja": "注意：次の会社には外国人は乗れない便がある、と予約サイトに表示されていました（ハットリくん調べ、2026-12-30受け取り。各便の日付は不明）：Shwe Mandalar / Shwe Mandalay（MMBusTicket・Easybook）。予約サイトで確認してください。",
+     "source": {
+      "name": "ハットリくん調べ（MMBusTicket・Easybook、2026-12-30受け取り、各掲載日は不明）",
+      "url": null,
+      "checked": "2026-12-30"
+     },
+     "checked": "2026-12-30"
     }
    ],
    "operator_phones": [
@@ -8905,6 +9329,32 @@
       "url": "https://www.jjexpress.net/contact_us",
       "checked": "2026-12-29"
      }
+    },
+    {
+     "operator": "Famous Traveller Express",
+     "label": "バガンの切符売り場（この路線の運行とは別）",
+     "phone": "09-788997733",
+     "tel": "+959788997733",
+     "source": {
+      "name": "Famous Traveller 公式 切符売り場一覧",
+      "url": "https://famous-v2.official-crystal.com/page/our_stations",
+      "checked": "2026-12-30"
+     },
+     "checked": "2026-12-30",
+     "town_gate_only": true
+    },
+    {
+     "operator": "Famous Traveller Express",
+     "label": "バガンの切符売り場（この路線の運行とは別）",
+     "phone": "09-788997744",
+     "tel": "+959788997744",
+     "source": {
+      "name": "Famous Traveller 公式 切符売り場一覧",
+      "url": "https://famous-v2.official-crystal.com/page/our_stations",
+      "checked": "2026-12-30"
+     },
+     "checked": "2026-12-30",
+     "town_gate_only": true
     }
    ]
   },
@@ -9245,6 +9695,17 @@
      },
      "checked": "2026-12-29"
     }
+   ],
+   "tips": [
+    {
+     "text_ja": "注意：次の会社には外国人は乗れない便がある、と予約サイトに表示されていました（ハットリくん調べ、2026-12-30受け取り。各便の日付は不明）：JJ Express（Easybook）。予約サイトで確認してください。",
+     "source": {
+      "name": "ハットリくん調べ（MMBusTicket・Easybook、2026-12-30受け取り、各掲載日は不明）",
+      "url": null,
+      "checked": "2026-12-30"
+     },
+     "checked": "2026-12-30"
+    }
    ]
   },
   {
@@ -9528,6 +9989,17 @@
      },
      "checked": "2026-12-29"
     }
+   ],
+   "tips": [
+    {
+     "text_ja": "注意：次の会社には外国人は乗れない便がある、と予約サイトに表示されていました（ハットリくん調べ、2026-12-30受け取り。各便の日付は不明）：Shwe Mandalar / Shwe Mandalay（MMBusTicket・Easybook）。予約サイトで確認してください。",
+     "source": {
+      "name": "ハットリくん調べ（MMBusTicket・Easybook、2026-12-30受け取り、各掲載日は不明）",
+      "url": null,
+      "checked": "2026-12-30"
+     },
+     "checked": "2026-12-30"
+    }
    ]
   },
   {
@@ -9797,7 +10269,8 @@
      "notes": [
       "Bagan Thar、7:30発と11:00発、40,000〜45,000チャット（目安）。",
       "Facebook投稿（投稿日2026-09-09、ハットリくん調べ）1件の情報です。公開ページでは投稿の一部しか見られず、料金と時刻の詳細は裏付けが取れていないため、不明です。",
-      "料金・時間は目安です。確認日：2026-12-30。"
+      "料金・時間は目安です。確認日：2026-12-30。",
+      "2026年9月6日の別のFacebook投稿にも、Bagan Tharの7:30発45,000チャット、11:00発40,000チャットが載っています（目安、ハットリくん調べ）。公開部分を見ると、2026年9月9日の投稿と同じBagan Tharの告知に見えるため、独立した2つ目の出典とは数えず、不明のままです。"
      ],
      "caution": null,
      "sources": [
@@ -9806,6 +10279,12 @@
        "url": "https://www.facebook.com/groups/2460927883993092/permalink/28315597174766142/",
        "checked": "2026-12-30",
        "date": "2026-09-09"
+      },
+      {
+       "name": "Facebook投稿（投稿日2026-09-06、ハットリくん調べ）",
+       "url": "https://www.facebook.com/groups/236005362081413/permalink/1391240736557864/",
+       "checked": "2026-12-30",
+       "date": "2026-09-06"
       }
      ],
      "verification_evidence": [
@@ -9814,6 +10293,12 @@
        "url": "https://www.facebook.com/groups/2460927883993092/permalink/28315597174766142/",
        "checked": "2026-12-30",
        "date": "2026-09-09"
+      },
+      {
+       "name": "Facebook投稿（投稿日2026-09-06、ハットリくん調べ）",
+       "url": "https://www.facebook.com/groups/236005362081413/permalink/1391240736557864/",
+       "checked": "2026-12-30",
+       "date": "2026-09-06"
       }
      ],
      "status": "目安",
@@ -10678,6 +11163,15 @@
      },
      "date": "2026-02-11",
      "checked": "2026-12-29"
+    },
+    {
+     "text_ja": "注意：次の会社には外国人は乗れない便がある、と予約サイトに表示されていました（ハットリくん調べ、2026-12-30受け取り。各便の日付は不明）：GI Express（MMBusTicket）。予約サイトで確認してください。",
+     "source": {
+      "name": "ハットリくん調べ（MMBusTicket・Easybook、2026-12-30受け取り、各掲載日は不明）",
+      "url": null,
+      "checked": "2026-12-30"
+     },
+     "checked": "2026-12-30"
     }
    ]
   },
@@ -10890,6 +11384,15 @@
      },
      "date": "2026-02-11",
      "checked": "2026-12-29"
+    },
+    {
+     "text_ja": "注意：次の会社には外国人は乗れない便がある、と予約サイトに表示されていました（ハットリくん調べ、2026-12-30受け取り。各便の日付は不明）：GI Express（MMBusTicket）。予約サイトで確認してください。",
+     "source": {
+      "name": "ハットリくん調べ（MMBusTicket・Easybook、2026-12-30受け取り、各掲載日は不明）",
+      "url": null,
+      "checked": "2026-12-30"
+     },
+     "checked": "2026-12-30"
     }
    ]
   },
@@ -11095,6 +11598,78 @@
       "url": "https://famoustravellerinternational.com/contact",
       "checked": "2026-12-29"
      }
+    },
+    {
+     "operator": "Famous Traveller Express",
+     "label": "マンダレーの切符売り場",
+     "phone": "09-788770011",
+     "tel": "+959788770011",
+     "source": {
+      "name": "Famous Traveller 公式 切符売り場一覧",
+      "url": "https://famous-v2.official-crystal.com/page/our_stations",
+      "checked": "2026-12-30"
+     },
+     "checked": "2026-12-30"
+    },
+    {
+     "operator": "Famous Traveller Express",
+     "label": "マンダレーの切符売り場",
+     "phone": "09-788770022",
+     "tel": "+959788770022",
+     "source": {
+      "name": "Famous Traveller 公式 切符売り場一覧",
+      "url": "https://famous-v2.official-crystal.com/page/our_stations",
+      "checked": "2026-12-30"
+     },
+     "checked": "2026-12-30"
+    },
+    {
+     "operator": "Famous Traveller Express",
+     "label": "マンダレーの切符売り場",
+     "phone": "09-788770033",
+     "tel": "+959788770033",
+     "source": {
+      "name": "Famous Traveller 公式 切符売り場一覧",
+      "url": "https://famous-v2.official-crystal.com/page/our_stations",
+      "checked": "2026-12-30"
+     },
+     "checked": "2026-12-30"
+    },
+    {
+     "operator": "Famous Traveller Express",
+     "label": "マンダレーの切符売り場",
+     "phone": "09-788770044",
+     "tel": "+959788770044",
+     "source": {
+      "name": "Famous Traveller 公式 切符売り場一覧",
+      "url": "https://famous-v2.official-crystal.com/page/our_stations",
+      "checked": "2026-12-30"
+     },
+     "checked": "2026-12-30"
+    },
+    {
+     "operator": "Famous Traveller Express",
+     "label": "マンダレーの切符売り場",
+     "phone": "09-788770055",
+     "tel": "+959788770055",
+     "source": {
+      "name": "Famous Traveller 公式 切符売り場一覧",
+      "url": "https://famous-v2.official-crystal.com/page/our_stations",
+      "checked": "2026-12-30"
+     },
+     "checked": "2026-12-30"
+    },
+    {
+     "operator": "Famous Traveller Express",
+     "label": "モンユワの切符売り場",
+     "phone": "09-788008822",
+     "tel": "+959788008822",
+     "source": {
+      "name": "Famous Traveller 公式 切符売り場一覧",
+      "url": "https://famous-v2.official-crystal.com/page/our_stations",
+      "checked": "2026-12-30"
+     },
+     "checked": "2026-12-30"
     }
    ]
   },
@@ -14048,6 +14623,15 @@
      },
      "date": "2026-05-11",
      "checked": "2026-12-29"
+    },
+    {
+     "text_ja": "注意：次の会社には外国人は乗れない便がある、と予約サイトに表示されていました（ハットリくん調べ、2026-12-30受け取り。各便の日付は不明）：Shwe Kyun Thit（MMBusTicket）。予約サイトで確認してください。",
+     "source": {
+      "name": "ハットリくん調べ（MMBusTicket・Easybook、2026-12-30受け取り、各掲載日は不明）",
+      "url": null,
+      "checked": "2026-12-30"
+     },
+     "checked": "2026-12-30"
     }
    ]
   },
@@ -14650,11 +15234,74 @@
       }
      ],
      "stops": []
+    },
+    {
+     "title": "船（運休あり・要確認）",
+     "steps": [
+      {
+       "from": "ダウェイ",
+       "to": "コータウン",
+       "mode": "船",
+       "fare": null,
+       "time": null,
+       "depart": null
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [
+      "運休あり・要確認：ダウェイ⇄コータウンの船は、切符販売所AKの投稿によると、2026年11月3日に再開、11月10日に運休、11月16日に再開しました（不明・未確認）。",
+      "この投稿の日付は2026年11月1日と報告されていますが、11月10日と16日の話も含まれているため、投稿日は要確認です。",
+      "料金・時間は目安です。行く前に現地で確認してください。確認日：2026-12-30。",
+      "ダウェイ→コータウンについての情報です。反対向きの時刻や料金は現地で確認してください。"
+     ],
+     "caution": "運休あり・要確認：ダウェイ⇄コータウンの船は、切符販売所AKの投稿によると、2026年11月3日に再開、11月10日に運休、11月16日に再開しました（不明・未確認）。",
+     "sources": [
+      {
+       "name": "切符販売所AKの投稿（2026-11-01という日付の報告、ハットリくん調べ、URLなし）",
+       "url": null,
+       "checked": "2026-12-30",
+       "date": "2026-11-01"
+      }
+     ],
+     "verification_evidence": [
+      {
+       "name": "切符販売所AKの投稿（2026-11-01という日付の報告、ハットリくん調べ、URLなし）",
+       "url": null,
+       "checked": "2026-12-30",
+       "date": "2026-11-01"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-30",
+     "verification_status": "不明",
+     "flag": "new",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [],
+      "source": []
+     },
+     "stops": [],
+     "boarding_stops": []
     }
    ],
    "flag": "new",
    "region": "タニンダーリ地域",
    "tips": [
+    {
+     "text_ja": "運休あり・要確認：ダウェイ⇄コータウンの船は、切符販売所AKの投稿によると、2026年11月3日に再開、11月10日に運休、11月16日に再開しました（不明・未確認）。",
+     "source": {
+      "name": "切符販売所AKの投稿（2026-11-01という日付の報告、ハットリくん調べ、URLなし）",
+      "url": null,
+      "checked": "2026-12-30",
+      "date": "2026-11-01"
+     },
+     "checked": "2026-12-30",
+     "date": "2026-11-01"
+    },
     {
      "text_ja": "注意：ダウェイ→コータウンは、船が動いている一方で道路封鎖もある、という報告があります（ハットリくん調べ・未確認、船の料金と時刻は不明）。2025年12月27日のDawei Watchは、ミェイク〜コータウンなど南部の道路の封鎖を報じています。行く前に現地で確認してください。",
      "source": {
@@ -15188,15 +15835,62 @@
       }
      ],
      "stops": []
+    },
+    {
+     "title": "Yoe Yoe Layの直通便（不明）",
+     "steps": [
+      {
+       "from": "タトン",
+       "to": "パアン",
+       "mode": "バス（Yoe Yoe Lay）",
+       "fare": null,
+       "time": null,
+       "depart": null
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [
+      "2026年11月2日、Ko LinnのページにYoe Yoe Layの直通便の告知が載りました。チャイティーヨー、タトン、モーラミャイン、パアンなどを通る毎日の路線です。時刻と料金は書かれていません。以前のFacebook報告は日付がないため不明です。",
+      "料金・時間は目安です。行く前に現地で確認してください。確認日：2026-12-30。",
+      "タトン→パアンについての情報です。反対向きの時刻や料金は現地で確認してください。"
+     ],
+     "caution": "Yoe Yoe Layには外国人が乗れない便があります（MMBusTicket、2026年12月15日の便、ハットリくん調べ）。予約サイトで確認してください。",
+     "sources": [
+      {
+       "name": "Findglocal Ko Linn（Yoe Yoe Layの告知、2026-11-02）",
+       "url": "https://www.findglocal.com/MM/Yangon/164992800021885/Ko-Linn-%E1%80%A1%E1%80%B1%E1%80%AC%E1%80%84%E1%80%BA%E1%80%99%E1%80%82%E1%80%BA%E1%80%9C%E1%80%AC%E1%80%A1%E1%80%9D%E1%80%B8%E1%80%95%E1%80%BC%E1%80%B8%E1%80%80%E1%80%AC%E1%80%B8%E1%80%80%E1%80%BC%E1%80%AE%E1%80%B8%E1%80%9D%E1%80%84%E1%80%BA%E1%80%B8",
+       "checked": "2026-12-30",
+       "date": "2026-11-02"
+      }
+     ],
+     "verification_evidence": [
+      {
+       "name": "Findglocal Ko Linn（Yoe Yoe Layの告知、2026-11-02）",
+       "url": "https://www.findglocal.com/MM/Yangon/164992800021885/Ko-Linn-%E1%80%A1%E1%80%B1%E1%80%AC%E1%80%84%E1%80%BA%E1%80%99%E1%80%82%E1%80%BA%E1%80%9C%E1%80%AC%E1%80%A1%E1%80%9D%E1%80%B8%E1%80%95%E1%80%BC%E1%80%B8%E1%80%80%E1%80%AC%E1%80%B8%E1%80%80%E1%80%BC%E1%80%AE%E1%80%B8%E1%80%9D%E1%80%84%E1%80%BA%E1%80%B8",
+       "checked": "2026-12-30",
+       "date": "2026-11-02"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-30",
+     "verification_status": "不明",
+     "flag": "new",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [],
+      "source": []
+     },
+     "stops": [],
+     "boarding_stops": []
     }
    ],
    "flag": "new",
    "region": "カイン（カレン）州",
    "tips": [
-    {
-     "text_ja": "2025年以降の情報が見つからない（ただし、ハットリくんのFacebook調査の報告はあります。未確認です）",
-     "checked": "2026-12-30"
-    },
     {
      "text_ja": "タトン→パアンは運行している、というFacebook投稿の報告があります（ハットリくん調べ・不明・未確認）。料金と時刻は不明です。行く前に現地で確認してください。",
      "source": {
@@ -15631,6 +16325,69 @@
       }
      ],
      "stops": []
+    },
+    {
+     "title": "Yoe Yoe Lay（不明）",
+     "steps": [
+      {
+       "from": "チャイティーヨー（ゴールデンロック）",
+       "to": "モーラミャイン",
+       "mode": "バス（Yoe Yoe Lay）",
+       "fare": null,
+       "time": null,
+       "depart": null
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [
+      "2026年10月30日と11月30日のFacebook投稿に、Yoe Yoe Layのヤンゴン〜チャイティーヨー〜モーラミャイン方面の便が載っています（ハットリくん調べ）。10月30日の報告では、ヤンゴンを08:00〜08:30に出発し、30,000〜35,000チャット（目安）。チャイティーヨーからの時刻と料金は不明です。どちらもYoe Yoe Layの告知に当たるため、独立した2つの出典とは数えず不明です。",
+      "料金・時間は目安です。行く前に現地で確認してください。確認日：2026-12-30。",
+      "チャイティーヨー（ゴールデンロック）→モーラミャインについての情報です。反対向きの時刻や料金は現地で確認してください。"
+     ],
+     "caution": "Yoe Yoe Layには外国人が乗れない便があります（MMBusTicket、2026年12月15日の便、ハットリくん調べ）。予約サイトで確認してください。",
+     "sources": [
+      {
+       "name": "Facebook投稿（投稿日2026-10-30、ハットリくん調べ）",
+       "url": "https://www.facebook.com/groups/371359454659845/permalink/1687363276392783/",
+       "checked": "2026-12-30",
+       "date": "2026-10-30"
+      },
+      {
+       "name": "Facebook投稿（Yoe Yoe Lay、投稿日2026-11-30、ハットリくん調べ・未確認）",
+       "url": "https://www.facebook.com/groups/23923530727232511/permalink/29882280458024145/",
+       "checked": "2026-12-30",
+       "date": "2026-11-30"
+      }
+     ],
+     "verification_evidence": [
+      {
+       "name": "Facebook投稿（投稿日2026-10-30、ハットリくん調べ）",
+       "url": "https://www.facebook.com/groups/371359454659845/permalink/1687363276392783/",
+       "checked": "2026-12-30",
+       "date": "2026-10-30"
+      },
+      {
+       "name": "Facebook投稿（Yoe Yoe Lay、投稿日2026-11-30、ハットリくん調べ・未確認）",
+       "url": "https://www.facebook.com/groups/23923530727232511/permalink/29882280458024145/",
+       "checked": "2026-12-30",
+       "date": "2026-11-30"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-30",
+     "verification_status": "不明",
+     "flag": "new",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [],
+      "source": []
+     },
+     "stops": [],
+     "boarding_stops": []
     }
    ],
    "flag": "new",
@@ -16233,7 +16990,17 @@
    ],
    "flag": "correction",
    "region": "マンダレー地域",
-   "tips": []
+   "tips": [
+    {
+     "text_ja": "注意：次の会社には外国人は乗れない便がある、と予約サイトに表示されていました（ハットリくん調べ、2026-12-30受け取り。各便の日付は不明）：JJ Express（Easybook）。予約サイトで確認してください。",
+     "source": {
+      "name": "ハットリくん調べ（MMBusTicket・Easybook、2026-12-30受け取り、各掲載日は不明）",
+      "url": null,
+      "checked": "2026-12-30"
+     },
+     "checked": "2026-12-30"
+    }
+   ]
   },
   {
    "from": "taunggyi",
@@ -17224,6 +17991,17 @@
       "checked": "2026-12-30"
      },
      "checked": "2026-12-30"
+    },
+    {
+     "text_ja": "2025年6月12日のFacebook投稿は、マンダレー→バモーの車が1人250,000チャット（目安）という内容で、カタからの便の情報はありません（ハットリくん調べ）。カタ→バモーの確認には使っていません。",
+     "source": {
+      "name": "Facebook投稿（2025-06-12、マンダレー→バモー、ハットリくん調べ、URLなし）",
+      "url": null,
+      "checked": "2026-12-30",
+      "date": "2025-06-12"
+     },
+     "checked": "2026-12-30",
+     "date": "2025-06-12"
     }
    ]
   },
@@ -17737,6 +18515,15 @@
      },
      "date": "2026-12-23",
      "checked": "2026-12-29"
+    },
+    {
+     "text_ja": "注意：次の会社には外国人は乗れない便がある、と予約サイトに表示されていました（ハットリくん調べ、2026-12-30受け取り。各便の日付は不明）：GI Express（MMBusTicket）。予約サイトで確認してください。",
+     "source": {
+      "name": "ハットリくん調べ（MMBusTicket・Easybook、2026-12-30受け取り、各掲載日は不明）",
+      "url": null,
+      "checked": "2026-12-30"
+     },
+     "checked": "2026-12-30"
     }
    ]
   },
@@ -20180,7 +20967,18 @@
     }
    ],
    "flag": "new",
-   "region": "チン州"
+   "region": "チン州",
+   "tips": [
+    {
+     "text_ja": "注意：次の会社には外国人は乗れない便がある、と予約サイトに表示されていました（ハットリくん調べ、2026-12-30受け取り。各便の日付は不明）：High Class（MMBusTicket）。予約サイトで確認してください。",
+     "source": {
+      "name": "ハットリくん調べ（MMBusTicket・Easybook、2026-12-30受け取り、各掲載日は不明）",
+      "url": null,
+      "checked": "2026-12-30"
+     },
+     "checked": "2026-12-30"
+    }
+   ]
   },
   {
    "from": "mandalay",
@@ -20975,6 +21773,57 @@
      "stops": [
       "stop_dagon_ayar"
      ]
+    },
+    {
+     "title": "長距離バス（2026年11月の報道）",
+     "steps": [
+      {
+       "from": "ヤンゴン",
+       "to": "ニャウンドン",
+       "mode": "長距離バス",
+       "fare": null,
+       "time": null,
+       "depart": null
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [
+      "DVB（2026年11月21日）は、ヤンゴンのダゴン・エーヤーとラインタヤーの長距離バスターミナルから、ニャウンドンなどへ車が出ており、運賃が値上がりしていると報じています。ヤンゴン〜エーヤワディ地域では、1人10,000〜15,000チャット程度から、11月第2週に17,000〜30,000チャット程度になりました（目安）。ニャウンドンだけの料金は書かれていません。",
+      "料金・時間は目安です。行く前に現地で確認してください。確認日：2026-12-30。",
+      "ヤンゴン→ニャウンドンについての情報です。反対向きの時刻や料金は現地で確認してください。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "DVB（ビルマ語、2026-11-21）",
+       "url": "https://burmese.dvb.no/post/886858",
+       "checked": "2026-12-30",
+       "date": "2026-11-21"
+      }
+     ],
+     "verification_evidence": [
+      {
+       "name": "DVB（ビルマ語、2026-11-21）",
+       "url": "https://burmese.dvb.no/post/886858",
+       "checked": "2026-12-30",
+       "date": "2026-11-21"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-30",
+     "verification_status": "不明",
+     "flag": "new",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [],
+      "source": []
+     },
+     "stops": [],
+     "boarding_stops": []
     }
    ],
    "tips": [
@@ -20986,10 +21835,6 @@
      },
      "date": "2017-10-02",
      "checked": "2026-12-29"
-    },
-    {
-     "text_ja": "2025年以降の情報が見つからない（ただし、ハットリくんのFacebook調査の報告はあります。未確認です）",
-     "checked": "2026-12-30"
     },
     {
      "text_ja": "ヤンゴン→ニャウンドンは運行している、というFacebook投稿の報告があります（ハットリくん調べ・不明・未確認）。料金と時刻は不明です。行く前に現地で確認してください。",
@@ -21533,6 +22378,57 @@
      "stops": [
       "stop_taungoo_bus_kiosks"
      ]
+    },
+    {
+     "title": "車（旧道・不明）",
+     "steps": [
+      {
+       "from": "タウンングー",
+       "to": "メイクテーラ",
+       "mode": "車（旧道）",
+       "fare": null,
+       "time": null,
+       "depart": "タウンングー 14:30〜15:00ごろ発"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": "タウンングー 14:30〜15:00ごろ発",
+     "notes": [
+      "2026年8月3日のFacebook投稿：メイクテーラとタウンングーを旧道で結ぶ車。メイクテーラ発6:00、タウンングーからの帰りは14:30〜15:00ごろ（目安、ハットリくん調べ）。投稿の公開部分は2026年8月4日の車についての案内です。料金は不明です。",
+      "料金・時間は目安です。行く前に現地で確認してください。確認日：2026-12-30。",
+      "タウンングー→メイクテーラについての情報です。反対向きの時刻や料金は現地で確認してください。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "Facebook投稿（投稿日2026-08-03、ハットリくん調べ）",
+       "url": "https://www.facebook.com/groups/909558917398102/permalink/1590809739273013/",
+       "checked": "2026-12-30",
+       "date": "2026-08-03"
+      }
+     ],
+     "verification_evidence": [
+      {
+       "name": "Facebook投稿（投稿日2026-08-03、ハットリくん調べ）",
+       "url": "https://www.facebook.com/groups/909558917398102/permalink/1590809739273013/",
+       "checked": "2026-12-30",
+       "date": "2026-08-03"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-30",
+     "verification_status": "不明",
+     "flag": "new",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [],
+      "source": []
+     },
+     "stops": [],
+     "boarding_stops": []
     }
    ],
    "tips": [
@@ -21544,10 +22440,6 @@
      },
      "date": "日付なし",
      "checked": "2026-12-29"
-    },
-    {
-     "text_ja": "2025年以降の情報が見つからない（ただし、ハットリくんのFacebook調査の報告はあります。未確認です）",
-     "checked": "2026-12-30"
     },
     {
      "text_ja": "タウンングー→メイクテーラは運行している、というFacebook投稿の報告があります（ハットリくん調べ・不明・未確認）。料金と時刻は不明です。行く前に現地で確認してください。",
@@ -23814,7 +24706,43 @@
      ]
     }
    ],
-   "tips": []
+   "tips": [
+    {
+     "text_ja": "注意：次の会社には外国人は乗れない便がある、と予約サイトに表示されていました（ハットリくん調べ、2026-12-30受け取り。各便の日付は不明）：Shwe Mandalar / Shwe Mandalay（MMBusTicket・Easybook）。予約サイトで確認してください。",
+     "source": {
+      "name": "ハットリくん調べ（MMBusTicket・Easybook、2026-12-30受け取り、各掲載日は不明）",
+      "url": null,
+      "checked": "2026-12-30"
+     },
+     "checked": "2026-12-30"
+    }
+   ],
+   "operator_phones": [
+    {
+     "operator": "Shwe Mandalar Express",
+     "label": "マンダレーの切符売り場",
+     "phone": "09-2028322",
+     "tel": "+9592028322",
+     "source": {
+      "name": "Shwe Mandalar Express 公式ページ",
+      "url": "https://shwemandalarexpress.com/",
+      "checked": "2026-12-30"
+     },
+     "checked": "2026-12-30"
+    },
+    {
+     "operator": "Shwe Mandalar Express",
+     "label": "マンダレーの切符売り場",
+     "phone": "09-91006424",
+     "tel": "+95991006424",
+     "source": {
+      "name": "Shwe Mandalar Express 公式ページ",
+      "url": "https://shwemandalarexpress.com/",
+      "checked": "2026-12-30"
+     },
+     "checked": "2026-12-30"
+    }
+   ]
   },
   {
    "from": "mandalay",
@@ -23912,7 +24840,43 @@
      ]
     }
    ],
-   "tips": []
+   "tips": [
+    {
+     "text_ja": "注意：次の会社には外国人は乗れない便がある、と予約サイトに表示されていました（ハットリくん調べ、2026-12-30受け取り。各便の日付は不明）：Shwe Mandalar / Shwe Mandalay（MMBusTicket・Easybook）。予約サイトで確認してください。",
+     "source": {
+      "name": "ハットリくん調べ（MMBusTicket・Easybook、2026-12-30受け取り、各掲載日は不明）",
+      "url": null,
+      "checked": "2026-12-30"
+     },
+     "checked": "2026-12-30"
+    }
+   ],
+   "operator_phones": [
+    {
+     "operator": "Shwe Mandalar Express",
+     "label": "マンダレーの切符売り場",
+     "phone": "09-2028322",
+     "tel": "+9592028322",
+     "source": {
+      "name": "Shwe Mandalar Express 公式ページ",
+      "url": "https://shwemandalarexpress.com/",
+      "checked": "2026-12-30"
+     },
+     "checked": "2026-12-30"
+    },
+    {
+     "operator": "Shwe Mandalar Express",
+     "label": "マンダレーの切符売り場",
+     "phone": "09-91006424",
+     "tel": "+95991006424",
+     "source": {
+      "name": "Shwe Mandalar Express 公式ページ",
+      "url": "https://shwemandalarexpress.com/",
+      "checked": "2026-12-30"
+     },
+     "checked": "2026-12-30"
+    }
+   ]
   },
   {
    "from": "mandalay",
@@ -24010,7 +24974,43 @@
      ]
     }
    ],
-   "tips": []
+   "tips": [
+    {
+     "text_ja": "注意：次の会社には外国人は乗れない便がある、と予約サイトに表示されていました（ハットリくん調べ、2026-12-30受け取り。各便の日付は不明）：Shwe Mandalar / Shwe Mandalay（MMBusTicket・Easybook）。予約サイトで確認してください。",
+     "source": {
+      "name": "ハットリくん調べ（MMBusTicket・Easybook、2026-12-30受け取り、各掲載日は不明）",
+      "url": null,
+      "checked": "2026-12-30"
+     },
+     "checked": "2026-12-30"
+    }
+   ],
+   "operator_phones": [
+    {
+     "operator": "Shwe Mandalar Express",
+     "label": "マンダレーの切符売り場",
+     "phone": "09-2028322",
+     "tel": "+9592028322",
+     "source": {
+      "name": "Shwe Mandalar Express 公式ページ",
+      "url": "https://shwemandalarexpress.com/",
+      "checked": "2026-12-30"
+     },
+     "checked": "2026-12-30"
+    },
+    {
+     "operator": "Shwe Mandalar Express",
+     "label": "マンダレーの切符売り場",
+     "phone": "09-91006424",
+     "tel": "+95991006424",
+     "source": {
+      "name": "Shwe Mandalar Express 公式ページ",
+      "url": "https://shwemandalarexpress.com/",
+      "checked": "2026-12-30"
+     },
+     "checked": "2026-12-30"
+    }
+   ]
   },
   {
    "from": "mandalay",
@@ -24108,7 +25108,43 @@
      ]
     }
    ],
-   "tips": []
+   "tips": [
+    {
+     "text_ja": "注意：次の会社には外国人は乗れない便がある、と予約サイトに表示されていました（ハットリくん調べ、2026-12-30受け取り。各便の日付は不明）：Shwe Mandalar / Shwe Mandalay（MMBusTicket・Easybook）。予約サイトで確認してください。",
+     "source": {
+      "name": "ハットリくん調べ（MMBusTicket・Easybook、2026-12-30受け取り、各掲載日は不明）",
+      "url": null,
+      "checked": "2026-12-30"
+     },
+     "checked": "2026-12-30"
+    }
+   ],
+   "operator_phones": [
+    {
+     "operator": "Shwe Mandalar Express",
+     "label": "マンダレーの切符売り場",
+     "phone": "09-2028322",
+     "tel": "+9592028322",
+     "source": {
+      "name": "Shwe Mandalar Express 公式ページ",
+      "url": "https://shwemandalarexpress.com/",
+      "checked": "2026-12-30"
+     },
+     "checked": "2026-12-30"
+    },
+    {
+     "operator": "Shwe Mandalar Express",
+     "label": "マンダレーの切符売り場",
+     "phone": "09-91006424",
+     "tel": "+95991006424",
+     "source": {
+      "name": "Shwe Mandalar Express 公式ページ",
+      "url": "https://shwemandalarexpress.com/",
+      "checked": "2026-12-30"
+     },
+     "checked": "2026-12-30"
+    }
+   ]
   },
   {
    "from": "mandalay",
@@ -24206,7 +25242,43 @@
      ]
     }
    ],
-   "tips": []
+   "tips": [
+    {
+     "text_ja": "注意：次の会社には外国人は乗れない便がある、と予約サイトに表示されていました（ハットリくん調べ、2026-12-30受け取り。各便の日付は不明）：Shwe Mandalar / Shwe Mandalay（MMBusTicket・Easybook）。予約サイトで確認してください。",
+     "source": {
+      "name": "ハットリくん調べ（MMBusTicket・Easybook、2026-12-30受け取り、各掲載日は不明）",
+      "url": null,
+      "checked": "2026-12-30"
+     },
+     "checked": "2026-12-30"
+    }
+   ],
+   "operator_phones": [
+    {
+     "operator": "Shwe Mandalar Express",
+     "label": "マンダレーの切符売り場",
+     "phone": "09-2028322",
+     "tel": "+9592028322",
+     "source": {
+      "name": "Shwe Mandalar Express 公式ページ",
+      "url": "https://shwemandalarexpress.com/",
+      "checked": "2026-12-30"
+     },
+     "checked": "2026-12-30"
+    },
+    {
+     "operator": "Shwe Mandalar Express",
+     "label": "マンダレーの切符売り場",
+     "phone": "09-91006424",
+     "tel": "+95991006424",
+     "source": {
+      "name": "Shwe Mandalar Express 公式ページ",
+      "url": "https://shwemandalarexpress.com/",
+      "checked": "2026-12-30"
+     },
+     "checked": "2026-12-30"
+    }
+   ]
   },
   {
    "from": "yangon",
@@ -24430,13 +25502,59 @@
      ],
      "flag": "new",
      "stops": []
+    },
+    {
+     "title": "長距離バス（2026年11月の報道）",
+     "steps": [
+      {
+       "from": "ヤンゴン",
+       "to": "モーラミャインジュン",
+       "mode": "長距離バス",
+       "fare": "17,000チャット（目安）",
+       "time": null,
+       "depart": null
+      }
+     ],
+     "fare": "17,000チャット（目安）",
+     "time": null,
+     "departure": null,
+     "notes": [
+      "DVB（2026年11月21日）によると、モーラミャインジュン〜ヤンゴンの長距離車は1席10,000チャットから17,000チャット（目安）に値上がりしました。ヤンゴンのダゴン・エーヤーとラインタヤーのターミナルから出る車があります。",
+      "料金・時間は目安です。行く前に現地で確認してください。確認日：2026-12-30。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "DVB（ビルマ語、2026-11-21）",
+       "url": "https://burmese.dvb.no/post/886858",
+       "checked": "2026-12-30",
+       "date": "2026-11-21"
+      }
+     ],
+     "verification_evidence": [
+      {
+       "name": "DVB（ビルマ語、2026-11-21）",
+       "url": "https://burmese.dvb.no/post/886858",
+       "checked": "2026-12-30",
+       "date": "2026-11-21"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-30",
+     "verification_status": "不明",
+     "flag": "new",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [],
+      "source": []
+     },
+     "stops": [],
+     "boarding_stops": []
     }
    ],
    "tips": [
-    {
-     "text_ja": "2025年以降の情報が見つからない（ただし、ハットリくんのFacebook調査の報告はあります。未確認です）",
-     "checked": "2026-12-30"
-    },
     {
      "text_ja": "ヤンゴン→モーラミャインジュンは運行している、というFacebook投稿の報告があります（ハットリくん調べ・不明・未確認）。料金と時刻は不明です。行く前に現地で確認してください。",
      "source": {
@@ -26148,7 +27266,18 @@
      ]
     }
    ],
-   "tips": []
+   "tips": [
+    {
+     "text_ja": "注意：次の会社には外国人は乗れない便がある、と予約サイトに表示されていました（ハットリくん調べ、2026-12-30受け取り。各便の日付は不明）：Shwe Mandalar / Shwe Mandalay（MMBusTicket・Easybook）。予約サイトで確認してください。",
+     "source": {
+      "name": "ハットリくん調べ（MMBusTicket・Easybook、2026-12-30受け取り、各掲載日は不明）",
+      "url": null,
+      "checked": "2026-12-30"
+     },
+     "checked": "2026-12-30"
+    }
+   ],
+   "operator_phones": []
   },
   {
    "from": "mandalay",
@@ -26572,7 +27701,18 @@
      ]
     }
    ],
-   "tips": []
+   "tips": [
+    {
+     "text_ja": "注意：次の会社には外国人は乗れない便がある、と予約サイトに表示されていました（ハットリくん調べ、2026-12-30受け取り。各便の日付は不明）：Shwe Mandalar / Shwe Mandalay（MMBusTicket・Easybook）。予約サイトで確認してください。",
+     "source": {
+      "name": "ハットリくん調べ（MMBusTicket・Easybook、2026-12-30受け取り、各掲載日は不明）",
+      "url": null,
+      "checked": "2026-12-30"
+     },
+     "checked": "2026-12-30"
+    }
+   ],
+   "operator_phones": []
   },
   {
    "from": "yangon",
@@ -26760,7 +27900,18 @@
      ]
     }
    ],
-   "tips": []
+   "tips": [
+    {
+     "text_ja": "注意：次の会社には外国人は乗れない便がある、と予約サイトに表示されていました（ハットリくん調べ、2026-12-30受け取り。各便の日付は不明）：Shwe Mandalar / Shwe Mandalay（MMBusTicket・Easybook）。予約サイトで確認してください。",
+     "source": {
+      "name": "ハットリくん調べ（MMBusTicket・Easybook、2026-12-30受け取り、各掲載日は不明）",
+      "url": null,
+      "checked": "2026-12-30"
+     },
+     "checked": "2026-12-30"
+    }
+   ],
+   "operator_phones": []
   },
   {
    "from": "yangon",
@@ -27081,7 +28232,18 @@
      ]
     }
    ],
-   "tips": []
+   "tips": [
+    {
+     "text_ja": "注意：次の会社には外国人は乗れない便がある、と予約サイトに表示されていました（ハットリくん調べ、2026-12-30受け取り。各便の日付は不明）：Shwe Mandalar / Shwe Mandalay（MMBusTicket・Easybook）。予約サイトで確認してください。",
+     "source": {
+      "name": "ハットリくん調べ（MMBusTicket・Easybook、2026-12-30受け取り、各掲載日は不明）",
+      "url": null,
+      "checked": "2026-12-30"
+     },
+     "checked": "2026-12-30"
+    }
+   ],
+   "operator_phones": []
   },
   {
    "from": "yangon",
@@ -27262,7 +28424,17 @@
      "forward_only": true
     }
    ],
-   "tips": [],
+   "tips": [
+    {
+     "text_ja": "注意：次の会社には外国人は乗れない便がある、と予約サイトに表示されていました（ハットリくん調べ、2026-12-30受け取り。各便の日付は不明）：Shwe Mandalar / Shwe Mandalay（MMBusTicket・Easybook）。予約サイトで確認してください。",
+     "source": {
+      "name": "ハットリくん調べ（MMBusTicket・Easybook、2026-12-30受け取り、各掲載日は不明）",
+      "url": null,
+      "checked": "2026-12-30"
+     },
+     "checked": "2026-12-30"
+    }
+   ],
    "operator_phones": [
     {
      "operator": "Shwe Mandalar Express",
@@ -27289,6 +28461,45 @@
       "date": "2026-12-29"
      },
      "checked": "2026-12-29"
+    },
+    {
+     "operator": "Famous Traveller Express",
+     "label": "パコックの切符売り場（この路線の運行とは別）",
+     "phone": "09-788778822",
+     "tel": "+959788778822",
+     "source": {
+      "name": "Famous Traveller 公式 切符売り場一覧",
+      "url": "https://famous-v2.official-crystal.com/page/our_stations",
+      "checked": "2026-12-30"
+     },
+     "checked": "2026-12-30",
+     "town_gate_only": true
+    },
+    {
+     "operator": "Famous Traveller Express",
+     "label": "パコックの切符売り場（この路線の運行とは別）",
+     "phone": "09-788778833",
+     "tel": "+959788778833",
+     "source": {
+      "name": "Famous Traveller 公式 切符売り場一覧",
+      "url": "https://famous-v2.official-crystal.com/page/our_stations",
+      "checked": "2026-12-30"
+     },
+     "checked": "2026-12-30",
+     "town_gate_only": true
+    },
+    {
+     "operator": "Famous Traveller Express",
+     "label": "パコックの切符売り場（この路線の運行とは別）",
+     "phone": "09-788778844",
+     "tel": "+959788778844",
+     "source": {
+      "name": "Famous Traveller 公式 切符売り場一覧",
+      "url": "https://famous-v2.official-crystal.com/page/our_stations",
+      "checked": "2026-12-30"
+     },
+     "checked": "2026-12-30",
+     "town_gate_only": true
     }
    ]
   },
@@ -27481,6 +28692,15 @@
      },
      "date": "2026-10-30",
      "checked": "2026-12-29"
+    },
+    {
+     "text_ja": "注意：次の会社には外国人は乗れない便がある、と予約サイトに表示されていました（ハットリくん調べ、2026-12-30受け取り。各便の日付は不明）：Shwe Mandalar / Shwe Mandalay（MMBusTicket・Easybook）。予約サイトで確認してください。",
+     "source": {
+      "name": "ハットリくん調べ（MMBusTicket・Easybook、2026-12-30受け取り、各掲載日は不明）",
+      "url": null,
+      "checked": "2026-12-30"
+     },
+     "checked": "2026-12-30"
     }
    ],
    "operator_phones": [
@@ -27509,6 +28729,30 @@
       "date": "2026-12-29"
      },
      "checked": "2026-12-29"
+    },
+    {
+     "operator": "Shwe Mandalar Express",
+     "label": "モンユワの切符売り場",
+     "phone": "071-28227",
+     "tel": "+957128227",
+     "source": {
+      "name": "Shwe Mandalar Express 公式ページ",
+      "url": "https://shwemandalarexpress.com/",
+      "checked": "2026-12-30"
+     },
+     "checked": "2026-12-30"
+    },
+    {
+     "operator": "Shwe Mandalar Express",
+     "label": "モンユワの切符売り場",
+     "phone": "09-2220069",
+     "tel": "+9592220069",
+     "source": {
+      "name": "Shwe Mandalar Express 公式ページ",
+      "url": "https://shwemandalarexpress.com/",
+      "checked": "2026-12-30"
+     },
+     "checked": "2026-12-30"
     }
    ]
   },
@@ -27938,7 +29182,17 @@
      "forward_only": true
     }
    ],
-   "tips": []
+   "tips": [
+    {
+     "text_ja": "注意：次の会社には外国人は乗れない便がある、と予約サイトに表示されていました（ハットリくん調べ、2026-12-30受け取り。各便の日付は不明）：High Class（MMBusTicket）。予約サイトで確認してください。",
+     "source": {
+      "name": "ハットリくん調べ（MMBusTicket・Easybook、2026-12-30受け取り、各掲載日は不明）",
+      "url": null,
+      "checked": "2026-12-30"
+     },
+     "checked": "2026-12-30"
+    }
+   ]
   },
   {
    "from": "mandalay",
@@ -28252,25 +29506,36 @@
        "to": "タダウー",
        "mode": "列車",
        "fare": "1,500チャット（目安）",
-       "time": "記載なし",
-       "depart": "マンダレー（夕方の列車は要確認）"
+       "time": "約1時間30分",
+       "depart": "マンダレー 夕方17:30発（目安）"
       }
      ],
      "fare": "1,500チャット（目安）",
-     "time": "記載なし",
-     "departure": "マンダレー（夕方の列車は要確認）",
+     "time": "約1時間30分",
+     "departure": "マンダレー 夕方17:30発（目安）",
      "notes": [
       "列車、1,500チャット（目安）。2026年7月に運行が始まったという報告です。",
       "ハットリくんが2026-12-30に知らせたFacebook投稿の情報です。元の投稿のアドレスと投稿日は未確認なので、不明です。",
       "料金・時間は目安です。確認日：2026-12-30。",
       "マンダレー出発の情報です。反対向きの時刻や料金は現地で確認してください。",
-      "夕方の列車の出発時刻は要確認です。Facebookの投稿で、17:30発とするものと17:15とするものがあります（17:30発とする投稿をハットリくんが報告。URLなし）。行く前に現地で確認してください。"
+      "夕方の列車はマンダレー17:30発、タダウー19:00着、約1時間30分（目安）。乗車した人の2026年7月20日の動画投稿では、5:00と17:30の列車があり、料金は1,500チャット（目安）です。別の投稿には17:15という時刻もありました。出発前に時刻を確認してください。"
      ],
      "caution": null,
      "sources": [
       {
        "name": "ハットリくん調べ（Facebook投稿、2026-12-30受け取り、URL未確認）",
        "url": null,
+       "checked": "2026-12-30"
+      },
+      {
+       "name": "乗車した人の動画投稿（2026-07-20、ハットリくん調べ、URLなし）",
+       "url": null,
+       "checked": "2026-12-30",
+       "date": "2026-07-20"
+      },
+      {
+       "name": "train.devulg.com 列車時刻表（日付なし、2026-12-30確認）",
+       "url": "https://train.devulg.com/get_train_table.php?train_id=36",
        "checked": "2026-12-30"
       }
      ],
@@ -28283,6 +29548,17 @@
       {
        "name": "The Man in Seat 61「Train travel in Myanmar」（2024年1月8日以降更新なし。2026年の注意書きあり）",
        "url": "https://www.seat61.com/Burma.htm"
+      },
+      {
+       "name": "乗車した人の動画投稿（2026-07-20、ハットリくん調べ、URLなし）",
+       "url": null,
+       "checked": "2026-12-30",
+       "date": "2026-07-20"
+      },
+      {
+       "name": "train.devulg.com 列車時刻表（日付なし、2026-12-30確認）",
+       "url": "https://train.devulg.com/get_train_table.php?train_id=36",
+       "checked": "2026-12-30"
       }
      ],
      "status": "目安",
@@ -28313,12 +29589,7 @@
      }
     }
    ],
-   "tips": [
-    {
-     "text_ja": "2025年以降の情報が見つからない（ただし、2026年のFB投稿の報告はあります。未確認です）",
-     "checked": "2026-12-30"
-    }
-   ]
+   "tips": []
   },
   {
    "from": "magway",
@@ -29041,6 +30312,15 @@
      },
      "date": "2026-10-23",
      "checked": "2026-12-29"
+    },
+    {
+     "text_ja": "注意：次の会社には外国人は乗れない便がある、と予約サイトに表示されていました（ハットリくん調べ、2026-12-30受け取り。各便の日付は不明）：Shwe Mandalar / Shwe Mandalay（MMBusTicket・Easybook）。予約サイトで確認してください。",
+     "source": {
+      "name": "ハットリくん調べ（MMBusTicket・Easybook、2026-12-30受け取り、各掲載日は不明）",
+      "url": null,
+      "checked": "2026-12-30"
+     },
+     "checked": "2026-12-30"
     }
    ],
    "operator_phones": [
@@ -29069,6 +30349,78 @@
       "date": "2026-12-29"
      },
      "checked": "2026-12-29"
+    },
+    {
+     "operator": "Famous Traveller Express",
+     "label": "ヤンゴンの切符売り場",
+     "phone": "09-788006611",
+     "tel": "+959788006611",
+     "source": {
+      "name": "Famous Traveller 公式 切符売り場一覧",
+      "url": "https://famous-v2.official-crystal.com/page/our_stations",
+      "checked": "2026-12-30"
+     },
+     "checked": "2026-12-30"
+    },
+    {
+     "operator": "Famous Traveller Express",
+     "label": "ヤンゴンの切符売り場",
+     "phone": "09-788006622",
+     "tel": "+959788006622",
+     "source": {
+      "name": "Famous Traveller 公式 切符売り場一覧",
+      "url": "https://famous-v2.official-crystal.com/page/our_stations",
+      "checked": "2026-12-30"
+     },
+     "checked": "2026-12-30"
+    },
+    {
+     "operator": "Famous Traveller Express",
+     "label": "ヤンゴンの切符売り場",
+     "phone": "09-788006633",
+     "tel": "+959788006633",
+     "source": {
+      "name": "Famous Traveller 公式 切符売り場一覧",
+      "url": "https://famous-v2.official-crystal.com/page/our_stations",
+      "checked": "2026-12-30"
+     },
+     "checked": "2026-12-30"
+    },
+    {
+     "operator": "Famous Traveller Express",
+     "label": "ヤンゴンの切符売り場",
+     "phone": "09-788006644",
+     "tel": "+959788006644",
+     "source": {
+      "name": "Famous Traveller 公式 切符売り場一覧",
+      "url": "https://famous-v2.official-crystal.com/page/our_stations",
+      "checked": "2026-12-30"
+     },
+     "checked": "2026-12-30"
+    },
+    {
+     "operator": "Famous Traveller Express",
+     "label": "タウンジーの切符売り場",
+     "phone": "09-788996611",
+     "tel": "+959788996611",
+     "source": {
+      "name": "Famous Traveller 公式 切符売り場一覧",
+      "url": "https://famous-v2.official-crystal.com/page/our_stations",
+      "checked": "2026-12-30"
+     },
+     "checked": "2026-12-30"
+    },
+    {
+     "operator": "Famous Traveller Express",
+     "label": "タウンジーの切符売り場",
+     "phone": "09-788996622",
+     "tel": "+959788996622",
+     "source": {
+      "name": "Famous Traveller 公式 切符売り場一覧",
+      "url": "https://famous-v2.official-crystal.com/page/our_stations",
+      "checked": "2026-12-30"
+     },
+     "checked": "2026-12-30"
     }
    ]
   },
@@ -29243,7 +30595,28 @@
      "stops": []
     }
    ],
-   "tips": [],
+   "tips": [
+    {
+     "text_ja": "注意：Mahar ExpressとHigh Classのヤンゴン→カローは外国人は乗れない、という報告があります（2026-12-19、Facebook）。予約サイトで確認してください。",
+     "source": {
+      "name": "Facebook投稿（2026-12-19、ハットリくん調べ）",
+      "url": "https://www.facebook.com/groups/1050592116109262/permalink/1917555619412903/",
+      "checked": "2026-12-30",
+      "date": "2026-12-19"
+     },
+     "checked": "2026-12-30",
+     "date": "2026-12-19"
+    },
+    {
+     "text_ja": "注意：次の会社には外国人は乗れない便がある、と予約サイトに表示されていました（ハットリくん調べ、2026-12-30受け取り。各便の日付は不明）：Shwe Mandalar / Shwe Mandalay（MMBusTicket・Easybook）。予約サイトで確認してください。",
+     "source": {
+      "name": "ハットリくん調べ（MMBusTicket・Easybook、2026-12-30受け取り、各掲載日は不明）",
+      "url": null,
+      "checked": "2026-12-30"
+     },
+     "checked": "2026-12-30"
+    }
+   ],
    "operator_phones": [
     {
      "operator": "Shwe Mandalar Express",
@@ -29630,7 +31003,17 @@
      "stops": []
     }
    ],
-   "tips": [],
+   "tips": [
+    {
+     "text_ja": "注意：次の会社には外国人は乗れない便がある、と予約サイトに表示されていました（ハットリくん調べ、2026-12-30受け取り。各便の日付は不明）：Shwe Mandalar / Shwe Mandalay（MMBusTicket・Easybook）。予約サイトで確認してください。",
+     "source": {
+      "name": "ハットリくん調べ（MMBusTicket・Easybook、2026-12-30受け取り、各掲載日は不明）",
+      "url": null,
+      "checked": "2026-12-30"
+     },
+     "checked": "2026-12-30"
+    }
+   ],
    "operator_phones": [
     {
      "operator": "Elite Express",
@@ -29811,6 +31194,15 @@
      },
      "checked": "2026-12-29",
      "date": "2026-12-29"
+    },
+    {
+     "text_ja": "注意：次の会社には外国人は乗れない便がある、と予約サイトに表示されていました（ハットリくん調べ、2026-12-30受け取り。各便の日付は不明）：Tun Ayar（Easybook）。予約サイトで確認してください。",
+     "source": {
+      "name": "ハットリくん調べ（MMBusTicket・Easybook、2026-12-30受け取り、各掲載日は不明）",
+      "url": null,
+      "checked": "2026-12-30"
+     },
+     "checked": "2026-12-30"
     }
    ]
   },
@@ -29932,6 +31324,15 @@
       "checked": "2026-12-29"
      },
      "checked": "2026-12-29"
+    },
+    {
+     "text_ja": "注意：次の会社には外国人は乗れない便がある、と予約サイトに表示されていました（ハットリくん調べ、2026-12-30受け取り。各便の日付は不明）：High Class（MMBusTicket）。予約サイトで確認してください。",
+     "source": {
+      "name": "ハットリくん調べ（MMBusTicket・Easybook、2026-12-30受け取り、各掲載日は不明）",
+      "url": null,
+      "checked": "2026-12-30"
+     },
+     "checked": "2026-12-30"
     }
    ],
    "operator_phones": [
@@ -30229,7 +31630,28 @@
      "stops": []
     }
    ],
-   "tips": [],
+   "tips": [
+    {
+     "text_ja": "注意：Golden Mandalay Expressのマグウェ⇄ヤンゴンは外国人は乗れない、という報告があります（2026-12-22、Facebook）。予約サイトで確認してください。",
+     "source": {
+      "name": "Facebook投稿（2026-12-22、ハットリくん調べ、URLなし）",
+      "url": null,
+      "checked": "2026-12-30",
+      "date": "2026-12-22"
+     },
+     "checked": "2026-12-30",
+     "date": "2026-12-22"
+    },
+    {
+     "text_ja": "注意：次の会社には外国人は乗れない便がある、と予約サイトに表示されていました（ハットリくん調べ、2026-12-30受け取り。各便の日付は不明）：Khaing Mandalay（Easybook）。予約サイトで確認してください。",
+     "source": {
+      "name": "ハットリくん調べ（MMBusTicket・Easybook、2026-12-30受け取り、各掲載日は不明）",
+      "url": null,
+      "checked": "2026-12-30"
+     },
+     "checked": "2026-12-30"
+    }
+   ],
    "operator_phones": [
     {
      "operator": "Elite Express",
@@ -31055,7 +32477,17 @@
      "stops": []
     }
    ],
-   "tips": [],
+   "tips": [
+    {
+     "text_ja": "注意：次の会社には外国人は乗れない便がある、と予約サイトに表示されていました（ハットリくん調べ、2026-12-30受け取り。各便の日付は不明）：Khaing Mandalay（Easybook）。予約サイトで確認してください。",
+     "source": {
+      "name": "ハットリくん調べ（MMBusTicket・Easybook、2026-12-30受け取り、各掲載日は不明）",
+      "url": null,
+      "checked": "2026-12-30"
+     },
+     "checked": "2026-12-30"
+    }
+   ],
    "operator_phones": [
     {
      "operator": "Elite Express",
@@ -31594,7 +33026,17 @@
      "stops": []
     }
    ],
-   "tips": [],
+   "tips": [
+    {
+     "text_ja": "注意：次の会社には外国人は乗れない便がある、と予約サイトに表示されていました（ハットリくん調べ、2026-12-30受け取り。各便の日付は不明）：Shwe Mandalar / Shwe Mandalay（MMBusTicket・Easybook）。予約サイトで確認してください。",
+     "source": {
+      "name": "ハットリくん調べ（MMBusTicket・Easybook、2026-12-30受け取り、各掲載日は不明）",
+      "url": null,
+      "checked": "2026-12-30"
+     },
+     "checked": "2026-12-30"
+    }
+   ],
    "operator_phones": [
     {
      "operator": "Shwe Mandalar Express",
@@ -31698,7 +33140,17 @@
      "stops": []
     }
    ],
-   "tips": [],
+   "tips": [
+    {
+     "text_ja": "注意：次の会社には外国人は乗れない便がある、と予約サイトに表示されていました（ハットリくん調べ、2026-12-30受け取り。各便の日付は不明）：Shwe Mandalar / Shwe Mandalay（MMBusTicket・Easybook）。予約サイトで確認してください。",
+     "source": {
+      "name": "ハットリくん調べ（MMBusTicket・Easybook、2026-12-30受け取り、各掲載日は不明）",
+      "url": null,
+      "checked": "2026-12-30"
+     },
+     "checked": "2026-12-30"
+    }
+   ],
    "operator_phones": [
     {
      "operator": "Shwe Mandalar Express",
@@ -31811,6 +33263,15 @@
      },
      "date": "2026-12-18",
      "checked": "2026-12-29"
+    },
+    {
+     "text_ja": "注意：次の会社には外国人は乗れない便がある、と予約サイトに表示されていました（ハットリくん調べ、2026-12-30受け取り。各便の日付は不明）：Yar Zar Min（MMBusTicket）。予約サイトで確認してください。",
+     "source": {
+      "name": "ハットリくん調べ（MMBusTicket・Easybook、2026-12-30受け取り、各掲載日は不明）",
+      "url": null,
+      "checked": "2026-12-30"
+     },
+     "checked": "2026-12-30"
     }
    ],
    "operator_phones": [
@@ -32026,7 +33487,17 @@
      "stops": []
     }
    ],
-   "tips": [],
+   "tips": [
+    {
+     "text_ja": "注意：次の会社には外国人は乗れない便がある、と予約サイトに表示されていました（ハットリくん調べ、2026-12-30受け取り。各便の日付は不明）：Shwe Mandalar / Shwe Mandalay（MMBusTicket・Easybook）。予約サイトで確認してください。",
+     "source": {
+      "name": "ハットリくん調べ（MMBusTicket・Easybook、2026-12-30受け取り、各掲載日は不明）",
+      "url": null,
+      "checked": "2026-12-30"
+     },
+     "checked": "2026-12-30"
+    }
+   ],
    "operator_phones": [
     {
      "operator": "Shwe Mandalar Express",
@@ -32130,7 +33601,17 @@
      "stops": []
     }
    ],
-   "tips": [],
+   "tips": [
+    {
+     "text_ja": "注意：次の会社には外国人は乗れない便がある、と予約サイトに表示されていました（ハットリくん調べ、2026-12-30受け取り。各便の日付は不明）：Shwe Mandalar / Shwe Mandalay（MMBusTicket・Easybook）。予約サイトで確認してください。",
+     "source": {
+      "name": "ハットリくん調べ（MMBusTicket・Easybook、2026-12-30受け取り、各掲載日は不明）",
+      "url": null,
+      "checked": "2026-12-30"
+     },
+     "checked": "2026-12-30"
+    }
+   ],
    "operator_phones": [
     {
      "operator": "Shwe Mandalar Express",
@@ -32157,6 +33638,30 @@
       "date": "2026-12-29"
      },
      "checked": "2026-12-29"
+    },
+    {
+     "operator": "Shwe Mandalar Express",
+     "label": "ラシオの切符売り場",
+     "phone": "082-26662",
+     "tel": "+958226662",
+     "source": {
+      "name": "Shwe Mandalar Express 公式ページ",
+      "url": "https://shwemandalarexpress.com/",
+      "checked": "2026-12-30"
+     },
+     "checked": "2026-12-30"
+    },
+    {
+     "operator": "Shwe Mandalar Express",
+     "label": "ラシオの切符売り場",
+     "phone": "09-49222438",
+     "tel": "+95949222438",
+     "source": {
+      "name": "Shwe Mandalar Express 公式ページ",
+      "url": "https://shwemandalarexpress.com/",
+      "checked": "2026-12-30"
+     },
+     "checked": "2026-12-30"
     }
    ]
   },
@@ -32221,7 +33726,17 @@
      "stops": []
     }
    ],
-   "tips": []
+   "tips": [
+    {
+     "text_ja": "注意：次の会社には外国人は乗れない便がある、と予約サイトに表示されていました（ハットリくん調べ、2026-12-30受け取り。各便の日付は不明）：GI Express（MMBusTicket）。予約サイトで確認してください。",
+     "source": {
+      "name": "ハットリくん調べ（MMBusTicket・Easybook、2026-12-30受け取り、各掲載日は不明）",
+      "url": null,
+      "checked": "2026-12-30"
+     },
+     "checked": "2026-12-30"
+    }
+   ]
   },
   {
    "from": "yangon",
@@ -32284,7 +33799,17 @@
      "stops": []
     }
    ],
-   "tips": []
+   "tips": [
+    {
+     "text_ja": "注意：次の会社には外国人は乗れない便がある、と予約サイトに表示されていました（ハットリくん調べ、2026-12-30受け取り。各便の日付は不明）：GI Express（MMBusTicket）、High Class（MMBusTicket）。予約サイトで確認してください。",
+     "source": {
+      "name": "ハットリくん調べ（MMBusTicket・Easybook、2026-12-30受け取り、各掲載日は不明）",
+      "url": null,
+      "checked": "2026-12-30"
+     },
+     "checked": "2026-12-30"
+    }
+   ]
   },
   {
    "from": "mandalay",
@@ -32346,7 +33871,17 @@
      "stops": []
     }
    ],
-   "tips": []
+   "tips": [
+    {
+     "text_ja": "注意：次の会社には外国人は乗れない便がある、と予約サイトに表示されていました（ハットリくん調べ、2026-12-30受け取り。各便の日付は不明）：High Class（MMBusTicket）。予約サイトで確認してください。",
+     "source": {
+      "name": "ハットリくん調べ（MMBusTicket・Easybook、2026-12-30受け取り、各掲載日は不明）",
+      "url": null,
+      "checked": "2026-12-30"
+     },
+     "checked": "2026-12-30"
+    }
+   ]
   },
   {
    "from": "yangon",
@@ -32408,7 +33943,17 @@
      "stops": []
     }
    ],
-   "tips": []
+   "tips": [
+    {
+     "text_ja": "注意：次の会社には外国人は乗れない便がある、と予約サイトに表示されていました（ハットリくん調べ、2026-12-30受け取り。各便の日付は不明）：GI Express（MMBusTicket）、High Class（MMBusTicket）。予約サイトで確認してください。",
+     "source": {
+      "name": "ハットリくん調べ（MMBusTicket・Easybook、2026-12-30受け取り、各掲載日は不明）",
+      "url": null,
+      "checked": "2026-12-30"
+     },
+     "checked": "2026-12-30"
+    }
+   ]
   },
   {
    "from": "mandalay",
@@ -32470,7 +34015,17 @@
      "stops": []
     }
    ],
-   "tips": []
+   "tips": [
+    {
+     "text_ja": "注意：次の会社には外国人は乗れない便がある、と予約サイトに表示されていました（ハットリくん調べ、2026-12-30受け取り。各便の日付は不明）：High Class（MMBusTicket）。予約サイトで確認してください。",
+     "source": {
+      "name": "ハットリくん調べ（MMBusTicket・Easybook、2026-12-30受け取り、各掲載日は不明）",
+      "url": null,
+      "checked": "2026-12-30"
+     },
+     "checked": "2026-12-30"
+    }
+   ]
   },
   {
    "from": "yangon",
@@ -33935,10 +35490,6 @@
    ],
    "tips": [
     {
-     "text_ja": "2025年以降の情報が見つからない（ただし、ハットリくんのFacebook調査の報告はあります。未確認です）",
-     "checked": "2026-12-30"
-    },
-    {
      "text_ja": "ピィ→シュエダウは運行している、というFacebook投稿の報告があります（ハットリくん調べ・不明・未確認）。料金と時刻は不明です。行く前に現地で確認してください。",
      "source": {
       "name": "ハットリくん調べ（Facebook投稿、2026-12-30受け取り、URLなし・未確認）",
@@ -33946,6 +35497,17 @@
       "checked": "2026-12-30"
      },
      "checked": "2026-12-30"
+    },
+    {
+     "text_ja": "2026年4月23日、シュエダウとピィの間で貸し切りの乗用車を出すという広告がありました。この報告は路線バスの確認ではありません。料金と時刻は不明です。",
+     "source": {
+      "name": "Facebook投稿（投稿日2026-04-23、ハットリくん調べ）",
+      "url": "https://www.facebook.com/groups/4528318323848017/permalink/27101582389428289/",
+      "checked": "2026-12-30",
+      "date": "2026-04-23"
+     },
+     "checked": "2026-12-30",
+     "date": "2026-04-23"
     }
    ]
   },
@@ -34129,7 +35691,17 @@
      "stops": []
     }
    ],
-   "tips": [],
+   "tips": [
+    {
+     "text_ja": "注意：次の会社には外国人は乗れない便がある、と予約サイトに表示されていました（ハットリくん調べ、2026-12-30受け取り。各便の日付は不明）：Shwe Mandalar / Shwe Mandalay（MMBusTicket・Easybook）。予約サイトで確認してください。",
+     "source": {
+      "name": "ハットリくん調べ（MMBusTicket・Easybook、2026-12-30受け取り、各掲載日は不明）",
+      "url": null,
+      "checked": "2026-12-30"
+     },
+     "checked": "2026-12-30"
+    }
+   ],
    "operator_phones": [
     {
      "operator": "Shwe Mandalar Express",
@@ -34233,7 +35805,17 @@
      "stops": []
     }
    ],
-   "tips": [],
+   "tips": [
+    {
+     "text_ja": "注意：次の会社には外国人は乗れない便がある、と予約サイトに表示されていました（ハットリくん調べ、2026-12-30受け取り。各便の日付は不明）：JJ Express（Easybook）。予約サイトで確認してください。",
+     "source": {
+      "name": "ハットリくん調べ（MMBusTicket・Easybook、2026-12-30受け取り、各掲載日は不明）",
+      "url": null,
+      "checked": "2026-12-30"
+     },
+     "checked": "2026-12-30"
+    }
+   ],
    "operator_phones": [
     {
      "operator": "JJ Express",
@@ -34336,7 +35918,17 @@
      "stops": []
     }
    ],
-   "tips": [],
+   "tips": [
+    {
+     "text_ja": "注意：次の会社には外国人は乗れない便がある、と予約サイトに表示されていました（ハットリくん調べ、2026-12-30受け取り。各便の日付は不明）：Shwe Mandalar / Shwe Mandalay（MMBusTicket・Easybook）。予約サイトで確認してください。",
+     "source": {
+      "name": "ハットリくん調べ（MMBusTicket・Easybook、2026-12-30受け取り、各掲載日は不明）",
+      "url": null,
+      "checked": "2026-12-30"
+     },
+     "checked": "2026-12-30"
+    }
+   ],
    "operator_phones": [
     {
      "operator": "Mandalar Minn Express",
@@ -34376,6 +35968,66 @@
       "date": "2026-12-29"
      },
      "checked": "2026-12-29"
+    },
+    {
+     "operator": "Shwe Mandalar Express",
+     "label": "マンダレーの切符売り場",
+     "phone": "09-2028322",
+     "tel": "+9592028322",
+     "source": {
+      "name": "Shwe Mandalar Express 公式ページ",
+      "url": "https://shwemandalarexpress.com/",
+      "checked": "2026-12-30"
+     },
+     "checked": "2026-12-30"
+    },
+    {
+     "operator": "Shwe Mandalar Express",
+     "label": "マンダレーの切符売り場",
+     "phone": "09-91006424",
+     "tel": "+95991006424",
+     "source": {
+      "name": "Shwe Mandalar Express 公式ページ",
+      "url": "https://shwemandalarexpress.com/",
+      "checked": "2026-12-30"
+     },
+     "checked": "2026-12-30"
+    },
+    {
+     "operator": "Shwe Mandalar Express",
+     "label": "モーラミャインの切符売り場",
+     "phone": "09-792401187",
+     "tel": "+959792401187",
+     "source": {
+      "name": "Shwe Mandalar Express 公式ページ",
+      "url": "https://shwemandalarexpress.com/",
+      "checked": "2026-12-30"
+     },
+     "checked": "2026-12-30"
+    },
+    {
+     "operator": "Shwe Mandalar Express",
+     "label": "モーラミャインの切符売り場",
+     "phone": "09-8703194",
+     "tel": "+9598703194",
+     "source": {
+      "name": "Shwe Mandalar Express 公式ページ",
+      "url": "https://shwemandalarexpress.com/",
+      "checked": "2026-12-30"
+     },
+     "checked": "2026-12-30"
+    },
+    {
+     "operator": "Shwe Mandalar Express",
+     "label": "モーラミャインの切符売り場",
+     "phone": "09-31193595",
+     "tel": "+95931193595",
+     "source": {
+      "name": "Shwe Mandalar Express 公式ページ",
+      "url": "https://shwemandalarexpress.com/",
+      "checked": "2026-12-30"
+     },
+     "checked": "2026-12-30"
     }
    ]
   },
@@ -35208,7 +36860,19 @@
       }
      ]
     }
-   ]
+   ],
+   "tips": [
+    {
+     "text_ja": "注意：次の会社には外国人は乗れない便がある、と予約サイトに表示されていました（ハットリくん調べ、2026-12-30受け取り。各便の日付は不明）：Shwe Kyun Thit（MMBusTicket）、Shwe Mandalar / Shwe Mandalay（MMBusTicket・Easybook）。予約サイトで確認してください。",
+     "source": {
+      "name": "ハットリくん調べ（MMBusTicket・Easybook、2026-12-30受け取り、各掲載日は不明）",
+      "url": null,
+      "checked": "2026-12-30"
+     },
+     "checked": "2026-12-30"
+    }
+   ],
+   "operator_phones": []
   },
   {
    "from": "yangon",
@@ -35290,7 +36954,19 @@
      "stops": [],
      "boarding_stops": []
     }
-   ]
+   ],
+   "tips": [
+    {
+     "text_ja": "注意：次の会社には外国人は乗れない便がある、と予約サイトに表示されていました（ハットリくん調べ、2026-12-30受け取り。各便の日付は不明）：Shwe Kyun Thit（MMBusTicket）、Shwe Mandalar / Shwe Mandalay（MMBusTicket・Easybook）、High Class（MMBusTicket）。予約サイトで確認してください。",
+     "source": {
+      "name": "ハットリくん調べ（MMBusTicket・Easybook、2026-12-30受け取り、各掲載日は不明）",
+      "url": null,
+      "checked": "2026-12-30"
+     },
+     "checked": "2026-12-30"
+    }
+   ],
+   "operator_phones": []
   },
   {
    "from": "yangon",
@@ -35993,6 +37669,17 @@
      "stops": [],
      "boarding_stops": []
     }
+   ],
+   "tips": [
+    {
+     "text_ja": "注意：次の会社には外国人は乗れない便がある、と予約サイトに表示されていました（ハットリくん調べ、2026-12-30受け取り。各便の日付は不明）：GI Express（MMBusTicket）、High Class（MMBusTicket）。予約サイトで確認してください。",
+     "source": {
+      "name": "ハットリくん調べ（MMBusTicket・Easybook、2026-12-30受け取り、各掲載日は不明）",
+      "url": null,
+      "checked": "2026-12-30"
+     },
+     "checked": "2026-12-30"
+    }
    ]
   },
   {
@@ -36118,6 +37805,17 @@
      ],
      "stops": [],
      "boarding_stops": []
+    }
+   ],
+   "tips": [
+    {
+     "text_ja": "注意：次の会社には外国人は乗れない便がある、と予約サイトに表示されていました（ハットリくん調べ、2026-12-30受け取り。各便の日付は不明）：GI Express（MMBusTicket）、High Class（MMBusTicket）。予約サイトで確認してください。",
+     "source": {
+      "name": "ハットリくん調べ（MMBusTicket・Easybook、2026-12-30受け取り、各掲載日は不明）",
+      "url": null,
+      "checked": "2026-12-30"
+     },
+     "checked": "2026-12-30"
     }
    ]
   },
@@ -37416,6 +39114,17 @@
      "stops": [],
      "boarding_stops": []
     }
+   ],
+   "tips": [
+    {
+     "text_ja": "注意：次の会社には外国人は乗れない便がある、と予約サイトに表示されていました（ハットリくん調べ、2026-12-30受け取り。各便の日付は不明）：Shwe Kyun Thit（MMBusTicket）。予約サイトで確認してください。",
+     "source": {
+      "name": "ハットリくん調べ（MMBusTicket・Easybook、2026-12-30受け取り、各掲載日は不明）",
+      "url": null,
+      "checked": "2026-12-30"
+     },
+     "checked": "2026-12-30"
+    }
    ]
   },
   {
@@ -37486,6 +39195,17 @@
      "stops": [],
      "boarding_stops": []
     }
+   ],
+   "tips": [
+    {
+     "text_ja": "注意：次の会社には外国人は乗れない便がある、と予約サイトに表示されていました（ハットリくん調べ、2026-12-30受け取り。各便の日付は不明）：GI Express（MMBusTicket）、High Class（MMBusTicket）。予約サイトで確認してください。",
+     "source": {
+      "name": "ハットリくん調べ（MMBusTicket・Easybook、2026-12-30受け取り、各掲載日は不明）",
+      "url": null,
+      "checked": "2026-12-30"
+     },
+     "checked": "2026-12-30"
+    }
    ]
   },
   {
@@ -37543,6 +39263,17 @@
      "stops": [],
      "boarding_stops": []
     }
+   ],
+   "tips": [
+    {
+     "text_ja": "注意：次の会社には外国人は乗れない便がある、と予約サイトに表示されていました（ハットリくん調べ、2026-12-30受け取り。各便の日付は不明）：High Class（MMBusTicket）。予約サイトで確認してください。",
+     "source": {
+      "name": "ハットリくん調べ（MMBusTicket・Easybook、2026-12-30受け取り、各掲載日は不明）",
+      "url": null,
+      "checked": "2026-12-30"
+     },
+     "checked": "2026-12-30"
+    }
    ]
   },
   {
@@ -37599,6 +39330,17 @@
      ],
      "stops": [],
      "boarding_stops": []
+    }
+   ],
+   "tips": [
+    {
+     "text_ja": "注意：次の会社には外国人は乗れない便がある、と予約サイトに表示されていました（ハットリくん調べ、2026-12-30受け取り。各便の日付は不明）：Ayeyarwaddy（MMBusTicket）。予約サイトで確認してください。",
+     "source": {
+      "name": "ハットリくん調べ（MMBusTicket・Easybook、2026-12-30受け取り、各掲載日は不明）",
+      "url": null,
+      "checked": "2026-12-30"
+     },
+     "checked": "2026-12-30"
     }
    ]
   },
@@ -37669,6 +39411,17 @@
      ],
      "stops": [],
      "boarding_stops": []
+    }
+   ],
+   "tips": [
+    {
+     "text_ja": "注意：次の会社には外国人は乗れない便がある、と予約サイトに表示されていました（ハットリくん調べ、2026-12-30受け取り。各便の日付は不明）：GI Express（MMBusTicket）、High Class（MMBusTicket）。予約サイトで確認してください。",
+     "source": {
+      "name": "ハットリくん調べ（MMBusTicket・Easybook、2026-12-30受け取り、各掲載日は不明）",
+      "url": null,
+      "checked": "2026-12-30"
+     },
+     "checked": "2026-12-30"
     }
    ]
   },
@@ -38676,6 +40429,74 @@
  ],
  "common_problems": [
   {
+   "id": "foreigner_general_F",
+   "title_ja": "外国人は乗れない便が多い。予約サイトで確認を",
+   "text_ja": "外国人は乗れない便が多い。予約サイトで確認を。MMBusTicketで外国人不可と表示されていた会社：Shwe Kyun Thit、GI Express、Yar Zar Min、Moe Htet Arkar、Ayeyarwaddy、Shwe Mandalar、High Class、Taung Paw Thar、Yoe Yoe Lay。Easybook：Tun Ayar、Shwe Mandalay、Khaing Mandalay、JJ Express。Yoe Yoe Layは2026年12月15日の便。ほかの予約サイトの表示は掲載日不明（ハットリくん調べ、2026-12-30受け取り）。",
+   "source": {
+    "name": "ハットリくん調べ（MMBusTicket・Easybook、2026-12-30受け取り、各掲載日は不明）",
+    "url": null,
+    "checked": "2026-12-30"
+   },
+   "checked": "2026-12-30",
+   "applies_to": "高速バス"
+  },
+  {
+   "id": "foreigner_tun_F",
+   "title_ja": "外国人は乗れないバス：Tun Ayar Express",
+   "text_ja": "Tun Ayar Expressのバガン→ヤンゴンは外国人は乗れない、という報告があります（2026-12-28、Facebook）。予約サイトで確認してください。",
+   "source": {
+    "name": "Facebook投稿（2026-12-28、ハットリくん調べ）",
+    "url": "https://www.facebook.com/groups/2060835870803532/permalink/4840545616165863/",
+    "checked": "2026-12-30",
+    "date": "2026-12-28"
+   },
+   "checked": "2026-12-30",
+   "applies_to": "バガン→ヤンゴン",
+   "date": "2026-12-28"
+  },
+  {
+   "id": "foreigner_mahar_F",
+   "title_ja": "外国人は乗れないバス：Mahar Express / High Class",
+   "text_ja": "Mahar ExpressとHigh Classのヤンゴン→カローは外国人は乗れない、という報告があります（2026-12-19、Facebook）。予約サイトで確認してください。",
+   "source": {
+    "name": "Facebook投稿（2026-12-19、ハットリくん調べ）",
+    "url": "https://www.facebook.com/groups/1050592116109262/permalink/1917555619412903/",
+    "checked": "2026-12-30",
+    "date": "2026-12-19"
+   },
+   "checked": "2026-12-30",
+   "applies_to": "ヤンゴン→カロー",
+   "date": "2026-12-19"
+  },
+  {
+   "id": "foreigner_golden_F",
+   "title_ja": "外国人は乗れないバス：Golden Mandalay Express",
+   "text_ja": "Golden Mandalay Expressのマグウェ⇄ヤンゴンは外国人は乗れない、という報告があります（2026-12-22、Facebook）。予約サイトで確認してください。",
+   "source": {
+    "name": "Facebook投稿（2026-12-22、ハットリくん調べ、URLなし）",
+    "url": null,
+    "checked": "2026-12-30",
+    "date": "2026-12-22"
+   },
+   "checked": "2026-12-30",
+   "applies_to": "マグウェ⇄ヤンゴン",
+   "date": "2026-12-22"
+  },
+  {
+   "id": "foreigner_yoe_F",
+   "title_ja": "外国人は乗れないバス：Yoe Yoe Lay",
+   "text_ja": "Yoe Yoe Layは外国人は乗れない、とMMBusTicketの2026年12月15日の便に表示されていました（ハットリくん調べ）。予約サイトで確認してください。",
+   "source": {
+    "name": "MMBusTicket（2026-12-15の便、ハットリくん調べ）",
+    "url": "https://www.mmbusticket.com/main/trip/772-3845711-14179-0-1?isForeigner=false&integrity=603CB4FE0EAE509B481AF279D39FAD355B9403E874CBCAE04221E775EE57AAA5",
+    "checked": "2026-12-30",
+    "date": "2026-12-15"
+   },
+   "checked": "2026-12-30",
+   "applies_to": "Yoe Yoe Layのバス",
+   "date": "2026-12-15"
+  },
+  {
    "text_ja": "ラカイン州（11/）、シャン州北部のチャウメ・ラシオ・ナムトゥ・シーポー・コンチャン（13/）、モゴック（9/）、マグウェ（8/）、モンユワ・ミャウン・シュエボ（5/）の国民登録証（NRC）を持つ人は、警察署と区の管理者の推薦状がないと高速バスの切符を買えない、とバス会社が発表しています。推薦状は1週間以上前に取る必要があります。ヤンゴンに入る検問所の指示によるものです。",
    "source": {
     "name": "IMNA「Bus Companies Refuse Tickets Without Recommendation Letters from Conflict Areas」",
@@ -39050,5 +40871,40 @@
     "fare": "1人 300チャット"
    }
   ]
- }
+ },
+ "direction_cautions": [
+  {
+   "from": "bagan",
+   "to": "yangon",
+   "text": "注意：Tun Ayar Expressのバガン→ヤンゴンは外国人は乗れない、という報告があります（2026-12-28、Facebook）。予約サイトで確認してください。",
+   "source": {
+    "name": "Facebook投稿（2026-12-28、ハットリくん調べ）",
+    "url": "https://www.facebook.com/groups/2060835870803532/permalink/4840545616165863/",
+    "checked": "2026-12-30",
+    "date": "2026-12-28"
+   }
+  },
+  {
+   "from": "magway",
+   "to": "yangon",
+   "text": "注意：Golden Mandalay Expressのマグウェ⇄ヤンゴンは外国人は乗れない、という報告があります（2026-12-22、Facebook）。予約サイトで確認してください。",
+   "source": {
+    "name": "Facebook投稿（2026-12-22、ハットリくん調べ、URLなし）",
+    "url": null,
+    "checked": "2026-12-30",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "from": "kalaw",
+   "to": "yangon",
+   "text": "参考：Mahar ExpressとHigh Classのヤンゴン→カローは外国人は乗れない、という報告があります（2026-12-19、Facebook）。予約サイトで確認してください。",
+   "source": {
+    "name": "Facebook投稿（2026-12-19、ハットリくん調べ）",
+    "url": "https://www.facebook.com/groups/1050592116109262/permalink/1917555619412903/",
+    "checked": "2026-12-30",
+    "date": "2026-12-19"
+   }
+  }
+ ]
 }
