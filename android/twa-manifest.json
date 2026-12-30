@@ -1,0 +1,43 @@
+{
+  "packageId": "jp.nekopoke.myanmarroute",
+  "host": "tmmygu40-dot.github.io",
+  "name": "ミャンマー路線",
+  "launcherName": "ミャンマー路線",
+  "display": "standalone",
+  "themeColor": "#0B6B4F",
+  "themeColorDark": "#000000",
+  "navigationColor": "#000000",
+  "navigationColorDark": "#000000",
+  "navigationDividerColor": "#000000",
+  "navigationDividerColorDark": "#000000",
+  "backgroundColor": "#F6F7F5",
+  "enableNotifications": false,
+  "startUrl": "/myanmar-route/",
+  "iconUrl": "https://tmmygu40-dot.github.io/myanmar-route/icons/icon-512.png",
+  "maskableIconUrl": "https://tmmygu40-dot.github.io/myanmar-route/icons/icon-maskable-512.png",
+  "splashScreenFadeOutDuration": 300,
+  "signingKey": {
+    "path": "/workspace/myanmar-route-keys/upload.keystore",
+    "alias": "myanmarroute"
+  },
+  "appVersionName": "1.0.0",
+  "appVersionCode": 1,
+  "shortcuts": [],
+  "generatorApp": "bubblewrap-cli",
+  "webManifestUrl": "https://tmmygu40-dot.github.io/myanmar-route/manifest.webmanifest",
+  "fallbackType": "customtabs",
+  "features": {},
+  "alphaDependencies": {
+    "enabled": false
+  },
+  "enableSiteSettingsShortcut": true,
+  "isChromeOSOnly": false,
+  "isMetaQuest": false,
+  "fullScopeUrl": "https://tmmygu40-dot.github.io/myanmar-route/",
+  "minSdkVersion": 23,
+  "orientation": "portrait",
+  "fingerprints": [],
+  "additionalTrustedOrigins": [],
+  "retainedBundles": [],
+  "displayOverride": []
+}
