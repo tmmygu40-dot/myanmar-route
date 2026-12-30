@@ -820,6 +820,7 @@
     h += optionActions(item);
     if (op.sources && op.sources.length) {
       h += '<div class="sources">出典：' + op.sources.map(function (s) {
+        if (!s.url) return "<span>" + esc(s.name) + "</span>";
         return '<a href="' + esc(s.url) + '" target="_blank" rel="noopener">' + esc(s.name) + "</a>";
       }).join("、") + "<br>私たちが調べた日：" + esc(op.checked || DATA.meta.checked) + "</div>";
     }
