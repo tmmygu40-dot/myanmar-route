@@ -1,0 +1,2498 @@
+{
+ "meta": {
+  "title": "ミャンマー路線 第24弾 主な町30",
+  "checked": "2026-12-30",
+  "note": "候補30町を追加。行き方は確認できた範囲だけ。",
+  "preserve_direction": true
+ },
+ "places": [
+  {
+   "id": "thabaung",
+   "ja": "タバウン",
+   "my": "သာပေါင်း",
+   "en": "Thabaung",
+   "kind": "town",
+   "region": "エーヤワディ地域",
+   "aliases": [
+    "Thabaung",
+    "タバウン"
+   ],
+   "lat": 17.0449935,
+   "lng": 94.8042624,
+   "coord_source": "OpenStreetMap node 4345474856 place=town 「သာပေါင်းမြို့」",
+   "coord_checked": "2026-12-30",
+   "flag": "new"
+  },
+  {
+   "id": "padaung",
+   "ja": "パダウン",
+   "my": "ပန်းတောင်း",
+   "en": "Padaung",
+   "kind": "town",
+   "region": "バゴー地域",
+   "aliases": [
+    "Padaung",
+    "パダウン"
+   ],
+   "lat": 18.717974,
+   "lng": 95.153526,
+   "coord_source": "OpenStreetMap node 4828213195 place=town 「ပန်းတောင်း」",
+   "coord_checked": "2026-12-30",
+   "flag": "new"
+  },
+  {
+   "id": "kawa",
+   "ja": "カワー",
+   "my": "ကဝ",
+   "en": "Kawa",
+   "kind": "town",
+   "region": "バゴー地域",
+   "aliases": [
+    "Kawa",
+    "カワー"
+   ],
+   "lat": 17.0891732,
+   "lng": 96.4603044,
+   "coord_source": "OpenStreetMap node 1290233958 place=town 「ကဝ」",
+   "coord_checked": "2026-12-30",
+   "flag": "new"
+  },
+  {
+   "id": "thanatpin",
+   "ja": "タナッピン",
+   "my": "သနပ်ပင်",
+   "en": "Thanatpin",
+   "kind": "town",
+   "region": "バゴー地域",
+   "aliases": [
+    "Thanatpin",
+    "タナッピン"
+   ],
+   "lat": 17.2932802,
+   "lng": 96.5786126,
+   "coord_source": "OpenStreetMap node 26576179 place=town 「သနပ်ပင်」",
+   "coord_checked": "2026-12-30",
+   "flag": "new"
+  },
+  {
+   "id": "htantabin_bago",
+   "ja": "タンタビン",
+   "my": "ထန်းတပင်",
+   "en": "Htantabin",
+   "kind": "town",
+   "region": "バゴー地域",
+   "aliases": [
+    "Htantabin",
+    "タンタビン"
+   ],
+   "lat": 18.842371,
+   "lng": 96.4877525,
+   "coord_source": "OpenStreetMap node 4828224409 place=town 「ထန်းတပင်」",
+   "coord_checked": "2026-12-30",
+   "flag": "new"
+  },
+  {
+   "id": "mottama",
+   "ja": "モッタマ",
+   "my": "မုတ္တမ",
+   "en": "Mottama",
+   "kind": "town",
+   "region": "モン州",
+   "aliases": [
+    "Mottama",
+    "モッタマ"
+   ],
+   "lat": 16.5255057,
+   "lng": 97.6084052,
+   "coord_source": "OpenStreetMap node 26576145 place=town 「မုတ္တမ」",
+   "coord_checked": "2026-12-30",
+   "flag": "new"
+  },
+  {
+   "id": "kyaikmaraw",
+   "ja": "チャイマラウ",
+   "my": "ကျိုက်မရော",
+   "en": "Kyaikmaraw",
+   "kind": "town",
+   "region": "モン州",
+   "aliases": [
+    "Kyaikmaraw",
+    "チャイマラウ"
+   ],
+   "lat": 16.369119,
+   "lng": 97.7250556,
+   "coord_source": "OpenStreetMap node 5713372050 place=town 「ကျိုက်မရော」",
+   "coord_checked": "2026-12-30",
+   "flag": "new"
+  },
+  {
+   "id": "kyainseikgyi",
+   "ja": "チャインセイチー",
+   "my": "ကြာအင်းဆိပ်ကြီး",
+   "en": "Kyainseikgyi",
+   "kind": "town",
+   "region": "カイン（カレン）州",
+   "aliases": [
+    "Kyainseikgyi",
+    "チャインセイチー"
+   ],
+   "lat": 16.0413857,
+   "lng": 98.1209715,
+   "coord_source": "OpenStreetMap node 5553376269 place=town 「ကြာအင်းဆိပ်ကြီးမြို့」",
+   "coord_checked": "2026-12-30",
+   "flag": "new"
+  },
+  {
+   "id": "hlaingbwe",
+   "ja": "ラインブエ",
+   "my": "လှိုင်းဘွဲ",
+   "en": "Hlaingbwe",
+   "kind": "town",
+   "region": "カイン（カレン）州",
+   "aliases": [
+    "Hlaingbwe",
+    "ラインブエ"
+   ],
+   "lat": 17.1262648,
+   "lng": 97.8145321,
+   "coord_source": "OpenStreetMap node 13455822790 place=city 「လှိုင်းဘွဲမြို့」",
+   "coord_checked": "2026-12-30",
+   "flag": "new"
+  },
+  {
+   "id": "hpapun",
+   "ja": "パプン",
+   "my": "ဖာပွန်",
+   "en": "Hpapun",
+   "kind": "town",
+   "region": "カイン（カレン）州",
+   "aliases": [
+    "Hpapun",
+    "パプン"
+   ],
+   "lat": 18.0644871,
+   "lng": 97.4443398,
+   "coord_source": "OpenStreetMap node 13451962206 place=town 「ဖာပွန်မြို့」",
+   "coord_checked": "2026-12-30",
+   "flag": "new"
+  },
+  {
+   "id": "tanintharyi_town",
+   "ja": "タニンダーリ",
+   "my": "တနင်္သာရီ",
+   "en": "Tanintharyi",
+   "kind": "town",
+   "region": "タニンダーリ地域",
+   "aliases": [
+    "Tanintharyi",
+    "タニンダーリ"
+   ],
+   "lat": 12.0911435,
+   "lng": 99.0111487,
+   "coord_source": "OpenStreetMap node 3811897987 place=town 「တနင်္သာရီ」",
+   "coord_checked": "2026-12-30",
+   "flag": "new"
+  },
+  {
+   "id": "yebyu",
+   "ja": "イェービュ",
+   "my": "ရေဖြူ",
+   "en": "Yebyu",
+   "kind": "town",
+   "region": "タニンダーリ地域",
+   "aliases": [
+    "Yebyu",
+    "イェービュ"
+   ],
+   "lat": 14.2452257,
+   "lng": 98.202003,
+   "coord_source": "OpenStreetMap node 3812842936 place=town 「ရေဖြူမြို့」",
+   "coord_checked": "2026-12-30",
+   "flag": "new"
+  },
+  {
+   "id": "thayetchaung",
+   "ja": "タエッチャウン",
+   "my": "သရက်ချောင်း",
+   "en": "Thayetchaung",
+   "kind": "town",
+   "region": "タニンダーリ地域",
+   "aliases": [
+    "Thayetchaung",
+    "タエッチャウン"
+   ],
+   "lat": 13.8678756,
+   "lng": 98.2636492,
+   "coord_source": "OpenStreetMap node 5057777221 place=town 「သရက်ချောင်း」",
+   "coord_checked": "2026-12-30",
+   "flag": "new"
+  },
+  {
+   "id": "kyunsu",
+   "ja": "チョンスー",
+   "my": "ကျွန်းစု",
+   "en": "Kyunsu",
+   "kind": "town",
+   "region": "タニンダーリ地域",
+   "aliases": [
+    "Kyunsu",
+    "チョンスー"
+   ],
+   "lat": 12.4784028,
+   "lng": 98.4578761,
+   "coord_source": "OpenStreetMap node 7412835658 place=town 「ကျွန်းစု」",
+   "coord_checked": "2026-12-30",
+   "flag": "new"
+  },
+  {
+   "id": "saw",
+   "ja": "ソー",
+   "my": "ဆော",
+   "en": "Saw",
+   "kind": "town",
+   "region": "マグウェ地域",
+   "aliases": [
+    "Saw",
+    "ソー"
+   ],
+   "lat": 21.1523995,
+   "lng": 94.1558364,
+   "coord_source": "OpenStreetMap way 293716923 place=town 「ဆော」",
+   "coord_checked": "2026-12-30",
+   "flag": "new"
+  },
+  {
+   "id": "myaing",
+   "ja": "ミャイン",
+   "my": "မြိုင်",
+   "en": "Myaing",
+   "kind": "town",
+   "region": "マグウェ地域",
+   "aliases": [
+    "Myaing",
+    "ミャイン"
+   ],
+   "lat": 21.61256,
+   "lng": 94.854317,
+   "coord_source": "OpenStreetMap node 4818592848 place=town 「မြိုင်」",
+   "coord_checked": "2026-12-30",
+   "flag": "new"
+  },
+  {
+   "id": "yesagyo",
+   "ja": "イェサジョー",
+   "my": "ရေစကြို",
+   "en": "Yesagyo",
+   "kind": "town",
+   "region": "マグウェ地域",
+   "aliases": [
+    "Yesagyo",
+    "イェサジョー"
+   ],
+   "lat": 21.632949,
+   "lng": 95.2487324,
+   "coord_source": "OpenStreetMap node 653695292 place=town 「ရေစကြို」",
+   "coord_checked": "2026-12-30",
+   "flag": "new"
+  },
+  {
+   "id": "khin_u",
+   "ja": "キンウー",
+   "my": "ခင်ဦး",
+   "en": "Khin-U",
+   "kind": "town",
+   "region": "ザガイン地域",
+   "aliases": [
+    "Khin-U",
+    "キンウー"
+   ],
+   "lat": 22.771583,
+   "lng": 95.6217428,
+   "coord_source": "OpenStreetMap node 2846578755 place=town 「ခင်ဦး」",
+   "coord_checked": "2026-12-30",
+   "flag": "new"
+  },
+  {
+   "id": "wetlet",
+   "ja": "ウェッレ",
+   "my": "ဝက်လက်",
+   "en": "Wetlet",
+   "kind": "town",
+   "region": "ザガイン地域",
+   "aliases": [
+    "Wetlet",
+    "ウェッレ"
+   ],
+   "lat": 22.3680785,
+   "lng": 95.7880232,
+   "coord_source": "OpenStreetMap node 2519918714 place=town 「ဝက်လက်」",
+   "coord_checked": "2026-12-30",
+   "flag": "new"
+  },
+  {
+   "id": "mawlaik",
+   "ja": "モーライ",
+   "my": "မော်လိုက်",
+   "en": "Mawlaik",
+   "kind": "town",
+   "region": "ザガイン地域",
+   "aliases": [
+    "Mawlaik",
+    "モーライ"
+   ],
+   "lat": 23.633333,
+   "lng": 94.416667,
+   "coord_source": "OpenStreetMap node 26576161 place=town 「မော်လိုက်」",
+   "coord_checked": "2026-12-30",
+   "flag": "new"
+  },
+  {
+   "id": "yinmabin",
+   "ja": "インマビン",
+   "my": "ယင်းမာပင်",
+   "en": "Yinmabin",
+   "kind": "town",
+   "region": "ザガイン地域",
+   "aliases": [
+    "Yinmabin",
+    "インマビン"
+   ],
+   "lat": 22.077789,
+   "lng": 94.900139,
+   "coord_source": "OpenStreetMap node 4813718550 place=town 「ယင်းမာပင်」",
+   "coord_checked": "2026-12-30",
+   "flag": "new"
+  },
+  {
+   "id": "banmauk",
+   "ja": "バンモウ",
+   "my": "ဗန်းမောက်",
+   "en": "Banmauk",
+   "kind": "town",
+   "region": "ザガイン地域",
+   "aliases": [
+    "Banmauk",
+    "バンモウ"
+   ],
+   "lat": 24.4006009,
+   "lng": 95.8550392,
+   "coord_source": "OpenStreetMap node 4358931894 place=town 「ဗန်းမောက်」",
+   "coord_checked": "2026-12-30",
+   "flag": "new"
+  },
+  {
+   "id": "thabeikkyin",
+   "ja": "タベイッキン",
+   "my": "သပိတ်ကျဉ်း",
+   "en": "Thabeikkyin",
+   "kind": "town",
+   "region": "マンダレー地域",
+   "aliases": [
+    "Thabeikkyin",
+    "タベイッキン"
+   ],
+   "lat": 22.8855623,
+   "lng": 95.9752991,
+   "coord_source": "OpenStreetMap node 4820694549 place=town 「သပိတ်ကျဉ်း」",
+   "coord_checked": "2026-12-30",
+   "flag": "new"
+  },
+  {
+   "id": "patheingyi",
+   "ja": "パテインジー",
+   "my": "ပုသိမ်ကြီး",
+   "en": "Patheingyi",
+   "kind": "town",
+   "region": "マンダレー地域",
+   "aliases": [
+    "Patheingyi",
+    "パテインジー"
+   ],
+   "lat": 22.012563,
+   "lng": 96.154303,
+   "coord_source": "OpenStreetMap node 4820843880 place=town 「ပုသိမ်ကြီး」",
+   "coord_checked": "2026-12-30",
+   "flag": "new"
+  },
+  {
+   "id": "ngazun",
+   "ja": "ガズン",
+   "my": "ငါန်းဇွန်",
+   "en": "Ngazun",
+   "kind": "town",
+   "region": "マンダレー地域",
+   "aliases": [
+    "Ngazun",
+    "ガズン"
+   ],
+   "lat": 21.898103,
+   "lng": 95.6877173,
+   "coord_source": "OpenStreetMap node 4331161314 place=town 「ငါန်းဇွန်」",
+   "coord_checked": "2026-12-30",
+   "flag": "new"
+  },
+  {
+   "id": "mong_nai",
+   "ja": "モンナイ",
+   "my": "မိုးနဲ",
+   "en": "Mong Nai",
+   "kind": "town",
+   "region": "シャン州",
+   "aliases": [
+    "Mong Nai",
+    "モンナイ"
+   ],
+   "lat": 20.509504,
+   "lng": 97.8727339,
+   "coord_source": "OpenStreetMap node 4165365833 place=town 「မိုးနဲ」",
+   "coord_checked": "2026-12-30",
+   "flag": "new"
+  },
+  {
+   "id": "langkho",
+   "ja": "ランコー",
+   "my": "လင်းခေး",
+   "en": "Langkho",
+   "kind": "town",
+   "region": "シャン州",
+   "aliases": [
+    "Langkho",
+    "ランコー"
+   ],
+   "lat": 20.3438933,
+   "lng": 98.0057791,
+   "coord_source": "OpenStreetMap node 3822714168 place=city 「လင်းခေး」",
+   "coord_checked": "2026-12-30",
+   "flag": "new"
+  },
+  {
+   "id": "laihka",
+   "ja": "ライカ",
+   "my": "လဲချား",
+   "en": "Laihka",
+   "kind": "town",
+   "region": "シャン州",
+   "aliases": [
+    "Laihka",
+    "ライカ"
+   ],
+   "lat": 21.2712786,
+   "lng": 97.6680857,
+   "coord_source": "OpenStreetMap node 3808540559 place=city 「လဲချား」",
+   "coord_checked": "2026-12-30",
+   "flag": "new"
+  },
+  {
+   "id": "hsihseng",
+   "ja": "シーセン",
+   "my": "ဆီဆိုင်",
+   "en": "Hsihseng",
+   "kind": "town",
+   "region": "シャン州",
+   "aliases": [
+    "Hsihseng",
+    "シーセン"
+   ],
+   "lat": 20.160643,
+   "lng": 97.252818,
+   "coord_source": "OpenStreetMap node 4798636763 place=city 「ဆီဆိုင်」",
+   "coord_checked": "2026-12-30",
+   "flag": "new"
+  },
+  {
+   "id": "kyethi",
+   "ja": "チェーティー",
+   "my": "ကျေးသီး",
+   "en": "Kyethi",
+   "kind": "town",
+   "region": "シャン州",
+   "aliases": [
+    "Kyethi",
+    "チェーティー"
+   ],
+   "lat": 21.9286912,
+   "lng": 97.820598,
+   "coord_source": "OpenStreetMap node 3822714181 place=town 「ကျေးသီး」",
+   "coord_checked": "2026-12-30",
+   "flag": "new"
+  }
+ ],
+ "stops": [],
+ "routes": [
+  {
+   "from": "pathein",
+   "to": "thabaung",
+   "both": true,
+   "flag": "new",
+   "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-30"
+    }
+   ],
+   "options": [
+    {
+     "title": "行き方（情報未確認）",
+     "steps": [
+      {
+       "from": "パテイン",
+       "to": "タバウン",
+       "mode": "交通手段は未確認",
+       "fare": null,
+       "time": null,
+       "depart": "パテイン"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": "パテイン",
+     "notes": [
+      "パテインからタバウンへの行き方は、2025年以降の日付がある運行情報を今回は確認できていません。",
+      "MMBusTicket（2026年12月31日発）の検索：Pathein→Thabaungは地名を認識せず、Yangon→Thabaungは地名を認識せず。予約サイトに便がないことは、地元のバスがないという意味ではありません。",
+      "料金・時間は不明です。行く前に現地で確認してください。確認日：2026-12-30。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "MMBusTicketの検索結果と、2025年以降の運行情報の確認（2026-12-30）",
+       "url": "https://www.mmbusticket.com/",
+       "checked": "2026-12-30"
+      }
+     ],
+     "verification_evidence": [
+      {
+       "name": "MMBusTicketの検索結果と、2025年以降の運行情報の確認（2026-12-30）",
+       "url": "https://www.mmbusticket.com/",
+       "checked": "2026-12-30"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-30",
+     "verification_status": "不明",
+     "flag": "new",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [],
+      "source": []
+     },
+     "stops": [],
+     "boarding_stops": []
+    }
+   ]
+  },
+  {
+   "from": "pyay",
+   "to": "padaung",
+   "both": true,
+   "flag": "new",
+   "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-30"
+    }
+   ],
+   "options": [
+    {
+     "title": "行き方（情報未確認）",
+     "steps": [
+      {
+       "from": "ピィ",
+       "to": "パダウン",
+       "mode": "交通手段は未確認",
+       "fare": null,
+       "time": null,
+       "depart": "ピィ"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": "ピィ",
+     "notes": [
+      "ピィからパダウンへの行き方は、2025年以降の日付がある運行情報を今回は確認できていません。",
+      "MMBusTicket（2026年12月31日発）の検索：Pyay→Padaungは便なし、Yangon→Padaungは便なし。予約サイトに便がないことは、地元のバスがないという意味ではありません。",
+      "料金・時間は不明です。行く前に現地で確認してください。確認日：2026-12-30。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "MMBusTicketの検索結果と、2025年以降の運行情報の確認（2026-12-30）",
+       "url": "https://www.mmbusticket.com/",
+       "checked": "2026-12-30"
+      }
+     ],
+     "verification_evidence": [
+      {
+       "name": "MMBusTicketの検索結果と、2025年以降の運行情報の確認（2026-12-30）",
+       "url": "https://www.mmbusticket.com/",
+       "checked": "2026-12-30"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-30",
+     "verification_status": "不明",
+     "flag": "new",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [],
+      "source": []
+     },
+     "stops": [],
+     "boarding_stops": []
+    }
+   ]
+  },
+  {
+   "from": "bago",
+   "to": "kawa",
+   "both": true,
+   "flag": "new",
+   "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-30"
+    }
+   ],
+   "options": [
+    {
+     "title": "行き方（情報未確認）",
+     "steps": [
+      {
+       "from": "バゴー",
+       "to": "カワー",
+       "mode": "交通手段は未確認",
+       "fare": null,
+       "time": null,
+       "depart": "バゴー"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": "バゴー",
+     "notes": [
+      "バゴーからカワーへの行き方は、2025年以降の日付がある運行情報を今回は確認できていません。",
+      "MMBusTicket（2026年12月31日発）の検索：Bago→Kawaは地名を認識せず、Yangon→Kawaは地名を認識せず。予約サイトに便がないことは、地元のバスがないという意味ではありません。",
+      "料金・時間は不明です。行く前に現地で確認してください。確認日：2026-12-30。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "MMBusTicketの検索結果と、2025年以降の運行情報の確認（2026-12-30）",
+       "url": "https://www.mmbusticket.com/",
+       "checked": "2026-12-30"
+      }
+     ],
+     "verification_evidence": [
+      {
+       "name": "MMBusTicketの検索結果と、2025年以降の運行情報の確認（2026-12-30）",
+       "url": "https://www.mmbusticket.com/",
+       "checked": "2026-12-30"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-30",
+     "verification_status": "不明",
+     "flag": "new",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [],
+      "source": []
+     },
+     "stops": [],
+     "boarding_stops": []
+    }
+   ]
+  },
+  {
+   "from": "bago",
+   "to": "thanatpin",
+   "both": true,
+   "flag": "new",
+   "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-30"
+    }
+   ],
+   "options": [
+    {
+     "title": "行き方（情報未確認）",
+     "steps": [
+      {
+       "from": "バゴー",
+       "to": "タナッピン",
+       "mode": "交通手段は未確認",
+       "fare": null,
+       "time": null,
+       "depart": "バゴー"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": "バゴー",
+     "notes": [
+      "バゴーからタナッピンへの行き方は、2025年以降の日付がある運行情報を今回は確認できていません。",
+      "MMBusTicket（2026年12月31日発）の検索：Bago→Thanatpinは地名を認識せず、Yangon→Thanatpinは地名を認識せず。予約サイトに便がないことは、地元のバスがないという意味ではありません。",
+      "料金・時間は不明です。行く前に現地で確認してください。確認日：2026-12-30。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "MMBusTicketの検索結果と、2025年以降の運行情報の確認（2026-12-30）",
+       "url": "https://www.mmbusticket.com/",
+       "checked": "2026-12-30"
+      }
+     ],
+     "verification_evidence": [
+      {
+       "name": "MMBusTicketの検索結果と、2025年以降の運行情報の確認（2026-12-30）",
+       "url": "https://www.mmbusticket.com/",
+       "checked": "2026-12-30"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-30",
+     "verification_status": "不明",
+     "flag": "new",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [],
+      "source": []
+     },
+     "stops": [],
+     "boarding_stops": []
+    }
+   ]
+  },
+  {
+   "from": "taungoo",
+   "to": "htantabin_bago",
+   "both": true,
+   "flag": "new",
+   "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-30"
+    }
+   ],
+   "options": [
+    {
+     "title": "行き方（情報未確認）",
+     "steps": [
+      {
+       "from": "タウンングー",
+       "to": "タンタビン",
+       "mode": "交通手段は未確認",
+       "fare": null,
+       "time": null,
+       "depart": "タウンングー"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": "タウンングー",
+     "notes": [
+      "タウンングーからタンタビンへの行き方は、2025年以降の日付がある運行情報を今回は確認できていません。",
+      "MMBusTicket（2026年12月31日発）の検索：Taungoo→Zigon(Htantabin)は便なし、Yangon→Zigon(Htantabin)は便なし。予約サイトに便がないことは、地元のバスがないという意味ではありません。",
+      "料金・時間は不明です。行く前に現地で確認してください。確認日：2026-12-30。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "MMBusTicketの検索結果と、2025年以降の運行情報の確認（2026-12-30）",
+       "url": "https://www.mmbusticket.com/",
+       "checked": "2026-12-30"
+      }
+     ],
+     "verification_evidence": [
+      {
+       "name": "MMBusTicketの検索結果と、2025年以降の運行情報の確認（2026-12-30）",
+       "url": "https://www.mmbusticket.com/",
+       "checked": "2026-12-30"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-30",
+     "verification_status": "不明",
+     "flag": "new",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [],
+      "source": []
+     },
+     "stops": [],
+     "boarding_stops": []
+    }
+   ]
+  },
+  {
+   "from": "mawlamyine",
+   "to": "mottama",
+   "both": true,
+   "flag": "new",
+   "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-30"
+    }
+   ],
+   "options": [
+    {
+     "title": "行き方（情報未確認）",
+     "steps": [
+      {
+       "from": "モーラミャイン",
+       "to": "モッタマ",
+       "mode": "交通手段は未確認",
+       "fare": null,
+       "time": null,
+       "depart": "モーラミャイン"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": "モーラミャイン",
+     "notes": [
+      "モーラミャインからモッタマへの行き方は、2025年以降の日付がある運行情報を今回は確認できていません。",
+      "MMBusTicket（2026年12月31日発）の検索：Mawlamyine→Moke Ta Maは便なし、Yangon→Moke Ta Maは便なし。予約サイトに便がないことは、地元のバスがないという意味ではありません。",
+      "料金・時間は不明です。行く前に現地で確認してください。確認日：2026-12-30。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "MMBusTicketの検索結果と、2025年以降の運行情報の確認（2026-12-30）",
+       "url": "https://www.mmbusticket.com/",
+       "checked": "2026-12-30"
+      }
+     ],
+     "verification_evidence": [
+      {
+       "name": "MMBusTicketの検索結果と、2025年以降の運行情報の確認（2026-12-30）",
+       "url": "https://www.mmbusticket.com/",
+       "checked": "2026-12-30"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-30",
+     "verification_status": "不明",
+     "flag": "new",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [],
+      "source": []
+     },
+     "stops": [],
+     "boarding_stops": []
+    }
+   ]
+  },
+  {
+   "from": "mawlamyine",
+   "to": "kyaikmaraw",
+   "both": true,
+   "flag": "new",
+   "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-30"
+    },
+    {
+     "text_ja": "注意：2026年12月22日の報道では、チャイマラウ方面を含むカイン州とモン州の境で戦闘と空爆があったとされています。行く前に現地で確認してください。",
+     "source": {
+      "name": "BNI「Junta launches offensive and steps up airstrikes along Karen–Mon State border」（2026年12月22日）",
+      "url": "https://www.bnionline.net/en/news/junta-launches-offensive-and-steps-airstrikes-along-karen-mon-state-border",
+      "checked": "2026-12-30",
+      "date": "2026-12-22"
+     },
+     "checked": "2026-12-30",
+     "date": "2026-12-22"
+    }
+   ],
+   "options": [
+    {
+     "title": "行き方（情報未確認）",
+     "steps": [
+      {
+       "from": "モーラミャイン",
+       "to": "チャイマラウ",
+       "mode": "交通手段は未確認",
+       "fare": null,
+       "time": null,
+       "depart": "モーラミャイン"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": "モーラミャイン",
+     "notes": [
+      "モーラミャインからチャイマラウへの行き方は、2025年以降の日付がある運行情報を今回は確認できていません。",
+      "MMBusTicket（2026年12月31日発）の検索：Mawlamyine→Kyaikmarawは地名を認識せず、Yangon→Kyaikmarawは地名を認識せず。予約サイトに便がないことは、地元のバスがないという意味ではありません。",
+      "料金・時間は不明です。行く前に現地で確認してください。確認日：2026-12-30。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "MMBusTicketの検索結果と、2025年以降の運行情報の確認（2026-12-30）",
+       "url": "https://www.mmbusticket.com/",
+       "checked": "2026-12-30"
+      }
+     ],
+     "verification_evidence": [
+      {
+       "name": "MMBusTicketの検索結果と、2025年以降の運行情報の確認（2026-12-30）",
+       "url": "https://www.mmbusticket.com/",
+       "checked": "2026-12-30"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-30",
+     "verification_status": "不明",
+     "flag": "new",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [],
+      "source": []
+     },
+     "stops": [],
+     "boarding_stops": []
+    }
+   ]
+  },
+  {
+   "from": "hpa_an",
+   "to": "kyainseikgyi",
+   "both": true,
+   "flag": "new",
+   "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-30"
+    },
+    {
+     "text_ja": "危険：2026年12月22日の報道では、チャインセイチー方面を含むカイン州とモン州の境で、軍の攻勢と空爆が続いていたとされています。行く前に現地で確認してください。",
+     "source": {
+      "name": "BNI「Junta launches offensive and steps up airstrikes along Karen–Mon State border」（2026年12月22日）",
+      "url": "https://www.bnionline.net/en/news/junta-launches-offensive-and-steps-airstrikes-along-karen-mon-state-border",
+      "checked": "2026-12-30",
+      "date": "2026-12-22"
+     },
+     "checked": "2026-12-30",
+     "date": "2026-12-22"
+    }
+   ],
+   "options": [
+    {
+     "title": "行き方（情報未確認）",
+     "steps": [
+      {
+       "from": "パアン",
+       "to": "チャインセイチー",
+       "mode": "交通手段は未確認",
+       "fare": null,
+       "time": null,
+       "depart": "パアン"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": "パアン",
+     "notes": [
+      "パアンからチャインセイチーへの行き方は、2025年以降の日付がある運行情報を今回は確認できていません。",
+      "MMBusTicket（2026年12月31日発）の検索：Hpa-An→Kyainseikgyiは便なし、Mawlamyine→Kyainseikgyiは便なし、Yangon→Kyainseikgyiは便なし。予約サイトに便がないことは、地元のバスがないという意味ではありません。",
+      "料金・時間は不明です。行く前に現地で確認してください。確認日：2026-12-30。"
+     ],
+     "caution": "危険：2026年12月22日の報道では、チャインセイチー方面を含むカイン州とモン州の境で、軍の攻勢と空爆が続いていたとされています。行く前に現地で確認してください。",
+     "sources": [
+      {
+       "name": "MMBusTicketの検索結果と、2025年以降の運行情報の確認（2026-12-30）",
+       "url": "https://www.mmbusticket.com/",
+       "checked": "2026-12-30"
+      }
+     ],
+     "verification_evidence": [
+      {
+       "name": "MMBusTicketの検索結果と、2025年以降の運行情報の確認（2026-12-30）",
+       "url": "https://www.mmbusticket.com/",
+       "checked": "2026-12-30"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-30",
+     "verification_status": "運休/危険",
+     "flag": "new",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [],
+      "source": []
+     },
+     "stops": [],
+     "boarding_stops": [],
+     "warning_reasons": [
+      "危険：2026年12月22日の報道では、チャインセイチー方面を含むカイン州とモン州の境で、軍の攻勢と空爆が続いていたとされています。行く前に現地で確認してください。"
+     ]
+    }
+   ]
+  },
+  {
+   "from": "hpa_an",
+   "to": "hlaingbwe",
+   "both": true,
+   "flag": "new",
+   "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-30"
+    }
+   ],
+   "options": [
+    {
+     "title": "行き方（情報未確認）",
+     "steps": [
+      {
+       "from": "パアン",
+       "to": "ラインブエ",
+       "mode": "交通手段は未確認",
+       "fare": null,
+       "time": null,
+       "depart": "パアン"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": "パアン",
+     "notes": [
+      "パアンからラインブエへの行き方は、2025年以降の日付がある運行情報を今回は確認できていません。",
+      "MMBusTicket（2026年12月31日発）の検索：Hpa-An→Hlaingbweは地名を認識せず、Yangon→Hlaingbweは地名を認識せず。予約サイトに便がないことは、地元のバスがないという意味ではありません。",
+      "料金・時間は不明です。行く前に現地で確認してください。確認日：2026-12-30。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "MMBusTicketの検索結果と、2025年以降の運行情報の確認（2026-12-30）",
+       "url": "https://www.mmbusticket.com/",
+       "checked": "2026-12-30"
+      }
+     ],
+     "verification_evidence": [
+      {
+       "name": "MMBusTicketの検索結果と、2025年以降の運行情報の確認（2026-12-30）",
+       "url": "https://www.mmbusticket.com/",
+       "checked": "2026-12-30"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-30",
+     "verification_status": "不明",
+     "flag": "new",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [],
+      "source": []
+     },
+     "stops": [],
+     "boarding_stops": []
+    }
+   ]
+  },
+  {
+   "from": "hpa_an",
+   "to": "hpapun",
+   "both": true,
+   "flag": "new",
+   "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-30"
+    },
+    {
+     "text_ja": "危険：2026年9月9日の報道では、カママウン〜パプン道路の一部は再開しましたが、パロンジー〜パプンの区間はまだ再開作業中とされています。行く前に現地で確認してください。",
+     "source": {
+      "name": "Myanmar International TV「Parts of Kamamaung–Hpapun Route Reopened」（2026年9月9日）",
+      "url": "https://www.myanmaritv.com/news/parts-kamamaung%E2%80%93hpapun-route-reopened-tatmadaw-columns-continuing-efforts-reopen-remaining",
+      "checked": "2026-12-30",
+      "date": "2026-09-09"
+     },
+     "checked": "2026-12-30",
+     "date": "2026-09-09"
+    }
+   ],
+   "options": [
+    {
+     "title": "行き方（情報未確認）",
+     "steps": [
+      {
+       "from": "パアン",
+       "to": "パプン",
+       "mode": "交通手段は未確認",
+       "fare": null,
+       "time": null,
+       "depart": "パアン"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": "パアン",
+     "notes": [
+      "パアンからパプンへの行き方は、2025年以降の日付がある運行情報を今回は確認できていません。",
+      "MMBusTicket（2026年12月31日発）の検索：Hpa-An→Hpapunは地名を認識せず、Yangon→Hpapunは地名を認識せず。予約サイトに便がないことは、地元のバスがないという意味ではありません。",
+      "料金・時間は不明です。行く前に現地で確認してください。確認日：2026-12-30。"
+     ],
+     "caution": "危険：2026年9月9日の報道では、カママウン〜パプン道路の一部は再開しましたが、パロンジー〜パプンの区間はまだ再開作業中とされています。行く前に現地で確認してください。",
+     "sources": [
+      {
+       "name": "MMBusTicketの検索結果と、2025年以降の運行情報の確認（2026-12-30）",
+       "url": "https://www.mmbusticket.com/",
+       "checked": "2026-12-30"
+      }
+     ],
+     "verification_evidence": [
+      {
+       "name": "MMBusTicketの検索結果と、2025年以降の運行情報の確認（2026-12-30）",
+       "url": "https://www.mmbusticket.com/",
+       "checked": "2026-12-30"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-30",
+     "verification_status": "運休/危険",
+     "flag": "new",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [],
+      "source": []
+     },
+     "stops": [],
+     "boarding_stops": [],
+     "warning_reasons": [
+      "危険：2026年9月9日の報道では、カママウン〜パプン道路の一部は再開しましたが、パロンジー〜パプンの区間はまだ再開作業中とされています。行く前に現地で確認してください。"
+     ]
+    }
+   ]
+  },
+  {
+   "from": "myeik",
+   "to": "tanintharyi_town",
+   "both": true,
+   "flag": "new",
+   "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-30"
+    }
+   ],
+   "options": [
+    {
+     "title": "行き方（情報未確認）",
+     "steps": [
+      {
+       "from": "ミェイク",
+       "to": "タニンダーリ",
+       "mode": "交通手段は未確認",
+       "fare": null,
+       "time": null,
+       "depart": "ミェイク"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": "ミェイク",
+     "notes": [
+      "ミェイクからタニンダーリへの行き方は、2025年以降の日付がある運行情報を今回は確認できていません。",
+      "MMBusTicket（2026年12月31日発）の検索：Myeik→Tanintharyiは便なし、Dawei→Tanintharyiは便なし、Yangon→Tanintharyiは便なし。予約サイトに便がないことは、地元のバスがないという意味ではありません。",
+      "料金・時間は不明です。行く前に現地で確認してください。確認日：2026-12-30。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "MMBusTicketの検索結果と、2025年以降の運行情報の確認（2026-12-30）",
+       "url": "https://www.mmbusticket.com/",
+       "checked": "2026-12-30"
+      }
+     ],
+     "verification_evidence": [
+      {
+       "name": "MMBusTicketの検索結果と、2025年以降の運行情報の確認（2026-12-30）",
+       "url": "https://www.mmbusticket.com/",
+       "checked": "2026-12-30"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-30",
+     "verification_status": "不明",
+     "flag": "new",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [],
+      "source": []
+     },
+     "stops": [],
+     "boarding_stops": []
+    }
+   ]
+  },
+  {
+   "from": "dawei",
+   "to": "yebyu",
+   "both": true,
+   "flag": "new",
+   "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-30"
+    }
+   ],
+   "options": [
+    {
+     "title": "行き方（情報未確認）",
+     "steps": [
+      {
+       "from": "ダウェイ",
+       "to": "イェービュ",
+       "mode": "交通手段は未確認",
+       "fare": null,
+       "time": null,
+       "depart": "ダウェイ"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": "ダウェイ",
+     "notes": [
+      "ダウェイからイェービュへの行き方は、2025年以降の日付がある運行情報を今回は確認できていません。",
+      "MMBusTicket（2026年12月31日発）の検索：Dawei→Yebyuは地名を認識せず、Yangon→Yebyuは地名を認識せず。予約サイトに便がないことは、地元のバスがないという意味ではありません。",
+      "料金・時間は不明です。行く前に現地で確認してください。確認日：2026-12-30。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "MMBusTicketの検索結果と、2025年以降の運行情報の確認（2026-12-30）",
+       "url": "https://www.mmbusticket.com/",
+       "checked": "2026-12-30"
+      }
+     ],
+     "verification_evidence": [
+      {
+       "name": "MMBusTicketの検索結果と、2025年以降の運行情報の確認（2026-12-30）",
+       "url": "https://www.mmbusticket.com/",
+       "checked": "2026-12-30"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-30",
+     "verification_status": "不明",
+     "flag": "new",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [],
+      "source": []
+     },
+     "stops": [],
+     "boarding_stops": []
+    }
+   ]
+  },
+  {
+   "from": "dawei",
+   "to": "thayetchaung",
+   "both": true,
+   "flag": "new",
+   "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-30"
+    }
+   ],
+   "options": [
+    {
+     "title": "行き方（情報未確認）",
+     "steps": [
+      {
+       "from": "ダウェイ",
+       "to": "タエッチャウン",
+       "mode": "交通手段は未確認",
+       "fare": null,
+       "time": null,
+       "depart": "ダウェイ"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": "ダウェイ",
+     "notes": [
+      "ダウェイからタエッチャウンへの行き方は、2025年以降の日付がある運行情報を今回は確認できていません。",
+      "MMBusTicket（2026年12月31日発）の検索：Dawei→Thayetchaungは地名を認識せず、Yangon→Thayetchaungは地名を認識せず。予約サイトに便がないことは、地元のバスがないという意味ではありません。",
+      "料金・時間は不明です。行く前に現地で確認してください。確認日：2026-12-30。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "MMBusTicketの検索結果と、2025年以降の運行情報の確認（2026-12-30）",
+       "url": "https://www.mmbusticket.com/",
+       "checked": "2026-12-30"
+      }
+     ],
+     "verification_evidence": [
+      {
+       "name": "MMBusTicketの検索結果と、2025年以降の運行情報の確認（2026-12-30）",
+       "url": "https://www.mmbusticket.com/",
+       "checked": "2026-12-30"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-30",
+     "verification_status": "不明",
+     "flag": "new",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [],
+      "source": []
+     },
+     "stops": [],
+     "boarding_stops": []
+    }
+   ]
+  },
+  {
+   "from": "myeik",
+   "to": "kyunsu",
+   "both": true,
+   "flag": "new",
+   "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-30"
+    }
+   ],
+   "options": [
+    {
+     "title": "行き方（情報未確認）",
+     "steps": [
+      {
+       "from": "ミェイク",
+       "to": "チョンスー",
+       "mode": "交通手段は未確認",
+       "fare": null,
+       "time": null,
+       "depart": "ミェイク"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": "ミェイク",
+     "notes": [
+      "ミェイクからチョンスーへの行き方は、2025年以降の日付がある運行情報を今回は確認できていません。",
+      "GNLM（2025年7月29日）は、天候で止まっていたチョンスー〜ミェイクのフェリーが再開したと報じています。",
+      "Eleven Media（2026年6月13日）は、ミェイクとチョンスーを結ぶミンタン〜マウンラウ橋が6月12日に開通したと報じています。定期バスの時刻と料金は確認できていません。",
+      "MMBusTicket（2026年12月31日発）の検索：Myeik→Kyunsuは地名を認識せず、Yangon→Kyunsuは地名を認識せず。予約サイトに便がないことは、地元のバスがないという意味ではありません。",
+      "料金・時間は不明です。行く前に現地で確認してください。確認日：2026-12-30。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "GNLM「Kyunsu, Myeik ferries back in service after weather halt」（2025年7月29日）",
+       "url": "https://www.gnlm.com.mm/kyunsu-myeik-ferries-back-in-service-after-weather-halt/",
+       "checked": "2026-12-30",
+       "date": "2025-07-29"
+      },
+      {
+       "name": "Eleven Media「Min Than–Maung Hlaw Bridge connecting Myeik and Kyunsu officially opened」（2026年6月13日）",
+       "url": "https://elevenmyanmar.com/news/2100-foot-min-than-maung-hlaw-bridge-connecting-myeik-and-kyunsu-officially-opened?language=en",
+       "checked": "2026-12-30",
+       "date": "2026-06-13"
+      }
+     ],
+     "verification_evidence": [
+      {
+       "name": "GNLM「Kyunsu, Myeik ferries back in service after weather halt」（2025年7月29日）",
+       "url": "https://www.gnlm.com.mm/kyunsu-myeik-ferries-back-in-service-after-weather-halt/",
+       "checked": "2026-12-30",
+       "date": "2025-07-29"
+      },
+      {
+       "name": "Eleven Media「Min Than–Maung Hlaw Bridge connecting Myeik and Kyunsu officially opened」（2026年6月13日）",
+       "url": "https://elevenmyanmar.com/news/2100-foot-min-than-maung-hlaw-bridge-connecting-myeik-and-kyunsu-officially-opened?language=en",
+       "checked": "2026-12-30",
+       "date": "2026-06-13"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-30",
+     "verification_status": "不明",
+     "flag": "new",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [],
+      "source": []
+     },
+     "stops": [],
+     "boarding_stops": []
+    }
+   ]
+  },
+  {
+   "from": "magway",
+   "to": "saw",
+   "both": true,
+   "flag": "new",
+   "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-30"
+    }
+   ],
+   "options": [
+    {
+     "title": "行き方（情報未確認）",
+     "steps": [
+      {
+       "from": "マグウェ",
+       "to": "ソー",
+       "mode": "交通手段は未確認",
+       "fare": null,
+       "time": null,
+       "depart": "マグウェ"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": "マグウェ",
+     "notes": [
+      "マグウェからソーへの行き方は、2025年以降の日付がある運行情報を今回は確認できていません。",
+      "MMBusTicket（2026年12月31日発）の検索：Magway→Sawは地名を認識せず、Yangon→Sawは地名を認識せず。予約サイトに便がないことは、地元のバスがないという意味ではありません。",
+      "料金・時間は不明です。行く前に現地で確認してください。確認日：2026-12-30。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "MMBusTicketの検索結果と、2025年以降の運行情報の確認（2026-12-30）",
+       "url": "https://www.mmbusticket.com/",
+       "checked": "2026-12-30"
+      }
+     ],
+     "verification_evidence": [
+      {
+       "name": "MMBusTicketの検索結果と、2025年以降の運行情報の確認（2026-12-30）",
+       "url": "https://www.mmbusticket.com/",
+       "checked": "2026-12-30"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-30",
+     "verification_status": "不明",
+     "flag": "new",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [],
+      "source": []
+     },
+     "stops": [],
+     "boarding_stops": []
+    }
+   ]
+  },
+  {
+   "from": "pakokku",
+   "to": "myaing",
+   "both": true,
+   "flag": "new",
+   "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-30"
+    }
+   ],
+   "options": [
+    {
+     "title": "行き方（情報未確認）",
+     "steps": [
+      {
+       "from": "パコック",
+       "to": "ミャイン",
+       "mode": "交通手段は未確認",
+       "fare": null,
+       "time": null,
+       "depart": "パコック"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": "パコック",
+     "notes": [
+      "パコックからミャインへの行き方は、2025年以降の日付がある運行情報を今回は確認できていません。",
+      "MMBusTicket（2026年12月31日発）の検索：Pakokku→Myaingは便なし、Yangon→Myaingは便なし。予約サイトに便がないことは、地元のバスがないという意味ではありません。",
+      "料金・時間は不明です。行く前に現地で確認してください。確認日：2026-12-30。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "MMBusTicketの検索結果と、2025年以降の運行情報の確認（2026-12-30）",
+       "url": "https://www.mmbusticket.com/",
+       "checked": "2026-12-30"
+      }
+     ],
+     "verification_evidence": [
+      {
+       "name": "MMBusTicketの検索結果と、2025年以降の運行情報の確認（2026-12-30）",
+       "url": "https://www.mmbusticket.com/",
+       "checked": "2026-12-30"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-30",
+     "verification_status": "不明",
+     "flag": "new",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [],
+      "source": []
+     },
+     "stops": [],
+     "boarding_stops": []
+    }
+   ]
+  },
+  {
+   "from": "pakokku",
+   "to": "yesagyo",
+   "both": true,
+   "flag": "new",
+   "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-30"
+    }
+   ],
+   "options": [
+    {
+     "title": "行き方（情報未確認）",
+     "steps": [
+      {
+       "from": "パコック",
+       "to": "イェサジョー",
+       "mode": "交通手段は未確認",
+       "fare": null,
+       "time": null,
+       "depart": "パコック"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": "パコック",
+     "notes": [
+      "パコックからイェサジョーへの行き方は、2025年以降の日付がある運行情報を今回は確認できていません。",
+      "MMBusTicket（2026年12月31日発）の検索：Pakokku→Yesagyoは便なし、Yangon→Yesagyoは便なし。予約サイトに便がないことは、地元のバスがないという意味ではありません。",
+      "料金・時間は不明です。行く前に現地で確認してください。確認日：2026-12-30。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "MMBusTicketの検索結果と、2025年以降の運行情報の確認（2026-12-30）",
+       "url": "https://www.mmbusticket.com/",
+       "checked": "2026-12-30"
+      }
+     ],
+     "verification_evidence": [
+      {
+       "name": "MMBusTicketの検索結果と、2025年以降の運行情報の確認（2026-12-30）",
+       "url": "https://www.mmbusticket.com/",
+       "checked": "2026-12-30"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-30",
+     "verification_status": "不明",
+     "flag": "new",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [],
+      "source": []
+     },
+     "stops": [],
+     "boarding_stops": []
+    }
+   ]
+  },
+  {
+   "from": "shwebo",
+   "to": "khin_u",
+   "both": true,
+   "flag": "new",
+   "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-30"
+    }
+   ],
+   "options": [
+    {
+     "title": "行き方（情報未確認）",
+     "steps": [
+      {
+       "from": "シュエボ",
+       "to": "キンウー",
+       "mode": "交通手段は未確認",
+       "fare": null,
+       "time": null,
+       "depart": "シュエボ"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": "シュエボ",
+     "notes": [
+      "シュエボからキンウーへの行き方は、2025年以降の日付がある運行情報を今回は確認できていません。",
+      "MMBusTicket（2026年12月31日発）の検索：Shwebo→Khin-Uは便なし、Mandalay→Khin-Uは便なし、Yangon→Khin-Uは便なし。予約サイトに便がないことは、地元のバスがないという意味ではありません。",
+      "料金・時間は不明です。行く前に現地で確認してください。確認日：2026-12-30。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "MMBusTicketの検索結果と、2025年以降の運行情報の確認（2026-12-30）",
+       "url": "https://www.mmbusticket.com/",
+       "checked": "2026-12-30"
+      }
+     ],
+     "verification_evidence": [
+      {
+       "name": "MMBusTicketの検索結果と、2025年以降の運行情報の確認（2026-12-30）",
+       "url": "https://www.mmbusticket.com/",
+       "checked": "2026-12-30"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-30",
+     "verification_status": "不明",
+     "flag": "new",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [],
+      "source": []
+     },
+     "stops": [],
+     "boarding_stops": []
+    }
+   ]
+  },
+  {
+   "from": "shwebo",
+   "to": "wetlet",
+   "both": true,
+   "flag": "new",
+   "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-30"
+    },
+    {
+     "text_ja": "危険：2026年12月の報道では、ウェッレ周辺で戦闘があり、シュエボ〜モンユワ道路の一部などが一時封鎖されたとされています。行く前に現地で確認してください。",
+     "source": {
+      "name": "BNI「Heavy fighting in Sagaing Region displaces thousands, forces road closures」（2026年12月18日）",
+      "url": "https://www.bnionline.net/en/news/heavy-fighting-sagaing-region-displaces-thousands-forces-road-closures",
+      "checked": "2026-12-30",
+      "date": "2026-12-18"
+     },
+     "checked": "2026-12-30",
+     "date": "2026-12-18"
+    }
+   ],
+   "options": [
+    {
+     "title": "行き方（情報未確認）",
+     "steps": [
+      {
+       "from": "シュエボ",
+       "to": "ウェッレ",
+       "mode": "交通手段は未確認",
+       "fare": null,
+       "time": null,
+       "depart": "シュエボ"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": "シュエボ",
+     "notes": [
+      "シュエボからウェッレへの行き方は、2025年以降の日付がある運行情報を今回は確認できていません。",
+      "MMBusTicket（2026年12月31日発）の検索：Shwebo→Wetletは地名を認識せず、Mandalay→Wetletは地名を認識せず。予約サイトに便がないことは、地元のバスがないという意味ではありません。",
+      "料金・時間は不明です。行く前に現地で確認してください。確認日：2026-12-30。"
+     ],
+     "caution": "危険：2026年12月の報道では、ウェッレ周辺で戦闘があり、シュエボ〜モンユワ道路の一部などが一時封鎖されたとされています。行く前に現地で確認してください。",
+     "sources": [
+      {
+       "name": "MMBusTicketの検索結果と、2025年以降の運行情報の確認（2026-12-30）",
+       "url": "https://www.mmbusticket.com/",
+       "checked": "2026-12-30"
+      }
+     ],
+     "verification_evidence": [
+      {
+       "name": "MMBusTicketの検索結果と、2025年以降の運行情報の確認（2026-12-30）",
+       "url": "https://www.mmbusticket.com/",
+       "checked": "2026-12-30"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-30",
+     "verification_status": "運休/危険",
+     "flag": "new",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [],
+      "source": []
+     },
+     "stops": [],
+     "boarding_stops": [],
+     "warning_reasons": [
+      "危険：2026年12月の報道では、ウェッレ周辺で戦闘があり、シュエボ〜モンユワ道路の一部などが一時封鎖されたとされています。行く前に現地で確認してください。"
+     ]
+    }
+   ]
+  },
+  {
+   "from": "monywa",
+   "to": "mawlaik",
+   "both": true,
+   "flag": "new",
+   "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-30"
+    }
+   ],
+   "options": [
+    {
+     "title": "行き方（情報未確認）",
+     "steps": [
+      {
+       "from": "モンユワ",
+       "to": "モーライ",
+       "mode": "交通手段は未確認",
+       "fare": null,
+       "time": null,
+       "depart": "モンユワ"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": "モンユワ",
+     "notes": [
+      "モンユワからモーライへの行き方は、2025年以降の日付がある運行情報を今回は確認できていません。",
+      "MMBusTicket（2026年12月31日発）の検索：Monywa→Mawlaikは確認できず、Yangon→Mawlaikは地名を認識せず。予約サイトに便がないことは、地元のバスがないという意味ではありません。",
+      "料金・時間は不明です。行く前に現地で確認してください。確認日：2026-12-30。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "MMBusTicketの検索結果と、2025年以降の運行情報の確認（2026-12-30）",
+       "url": "https://www.mmbusticket.com/",
+       "checked": "2026-12-30"
+      }
+     ],
+     "verification_evidence": [
+      {
+       "name": "MMBusTicketの検索結果と、2025年以降の運行情報の確認（2026-12-30）",
+       "url": "https://www.mmbusticket.com/",
+       "checked": "2026-12-30"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-30",
+     "verification_status": "不明",
+     "flag": "new",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [],
+      "source": []
+     },
+     "stops": [],
+     "boarding_stops": []
+    }
+   ]
+  },
+  {
+   "from": "monywa",
+   "to": "yinmabin",
+   "both": true,
+   "flag": "new",
+   "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-30"
+    }
+   ],
+   "options": [
+    {
+     "title": "行き方（情報未確認）",
+     "steps": [
+      {
+       "from": "モンユワ",
+       "to": "インマビン",
+       "mode": "交通手段は未確認",
+       "fare": null,
+       "time": null,
+       "depart": "モンユワ"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": "モンユワ",
+     "notes": [
+      "モンユワからインマビンへの行き方は、2025年以降の日付がある運行情報を今回は確認できていません。",
+      "MMBusTicket（2026年12月31日発）の検索：Monywa→Yin Mar Binは便なし、Mandalay→Yin Mar Binは便なし、Yangon→Yin Mar Binは便なし。予約サイトに便がないことは、地元のバスがないという意味ではありません。",
+      "料金・時間は不明です。行く前に現地で確認してください。確認日：2026-12-30。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "MMBusTicketの検索結果と、2025年以降の運行情報の確認（2026-12-30）",
+       "url": "https://www.mmbusticket.com/",
+       "checked": "2026-12-30"
+      }
+     ],
+     "verification_evidence": [
+      {
+       "name": "MMBusTicketの検索結果と、2025年以降の運行情報の確認（2026-12-30）",
+       "url": "https://www.mmbusticket.com/",
+       "checked": "2026-12-30"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-30",
+     "verification_status": "不明",
+     "flag": "new",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [],
+      "source": []
+     },
+     "stops": [],
+     "boarding_stops": []
+    }
+   ]
+  },
+  {
+   "from": "katha",
+   "to": "banmauk",
+   "both": true,
+   "flag": "new",
+   "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-30"
+    },
+    {
+     "text_ja": "注意：2026年1月22日の報道では、バンモウの町の一部をめぐる戦闘が続いていたとされています。その後の状況は今回確認できていません。行く前に現地で確認してください。",
+     "source": {
+      "name": "BNI「Half of Banmauk Town falls back into junta and SNA control」（2026年1月22日）",
+      "url": "https://www.bnionline.net/en/news/half-banmauk-town-falls-back-junta-and-sna-control",
+      "checked": "2026-12-30",
+      "date": "2026-01-22"
+     },
+     "checked": "2026-12-30",
+     "date": "2026-01-22"
+    }
+   ],
+   "options": [
+    {
+     "title": "行き方（情報未確認）",
+     "steps": [
+      {
+       "from": "カタ",
+       "to": "バンモウ",
+       "mode": "交通手段は未確認",
+       "fare": null,
+       "time": null,
+       "depart": "カタ"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": "カタ",
+     "notes": [
+      "カタからバンモウへの行き方は、2025年以降の日付がある運行情報を今回は確認できていません。",
+      "MMBusTicket（2026年12月31日発）の検索：Katha→Banmaukは確認できず、Mandalay→Banmaukは便なし、Yangon→Banmaukは便なし。予約サイトに便がないことは、地元のバスがないという意味ではありません。",
+      "料金・時間は不明です。行く前に現地で確認してください。確認日：2026-12-30。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "MMBusTicketの検索結果と、2025年以降の運行情報の確認（2026-12-30）",
+       "url": "https://www.mmbusticket.com/",
+       "checked": "2026-12-30"
+      }
+     ],
+     "verification_evidence": [
+      {
+       "name": "MMBusTicketの検索結果と、2025年以降の運行情報の確認（2026-12-30）",
+       "url": "https://www.mmbusticket.com/",
+       "checked": "2026-12-30"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-30",
+     "verification_status": "不明",
+     "flag": "new",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [],
+      "source": []
+     },
+     "stops": [],
+     "boarding_stops": []
+    }
+   ]
+  },
+  {
+   "from": "mandalay",
+   "to": "thabeikkyin",
+   "both": true,
+   "flag": "new",
+   "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-30"
+    }
+   ],
+   "options": [
+    {
+     "title": "行き方（情報未確認）",
+     "steps": [
+      {
+       "from": "マンダレー",
+       "to": "タベイッキン",
+       "mode": "交通手段は未確認",
+       "fare": null,
+       "time": null,
+       "depart": "マンダレー"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": "マンダレー",
+     "notes": [
+      "マンダレーからタベイッキンへの行き方は、2025年以降の日付がある運行情報を今回は確認できていません。",
+      "MMBusTicket（2026年12月31日発）の検索：Mandalay→Thabeikkyinは確認できず、Yangon→Thabeikkyinは未取得。予約サイトに便がないことは、地元のバスがないという意味ではありません。",
+      "料金・時間は不明です。行く前に現地で確認してください。確認日：2026-12-30。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "MMBusTicketの検索結果と、2025年以降の運行情報の確認（2026-12-30）",
+       "url": "https://www.mmbusticket.com/",
+       "checked": "2026-12-30"
+      }
+     ],
+     "verification_evidence": [
+      {
+       "name": "MMBusTicketの検索結果と、2025年以降の運行情報の確認（2026-12-30）",
+       "url": "https://www.mmbusticket.com/",
+       "checked": "2026-12-30"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-30",
+     "verification_status": "不明",
+     "flag": "new",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [],
+      "source": []
+     },
+     "stops": [],
+     "boarding_stops": []
+    }
+   ]
+  },
+  {
+   "from": "mandalay",
+   "to": "patheingyi",
+   "both": true,
+   "flag": "new",
+   "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-30"
+    }
+   ],
+   "options": [
+    {
+     "title": "行き方（情報未確認）",
+     "steps": [
+      {
+       "from": "マンダレー",
+       "to": "パテインジー",
+       "mode": "交通手段は未確認",
+       "fare": null,
+       "time": null,
+       "depart": "マンダレー"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": "マンダレー",
+     "notes": [
+      "マンダレーからパテインジーへの行き方は、2025年以降の日付がある運行情報を今回は確認できていません。",
+      "MMBusTicket（2026年12月31日発）の検索：Mandalay→Patheingyiは未取得、Yangon→Patheingyiは未取得。予約サイトに便がないことは、地元のバスがないという意味ではありません。",
+      "料金・時間は不明です。行く前に現地で確認してください。確認日：2026-12-30。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "MMBusTicketの検索結果と、2025年以降の運行情報の確認（2026-12-30）",
+       "url": "https://www.mmbusticket.com/",
+       "checked": "2026-12-30"
+      }
+     ],
+     "verification_evidence": [
+      {
+       "name": "MMBusTicketの検索結果と、2025年以降の運行情報の確認（2026-12-30）",
+       "url": "https://www.mmbusticket.com/",
+       "checked": "2026-12-30"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-30",
+     "verification_status": "不明",
+     "flag": "new",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [],
+      "source": []
+     },
+     "stops": [],
+     "boarding_stops": []
+    }
+   ]
+  },
+  {
+   "from": "mandalay",
+   "to": "ngazun",
+   "both": true,
+   "flag": "new",
+   "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-30"
+    }
+   ],
+   "options": [
+    {
+     "title": "行き方（情報未確認）",
+     "steps": [
+      {
+       "from": "マンダレー",
+       "to": "ガズン",
+       "mode": "交通手段は未確認",
+       "fare": null,
+       "time": null,
+       "depart": "マンダレー"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": "マンダレー",
+     "notes": [
+      "マンダレーからガズンへの行き方は、2025年以降の日付がある運行情報を今回は確認できていません。",
+      "MMBusTicket（2026年12月31日発）の検索：Mandalay→Ngazunは未取得、Mandalay→Nganzunは未取得、Yangon→Ngazunは未取得。予約サイトに便がないことは、地元のバスがないという意味ではありません。",
+      "料金・時間は不明です。行く前に現地で確認してください。確認日：2026-12-30。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "MMBusTicketの検索結果と、2025年以降の運行情報の確認（2026-12-30）",
+       "url": "https://www.mmbusticket.com/",
+       "checked": "2026-12-30"
+      }
+     ],
+     "verification_evidence": [
+      {
+       "name": "MMBusTicketの検索結果と、2025年以降の運行情報の確認（2026-12-30）",
+       "url": "https://www.mmbusticket.com/",
+       "checked": "2026-12-30"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-30",
+     "verification_status": "不明",
+     "flag": "new",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [],
+      "source": []
+     },
+     "stops": [],
+     "boarding_stops": []
+    }
+   ]
+  },
+  {
+   "from": "taunggyi",
+   "to": "mong_nai",
+   "both": true,
+   "flag": "new",
+   "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-30"
+    }
+   ],
+   "options": [
+    {
+     "title": "行き方（情報未確認）",
+     "steps": [
+      {
+       "from": "タウンジー",
+       "to": "モンナイ",
+       "mode": "交通手段は未確認",
+       "fare": null,
+       "time": null,
+       "depart": "タウンジー"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": "タウンジー",
+     "notes": [
+      "タウンジーからモンナイへの行き方は、2025年以降の日付がある運行情報を今回は確認できていません。",
+      "MMBusTicket（2026年12月31日発）の検索：Taunggyi→Mong Naiは未取得、Yangon→Mong Naiは未取得。予約サイトに便がないことは、地元のバスがないという意味ではありません。",
+      "料金・時間は不明です。行く前に現地で確認してください。確認日：2026-12-30。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "MMBusTicketの検索結果と、2025年以降の運行情報の確認（2026-12-30）",
+       "url": "https://www.mmbusticket.com/",
+       "checked": "2026-12-30"
+      }
+     ],
+     "verification_evidence": [
+      {
+       "name": "MMBusTicketの検索結果と、2025年以降の運行情報の確認（2026-12-30）",
+       "url": "https://www.mmbusticket.com/",
+       "checked": "2026-12-30"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-30",
+     "verification_status": "不明",
+     "flag": "new",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [],
+      "source": []
+     },
+     "stops": [],
+     "boarding_stops": []
+    }
+   ]
+  },
+  {
+   "from": "taunggyi",
+   "to": "langkho",
+   "both": true,
+   "flag": "new",
+   "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-30"
+    }
+   ],
+   "options": [
+    {
+     "title": "行き方（情報未確認）",
+     "steps": [
+      {
+       "from": "タウンジー",
+       "to": "ランコー",
+       "mode": "交通手段は未確認",
+       "fare": null,
+       "time": null,
+       "depart": "タウンジー"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": "タウンジー",
+     "notes": [
+      "タウンジーからランコーへの行き方は、2025年以降の日付がある運行情報を今回は確認できていません。",
+      "MMBusTicket（2026年12月31日発）の検索：Taunggyi→Langkhoは未取得、Yangon→Langkhoは未取得。予約サイトに便がないことは、地元のバスがないという意味ではありません。",
+      "料金・時間は不明です。行く前に現地で確認してください。確認日：2026-12-30。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "MMBusTicketの検索結果と、2025年以降の運行情報の確認（2026-12-30）",
+       "url": "https://www.mmbusticket.com/",
+       "checked": "2026-12-30"
+      }
+     ],
+     "verification_evidence": [
+      {
+       "name": "MMBusTicketの検索結果と、2025年以降の運行情報の確認（2026-12-30）",
+       "url": "https://www.mmbusticket.com/",
+       "checked": "2026-12-30"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-30",
+     "verification_status": "不明",
+     "flag": "new",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [],
+      "source": []
+     },
+     "stops": [],
+     "boarding_stops": []
+    }
+   ]
+  },
+  {
+   "from": "taunggyi",
+   "to": "laihka",
+   "both": true,
+   "flag": "new",
+   "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-30"
+    }
+   ],
+   "options": [
+    {
+     "title": "行き方（情報未確認）",
+     "steps": [
+      {
+       "from": "タウンジー",
+       "to": "ライカ",
+       "mode": "交通手段は未確認",
+       "fare": null,
+       "time": null,
+       "depart": "タウンジー"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": "タウンジー",
+     "notes": [
+      "タウンジーからライカへの行き方は、2025年以降の日付がある運行情報を今回は確認できていません。",
+      "MMBusTicket（2026年12月31日発）の検索：Taunggyi→Laihkaは未取得、Yangon→Laihkaは未取得。予約サイトに便がないことは、地元のバスがないという意味ではありません。",
+      "料金・時間は不明です。行く前に現地で確認してください。確認日：2026-12-30。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "MMBusTicketの検索結果と、2025年以降の運行情報の確認（2026-12-30）",
+       "url": "https://www.mmbusticket.com/",
+       "checked": "2026-12-30"
+      }
+     ],
+     "verification_evidence": [
+      {
+       "name": "MMBusTicketの検索結果と、2025年以降の運行情報の確認（2026-12-30）",
+       "url": "https://www.mmbusticket.com/",
+       "checked": "2026-12-30"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-30",
+     "verification_status": "不明",
+     "flag": "new",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [],
+      "source": []
+     },
+     "stops": [],
+     "boarding_stops": []
+    }
+   ]
+  },
+  {
+   "from": "taunggyi",
+   "to": "hsihseng",
+   "both": true,
+   "flag": "new",
+   "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-30"
+    }
+   ],
+   "options": [
+    {
+     "title": "行き方（情報未確認）",
+     "steps": [
+      {
+       "from": "タウンジー",
+       "to": "シーセン",
+       "mode": "交通手段は未確認",
+       "fare": null,
+       "time": null,
+       "depart": "タウンジー"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": "タウンジー",
+     "notes": [
+      "タウンジーからシーセンへの行き方は、2025年以降の日付がある運行情報を今回は確認できていません。",
+      "MMBusTicket（2026年12月31日発）の検索：Taunggyi→Hsihsengは未取得、Yangon→Hsihsengは未取得。予約サイトに便がないことは、地元のバスがないという意味ではありません。",
+      "料金・時間は不明です。行く前に現地で確認してください。確認日：2026-12-30。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "MMBusTicketの検索結果と、2025年以降の運行情報の確認（2026-12-30）",
+       "url": "https://www.mmbusticket.com/",
+       "checked": "2026-12-30"
+      }
+     ],
+     "verification_evidence": [
+      {
+       "name": "MMBusTicketの検索結果と、2025年以降の運行情報の確認（2026-12-30）",
+       "url": "https://www.mmbusticket.com/",
+       "checked": "2026-12-30"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-30",
+     "verification_status": "不明",
+     "flag": "new",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [],
+      "source": []
+     },
+     "stops": [],
+     "boarding_stops": []
+    }
+   ]
+  },
+  {
+   "from": "loilem",
+   "to": "kyethi",
+   "both": true,
+   "flag": "new",
+   "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-30"
+    }
+   ],
+   "options": [
+    {
+     "title": "行き方（情報未確認）",
+     "steps": [
+      {
+       "from": "ロイレム",
+       "to": "チェーティー",
+       "mode": "交通手段は未確認",
+       "fare": null,
+       "time": null,
+       "depart": "ロイレム"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": "ロイレム",
+     "notes": [
+      "ロイレムからチェーティーへの行き方は、2025年以降の日付がある運行情報を今回は確認できていません。",
+      "MMBusTicket（2026年12月31日発）の検索：Taunggyi→Kyethiは未取得、Loilem→Kyethiは未取得、Yangon→Kyethiは未取得。予約サイトに便がないことは、地元のバスがないという意味ではありません。",
+      "料金・時間は不明です。行く前に現地で確認してください。確認日：2026-12-30。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "MMBusTicketの検索結果と、2025年以降の運行情報の確認（2026-12-30）",
+       "url": "https://www.mmbusticket.com/",
+       "checked": "2026-12-30"
+      }
+     ],
+     "verification_evidence": [
+      {
+       "name": "MMBusTicketの検索結果と、2025年以降の運行情報の確認（2026-12-30）",
+       "url": "https://www.mmbusticket.com/",
+       "checked": "2026-12-30"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-30",
+     "verification_status": "不明",
+     "flag": "new",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [],
+      "source": []
+     },
+     "stops": [],
+     "boarding_stops": []
+    }
+   ]
+  }
+ ],
+ "corrections_to_existing": [],
+ "verification_log": [],
+ "common_problems": [],
+ "option_updates": [],
+ "route_phone_updates": []
+}

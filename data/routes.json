@@ -3037,6 +3037,516 @@
    "lng": 94.2435778,
    "coord_source": "OpenStreetMap node 4732404900 「Mahā Makuṭaraṁsī Myat Maw Tin Pagoda」",
    "coord_checked": "2026-12-29"
+  },
+  {
+   "id": "thabaung",
+   "ja": "タバウン",
+   "my": "သာပေါင်း",
+   "en": "Thabaung",
+   "kind": "town",
+   "region": "エーヤワディ地域",
+   "aliases": [
+    "Thabaung",
+    "タバウン"
+   ],
+   "lat": 17.0449935,
+   "lng": 94.8042624,
+   "coord_source": "OpenStreetMap node 4345474856 place=town 「သာပေါင်းမြို့」",
+   "coord_checked": "2026-12-30",
+   "flag": "new"
+  },
+  {
+   "id": "padaung",
+   "ja": "パダウン",
+   "my": "ပန်းတောင်း",
+   "en": "Padaung",
+   "kind": "town",
+   "region": "バゴー地域",
+   "aliases": [
+    "Padaung",
+    "パダウン"
+   ],
+   "lat": 18.717974,
+   "lng": 95.153526,
+   "coord_source": "OpenStreetMap node 4828213195 place=town 「ပန်းတောင်း」",
+   "coord_checked": "2026-12-30",
+   "flag": "new"
+  },
+  {
+   "id": "kawa",
+   "ja": "カワー",
+   "my": "ကဝ",
+   "en": "Kawa",
+   "kind": "town",
+   "region": "バゴー地域",
+   "aliases": [
+    "Kawa",
+    "カワー"
+   ],
+   "lat": 17.0891732,
+   "lng": 96.4603044,
+   "coord_source": "OpenStreetMap node 1290233958 place=town 「ကဝ」",
+   "coord_checked": "2026-12-30",
+   "flag": "new"
+  },
+  {
+   "id": "thanatpin",
+   "ja": "タナッピン",
+   "my": "သနပ်ပင်",
+   "en": "Thanatpin",
+   "kind": "town",
+   "region": "バゴー地域",
+   "aliases": [
+    "Thanatpin",
+    "タナッピン"
+   ],
+   "lat": 17.2932802,
+   "lng": 96.5786126,
+   "coord_source": "OpenStreetMap node 26576179 place=town 「သနပ်ပင်」",
+   "coord_checked": "2026-12-30",
+   "flag": "new"
+  },
+  {
+   "id": "htantabin_bago",
+   "ja": "タンタビン",
+   "my": "ထန်းတပင်",
+   "en": "Htantabin",
+   "kind": "town",
+   "region": "バゴー地域",
+   "aliases": [
+    "Htantabin",
+    "タンタビン"
+   ],
+   "lat": 18.842371,
+   "lng": 96.4877525,
+   "coord_source": "OpenStreetMap node 4828224409 place=town 「ထန်းတပင်」",
+   "coord_checked": "2026-12-30",
+   "flag": "new"
+  },
+  {
+   "id": "mottama",
+   "ja": "モッタマ",
+   "my": "မုတ္တမ",
+   "en": "Mottama",
+   "kind": "town",
+   "region": "モン州",
+   "aliases": [
+    "Mottama",
+    "モッタマ"
+   ],
+   "lat": 16.5255057,
+   "lng": 97.6084052,
+   "coord_source": "OpenStreetMap node 26576145 place=town 「မုတ္တမ」",
+   "coord_checked": "2026-12-30",
+   "flag": "new"
+  },
+  {
+   "id": "kyaikmaraw",
+   "ja": "チャイマラウ",
+   "my": "ကျိုက်မရော",
+   "en": "Kyaikmaraw",
+   "kind": "town",
+   "region": "モン州",
+   "aliases": [
+    "Kyaikmaraw",
+    "チャイマラウ"
+   ],
+   "lat": 16.369119,
+   "lng": 97.7250556,
+   "coord_source": "OpenStreetMap node 5713372050 place=town 「ကျိုက်မရော」",
+   "coord_checked": "2026-12-30",
+   "flag": "new"
+  },
+  {
+   "id": "kyainseikgyi",
+   "ja": "チャインセイチー",
+   "my": "ကြာအင်းဆိပ်ကြီး",
+   "en": "Kyainseikgyi",
+   "kind": "town",
+   "region": "カイン（カレン）州",
+   "aliases": [
+    "Kyainseikgyi",
+    "チャインセイチー"
+   ],
+   "lat": 16.0413857,
+   "lng": 98.1209715,
+   "coord_source": "OpenStreetMap node 5553376269 place=town 「ကြာအင်းဆိပ်ကြီးမြို့」",
+   "coord_checked": "2026-12-30",
+   "flag": "new"
+  },
+  {
+   "id": "hlaingbwe",
+   "ja": "ラインブエ",
+   "my": "လှိုင်းဘွဲ",
+   "en": "Hlaingbwe",
+   "kind": "town",
+   "region": "カイン（カレン）州",
+   "aliases": [
+    "Hlaingbwe",
+    "ラインブエ"
+   ],
+   "lat": 17.1262648,
+   "lng": 97.8145321,
+   "coord_source": "OpenStreetMap node 13455822790 place=city 「လှိုင်းဘွဲမြို့」",
+   "coord_checked": "2026-12-30",
+   "flag": "new"
+  },
+  {
+   "id": "hpapun",
+   "ja": "パプン",
+   "my": "ဖာပွန်",
+   "en": "Hpapun",
+   "kind": "town",
+   "region": "カイン（カレン）州",
+   "aliases": [
+    "Hpapun",
+    "パプン"
+   ],
+   "lat": 18.0644871,
+   "lng": 97.4443398,
+   "coord_source": "OpenStreetMap node 13451962206 place=town 「ဖာပွန်မြို့」",
+   "coord_checked": "2026-12-30",
+   "flag": "new"
+  },
+  {
+   "id": "tanintharyi_town",
+   "ja": "タニンダーリ",
+   "my": "တနင်္သာရီ",
+   "en": "Tanintharyi",
+   "kind": "town",
+   "region": "タニンダーリ地域",
+   "aliases": [
+    "Tanintharyi",
+    "タニンダーリ"
+   ],
+   "lat": 12.0911435,
+   "lng": 99.0111487,
+   "coord_source": "OpenStreetMap node 3811897987 place=town 「တနင်္သာရီ」",
+   "coord_checked": "2026-12-30",
+   "flag": "new"
+  },
+  {
+   "id": "yebyu",
+   "ja": "イェービュ",
+   "my": "ရေဖြူ",
+   "en": "Yebyu",
+   "kind": "town",
+   "region": "タニンダーリ地域",
+   "aliases": [
+    "Yebyu",
+    "イェービュ"
+   ],
+   "lat": 14.2452257,
+   "lng": 98.202003,
+   "coord_source": "OpenStreetMap node 3812842936 place=town 「ရေဖြူမြို့」",
+   "coord_checked": "2026-12-30",
+   "flag": "new"
+  },
+  {
+   "id": "thayetchaung",
+   "ja": "タエッチャウン",
+   "my": "သရက်ချောင်း",
+   "en": "Thayetchaung",
+   "kind": "town",
+   "region": "タニンダーリ地域",
+   "aliases": [
+    "Thayetchaung",
+    "タエッチャウン"
+   ],
+   "lat": 13.8678756,
+   "lng": 98.2636492,
+   "coord_source": "OpenStreetMap node 5057777221 place=town 「သရက်ချောင်း」",
+   "coord_checked": "2026-12-30",
+   "flag": "new"
+  },
+  {
+   "id": "kyunsu",
+   "ja": "チョンスー",
+   "my": "ကျွန်းစု",
+   "en": "Kyunsu",
+   "kind": "town",
+   "region": "タニンダーリ地域",
+   "aliases": [
+    "Kyunsu",
+    "チョンスー"
+   ],
+   "lat": 12.4784028,
+   "lng": 98.4578761,
+   "coord_source": "OpenStreetMap node 7412835658 place=town 「ကျွန်းစု」",
+   "coord_checked": "2026-12-30",
+   "flag": "new"
+  },
+  {
+   "id": "saw",
+   "ja": "ソー",
+   "my": "ဆော",
+   "en": "Saw",
+   "kind": "town",
+   "region": "マグウェ地域",
+   "aliases": [
+    "Saw",
+    "ソー"
+   ],
+   "lat": 21.1523995,
+   "lng": 94.1558364,
+   "coord_source": "OpenStreetMap way 293716923 place=town 「ဆော」",
+   "coord_checked": "2026-12-30",
+   "flag": "new"
+  },
+  {
+   "id": "myaing",
+   "ja": "ミャイン",
+   "my": "မြိုင်",
+   "en": "Myaing",
+   "kind": "town",
+   "region": "マグウェ地域",
+   "aliases": [
+    "Myaing",
+    "ミャイン"
+   ],
+   "lat": 21.61256,
+   "lng": 94.854317,
+   "coord_source": "OpenStreetMap node 4818592848 place=town 「မြိုင်」",
+   "coord_checked": "2026-12-30",
+   "flag": "new"
+  },
+  {
+   "id": "yesagyo",
+   "ja": "イェサジョー",
+   "my": "ရေစကြို",
+   "en": "Yesagyo",
+   "kind": "town",
+   "region": "マグウェ地域",
+   "aliases": [
+    "Yesagyo",
+    "イェサジョー"
+   ],
+   "lat": 21.632949,
+   "lng": 95.2487324,
+   "coord_source": "OpenStreetMap node 653695292 place=town 「ရေစကြို」",
+   "coord_checked": "2026-12-30",
+   "flag": "new"
+  },
+  {
+   "id": "khin_u",
+   "ja": "キンウー",
+   "my": "ခင်ဦး",
+   "en": "Khin-U",
+   "kind": "town",
+   "region": "ザガイン地域",
+   "aliases": [
+    "Khin-U",
+    "キンウー"
+   ],
+   "lat": 22.771583,
+   "lng": 95.6217428,
+   "coord_source": "OpenStreetMap node 2846578755 place=town 「ခင်ဦး」",
+   "coord_checked": "2026-12-30",
+   "flag": "new"
+  },
+  {
+   "id": "wetlet",
+   "ja": "ウェッレ",
+   "my": "ဝက်လက်",
+   "en": "Wetlet",
+   "kind": "town",
+   "region": "ザガイン地域",
+   "aliases": [
+    "Wetlet",
+    "ウェッレ"
+   ],
+   "lat": 22.3680785,
+   "lng": 95.7880232,
+   "coord_source": "OpenStreetMap node 2519918714 place=town 「ဝက်လက်」",
+   "coord_checked": "2026-12-30",
+   "flag": "new"
+  },
+  {
+   "id": "mawlaik",
+   "ja": "モーライ",
+   "my": "မော်လိုက်",
+   "en": "Mawlaik",
+   "kind": "town",
+   "region": "ザガイン地域",
+   "aliases": [
+    "Mawlaik",
+    "モーライ"
+   ],
+   "lat": 23.633333,
+   "lng": 94.416667,
+   "coord_source": "OpenStreetMap node 26576161 place=town 「မော်လိုက်」",
+   "coord_checked": "2026-12-30",
+   "flag": "new"
+  },
+  {
+   "id": "yinmabin",
+   "ja": "インマビン",
+   "my": "ယင်းမာပင်",
+   "en": "Yinmabin",
+   "kind": "town",
+   "region": "ザガイン地域",
+   "aliases": [
+    "Yinmabin",
+    "インマビン"
+   ],
+   "lat": 22.077789,
+   "lng": 94.900139,
+   "coord_source": "OpenStreetMap node 4813718550 place=town 「ယင်းမာပင်」",
+   "coord_checked": "2026-12-30",
+   "flag": "new"
+  },
+  {
+   "id": "banmauk",
+   "ja": "バンモウ",
+   "my": "ဗန်းမောက်",
+   "en": "Banmauk",
+   "kind": "town",
+   "region": "ザガイン地域",
+   "aliases": [
+    "Banmauk",
+    "バンモウ"
+   ],
+   "lat": 24.4006009,
+   "lng": 95.8550392,
+   "coord_source": "OpenStreetMap node 4358931894 place=town 「ဗန်းမောက်」",
+   "coord_checked": "2026-12-30",
+   "flag": "new"
+  },
+  {
+   "id": "thabeikkyin",
+   "ja": "タベイッキン",
+   "my": "သပိတ်ကျဉ်း",
+   "en": "Thabeikkyin",
+   "kind": "town",
+   "region": "マンダレー地域",
+   "aliases": [
+    "Thabeikkyin",
+    "タベイッキン"
+   ],
+   "lat": 22.8855623,
+   "lng": 95.9752991,
+   "coord_source": "OpenStreetMap node 4820694549 place=town 「သပိတ်ကျဉ်း」",
+   "coord_checked": "2026-12-30",
+   "flag": "new"
+  },
+  {
+   "id": "patheingyi",
+   "ja": "パテインジー",
+   "my": "ပုသိမ်ကြီး",
+   "en": "Patheingyi",
+   "kind": "town",
+   "region": "マンダレー地域",
+   "aliases": [
+    "Patheingyi",
+    "パテインジー"
+   ],
+   "lat": 22.012563,
+   "lng": 96.154303,
+   "coord_source": "OpenStreetMap node 4820843880 place=town 「ပုသိမ်ကြီး」",
+   "coord_checked": "2026-12-30",
+   "flag": "new"
+  },
+  {
+   "id": "ngazun",
+   "ja": "ガズン",
+   "my": "ငါန်းဇွန်",
+   "en": "Ngazun",
+   "kind": "town",
+   "region": "マンダレー地域",
+   "aliases": [
+    "Ngazun",
+    "ガズン"
+   ],
+   "lat": 21.898103,
+   "lng": 95.6877173,
+   "coord_source": "OpenStreetMap node 4331161314 place=town 「ငါန်းဇွန်」",
+   "coord_checked": "2026-12-30",
+   "flag": "new"
+  },
+  {
+   "id": "mong_nai",
+   "ja": "モンナイ",
+   "my": "မိုးနဲ",
+   "en": "Mong Nai",
+   "kind": "town",
+   "region": "シャン州",
+   "aliases": [
+    "Mong Nai",
+    "モンナイ"
+   ],
+   "lat": 20.509504,
+   "lng": 97.8727339,
+   "coord_source": "OpenStreetMap node 4165365833 place=town 「မိုးနဲ」",
+   "coord_checked": "2026-12-30",
+   "flag": "new"
+  },
+  {
+   "id": "langkho",
+   "ja": "ランコー",
+   "my": "လင်းခေး",
+   "en": "Langkho",
+   "kind": "town",
+   "region": "シャン州",
+   "aliases": [
+    "Langkho",
+    "ランコー"
+   ],
+   "lat": 20.3438933,
+   "lng": 98.0057791,
+   "coord_source": "OpenStreetMap node 3822714168 place=city 「လင်းခေး」",
+   "coord_checked": "2026-12-30",
+   "flag": "new"
+  },
+  {
+   "id": "laihka",
+   "ja": "ライカ",
+   "my": "လဲချား",
+   "en": "Laihka",
+   "kind": "town",
+   "region": "シャン州",
+   "aliases": [
+    "Laihka",
+    "ライカ"
+   ],
+   "lat": 21.2712786,
+   "lng": 97.6680857,
+   "coord_source": "OpenStreetMap node 3808540559 place=city 「လဲချား」",
+   "coord_checked": "2026-12-30",
+   "flag": "new"
+  },
+  {
+   "id": "hsihseng",
+   "ja": "シーセン",
+   "my": "ဆီဆိုင်",
+   "en": "Hsihseng",
+   "kind": "town",
+   "region": "シャン州",
+   "aliases": [
+    "Hsihseng",
+    "シーセン"
+   ],
+   "lat": 20.160643,
+   "lng": 97.252818,
+   "coord_source": "OpenStreetMap node 4798636763 place=city 「ဆီဆိုင်」",
+   "coord_checked": "2026-12-30",
+   "flag": "new"
+  },
+  {
+   "id": "kyethi",
+   "ja": "チェーティー",
+   "my": "ကျေးသီး",
+   "en": "Kyethi",
+   "kind": "town",
+   "region": "シャン州",
+   "aliases": [
+    "Kyethi",
+    "チェーティー"
+   ],
+   "lat": 21.9286912,
+   "lng": 97.820598,
+   "coord_source": "OpenStreetMap node 3822714181 place=town 「ကျေးသီး」",
+   "coord_checked": "2026-12-30",
+   "flag": "new"
   }
  ],
  "routes": [
@@ -4350,6 +4860,10 @@
       "checked": "2026-12-30"
      },
      "checked": "2026-12-30"
+    },
+    {
+     "text_ja": "ハットリくん調べ（2026-12-30）：この区間の新しい情報は弱い、または不明、とされています。行く前に現地で確認してください。",
+     "checked": "2026-12-30"
     }
    ]
   },
@@ -5030,7 +5544,8 @@
      "notes": [
       "2026-12-30発のMMBusTicketに、ヤンゴン→チャイトーのバスが8便あります。例：07:00発 Shwe Ohe Express 20,000チャット、チャイトー着予定11:00、約4時間。料金は20,000〜30,000チャットです。既存のヤンゴン→チャイトーは、MMBusTicketとShwe Mandalarの掲載で運行確認になっています。キンプンやゴールデンロックまでは、チャイトーからの続きの料金と便は新しく確認できていません。古い案内では、チャイトーからキンプンへ乗り合いピックアップがありました。料金・時間は目安です。",
       "掲載はチャイトーまでです。ゴールデンロック到着の運行確認にはしていません。",
-      "払い戻し：Shwe Mandalar の公式FAQでは、買った切符は払い戻しも変更もできません。天候・不可抗力・自然災害でバス自体が運休したときだけ払い戻しです（確認日 2026-12-29）。"
+      "払い戻し：Shwe Mandalar の公式FAQでは、買った切符は払い戻しも変更もできません。天候・不可抗力・自然災害でバス自体が運休したときだけ払い戻しです（確認日 2026-12-29）。",
+      "ハットリくん調べ（myanmarbybus）：出発はおよそ07:00／09:00／11:00／13:00、4〜5時間、15,000〜25,000チャット。ページの更新日は2026年9月23日で、時間と料金は目安の推計と書かれています。こちらで見た表示はバス約1時間52分〜2時間25分、約8〜14ユーロで、ハットリくんの4〜5時間・15,000〜25,000チャットとは一致しませんでした。"
      ],
      "sources": [
       {
@@ -5044,6 +5559,12 @@
        "url": "https://shwemandalarexpress.com.mm/buses/Yangon/Kyaikto?departureDate=2026-12-30&passenger=local&seat=1",
        "checked": "2026-12-29",
        "date": "2026-12-29"
+      },
+      {
+       "name": "myanmarbybus ヤンゴン→チャイティーヨー（ページ更新 2026年9月23日）",
+       "url": "https://myanmarbybus.com/en/travel/yangon/kyaiktiyo/",
+       "checked": "2026-12-30",
+       "date": "2026-09-23"
       }
      ],
      "status": "目安",
@@ -5065,6 +5586,12 @@
       {
        "name": "既存のヤンゴン→チャイトー（MMBusTicketとShwe Mandalar、2026-12-30発）",
        "url": "https://shwemandalarexpress.com.mm/buses/Yangon/Kyaikto?departureDate=2026-12-30&passenger=local&seat=1"
+      },
+      {
+       "name": "myanmarbybus ヤンゴン→チャイティーヨー（ページ更新 2026年9月23日）",
+       "url": "https://myanmarbybus.com/en/travel/yangon/kyaiktiyo/",
+       "checked": "2026-12-30",
+       "date": "2026-09-23"
       }
      ],
      "stops": [],
@@ -5931,7 +6458,8 @@
       "2026-12-31発のMMBusTicket掲載は8便。料金はどれも8,000チャット。出発は06:00から15:30まで。所要約2時間30分。",
       "出典は予約サイト1つなので、不明として追加しました。",
       "以前から載っている古い情報は消していません。",
-      "多くの便に「Foreigner Not Allowed（外国人不可）」や国民登録証（NRC）の表示があります。便ごとに確認してください。"
+      "多くの便に「Foreigner Not Allowed（外国人不可）」や国民登録証（NRC）の表示があります。便ごとに確認してください。",
+      "MMBusTicket（2026-12-31発）とFacebook投稿（2026-11-22、ハットリくん調べ、Myat Yadanar Min 8,000チャット）の両方に、8,000チャットのバスの情報があるため、運行確認にしました。料金は目安です。"
      ],
      "caution": "多くの便に「Foreigner Not Allowed（外国人不可）」や国民登録証（NRC）の表示があります。便ごとに確認してください。",
      "sources": [
@@ -5944,7 +6472,7 @@
      ],
      "status": "目安",
      "checked": "2026-12-29",
-     "verification_status": "不明",
+     "verification_status": "運行確認",
      "ticket": {
       "where_to_buy": null,
       "how": null,
@@ -5966,6 +6494,81 @@
      "flag": "new",
      "stops": [],
      "forward_only": true
+    },
+    {
+     "title": "Myat Yadanar Min（確認中）",
+     "steps": [
+      {
+       "from": "モーラミャイン",
+       "to": "パアン",
+       "mode": "バス",
+       "fare": "8,000チャット（ハットリくん調べ・目安）",
+       "time": null,
+       "depart": null
+      }
+     ],
+     "fare": "8,000チャット（ハットリくん調べ・目安）",
+     "time": null,
+     "departure": null,
+     "notes": [
+      "ハットリくん調べ（Facebook、2026-11-22）。公開部分は路線バスがあるかを尋ねる質問でした。",
+      "料金・時間は目安です。行く前に現地で確認してください。確認日：2026-12-30。",
+      "モーラミャイン→パアンについての情報です。反対向きの時刻や料金は現地で確認してください。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "Facebook投稿（2026-11-22、ハットリくん調べ）",
+       "url": "https://www.facebook.com/groups/2603353146585112/permalink/4527460554174352/",
+       "checked": "2026-12-30",
+       "date": "2026-11-22"
+      }
+     ],
+     "verification_evidence": [
+      {
+       "name": "Facebook投稿（2026-11-22、ハットリくん調べ）",
+       "url": "https://www.facebook.com/groups/2603353146585112/permalink/4527460554174352/",
+       "checked": "2026-12-30",
+       "date": "2026-11-22"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-30",
+     "verification_status": "不明",
+     "flag": "new",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [],
+      "source": []
+     },
+     "stops": [],
+     "boarding_stops": []
+    }
+   ],
+   "tips": [
+    {
+     "text_ja": "ハットリくん調べ（Facebook、2026-11-22）：Myat Yadanar Min、8,000チャット。公開プレビューは路線バスがあるかを尋ねる質問で、会社名と料金はこちらでは確認できませんでした。状態は変えていません。",
+     "checked": "2026-12-30",
+     "source": {
+      "name": "Facebook投稿（2026-11-22、ハットリくん調べ）",
+      "url": "https://www.facebook.com/groups/2603353146585112/permalink/4527460554174352/",
+      "checked": "2026-12-30",
+      "date": "2026-11-22"
+     },
+     "date": "2026-11-22"
+    },
+    {
+     "text_ja": "ハットリくん調べ（2026-12-30）：パアンから南へ向かう直通便は見つかりませんでした。今の便は現地で確認してください。",
+     "checked": "2026-12-30",
+     "source": {
+      "name": "ハットリくん調べ（2026-12-30）",
+      "url": null,
+      "checked": "2026-12-30",
+      "date": "2026-12-30"
+     },
+     "date": "2026-12-30"
     }
    ]
   },
@@ -6442,7 +7045,8 @@
       "以前から載っているバス6,000〜12,000チャットは古い情報です。消していません。",
       "列車の運行確認は、このバスとは別の行き方です。",
       "多くの便に「Foreigner Not Allowed（外国人不可）」や国民登録証（NRC）の表示があります。便ごとに確認してください。",
-      "Mandalar Minnの表示は、国民登録証（NRC）と、外国人はImmigration Form Cが必要、です。便ごとに確認してください。"
+      "Mandalar Minnの表示は、国民登録証（NRC）と、外国人はImmigration Form Cが必要、です。便ごとに確認してください。",
+      "ハットリくん調べ（Facebook、2026-12-18）：New Way VIP 16:00、35,000チャット。公開プレビューでは New Way Express のヤンゴン→モーラミャイン VIP 35,000チャットの表示が見えました。"
      ],
      "caution": "多くの便に「Foreigner Not Allowed（外国人不可）」や国民登録証（NRC）の表示があります。便ごとに確認してください。",
      "sources": [
@@ -6457,6 +7061,12 @@
        "url": "https://operator-shopfront-prod.herokuapp.com/operator/mandalarminn?nationality=local&sourceId=194&destinationId=220&departureDate=2026-12-31&numberOfTravellers=1&lang=en",
        "checked": "2026-12-29",
        "date": "2026-12-29"
+      },
+      {
+       "name": "Facebook投稿 New Way（2026-12-18、ハットリくん調べ）",
+       "url": "https://www.facebook.com/groups/767243777464994/permalink/2407288120127210/",
+       "checked": "2026-12-30",
+       "date": "2026-12-18"
       }
      ],
      "status": "目安",
@@ -6484,6 +7094,12 @@
        "url": "https://operator-shopfront-prod.herokuapp.com/operator/mandalarminn?nationality=local&sourceId=194&destinationId=220&departureDate=2026-12-31&numberOfTravellers=1&lang=en",
        "checked": "2026-12-29",
        "date": "2026-12-29"
+      },
+      {
+       "name": "Facebook投稿 New Way（2026-12-18、ハットリくん調べ）",
+       "url": "https://www.facebook.com/groups/767243777464994/permalink/2407288120127210/",
+       "checked": "2026-12-30",
+       "date": "2026-12-18"
       }
      ],
      "flag": "new",
@@ -7882,6 +8498,10 @@
      },
      "checked": "2026-12-29",
      "date": "2026-07-25"
+    },
+    {
+     "text_ja": "ハットリくん調べ（2026-12-30）：この区間の新しい情報は弱い、または不明、とされています。行く前に現地で確認してください。",
+     "checked": "2026-12-30"
     }
    ],
    "operator_phones": [
@@ -8111,7 +8731,8 @@
       "同じ日のShwe Mandalar Express公式予約にも複数便があります。例：07:30発 65,000〜70,000チャット、13:30発 45,000〜50,000チャット。",
       "以前から載っている夜行バス15,000〜20,000チャット前後は古い情報です。消していません。",
       "多くの便に「Foreigner Not Allowed（外国人不可）」や国民登録証（NRC）の表示があります。便ごとに確認してください。",
-      "払い戻し：Shwe Mandalar の公式FAQでは、買った切符は払い戻しも変更もできません。天候・不可抗力・自然災害でバス自体が運休したときだけ払い戻しです（確認日 2026-12-29）。"
+      "払い戻し：Shwe Mandalar の公式FAQでは、買った切符は払い戻しも変更もできません。天候・不可抗力・自然災害でバス自体が運休したときだけ払い戻しです（確認日 2026-12-29）。",
+      "ハットリくん調べ（Easybook、2026-12-29発）：JJ 07:00、Mandalar Minn 08:30、Lumbini 18:00、Khaing 19:30。所要約9時間55分、40,000チャットから。予約サイトEasybookのページは、こちらからは開けませんでした（表示拒否）。ハットリくんの記録として載せています。"
      ],
      "caution": "多くの便に「Foreigner Not Allowed（外国人不可）」や国民登録証（NRC）の表示があります。便ごとに確認してください。",
      "sources": [
@@ -8125,6 +8746,12 @@
        "name": "Shwe Mandalar Express 予約サイト Yangon→Mandalay（2026-12-30発）",
        "url": "https://shwemandalarexpress.com.mm/buses/Yangon/Mandalay?departureDate=2026-12-30&passenger=local&seat=1",
        "checked": "2026-12-29",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "Easybook ヤンゴン→マンダレー（2026-12-29発、ハットリくん調べ）",
+       "url": "https://www.easybook.com/bus/booking/yangon-to-mandalay",
+       "checked": "2026-12-30",
        "date": "2026-12-29"
       }
      ],
@@ -8152,6 +8779,12 @@
        "name": "Shwe Mandalar Express 予約サイト Yangon→Mandalay（2026-12-30発）",
        "url": "https://shwemandalarexpress.com.mm/buses/Yangon/Mandalay?departureDate=2026-12-30&passenger=local&seat=1",
        "checked": "2026-12-29",
+       "date": "2026-12-29"
+      },
+      {
+       "name": "Easybook ヤンゴン→マンダレー（2026-12-29発、ハットリくん調べ）",
+       "url": "https://www.easybook.com/bus/booking/yangon-to-mandalay",
+       "checked": "2026-12-30",
        "date": "2026-12-29"
       }
      ],
@@ -8311,6 +8944,17 @@
       "checked": "2026-12-30"
      },
      "checked": "2026-12-30"
+    },
+    {
+     "text_ja": "ハットリくん調べ（checkmybus、2026-12-27、マンダレー→ヤンゴン）：JJ 08:00／09:00／19:30／20:00、Mandalar Minn 07:00／08:30、所要9時間54分。",
+     "checked": "2026-12-30",
+     "source": {
+      "name": "checkmybus マンダレー→ヤンゴン（2026-12-27、ハットリくん調べ）",
+      "url": "https://www.checkmybus.com/mandalay/yangon",
+      "checked": "2026-12-30",
+      "date": "2026-12-27"
+     },
+     "date": "2026-12-27"
     }
    ],
    "operator_phones": [
@@ -8705,7 +9349,8 @@
       "同じ日のShwe Mandalar Express公式予約にも、08:00発と20:30発、40,000〜45,000チャットがあります。",
       "以前のバス6,300チャット（2017年）は古い情報です。消していません。",
       "多くの便に「Foreigner Not Allowed（外国人不可）」や国民登録証（NRC）の表示があります。便ごとに確認してください。",
-      "払い戻し：Shwe Mandalar の公式FAQでは、買った切符は払い戻しも変更もできません。天候・不可抗力・自然災害でバス自体が運休したときだけ払い戻しです（確認日 2026-12-29）。"
+      "払い戻し：Shwe Mandalar の公式FAQでは、買った切符は払い戻しも変更もできません。天候・不可抗力・自然災害でバス自体が運休したときだけ払い戻しです（確認日 2026-12-29）。",
+      "ハットリくん調べ（Easybook、2026-12-31発）：JJ 11:00、Mandalar Minn 11:00／13:00／21:00。所要約6時間。予約サイトEasybookのページは、こちらからは開けませんでした（表示拒否）。ハットリくんの記録として載せています。"
      ],
      "caution": "多くの便に「Foreigner Not Allowed（外国人不可）」や国民登録証（NRC）の表示があります。便ごとに確認してください。",
      "sources": [
@@ -8720,6 +9365,12 @@
        "url": "https://shwemandalarexpress.com.mm/buses/Yangon/Naypyitaw(Bawga)?departureDate=2026-12-30&passenger=local&seat=1",
        "checked": "2026-12-29",
        "date": "2026-12-29"
+      },
+      {
+       "name": "Easybook ヤンゴン→ネピドー（2026-12-31発、ハットリくん調べ）",
+       "url": "https://www.easybook.com/en-my/bus/booking/yangon-to-naypyidaw",
+       "checked": "2026-12-30",
+       "date": "2026-12-31"
       }
      ],
      "status": "目安",
@@ -8747,6 +9398,12 @@
        "url": "https://shwemandalarexpress.com.mm/buses/Yangon/Naypyitaw(Bawga)?departureDate=2026-12-30&passenger=local&seat=1",
        "checked": "2026-12-29",
        "date": "2026-12-29"
+      },
+      {
+       "name": "Easybook ヤンゴン→ネピドー（2026-12-31発、ハットリくん調べ）",
+       "url": "https://www.easybook.com/en-my/bus/booking/yangon-to-naypyidaw",
+       "checked": "2026-12-30",
+       "date": "2026-12-31"
       }
      ],
      "flag": "new",
@@ -9181,7 +9838,8 @@
       "同じ日のShwe Mandalar Express公式予約にも、07:00発 63,000〜68,000チャット、19:00発 46,000〜51,000チャットがあります。",
       "ヤンゴン〜バガンの列車の運休表示は外していません。",
       "多くの便に「Foreigner Not Allowed（外国人不可）」や国民登録証（NRC）の表示があります。便ごとに確認してください。",
-      "払い戻し：Shwe Mandalar の公式FAQでは、買った切符は払い戻しも変更もできません。天候・不可抗力・自然災害でバス自体が運休したときだけ払い戻しです（確認日 2026-12-29）。"
+      "払い戻し：Shwe Mandalar の公式FAQでは、買った切符は払い戻しも変更もできません。天候・不可抗力・自然災害でバス自体が運休したときだけ払い戻しです（確認日 2026-12-29）。",
+      "ハットリくん調べ（checkmybus、2026-12-25）：Shwe Mandalar 07:00 VIP、18:30 VIP 63,000〜68,000チャット、19:00 普通席 46,000〜51,000チャット、所要約10時間30分。こちらでページを開いたときは、この会社・時刻・料金の組み合わせは確認できませんでした。表示例はJJ 18:30、約10時間37分でした。"
      ],
      "caution": "多くの便に「Foreigner Not Allowed（外国人不可）」や国民登録証（NRC）の表示があります。便ごとに確認してください。",
      "sources": [
@@ -9196,6 +9854,12 @@
        "url": "https://shwemandalarexpress.com.mm/buses/Yangon/Bagan~Nyaung-U?departureDate=2026-12-30&passenger=local&seat=1",
        "checked": "2026-12-29",
        "date": "2026-12-29"
+      },
+      {
+       "name": "checkmybus ヤンゴン→ニャウンウー（2026-12-25、ハットリくん調べ）",
+       "url": "https://www.checkmybus.com/yangon/nyaung-u",
+       "checked": "2026-12-30",
+       "date": "2026-12-25"
       }
      ],
      "status": "目安",
@@ -9223,6 +9887,12 @@
        "url": "https://shwemandalarexpress.com.mm/buses/Yangon/Bagan~Nyaung-U?departureDate=2026-12-30&passenger=local&seat=1",
        "checked": "2026-12-29",
        "date": "2026-12-29"
+      },
+      {
+       "name": "checkmybus ヤンゴン→ニャウンウー（2026-12-25、ハットリくん調べ）",
+       "url": "https://www.checkmybus.com/yangon/nyaung-u",
+       "checked": "2026-12-30",
+       "date": "2026-12-25"
       }
      ],
      "flag": "new",
@@ -9267,6 +9937,17 @@
       "checked": "2026-12-30"
      },
      "checked": "2026-12-30"
+    },
+    {
+     "text_ja": "Myanmar National Airlines は、2026年12月5日からニャウンウー（バガン）への便を始める、と投稿しています（2026-12-03）。公開プレビューでは出発地が読めず、マンダレー発かどうかは確認できていません。飛行機の行き方は不明のままです。",
+     "checked": "2026-12-30",
+     "source": {
+      "name": "Myanmar National Airlines のFacebook投稿（2026-12-03、ハットリくん調べ）",
+      "url": "https://www.facebook.com/MyanmarNationalAirlines/posts/pfbid027BKp5HVqcLsdE4d5hHaj6R8XZuj9FxykxiGDuHtsdNsntCup2v9ugkSA5QEdzQS4l",
+      "checked": "2026-12-30",
+      "date": "2026-12-03"
+     },
+     "date": "2026-12-03"
     }
    ],
    "operator_phones": [
@@ -9621,7 +10302,8 @@
       "料金は会社と車種で違います。目安です。",
       "以前から載っている古いバス料金は消していません。",
       "国民登録証（NRC）の表示があります。便ごとに確認してください。",
-      "払い戻し：JJ Express の公式FAQでは、キャンセル・払い戻しはできません。日付と時刻の変更は元の出発の2日前まででき、手数料は20%です（確認日 2026-12-29）。"
+      "払い戻し：JJ Express の公式FAQでは、キャンセル・払い戻しはできません。日付と時刻の変更は元の出発の2日前まででき、手数料は20%です（確認日 2026-12-29）。",
+      "ハットリくん調べ（Easybook、2026-12-21）：3社、35,000チャットから、所要約5時間。OK Expressは外国人50,000チャット、地元の人35,000チャット、とのことです。予約サイトEasybookのページは、こちらからは開けませんでした（表示拒否）。ハットリくんの記録として載せています。"
      ],
      "caution": "国民登録証（NRC）の表示があります。便ごとに確認してください。",
      "sources": [
@@ -9636,6 +10318,12 @@
        "url": "https://www.jjexpress.net/buses/Mandalay/Bagan?is_foreigner=false&passenger_type=male&departure_date=31-12-2026&adult=1&type=bus",
        "checked": "2026-12-29",
        "date": "2026-12-29"
+      },
+      {
+       "name": "Easybook マンダレー→バガン（2026-12-21、ハットリくん調べ）",
+       "url": "https://www.easybook.com/bus/booking/mandalay-to-bagan",
+       "checked": "2026-12-30",
+       "date": "2026-12-21"
       }
      ],
      "status": "目安",
@@ -9663,11 +10351,121 @@
        "url": "https://www.jjexpress.net/buses/Mandalay/Bagan?is_foreigner=false&passenger_type=male&departure_date=31-12-2026&adult=1&type=bus",
        "checked": "2026-12-29",
        "date": "2026-12-29"
+      },
+      {
+       "name": "Easybook マンダレー→バガン（2026-12-21、ハットリくん調べ）",
+       "url": "https://www.easybook.com/bus/booking/mandalay-to-bagan",
+       "checked": "2026-12-30",
+       "date": "2026-12-21"
       }
      ],
      "flag": "new",
      "stops": [],
      "forward_only": true
+    },
+    {
+     "title": "飛行機（Myanmar National Airlines・出発地未確認）",
+     "steps": [
+      {
+       "from": "マンダレー",
+       "to": "バガン（ニャウンウー）",
+       "mode": "飛行機",
+       "fare": null,
+       "time": null,
+       "depart": null
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [
+      "Myanmar National Airlinesは、2026年12月5日からニャウンウー（バガン）への便を始めると投稿しています（2026-12-03）。",
+      "ハットリくんはマンダレー→バガンと報告していますが、公開部分では出発地を確認できませんでした。",
+      "料金・時間は目安です。行く前に現地で確認してください。確認日：2026-12-30。",
+      "マンダレー→バガン（ニャウンウー）についての情報です。反対向きの時刻や料金は現地で確認してください。"
+     ],
+     "caution": "出発地は未確認です。ハットリくんによるとマンダレー発です。航空会社に確認してください。",
+     "sources": [
+      {
+       "name": "Myanmar National Airlines のFacebook投稿（2026-12-03、ハットリくん調べ）",
+       "url": "https://www.facebook.com/MyanmarNationalAirlines/posts/pfbid027BKp5HVqcLsdE4d5hHaj6R8XZuj9FxykxiGDuHtsdNsntCup2v9ugkSA5QEdzQS4l",
+       "checked": "2026-12-30",
+       "date": "2026-12-03"
+      }
+     ],
+     "verification_evidence": [
+      {
+       "name": "Myanmar National Airlines のFacebook投稿（2026-12-03、ハットリくん調べ）",
+       "url": "https://www.facebook.com/MyanmarNationalAirlines/posts/pfbid027BKp5HVqcLsdE4d5hHaj6R8XZuj9FxykxiGDuHtsdNsntCup2v9ugkSA5QEdzQS4l",
+       "checked": "2026-12-30",
+       "date": "2026-12-03"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-30",
+     "verification_status": "不明",
+     "flag": "new",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [],
+      "source": []
+     },
+     "stops": [],
+     "boarding_stops": []
+    },
+    {
+     "title": "OK Express（外国人と地元の人で料金が違う）",
+     "steps": [
+      {
+       "from": "マンダレー",
+       "to": "バガン（ニャウンウー）",
+       "mode": "バス",
+       "fare": "外国人 50,000チャット／地元の人 35,000チャット（目安）",
+       "time": "約5時間（目安）",
+       "depart": null
+      }
+     ],
+     "fare": "外国人 50,000チャット／地元の人 35,000チャット（目安）",
+     "time": "約5時間（目安）",
+     "departure": null,
+     "notes": [
+      "ハットリくん調べ（Easybook、2026-12-21）。",
+      "Easybookのページは、こちらからは開けませんでした。ハットリくんの記録として載せています。",
+      "料金・時間は目安です。行く前に現地で確認してください。確認日：2026-12-30。",
+      "マンダレー→バガン（ニャウンウー）についての情報です。反対向きの時刻や料金は現地で確認してください。"
+     ],
+     "caution": "外国人は50,000チャット、地元の人は35,000チャット（目安）。",
+     "sources": [
+      {
+       "name": "Easybook マンダレー→バガン（2026-12-21、ハットリくん調べ）",
+       "url": "https://www.easybook.com/bus/booking/mandalay-to-bagan",
+       "checked": "2026-12-30",
+       "date": "2026-12-21"
+      }
+     ],
+     "verification_evidence": [
+      {
+       "name": "Easybook マンダレー→バガン（2026-12-21、ハットリくん調べ）",
+       "url": "https://www.easybook.com/bus/booking/mandalay-to-bagan",
+       "checked": "2026-12-30",
+       "date": "2026-12-21"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-30",
+     "verification_status": "不明",
+     "flag": "new",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [],
+      "source": []
+     },
+     "stops": [],
+     "boarding_stops": []
     }
    ],
    "operator_phones": [
@@ -9705,6 +10503,17 @@
       "checked": "2026-12-30"
      },
      "checked": "2026-12-30"
+    },
+    {
+     "text_ja": "Myanmar National Airlines は、2026年12月5日からニャウンウー（バガン）への便を始める、と投稿しています（2026-12-03）。公開プレビューでは出発地が読めず、マンダレー発かどうかは確認できていません。飛行機の行き方は不明のままです。",
+     "checked": "2026-12-30",
+     "source": {
+      "name": "Myanmar National Airlines のFacebook投稿（2026-12-03、ハットリくん調べ）",
+      "url": "https://www.facebook.com/MyanmarNationalAirlines/posts/pfbid027BKp5HVqcLsdE4d5hHaj6R8XZuj9FxykxiGDuHtsdNsntCup2v9ugkSA5QEdzQS4l",
+      "checked": "2026-12-30",
+      "date": "2026-12-03"
+     },
+     "date": "2026-12-03"
     }
    ]
   },
@@ -10196,6 +11005,19 @@
      },
      "checked": "2026-12-29"
     }
+   ],
+   "tips": [
+    {
+     "text_ja": "ハットリくん調べ（2026-12-30）：ニャウンシュエまでの区間だけの切符は未確認です。確認できたのは長距離バスが停車することだけです。",
+     "checked": "2026-12-30",
+     "source": {
+      "name": "ハットリくん調べ（2026-12-30）",
+      "url": null,
+      "checked": "2026-12-30",
+      "date": "2026-12-30"
+     },
+     "date": "2026-12-30"
+    }
    ]
   },
   {
@@ -10510,6 +11332,19 @@
        "url": "https://en.wikivoyage.org/wiki/Inle_Lake"
       }
      ]
+    }
+   ],
+   "tips": [
+    {
+     "text_ja": "ハットリくん調べ（2026-12-30）：ニャウンシュエまでの区間だけの切符は未確認です。確認できたのは長距離バスが停車することだけです。",
+     "checked": "2026-12-30",
+     "source": {
+      "name": "ハットリくん調べ（2026-12-30）",
+      "url": null,
+      "checked": "2026-12-30",
+      "date": "2026-12-30"
+     },
+     "date": "2026-12-30"
     }
    ]
   },
@@ -14632,6 +15467,10 @@
       "checked": "2026-12-30"
      },
      "checked": "2026-12-30"
+    },
+    {
+     "text_ja": "ハットリくん調べ（2026-12-30）：この区間の新しい情報は弱い、または不明、とされています。行く前に現地で確認してください。",
+     "checked": "2026-12-30"
     }
    ]
   },
@@ -14918,13 +15757,20 @@
      "time": "約4時間",
      "departure": null,
      "notes": [
-      "古い情報です（出典は数年前のもの）。今の料金・時刻とは違う可能性があります。"
+      "古い情報です（出典は数年前のもの）。今の料金・時刻とは違う可能性があります。",
+      "運休あり・要確認。2026年11月9日以降、高速船が止まっているという報道があります（Dawei Watch、2026年11月18日）。"
      ],
-     "caution": null,
+     "caution": "運休あり・要確認。2026年11月9日以降、高速船が止まっているという報道があります。",
      "sources": [
       {
        "name": "Wikivoyage「Myeik」",
        "url": "https://en.wikivoyage.org/wiki/Myeik"
+      },
+      {
+       "name": "Dawei Watch（2026年11月18日）",
+       "url": "https://www.daweiwatch.com/18/11/2026/140845/",
+       "checked": "2026-12-30",
+       "date": "2026-11-18"
       }
      ],
      "status": "目安",
@@ -14945,6 +15791,12 @@
       {
        "name": "Wikivoyage「Myeik」",
        "url": "https://en.wikivoyage.org/wiki/Myeik"
+      },
+      {
+       "name": "Dawei Watch（2026年11月18日）",
+       "url": "https://www.daweiwatch.com/18/11/2026/140845/",
+       "checked": "2026-12-30",
+       "date": "2026-11-18"
       }
      ],
      "stops": []
@@ -14969,7 +15821,8 @@
       "料金は1人200,000チャット、所要時間は約5時間です。",
       "2026年4月の情報で、90日より前です。その後も続いているかは、今回は確認できていません。不明として追加します。",
       "同じころ、ダウェイ〜ミェイクの道路が戦闘で通れない、という報道もあります。道路の古い行き方の表示は変えていません。",
-      "料金・時間は目安です。"
+      "料金・時間は目安です。",
+      "運休あり・要確認。2026年11月9日以降、高速船が止まっているという報道があります（Dawei Watch、2026年11月18日）。"
      ],
      "sources": [
       {
@@ -14977,6 +15830,12 @@
        "url": "https://elevenmyanmar.com/news/rising-demand-for-water-travel-drives-expansion-of-coastal-fast-vessel-services",
        "checked": "2026-12-29",
        "date": "2026-04-24"
+      },
+      {
+       "name": "Dawei Watch（2026年11月18日）",
+       "url": "https://www.daweiwatch.com/18/11/2026/140845/",
+       "checked": "2026-12-30",
+       "date": "2026-11-18"
       }
      ],
      "status": "目安",
@@ -14994,15 +15853,159 @@
       {
        "name": "Eleven Media「Rising demand for water travel drives expansion of coastal fast vessel services」（2026年4月24日）",
        "url": "https://elevenmyanmar.com/news/rising-demand-for-water-travel-drives-expansion-of-coastal-fast-vessel-services"
+      },
+      {
+       "name": "Dawei Watch（2026年11月18日）",
+       "url": "https://www.daweiwatch.com/18/11/2026/140845/",
+       "checked": "2026-12-30",
+       "date": "2026-11-18"
       }
      ],
+     "stops": [],
+     "boarding_stops": [],
+     "caution": "運休あり・要確認。2026年11月9日以降、高速船が止まっているという報道があります。"
+    },
+    {
+     "title": "飛行機（ダウェイ〜ミェイク）",
+     "steps": [
+      {
+       "from": "ダウェイ",
+       "to": "ミェイク",
+       "mode": "飛行機",
+       "fare": "450,000チャット（ハットリくん調べ・目安）",
+       "time": null,
+       "depart": null
+      }
+     ],
+     "fare": "450,000チャット（ハットリくん調べ・目安）",
+     "time": null,
+     "departure": null,
+     "notes": [
+      "ハットリくん調べ（Sky Max Travel、2026-11-18）：週3便、450,000チャット。",
+      "公開部分では、11月28日のミェイク〜ダウェイ〜ミェイクの追加便と、ミェイク発12:05が見えました。週3便と450,000チャットは確認できませんでした。",
+      "料金・時間は目安です。行く前に現地で確認してください。確認日：2026-12-30。",
+      "ダウェイ→ミェイクについての情報です。反対向きの時刻や料金は現地で確認してください。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "Sky Max Travel のFacebook投稿（2026-11-18、ハットリくん調べ）",
+       "url": "https://www.facebook.com/skymaxtravelagency/posts/pfbid02zr9iufXc1G2urvEfDs8KB9YLS8u1mJiQ5LDR632F4WV7WbP2s8g5nhu8LUgEr8G1l",
+       "checked": "2026-12-30",
+       "date": "2026-11-18"
+      }
+     ],
+     "verification_evidence": [
+      {
+       "name": "Sky Max Travel のFacebook投稿（2026-11-18、ハットリくん調べ）",
+       "url": "https://www.facebook.com/skymaxtravelagency/posts/pfbid02zr9iufXc1G2urvEfDs8KB9YLS8u1mJiQ5LDR632F4WV7WbP2s8g5nhu8LUgEr8G1l",
+       "checked": "2026-12-30",
+       "date": "2026-11-18"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-30",
+     "verification_status": "不明",
+     "flag": "new",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [],
+      "source": []
+     },
+     "stops": [],
+     "boarding_stops": []
+    },
+    {
+     "title": "道路（ダウェイ〜ミェイク、2026年11月の報道）",
+     "steps": [
+      {
+       "from": "ダウェイ",
+       "to": "ミェイク",
+       "mode": "陸路（道路）",
+       "fare": null,
+       "time": null,
+       "depart": null
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [
+      "Dawei Watch（2026-11-18）によると、ミェイク〜ダウェイの道路は11月13日に閉鎖され、11月16日に再開しました。道路の閉鎖は繰り返されています。定期便の時刻と料金は不明です。",
+      "料金・時間は目安です。行く前に現地で確認してください。確認日：2026-12-30。",
+      "ダウェイ→ミェイクについての情報です。反対向きの時刻や料金は現地で確認してください。"
+     ],
+     "caution": "道路は繰り返し閉鎖されています。行く前に現地で確認してください。",
+     "sources": [
+      {
+       "name": "Dawei Watch（2026年11月18日）",
+       "url": "https://www.daweiwatch.com/18/11/2026/140845/",
+       "checked": "2026-12-30",
+       "date": "2026-11-18"
+      }
+     ],
+     "verification_evidence": [
+      {
+       "name": "Dawei Watch（2026年11月18日）",
+       "url": "https://www.daweiwatch.com/18/11/2026/140845/",
+       "checked": "2026-12-30",
+       "date": "2026-11-18"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-30",
+     "verification_status": "不明",
+     "flag": "new",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [],
+      "source": []
+     },
      "stops": [],
      "boarding_stops": []
     }
    ],
    "flag": "new",
    "region": "タニンダーリ地域",
-   "tips": []
+   "tips": [
+    {
+     "text_ja": "運休あり・要確認：Dawei Watch（2026年11月18日）は、ミェイク〜ダウェイの道路が11月13日に閉鎖され、11月16日に再開したと報じています。ダウェイ〜ミェイク〜コータウンの高速船は、11月9日以降止まっている、とあります。",
+     "checked": "2026-12-30",
+     "source": {
+      "name": "Dawei Watch（2026年11月18日）",
+      "url": "https://www.daweiwatch.com/18/11/2026/140845/",
+      "checked": "2026-12-30",
+      "date": "2026-11-18"
+     },
+     "date": "2026-11-18"
+    },
+    {
+     "text_ja": "10月の投稿では、高速船は毎日運航、ミェイク→ダウェイは250,000チャット、とありました。その後11月9日以降に止まっている報道があるため、船は運休あり・要確認です。",
+     "checked": "2026-12-30",
+     "source": {
+      "name": "Facebookの動画（切符販売所AK、2026-10-11、ハットリくん調べ）",
+      "url": "https://www.facebook.com/reel/2056783051638039/",
+      "checked": "2026-12-30",
+      "date": "2026-10-11"
+     },
+     "date": "2026-10-11"
+    },
+    {
+     "text_ja": "ハットリくん調べ（Sky Max Travel、2026-11-18）：飛行機は週3便、450,000チャット。公開プレビューでは、11月28日のミェイク〜ダウェイ便の追加と、ミェイク発12:05は見えましたが、週3便と450,000チャットは確認できませんでした。",
+     "checked": "2026-12-30",
+     "source": {
+      "name": "Sky Max Travel のFacebook投稿（2026-11-18、ハットリくん調べ）",
+      "url": "https://www.facebook.com/skymaxtravelagency/posts/pfbid02zr9iufXc1G2urvEfDs8KB9YLS8u1mJiQ5LDR632F4WV7WbP2s8g5nhu8LUgEr8G1l",
+      "checked": "2026-12-30",
+      "date": "2026-11-18"
+     },
+     "date": "2026-11-18"
+    }
+   ]
   },
   {
    "from": "myeik",
@@ -15481,7 +16484,9 @@
       "2026-12-30発：11:00 Golden Mandalay Express First Class 180,000チャット。経路は Yangon-Dawei-Myeik。到着欄はミェイクですが、表示の到着時刻はダウェイ行きと同じ12月31日18:00で、所要も同じ約31時間です。ミェイクまでの実際の時間は、この表示だけでは分けられません。",
       "2026年2月の報道では、ダウェイ〜ミェイク間の道路が戦闘で止まっていました。確認日から90日より前の記事です。",
       "Mandalar Minn公式予約の同じ日の検索では、ミェイク行きの便は見つかりませんでした。",
-      "多くの便に「Foreigner Not Allowed（外国人不可）」や国民登録証（NRC）の表示があります。便ごとに確認してください。"
+      "多くの便に「Foreigner Not Allowed（外国人不可）」や国民登録証（NRC）の表示があります。便ごとに確認してください。",
+      "ハットリくん調べ（Facebook、2026-12-11）：Moe Kaung Kin 08:00、所要約20時間。公開ページからは本文を確認できませんでした。",
+      "MMBusTicket（2026-12-30発）とFacebook投稿（2026-12-11、ハットリくん調べ）の両方にバスの情報があるため、運行確認にしました。道路状況は変わることがあるので、行く前に確認してください。"
      ],
      "caution": "多くの便に「Foreigner Not Allowed（外国人不可）」や国民登録証（NRC）の表示があります。便ごとに確認してください。",
      "sources": [
@@ -15496,11 +16501,17 @@
        "url": "https://elevenmyanmar.com/news/fighting-blocks-dawei-myeik-section-of-yangon-myeik-union-highway-for-20-days",
        "checked": "2026-12-29",
        "date": "2026-02-27"
+      },
+      {
+       "name": "Facebook投稿（2026-12-11、ハットリくん調べ）",
+       "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02hXyeWkRnsnmfgnBr4pZxwG8uK7BEXZYgED4ZEzu53FvK3y25A2ZWH2Ng9EkNw2bel&id=100064878786998",
+       "checked": "2026-12-30",
+       "date": "2026-12-11"
       }
      ],
      "status": "目安",
      "checked": "2026-12-29",
-     "verification_status": "不明",
+     "verification_status": "運行確認",
      "ticket": {
       "where_to_buy": null,
       "how": null,
@@ -15523,15 +16534,96 @@
        "url": "https://elevenmyanmar.com/news/fighting-blocks-dawei-myeik-section-of-yangon-myeik-union-highway-for-20-days",
        "checked": "2026-12-29",
        "date": "2026-02-27"
+      },
+      {
+       "name": "Facebook投稿（2026-12-11、ハットリくん調べ）",
+       "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02hXyeWkRnsnmfgnBr4pZxwG8uK7BEXZYgED4ZEzu53FvK3y25A2ZWH2Ng9EkNw2bel&id=100064878786998",
+       "checked": "2026-12-30",
+       "date": "2026-12-11"
       }
      ],
      "flag": "new",
      "stops": [],
-     "forward_only": true
+     "forward_only": true,
+     "agent_phones": [
+      {
+       "operator": "Moe Kaung Kin（名簿サイト）",
+       "type": "agent",
+       "label": "ダウェイ",
+       "phone": "09765649325",
+       "tel": "+959765649325",
+       "source": {
+        "name": "transport10 の名簿（Moe Kaung Kin、日付なし）",
+        "url": "https://www.transport10.com/MM/Unknown/1111145918938909/Moe-Kaung-Kin",
+        "checked": "2026-12-30"
+       },
+       "post_date": "不明",
+       "checked": "2026-12-30",
+       "note": "名簿サイトに載っていた番号です。バス会社の公式ページで確認した番号ではありません。目安です。"
+      },
+      {
+       "operator": "Moe Kaung Kin（名簿サイト）",
+       "type": "agent",
+       "label": "ミェイク",
+       "phone": "09765649329",
+       "tel": "+959765649329",
+       "source": {
+        "name": "transport10 の名簿（Moe Kaung Kin、日付なし）",
+        "url": "https://www.transport10.com/MM/Unknown/1111145918938909/Moe-Kaung-Kin",
+        "checked": "2026-12-30"
+       },
+       "post_date": "不明",
+       "checked": "2026-12-30",
+       "note": "名簿サイトに載っていた番号です。バス会社の公式ページで確認した番号ではありません。目安です。"
+      },
+      {
+       "operator": "Moe Kaung Kin（名簿サイト）",
+       "type": "agent",
+       "label": "ヤンゴン",
+       "phone": "09765649312",
+       "tel": "+959765649312",
+       "source": {
+        "name": "transport10 の名簿（Moe Kaung Kin、日付なし）",
+        "url": "https://www.transport10.com/MM/Unknown/1111145918938909/Moe-Kaung-Kin",
+        "checked": "2026-12-30"
+       },
+       "post_date": "不明",
+       "checked": "2026-12-30",
+       "note": "名簿サイトに載っていた番号です。バス会社の公式ページで確認した番号ではありません。目安です。"
+      },
+      {
+       "operator": "Moe Kaung Kin（名簿サイト）",
+       "type": "agent",
+       "label": "ヤンゴン",
+       "phone": "09765649313",
+       "tel": "+959765649313",
+       "source": {
+        "name": "transport10 の名簿（Moe Kaung Kin、日付なし）",
+        "url": "https://www.transport10.com/MM/Unknown/1111145918938909/Moe-Kaung-Kin",
+        "checked": "2026-12-30"
+       },
+       "post_date": "不明",
+       "checked": "2026-12-30",
+       "note": "名簿サイトに載っていた番号です。バス会社の公式ページで確認した番号ではありません。目安です。"
+      }
+     ]
     }
    ],
    "flag": "new",
-   "region": "タニンダーリ地域"
+   "region": "タニンダーリ地域",
+   "tips": [
+    {
+     "text_ja": "ハットリくん調べ（Facebook、2026-12-17）：マンダレー→ミェイクの投稿もあります。公開ページからは本文を確認できませんでした。",
+     "checked": "2026-12-30",
+     "source": {
+      "name": "Facebook投稿 マンダレー→ミェイク（2026-12-17、ハットリくん調べ）",
+      "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0QET3SJYcQ6cTyEczSBsS5QkbRZm9Hk2uBsNQ5dsSWbty25u3asvHL5gLSj2MrWGpl&id=100064878786998",
+      "checked": "2026-12-30",
+      "date": "2026-12-17"
+     },
+     "date": "2026-12-17"
+    }
+   ]
   },
   {
    "from": "yangon",
@@ -15631,7 +16723,9 @@
       "2026-12-30発：11:00 Golden Mandalay Express First Class 130,000チャット。到着欄はダウェイ、掲載所要約31時間。経路は Yangon-Dawei-Myeik。",
       "2026年2月27日のEleven Mediaは、戦闘でダウェイ〜ミェイク間の道路が2月8日から止まっていたと報じました。確認日から90日より前の記事です。今回の予約掲載だけでは、その後の道路状況は分かりません。",
       "Mandalar Minn公式予約の同じ日の検索では、ダウェイ行きの便は見つかりませんでした。",
-      "多くの便に「Foreigner Not Allowed（外国人不可）」や国民登録証（NRC）の表示があります。便ごとに確認してください。"
+      "多くの便に「Foreigner Not Allowed（外国人不可）」や国民登録証（NRC）の表示があります。便ごとに確認してください。",
+      "ハットリくん調べ（Easybook、2026-11-08）：Shwe Mandalar 11:00のみ、所要15時間23分、130,000チャットから。予約サイトEasybookのページは、こちらからは開けませんでした（表示拒否）。ハットリくんの記録として載せています。 ",
+      "MMBusTicket（2026-12-30発）とEasybook（2026-11-08、ハットリくん調べ）の両方にバスの掲載があるため、運行確認にしました。道路状況は変わることがあるので、行く前に確認してください。"
      ],
      "caution": "多くの便に「Foreigner Not Allowed（外国人不可）」や国民登録証（NRC）の表示があります。便ごとに確認してください。",
      "sources": [
@@ -15646,11 +16740,17 @@
        "url": "https://elevenmyanmar.com/news/fighting-blocks-dawei-myeik-section-of-yangon-myeik-union-highway-for-20-days",
        "checked": "2026-12-29",
        "date": "2026-02-27"
+      },
+      {
+       "name": "Easybook ヤンゴン→ダウェイ（2026-11-08、ハットリくん調べ）",
+       "url": "https://www.easybook.com/en-th/bus/booking/aungmingalarhighwayterminal-to-dhawae",
+       "checked": "2026-12-30",
+       "date": "2026-11-08"
       }
      ],
      "status": "目安",
      "checked": "2026-12-29",
-     "verification_status": "不明",
+     "verification_status": "運行確認",
      "ticket": {
       "where_to_buy": null,
       "how": null,
@@ -15673,6 +16773,12 @@
        "url": "https://elevenmyanmar.com/news/fighting-blocks-dawei-myeik-section-of-yangon-myeik-union-highway-for-20-days",
        "checked": "2026-12-29",
        "date": "2026-02-27"
+      },
+      {
+       "name": "Easybook ヤンゴン→ダウェイ（2026-11-08、ハットリくん調べ）",
+       "url": "https://www.easybook.com/en-th/bus/booking/aungmingalarhighwayterminal-to-dhawae",
+       "checked": "2026-12-30",
+       "date": "2026-11-08"
       }
      ],
      "flag": "new",
@@ -16273,6 +17379,17 @@
       "checked": "2026-12-30"
      },
      "checked": "2026-12-30"
+    },
+    {
+     "text_ja": "ハットリくん調べ（2026-12-30）：パアンから南へ向かう直通便は見つかりませんでした。今の便は現地で確認してください。",
+     "checked": "2026-12-30",
+     "source": {
+      "name": "ハットリくん調べ（2026-12-30）",
+      "url": null,
+      "checked": "2026-12-30",
+      "date": "2026-12-30"
+     },
+     "date": "2026-12-30"
     }
    ]
   },
@@ -17117,11 +18234,74 @@
      ],
      "stops": [],
      "boarding_stops": []
+    },
+    {
+     "title": "JJ（タウンジー発7:30・確認中）",
+     "steps": [
+      {
+       "from": "タウンジー",
+       "to": "バガン（ニャウンウー）",
+       "mode": "長距離バス",
+       "fare": "38,800チャット（ハットリくん調べ・目安）",
+       "time": null,
+       "depart": "タウンジー 7:30（目安）"
+      }
+     ],
+     "fare": "38,800チャット（ハットリくん調べ・目安）",
+     "time": null,
+     "departure": "タウンジー 7:30（目安）",
+     "notes": [
+      "ハットリくん調べ（Facebookの動画、2026-11-29）。公開部分では時刻と料金を確認できませんでした。",
+      "料金・時間は目安です。行く前に現地で確認してください。確認日：2026-12-30。",
+      "タウンジー→バガン（ニャウンウー）についての情報です。反対向きの時刻や料金は現地で確認してください。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "Facebookの動画投稿（2026-11-29、ハットリくん調べ）",
+       "url": "https://www.facebook.com/groups/733098428260129/permalink/1657867555783207/",
+       "checked": "2026-12-30",
+       "date": "2026-11-29"
+      }
+     ],
+     "verification_evidence": [
+      {
+       "name": "Facebookの動画投稿（2026-11-29、ハットリくん調べ）",
+       "url": "https://www.facebook.com/groups/733098428260129/permalink/1657867555783207/",
+       "checked": "2026-12-30",
+       "date": "2026-11-29"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-30",
+     "verification_status": "不明",
+     "flag": "new",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [],
+      "source": []
+     },
+     "stops": [],
+     "boarding_stops": []
     }
    ],
    "flag": "new",
    "region": "シャン州",
-   "tips": []
+   "tips": [
+    {
+     "text_ja": "ハットリくん調べ（Facebookの動画、2026-11-29）：JJ、タウンジー発7:30、38,800チャット。公開プレビューでは時刻と料金を確認できませんでした。出典が1つのため、状態は変えていません。",
+     "checked": "2026-12-30",
+     "source": {
+      "name": "Facebookの動画投稿（2026-11-29、ハットリくん調べ）",
+      "url": "https://www.facebook.com/groups/733098428260129/permalink/1657867555783207/",
+      "checked": "2026-12-30",
+      "date": "2026-11-29"
+     },
+     "date": "2026-11-29"
+    }
+   ]
   },
   {
    "from": "mandalay",
@@ -18342,7 +19522,20 @@
     }
    ],
    "flag": "new",
-   "region": "シャン州"
+   "region": "シャン州",
+   "tips": [
+    {
+     "text_ja": "注意：シーポー〜ラシオの橋は、2025年11月14日から車は通れず、歩いて渡るか小さな船で渡る、と報じられています（Shan Herald、2026年7月8日時点）。2026年12月の状態は、今回は確認できていません。",
+     "checked": "2026-12-30",
+     "source": {
+      "name": "Shan Herald（2026年7月8日）",
+      "url": "https://english.shannews.org/archives/29911",
+      "checked": "2026-12-30",
+      "date": "2026-07-08"
+     },
+     "date": "2026-07-08"
+    }
+   ]
   },
   {
    "from": "mandalay",
@@ -18524,6 +19717,17 @@
       "checked": "2026-12-30"
      },
      "checked": "2026-12-30"
+    },
+    {
+     "text_ja": "注意：シーポー〜ラシオの橋は、2025年11月14日から車は通れず、歩いて渡るか小さな船で渡る、と報じられています（Shan Herald、2026年7月8日時点）。2026年12月の状態は、今回は確認できていません。",
+     "checked": "2026-12-30",
+     "source": {
+      "name": "Shan Herald（2026年7月8日）",
+      "url": "https://english.shannews.org/archives/29911",
+      "checked": "2026-12-30",
+      "date": "2026-07-08"
+     },
+     "date": "2026-07-08"
     }
    ]
   },
@@ -18673,7 +19877,20 @@
     }
    ],
    "flag": "new",
-   "region": "シャン州"
+   "region": "シャン州",
+   "tips": [
+    {
+     "text_ja": "注意：シーポー〜ラシオの橋は、2025年11月14日から車は通れず、歩いて渡るか小さな船で渡る、と報じられています（Shan Herald、2026年7月8日時点）。2026年12月の状態は、今回は確認できていません。",
+     "checked": "2026-12-30",
+     "source": {
+      "name": "Shan Herald（2026年7月8日）",
+      "url": "https://english.shannews.org/archives/29911",
+      "checked": "2026-12-30",
+      "date": "2026-07-08"
+     },
+     "date": "2026-07-08"
+    }
+   ]
   },
   {
    "from": "kalaw",
@@ -22854,7 +24071,12 @@
      "boarding_stops": []
     }
    ],
-   "tips": []
+   "tips": [
+    {
+     "text_ja": "ハットリくん調べ（2026-12-30）：この区間の新しい情報は弱い、または不明、とされています。行く前に現地で確認してください。",
+     "checked": "2026-12-30"
+    }
+   ]
   },
   {
    "from": "bagan",
@@ -28115,7 +29337,8 @@
       "Shwe Mandalar：08:00 VIP 50,000〜55,000（売り切れ）、13:30 Scania 45,000〜50,000、18:30 Scania 40,000〜45,000、20:00 VIP 50,000〜55,000。表示所要 6時間30分〜9時間。",
       "Mandalar Minn：08:00 Scania 45,000（表示6時間30分）、08:30 VIP 50,000（表示7時間30分）、ほかにヤメティン・ピョーベ経由の便 40,000チャット。",
       "2社の予約サイトで同じ日の便が出ている。",
-      "払い戻し：Shwe Mandalar の公式FAQでは、買った切符は払い戻しも変更もできません。天候・不可抗力・自然災害でバス自体が運休したときだけ払い戻しです（確認日 2026-12-29）。"
+      "払い戻し：Shwe Mandalar の公式FAQでは、買った切符は払い戻しも変更もできません。天候・不可抗力・自然災害でバス自体が運休したときだけ払い戻しです（確認日 2026-12-29）。",
+      "ハットリくん調べ（Facebook、2026-10-17）：Mandalar Minn 19:30、普通席 40,000チャット。"
      ],
      "caution": null,
      "sources": [
@@ -28136,6 +29359,12 @@
        "url": "https://www.mandalarminn.com.mm/",
        "date": "2026-12-29",
        "checked": "2026-12-29"
+      },
+      {
+       "name": "Facebook投稿（2026-10-17、ハットリくん調べ）",
+       "url": "https://www.facebook.com/groups/845355679736692/permalink/2178706359734944/",
+       "checked": "2026-12-30",
+       "date": "2026-10-17"
       }
      ],
      "status": "目安",
@@ -28188,6 +29417,12 @@
        "url": "https://www.mandalarminn.com.mm/",
        "date": "2026-12-29",
        "checked": "2026-12-29"
+      },
+      {
+       "name": "Facebook投稿（2026-10-17、ハットリくん調べ）",
+       "url": "https://www.facebook.com/groups/845355679736692/permalink/2178706359734944/",
+       "checked": "2026-12-30",
+       "date": "2026-10-17"
       }
      ],
      "flag": "correction",
@@ -28375,7 +29610,8 @@
       "2026-12-30発のMMBusTicket掲載は6便。料金40,000〜70,000チャット。",
       "同じ日のShwe Mandalar Express公式予約にも、07:00発 65,000〜70,000チャット、19:00発 47,000〜52,000チャットがあります。",
       "多くの便に「Foreigner Not Allowed（外国人不可）」や国民登録証（NRC）の表示があります。便ごとに確認してください。",
-      "払い戻し：Shwe Mandalar の公式FAQでは、買った切符は払い戻しも変更もできません。天候・不可抗力・自然災害でバス自体が運休したときだけ払い戻しです（確認日 2026-12-29）。"
+      "払い戻し：Shwe Mandalar の公式FAQでは、買った切符は払い戻しも変更もできません。天候・不可抗力・自然災害でバス自体が運休したときだけ払い戻しです（確認日 2026-12-29）。",
+      "ハットリくん調べ：Elite、2026-10-31、18:30、45,000チャット。URLはありません。"
      ],
      "caution": "多くの便に「Foreigner Not Allowed（外国人不可）」や国民登録証（NRC）の表示があります。便ごとに確認してください。",
      "sources": [
@@ -28390,6 +29626,12 @@
        "url": "https://shwemandalarexpress.com.mm/buses/Yangon/Pakokku?departureDate=2026-12-30&passenger=local&seat=1",
        "checked": "2026-12-29",
        "date": "2026-12-29"
+      },
+      {
+       "name": "ハットリくん調べ（Elite、2026-10-31、URLなし）",
+       "url": null,
+       "checked": "2026-12-30",
+       "date": "2026-10-31"
       }
      ],
      "status": "目安",
@@ -28417,6 +29659,12 @@
        "url": "https://shwemandalarexpress.com.mm/buses/Yangon/Pakokku?departureDate=2026-12-30&passenger=local&seat=1",
        "checked": "2026-12-29",
        "date": "2026-12-29"
+      },
+      {
+       "name": "ハットリくん調べ（Elite、2026-10-31、URLなし）",
+       "url": null,
+       "checked": "2026-12-30",
+       "date": "2026-10-31"
       }
      ],
      "flag": "new",
@@ -28632,7 +29880,8 @@
       "2026-12-30発のMMBusTicket掲載は11便。料金55,000〜75,000チャット。",
       "同じ日のShwe Mandalar Express公式予約にも、17:00発 50,000〜55,000チャットがあります。",
       "多くの便に「Foreigner Not Allowed（外国人不可）」や国民登録証（NRC）の表示があります。便ごとに確認してください。",
-      "払い戻し：Shwe Mandalar の公式FAQでは、買った切符は払い戻しも変更もできません。天候・不可抗力・自然災害でバス自体が運休したときだけ払い戻しです（確認日 2026-12-29）。"
+      "払い戻し：Shwe Mandalar の公式FAQでは、買った切符は払い戻しも変更もできません。天候・不可抗力・自然災害でバス自体が運休したときだけ払い戻しです（確認日 2026-12-29）。",
+      "ハットリくん調べ（Easybook、2026-12-02）：13:00／14:00、所要12時間17分、55,000チャットから。予約サイトEasybookのページは、こちらからは開けませんでした（表示拒否）。ハットリくんの記録として載せています。"
      ],
      "caution": "多くの便に「Foreigner Not Allowed（外国人不可）」や国民登録証（NRC）の表示があります。便ごとに確認してください。",
      "sources": [
@@ -28647,6 +29896,12 @@
        "url": "https://shwemandalarexpress.com.mm/buses/Yangon/Monywa?departureDate=2026-12-30&passenger=local&seat=1",
        "checked": "2026-12-29",
        "date": "2026-12-29"
+      },
+      {
+       "name": "Easybook ヤンゴン→モンユワ（2026-12-02、ハットリくん調べ）",
+       "url": "https://www.easybook.com/en-th/bus/booking/yangon-to-monywabusstation",
+       "checked": "2026-12-30",
+       "date": "2026-12-02"
       }
      ],
      "status": "目安",
@@ -28674,6 +29929,12 @@
        "url": "https://shwemandalarexpress.com.mm/buses/Yangon/Monywa?departureDate=2026-12-30&passenger=local&seat=1",
        "checked": "2026-12-29",
        "date": "2026-12-29"
+      },
+      {
+       "name": "Easybook ヤンゴン→モンユワ（2026-12-02、ハットリくん調べ）",
+       "url": "https://www.easybook.com/en-th/bus/booking/yangon-to-monywabusstation",
+       "checked": "2026-12-30",
+       "date": "2026-12-02"
       }
      ],
      "flag": "new",
@@ -30253,7 +31514,8 @@
       "2026-12-30発のMMBusTicket掲載は7便。多くは50,000チャット。カロー、アウンバン、ヘーホー経由です。",
       "同じ日のShwe Mandalar Express公式予約にも、19:00発VIP 70,000〜75,000チャットがあります（満席表示）。",
       "多くの便に「Foreigner Not Allowed（外国人不可）」や国民登録証（NRC）の表示があります。便ごとに確認してください。",
-      "払い戻し：Shwe Mandalar の公式FAQでは、買った切符は払い戻しも変更もできません。天候・不可抗力・自然災害でバス自体が運休したときだけ払い戻しです（確認日 2026-12-29）。"
+      "払い戻し：Shwe Mandalar の公式FAQでは、買った切符は払い戻しも変更もできません。天候・不可抗力・自然災害でバス自体が運休したときだけ払い戻しです（確認日 2026-12-29）。",
+      "ハットリくん調べ（Easybook、2026-12-31発）：7便、所要約13時間。外国人の扱いは便によって違います。JJは外国人料金の表示あり、Mandalar MinnはForm Cが必要、New Mandalar Tunは外国人は乗れない、とのことです。予約サイトEasybookのページは、こちらからは開けませんでした（表示拒否）。ハットリくんの記録として載せています。"
      ],
      "caution": "多くの便に「Foreigner Not Allowed（外国人不可）」や国民登録証（NRC）の表示があります。便ごとに確認してください。",
      "sources": [
@@ -30268,6 +31530,12 @@
        "url": "https://shwemandalarexpress.com.mm/buses/Yangon/Taunggyi?departureDate=2026-12-30&passenger=local&seat=1",
        "checked": "2026-12-29",
        "date": "2026-12-29"
+      },
+      {
+       "name": "Easybook ヤンゴン→タウンジー（2026-12-31発、ハットリくん調べ）",
+       "url": "https://www.easybook.com/en-ph/bus/booking/yangon-to-taunggyi",
+       "checked": "2026-12-30",
+       "date": "2026-12-31"
       }
      ],
      "status": "目安",
@@ -30295,10 +31563,169 @@
        "url": "https://shwemandalarexpress.com.mm/buses/Yangon/Taunggyi?departureDate=2026-12-30&passenger=local&seat=1",
        "checked": "2026-12-29",
        "date": "2026-12-29"
+      },
+      {
+       "name": "Easybook ヤンゴン→タウンジー（2026-12-31発、ハットリくん調べ）",
+       "url": "https://www.easybook.com/en-ph/bus/booking/yangon-to-taunggyi",
+       "checked": "2026-12-30",
+       "date": "2026-12-31"
       }
      ],
      "flag": "new",
      "stops": []
+    },
+    {
+     "title": "高速バス（JJ・2026-12-31）",
+     "steps": [
+      {
+       "from": "ヤンゴン",
+       "to": "タウンジー",
+       "mode": "高速バス",
+       "fare": null,
+       "time": "約13時間（目安）",
+       "depart": null
+      }
+     ],
+     "fare": null,
+     "time": "約13時間（目安）",
+     "departure": null,
+     "notes": [
+      "ハットリくん調べ（Easybook、2026-12-31発）。外国人料金があります（金額不明）。",
+      "Easybookのページは、こちらからは開けませんでした。ハットリくんの記録として載せています。",
+      "料金・時間は目安です。行く前に現地で確認してください。確認日：2026-12-30。"
+     ],
+     "caution": "外国人料金があります（金額不明）。 予約時に確認してください。",
+     "sources": [
+      {
+       "name": "Easybook ヤンゴン→タウンジー（2026-12-31発、ハットリくん調べ）",
+       "url": "https://www.easybook.com/en-ph/bus/booking/yangon-to-taunggyi",
+       "checked": "2026-12-30",
+       "date": "2026-12-31"
+      }
+     ],
+     "verification_evidence": [
+      {
+       "name": "Easybook ヤンゴン→タウンジー（2026-12-31発、ハットリくん調べ）",
+       "url": "https://www.easybook.com/en-ph/bus/booking/yangon-to-taunggyi",
+       "checked": "2026-12-30",
+       "date": "2026-12-31"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-30",
+     "verification_status": "不明",
+     "flag": "new",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [],
+      "source": []
+     },
+     "stops": [],
+     "boarding_stops": []
+    },
+    {
+     "title": "高速バス（Mandalar Minn・2026-12-31）",
+     "steps": [
+      {
+       "from": "ヤンゴン",
+       "to": "タウンジー",
+       "mode": "高速バス",
+       "fare": null,
+       "time": "約13時間（目安）",
+       "depart": null
+      }
+     ],
+     "fare": null,
+     "time": "約13時間（目安）",
+     "departure": null,
+     "notes": [
+      "ハットリくん調べ（Easybook、2026-12-31発）。外国人はForm Cが必要です。",
+      "Easybookのページは、こちらからは開けませんでした。ハットリくんの記録として載せています。",
+      "料金・時間は目安です。行く前に現地で確認してください。確認日：2026-12-30。"
+     ],
+     "caution": "外国人はForm Cが必要です。 予約時に確認してください。",
+     "sources": [
+      {
+       "name": "Easybook ヤンゴン→タウンジー（2026-12-31発、ハットリくん調べ）",
+       "url": "https://www.easybook.com/en-ph/bus/booking/yangon-to-taunggyi",
+       "checked": "2026-12-30",
+       "date": "2026-12-31"
+      }
+     ],
+     "verification_evidence": [
+      {
+       "name": "Easybook ヤンゴン→タウンジー（2026-12-31発、ハットリくん調べ）",
+       "url": "https://www.easybook.com/en-ph/bus/booking/yangon-to-taunggyi",
+       "checked": "2026-12-30",
+       "date": "2026-12-31"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-30",
+     "verification_status": "不明",
+     "flag": "new",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [],
+      "source": []
+     },
+     "stops": [],
+     "boarding_stops": []
+    },
+    {
+     "title": "高速バス（New Mandalar Tun・2026-12-31）",
+     "steps": [
+      {
+       "from": "ヤンゴン",
+       "to": "タウンジー",
+       "mode": "高速バス",
+       "fare": null,
+       "time": "約13時間（目安）",
+       "depart": null
+      }
+     ],
+     "fare": null,
+     "time": "約13時間（目安）",
+     "departure": null,
+     "notes": [
+      "ハットリくん調べ（Easybook、2026-12-31発）。外国人は乗れません。",
+      "Easybookのページは、こちらからは開けませんでした。ハットリくんの記録として載せています。",
+      "料金・時間は目安です。行く前に現地で確認してください。確認日：2026-12-30。"
+     ],
+     "caution": "外国人は乗れません。 予約時に確認してください。",
+     "sources": [
+      {
+       "name": "Easybook ヤンゴン→タウンジー（2026-12-31発、ハットリくん調べ）",
+       "url": "https://www.easybook.com/en-ph/bus/booking/yangon-to-taunggyi",
+       "checked": "2026-12-30",
+       "date": "2026-12-31"
+      }
+     ],
+     "verification_evidence": [
+      {
+       "name": "Easybook ヤンゴン→タウンジー（2026-12-31発、ハットリくん調べ）",
+       "url": "https://www.easybook.com/en-ph/bus/booking/yangon-to-taunggyi",
+       "checked": "2026-12-30",
+       "date": "2026-12-31"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-30",
+     "verification_status": "不明",
+     "flag": "new",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [],
+      "source": []
+     },
+     "stops": [],
+     "boarding_stops": []
     }
    ],
    "tips": [
@@ -30547,7 +31974,8 @@
       "2026-12-30発のMMBusTicket掲載は複数便。多くは50,000チャット。16:00 Shwe Keinnery は60,000チャットで、ロイコー方面へ続きます。17:00 Lumbini は50,000チャット、カロー、ピンダヤ、ロークソー方面。",
       "同じ日のShwe Mandalar Express公式予約にも、19:00発VIP、70,000〜75,000チャット、タウンジー行きでカローを通る便が出ています（満席表示）。",
       "多くの便に「Foreigner Not Allowed（外国人不可）」や国民登録証（NRC）の表示があります。便ごとに確認してください。",
-      "払い戻し：Shwe Mandalar の公式FAQでは、買った切符は払い戻しも変更もできません。天候・不可抗力・自然災害でバス自体が運休したときだけ払い戻しです（確認日 2026-12-29）。"
+      "払い戻し：Shwe Mandalar の公式FAQでは、買った切符は払い戻しも変更もできません。天候・不可抗力・自然災害でバス自体が運休したときだけ払い戻しです（確認日 2026-12-29）。",
+      "ハットリくん調べ（Easybook、2026-12-08／12-30）：50,000チャットから、所要約11時間。予約サイトEasybookのページは、こちらからは開けませんでした（表示拒否）。ハットリくんの記録として載せています。"
      ],
      "caution": "多くの便に「Foreigner Not Allowed（外国人不可）」や国民登録証（NRC）の表示があります。便ごとに確認してください。",
      "sources": [
@@ -30562,6 +31990,11 @@
        "url": "https://shwemandalarexpress.com.mm/buses/Yangon/Kalaw?departureDate=2026-12-30&passenger=local&seat=1",
        "checked": "2026-12-29",
        "date": "2026-12-29"
+      },
+      {
+       "name": "Easybook ヤンゴン→カロー（ハットリくん調べ）",
+       "url": "https://www.easybook.com/bus/booking/yangon-to-kalawhighwaybusstation",
+       "checked": "2026-12-30"
       }
      ],
      "status": "目安",
@@ -30589,6 +32022,11 @@
        "url": "https://shwemandalarexpress.com.mm/buses/Yangon/Kalaw?departureDate=2026-12-30&passenger=local&seat=1",
        "checked": "2026-12-29",
        "date": "2026-12-29"
+      },
+      {
+       "name": "Easybook ヤンゴン→カロー（ハットリくん調べ）",
+       "url": "https://www.easybook.com/bus/booking/yangon-to-kalawhighwaybusstation",
+       "checked": "2026-12-30"
       }
      ],
      "flag": "new",
@@ -31582,7 +33020,8 @@
       "2026-12-31発のMMBusTicket掲載は16便。料金は40,000〜60,000チャット。",
       "Elite Express公式の当日便一覧（2026-12-29確認）に、ヤンゴン→マグウェ 19:00発 Economy Class 40,000チャットがあります。",
       "2つの日付つき掲載が同じ向きで一致したので、運行確認にしました。料金は目安です。",
-      "以前から載っている行き方は消していません。"
+      "以前から載っている行き方は消していません。",
+      "ハットリくん調べ（Easybook、2026-11-22）：Shwe Mandalar VIP 07:30／19:00、所要9時間27分。予約サイトEasybookのページは、こちらからは開けませんでした（表示拒否）。ハットリくんの記録として載せています。"
      ],
      "caution": null,
      "sources": [
@@ -31597,6 +33036,12 @@
        "url": "https://www.eliteexpressmyanmar.com/en/today-trips/todaybus",
        "checked": "2026-12-29",
        "date": "2026-12-29"
+      },
+      {
+       "name": "Easybook ヤンゴン→マグウェ（2026-11-22、ハットリくん調べ）",
+       "url": "https://www.easybook.com/bus/booking/yangon-to-magway",
+       "checked": "2026-12-30",
+       "date": "2026-11-22"
       }
      ],
      "status": "目安",
@@ -31624,6 +33069,12 @@
        "url": "https://www.eliteexpressmyanmar.com/en/today-trips/todaybus",
        "checked": "2026-12-29",
        "date": "2026-12-29"
+      },
+      {
+       "name": "Easybook ヤンゴン→マグウェ（2026-11-22、ハットリくん調べ）",
+       "url": "https://www.easybook.com/bus/booking/yangon-to-magway",
+       "checked": "2026-12-30",
+       "date": "2026-11-22"
       }
      ],
      "flag": "new",
@@ -33553,7 +35004,8 @@
       "同じ日のShwe Mandalar Express公式予約にも、17:00発、160,000チャット、ヤンゴン〜ナウンチョー〜チャウメ〜シーポー〜ナウンモン〜ラシオの便が出ています。",
       "多くの便に「Foreigner Not Allowed（外国人不可）」や国民登録証（NRC）の表示があります。便ごとに確認してください。",
       "シャン州北部は情勢が不安定です。外務省の危険情報（2026年12月24日）では、ラショー、ムセ、チャウメー、ティボーの各地区は戒厳令が解除されていますが、ナムトゥ、クッカイ、ナムサンなど一部地区はレベル3（渡航中止勧告）です。",
-      "払い戻し：Shwe Mandalar の公式FAQでは、買った切符は払い戻しも変更もできません。天候・不可抗力・自然災害でバス自体が運休したときだけ払い戻しです（確認日 2026-12-29）。"
+      "払い戻し：Shwe Mandalar の公式FAQでは、買った切符は払い戻しも変更もできません。天候・不可抗力・自然災害でバス自体が運休したときだけ払い戻しです（確認日 2026-12-29）。",
+      "ハットリくん調べ（Facebook、2026-12-07、12月9日発）：VIP 160,000〜180,000チャット、普通 100,000〜130,000チャット、出発はおよそ16:00〜17:05。公開ページからは本文を確認できませんでした。"
      ],
      "caution": "多くの便に「Foreigner Not Allowed（外国人不可）」や国民登録証（NRC）の表示があります。便ごとに確認してください。 シャン州北部は情勢が不安定です。外務省の危険情報（2026年12月24日）では、ラショー、ムセ、チャウメー、ティボーの各地区は戒厳令が解除されていますが、ナムトゥ、クッカイ、ナムサンなど一部地区はレベル3（渡航中止勧告）です。",
      "sources": [
@@ -33568,6 +35020,12 @@
        "url": "https://shwemandalarexpress.com.mm/buses/Yangon/Lashio?departureDate=2026-12-30&passenger=local&seat=1",
        "checked": "2026-12-29",
        "date": "2026-12-29"
+      },
+      {
+       "name": "Facebook投稿（2026-12-07、ハットリくん調べ）",
+       "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0o184ULsy6d4UYXpTzVWkUqF4CHUWo6hyd2Wt1g5c5wNStM6AJJi4oSvihisMmju6l&id=100069076044445",
+       "checked": "2026-12-30",
+       "date": "2026-12-07"
       }
      ],
      "status": "目安",
@@ -33595,6 +35053,12 @@
        "url": "https://shwemandalarexpress.com.mm/buses/Yangon/Lashio?departureDate=2026-12-30&passenger=local&seat=1",
        "checked": "2026-12-29",
        "date": "2026-12-29"
+      },
+      {
+       "name": "Facebook投稿（2026-12-07、ハットリくん調べ）",
+       "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0o184ULsy6d4UYXpTzVWkUqF4CHUWo6hyd2Wt1g5c5wNStM6AJJi4oSvihisMmju6l&id=100069076044445",
+       "checked": "2026-12-30",
+       "date": "2026-12-07"
       }
      ],
      "flag": "new",
@@ -33610,6 +35074,28 @@
       "checked": "2026-12-30"
      },
      "checked": "2026-12-30"
+    },
+    {
+     "text_ja": "注意：シーポー〜ラシオの橋は、2025年11月14日から車は通れず、歩いて渡るか小さな船で渡る、と報じられています（Shan Herald、2026年7月8日時点）。2026年12月の状態は、今回は確認できていません。",
+     "checked": "2026-12-30",
+     "source": {
+      "name": "Shan Herald（2026年7月8日）",
+      "url": "https://english.shannews.org/archives/29911",
+      "checked": "2026-12-30",
+      "date": "2026-07-08"
+     },
+     "date": "2026-07-08"
+    },
+    {
+     "text_ja": "未確認：ハットリくんは、ラシオ行きの切符を買うのに国民登録証（NRC）の推薦状が必要、と報告しています。近い出典として挙げられた旅行案内（2026年12月26日）には、推薦状の記述は見当たりませんでした。許可や入れるかどうかは、行く前に確認してください。",
+     "checked": "2026-12-30",
+     "source": {
+      "name": "exploretheglobe ラシオ旅行案内（2026年12月26日）",
+      "url": "https://exploretheglobe.co.uk/2026/12/26/lashio-travel-guide/",
+      "checked": "2026-12-30",
+      "date": "2026-12-26"
+     },
+     "date": "2026-12-26"
     }
    ],
    "operator_phones": [
@@ -35757,7 +37243,8 @@
       "同じ日のJJ Express公式予約は09:00 39,800チャット、17:00 56,800チャット。",
       "この区間の路線は、これまでデータにありませんでした。新しく追加しました。",
       "多くの便に「Foreigner Not Allowed（外国人不可）」や国民登録証（NRC）の表示があります。便ごとに確認してください。",
-      "払い戻し：JJ Express の公式FAQでは、キャンセル・払い戻しはできません。日付と時刻の変更は元の出発の2日前まででき、手数料は20%です（確認日 2026-12-29）。"
+      "払い戻し：JJ Express の公式FAQでは、キャンセル・払い戻しはできません。日付と時刻の変更は元の出発の2日前まででき、手数料は20%です（確認日 2026-12-29）。",
+      "ハットリくん調べ（Easybook、JJ、2026-12-09）：17:00 VIP、40,000チャットから、所要約7時間37分。予約サイトEasybookのページは、こちらからは開けませんでした（表示拒否）。ハットリくんの記録として載せています。"
      ],
      "caution": "多くの便に「Foreigner Not Allowed（外国人不可）」や国民登録証（NRC）の表示があります。便ごとに確認してください。",
      "sources": [
@@ -35772,6 +37259,12 @@
        "url": "https://www.jjexpress.net/buses/Mandalay/Taunggyi?is_foreigner=false&passenger_type=male&departure_date=31-12-2026&adult=1&type=bus",
        "checked": "2026-12-29",
        "date": "2026-12-29"
+      },
+      {
+       "name": "Easybook マンダレー→タウンジー（2026-12-09、ハットリくん調べ）",
+       "url": "https://www.easybook.com/en-kh/bus/booking/mandalay-to-taunggyi",
+       "checked": "2026-12-30",
+       "date": "2026-12-09"
       }
      ],
      "status": "目安",
@@ -35799,6 +37292,12 @@
        "url": "https://www.jjexpress.net/buses/Mandalay/Taunggyi?is_foreigner=false&passenger_type=male&departure_date=31-12-2026&adult=1&type=bus",
        "checked": "2026-12-29",
        "date": "2026-12-29"
+      },
+      {
+       "name": "Easybook マンダレー→タウンジー（2026-12-09、ハットリくん調べ）",
+       "url": "https://www.easybook.com/en-kh/bus/booking/mandalay-to-taunggyi",
+       "checked": "2026-12-30",
+       "date": "2026-12-09"
       }
      ],
      "flag": "new",
@@ -39845,6 +41344,2452 @@
      "boarding_stops": []
     }
    ]
+  },
+  {
+   "from": "pathein",
+   "to": "thabaung",
+   "both": true,
+   "flag": "new",
+   "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-30"
+    }
+   ],
+   "options": [
+    {
+     "title": "行き方（情報未確認）",
+     "steps": [
+      {
+       "from": "パテイン",
+       "to": "タバウン",
+       "mode": "交通手段は未確認",
+       "fare": null,
+       "time": null,
+       "depart": "パテイン"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": "パテイン",
+     "notes": [
+      "パテインからタバウンへの行き方は、2025年以降の日付がある運行情報を今回は確認できていません。",
+      "予約サイトMMBusTicket（2026年12月31日発）では、確認できた検索にこの町への便は表示されませんでした。一部は確認できていません。予約サイトに便がないことは、地元のバスがないという意味ではありません。",
+      "料金・時間は不明です。行く前に現地で確認してください。確認日：2026-12-30。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "MMBusTicketの検索結果と、2025年以降の運行情報の確認（2026-12-30）",
+       "url": "https://www.mmbusticket.com/",
+       "checked": "2026-12-30"
+      }
+     ],
+     "verification_evidence": [
+      {
+       "name": "MMBusTicketの検索結果と、2025年以降の運行情報の確認（2026-12-30）",
+       "url": "https://www.mmbusticket.com/",
+       "checked": "2026-12-30"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-30",
+     "verification_status": "不明",
+     "flag": "new",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [],
+      "source": []
+     },
+     "stops": [],
+     "boarding_stops": []
+    }
+   ]
+  },
+  {
+   "from": "pyay",
+   "to": "padaung",
+   "both": true,
+   "flag": "new",
+   "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-30"
+    }
+   ],
+   "options": [
+    {
+     "title": "行き方（情報未確認）",
+     "steps": [
+      {
+       "from": "ピィ",
+       "to": "パダウン",
+       "mode": "交通手段は未確認",
+       "fare": null,
+       "time": null,
+       "depart": "ピィ"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": "ピィ",
+     "notes": [
+      "ピィからパダウンへの行き方は、2025年以降の日付がある運行情報を今回は確認できていません。",
+      "予約サイトMMBusTicket（2026年12月31日発）では、確認できた検索にこの町への便は表示されませんでした。一部は確認できていません。予約サイトに便がないことは、地元のバスがないという意味ではありません。",
+      "料金・時間は不明です。行く前に現地で確認してください。確認日：2026-12-30。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "MMBusTicketの検索結果と、2025年以降の運行情報の確認（2026-12-30）",
+       "url": "https://www.mmbusticket.com/",
+       "checked": "2026-12-30"
+      }
+     ],
+     "verification_evidence": [
+      {
+       "name": "MMBusTicketの検索結果と、2025年以降の運行情報の確認（2026-12-30）",
+       "url": "https://www.mmbusticket.com/",
+       "checked": "2026-12-30"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-30",
+     "verification_status": "不明",
+     "flag": "new",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [],
+      "source": []
+     },
+     "stops": [],
+     "boarding_stops": []
+    }
+   ]
+  },
+  {
+   "from": "bago",
+   "to": "kawa",
+   "both": true,
+   "flag": "new",
+   "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-30"
+    }
+   ],
+   "options": [
+    {
+     "title": "行き方（情報未確認）",
+     "steps": [
+      {
+       "from": "バゴー",
+       "to": "カワー",
+       "mode": "交通手段は未確認",
+       "fare": null,
+       "time": null,
+       "depart": "バゴー"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": "バゴー",
+     "notes": [
+      "バゴーからカワーへの行き方は、2025年以降の日付がある運行情報を今回は確認できていません。",
+      "予約サイトMMBusTicket（2026年12月31日発）では、確認できた検索にこの町への便は表示されませんでした。一部は確認できていません。予約サイトに便がないことは、地元のバスがないという意味ではありません。",
+      "料金・時間は不明です。行く前に現地で確認してください。確認日：2026-12-30。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "MMBusTicketの検索結果と、2025年以降の運行情報の確認（2026-12-30）",
+       "url": "https://www.mmbusticket.com/",
+       "checked": "2026-12-30"
+      }
+     ],
+     "verification_evidence": [
+      {
+       "name": "MMBusTicketの検索結果と、2025年以降の運行情報の確認（2026-12-30）",
+       "url": "https://www.mmbusticket.com/",
+       "checked": "2026-12-30"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-30",
+     "verification_status": "不明",
+     "flag": "new",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [],
+      "source": []
+     },
+     "stops": [],
+     "boarding_stops": []
+    }
+   ]
+  },
+  {
+   "from": "bago",
+   "to": "thanatpin",
+   "both": true,
+   "flag": "new",
+   "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-30"
+    }
+   ],
+   "options": [
+    {
+     "title": "行き方（情報未確認）",
+     "steps": [
+      {
+       "from": "バゴー",
+       "to": "タナッピン",
+       "mode": "交通手段は未確認",
+       "fare": null,
+       "time": null,
+       "depart": "バゴー"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": "バゴー",
+     "notes": [
+      "バゴーからタナッピンへの行き方は、2025年以降の日付がある運行情報を今回は確認できていません。",
+      "予約サイトMMBusTicket（2026年12月31日発）では、確認できた検索にこの町への便は表示されませんでした。一部は確認できていません。予約サイトに便がないことは、地元のバスがないという意味ではありません。",
+      "料金・時間は不明です。行く前に現地で確認してください。確認日：2026-12-30。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "MMBusTicketの検索結果と、2025年以降の運行情報の確認（2026-12-30）",
+       "url": "https://www.mmbusticket.com/",
+       "checked": "2026-12-30"
+      }
+     ],
+     "verification_evidence": [
+      {
+       "name": "MMBusTicketの検索結果と、2025年以降の運行情報の確認（2026-12-30）",
+       "url": "https://www.mmbusticket.com/",
+       "checked": "2026-12-30"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-30",
+     "verification_status": "不明",
+     "flag": "new",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [],
+      "source": []
+     },
+     "stops": [],
+     "boarding_stops": []
+    }
+   ]
+  },
+  {
+   "from": "taungoo",
+   "to": "htantabin_bago",
+   "both": true,
+   "flag": "new",
+   "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-30"
+    }
+   ],
+   "options": [
+    {
+     "title": "行き方（情報未確認）",
+     "steps": [
+      {
+       "from": "タウンングー",
+       "to": "タンタビン",
+       "mode": "交通手段は未確認",
+       "fare": null,
+       "time": null,
+       "depart": "タウンングー"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": "タウンングー",
+     "notes": [
+      "タウンングーからタンタビンへの行き方は、2025年以降の日付がある運行情報を今回は確認できていません。",
+      "予約サイトMMBusTicket（2026年12月31日発）では、確認できた検索にこの町への便は表示されませんでした。一部は確認できていません。予約サイトに便がないことは、地元のバスがないという意味ではありません。",
+      "料金・時間は不明です。行く前に現地で確認してください。確認日：2026-12-30。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "MMBusTicketの検索結果と、2025年以降の運行情報の確認（2026-12-30）",
+       "url": "https://www.mmbusticket.com/",
+       "checked": "2026-12-30"
+      }
+     ],
+     "verification_evidence": [
+      {
+       "name": "MMBusTicketの検索結果と、2025年以降の運行情報の確認（2026-12-30）",
+       "url": "https://www.mmbusticket.com/",
+       "checked": "2026-12-30"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-30",
+     "verification_status": "不明",
+     "flag": "new",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [],
+      "source": []
+     },
+     "stops": [],
+     "boarding_stops": []
+    }
+   ]
+  },
+  {
+   "from": "mawlamyine",
+   "to": "mottama",
+   "both": true,
+   "flag": "new",
+   "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-30"
+    }
+   ],
+   "options": [
+    {
+     "title": "行き方（情報未確認）",
+     "steps": [
+      {
+       "from": "モーラミャイン",
+       "to": "モッタマ",
+       "mode": "交通手段は未確認",
+       "fare": null,
+       "time": null,
+       "depart": "モーラミャイン"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": "モーラミャイン",
+     "notes": [
+      "モーラミャインからモッタマへの行き方は、2025年以降の日付がある運行情報を今回は確認できていません。",
+      "予約サイトMMBusTicket（2026年12月31日発）では、確認できた検索にこの町への便は表示されませんでした。一部は確認できていません。予約サイトに便がないことは、地元のバスがないという意味ではありません。",
+      "料金・時間は不明です。行く前に現地で確認してください。確認日：2026-12-30。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "MMBusTicketの検索結果と、2025年以降の運行情報の確認（2026-12-30）",
+       "url": "https://www.mmbusticket.com/",
+       "checked": "2026-12-30"
+      }
+     ],
+     "verification_evidence": [
+      {
+       "name": "MMBusTicketの検索結果と、2025年以降の運行情報の確認（2026-12-30）",
+       "url": "https://www.mmbusticket.com/",
+       "checked": "2026-12-30"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-30",
+     "verification_status": "不明",
+     "flag": "new",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [],
+      "source": []
+     },
+     "stops": [],
+     "boarding_stops": []
+    }
+   ]
+  },
+  {
+   "from": "mawlamyine",
+   "to": "kyaikmaraw",
+   "both": true,
+   "flag": "new",
+   "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-30"
+    },
+    {
+     "text_ja": "注意：2026年12月22日の報道では、チャイマラウ方面を含むカイン州とモン州の境で戦闘と空爆があったとされています。行く前に現地で確認してください。",
+     "source": {
+      "name": "BNI「Junta launches offensive and steps up airstrikes along Karen–Mon State border」（2026年12月22日）",
+      "url": "https://www.bnionline.net/en/news/junta-launches-offensive-and-steps-airstrikes-along-karen-mon-state-border",
+      "checked": "2026-12-30",
+      "date": "2026-12-22"
+     },
+     "checked": "2026-12-30",
+     "date": "2026-12-22"
+    }
+   ],
+   "options": [
+    {
+     "title": "行き方（情報未確認）",
+     "steps": [
+      {
+       "from": "モーラミャイン",
+       "to": "チャイマラウ",
+       "mode": "交通手段は未確認",
+       "fare": null,
+       "time": null,
+       "depart": "モーラミャイン"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": "モーラミャイン",
+     "notes": [
+      "モーラミャインからチャイマラウへの行き方は、2025年以降の日付がある運行情報を今回は確認できていません。",
+      "予約サイトMMBusTicket（2026年12月31日発）では、確認できた検索にこの町への便は表示されませんでした。一部は確認できていません。予約サイトに便がないことは、地元のバスがないという意味ではありません。",
+      "料金・時間は不明です。行く前に現地で確認してください。確認日：2026-12-30。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "BNI「Junta launches offensive and steps up airstrikes along Karen–Mon State border」（2026年12月22日）",
+       "url": "https://www.bnionline.net/en/news/junta-launches-offensive-and-steps-airstrikes-along-karen-mon-state-border",
+       "checked": "2026-12-30",
+       "date": "2026-12-22"
+      }
+     ],
+     "verification_evidence": [
+      {
+       "name": "BNI「Junta launches offensive and steps up airstrikes along Karen–Mon State border」（2026年12月22日）",
+       "url": "https://www.bnionline.net/en/news/junta-launches-offensive-and-steps-airstrikes-along-karen-mon-state-border",
+       "checked": "2026-12-30",
+       "date": "2026-12-22"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-30",
+     "verification_status": "不明",
+     "flag": "new",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [],
+      "source": []
+     },
+     "stops": [],
+     "boarding_stops": []
+    }
+   ]
+  },
+  {
+   "from": "hpa_an",
+   "to": "kyainseikgyi",
+   "both": true,
+   "flag": "new",
+   "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-30"
+    },
+    {
+     "text_ja": "危険：2026年12月22日の報道では、チャインセイチー方面を含むカイン州とモン州の境で、軍の攻勢と空爆が続いていたとされています。行く前に現地で確認してください。",
+     "source": {
+      "name": "BNI「Junta launches offensive and steps up airstrikes along Karen–Mon State border」（2026年12月22日）",
+      "url": "https://www.bnionline.net/en/news/junta-launches-offensive-and-steps-airstrikes-along-karen-mon-state-border",
+      "checked": "2026-12-30",
+      "date": "2026-12-22"
+     },
+     "checked": "2026-12-30",
+     "date": "2026-12-22"
+    }
+   ],
+   "options": [
+    {
+     "title": "行き方（情報未確認）",
+     "steps": [
+      {
+       "from": "パアン",
+       "to": "チャインセイチー",
+       "mode": "交通手段は未確認",
+       "fare": null,
+       "time": null,
+       "depart": "パアン"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": "パアン",
+     "notes": [
+      "パアンからチャインセイチーへの行き方は、2025年以降の日付がある運行情報を今回は確認できていません。",
+      "予約サイトMMBusTicket（2026年12月31日発）では、確認できた検索にこの町への便は表示されませんでした。一部は確認できていません。予約サイトに便がないことは、地元のバスがないという意味ではありません。",
+      "料金・時間は不明です。行く前に現地で確認してください。確認日：2026-12-30。"
+     ],
+     "caution": "危険：2026年12月22日の報道では、チャインセイチー方面を含むカイン州とモン州の境で、軍の攻勢と空爆が続いていたとされています。行く前に現地で確認してください。",
+     "sources": [
+      {
+       "name": "BNI「Junta launches offensive and steps up airstrikes along Karen–Mon State border」（2026年12月22日）",
+       "url": "https://www.bnionline.net/en/news/junta-launches-offensive-and-steps-airstrikes-along-karen-mon-state-border",
+       "checked": "2026-12-30",
+       "date": "2026-12-22"
+      }
+     ],
+     "verification_evidence": [
+      {
+       "name": "BNI「Junta launches offensive and steps up airstrikes along Karen–Mon State border」（2026年12月22日）",
+       "url": "https://www.bnionline.net/en/news/junta-launches-offensive-and-steps-airstrikes-along-karen-mon-state-border",
+       "checked": "2026-12-30",
+       "date": "2026-12-22"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-30",
+     "verification_status": "運休/危険",
+     "flag": "new",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [],
+      "source": []
+     },
+     "stops": [],
+     "boarding_stops": [],
+     "warning_reasons": [
+      "危険：2026年12月22日の報道では、チャインセイチー方面を含むカイン州とモン州の境で、軍の攻勢と空爆が続いていたとされています。行く前に現地で確認してください。"
+     ]
+    }
+   ]
+  },
+  {
+   "from": "hpa_an",
+   "to": "hlaingbwe",
+   "both": true,
+   "flag": "new",
+   "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-30"
+    }
+   ],
+   "options": [
+    {
+     "title": "行き方（情報未確認）",
+     "steps": [
+      {
+       "from": "パアン",
+       "to": "ラインブエ",
+       "mode": "交通手段は未確認",
+       "fare": null,
+       "time": null,
+       "depart": "パアン"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": "パアン",
+     "notes": [
+      "パアンからラインブエへの行き方は、2025年以降の日付がある運行情報を今回は確認できていません。",
+      "予約サイトMMBusTicket（2026年12月31日発）では、確認できた検索にこの町への便は表示されませんでした。一部は確認できていません。予約サイトに便がないことは、地元のバスがないという意味ではありません。",
+      "料金・時間は不明です。行く前に現地で確認してください。確認日：2026-12-30。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "MMBusTicketの検索結果と、2025年以降の運行情報の確認（2026-12-30）",
+       "url": "https://www.mmbusticket.com/",
+       "checked": "2026-12-30"
+      }
+     ],
+     "verification_evidence": [
+      {
+       "name": "MMBusTicketの検索結果と、2025年以降の運行情報の確認（2026-12-30）",
+       "url": "https://www.mmbusticket.com/",
+       "checked": "2026-12-30"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-30",
+     "verification_status": "不明",
+     "flag": "new",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [],
+      "source": []
+     },
+     "stops": [],
+     "boarding_stops": []
+    }
+   ]
+  },
+  {
+   "from": "hpa_an",
+   "to": "hpapun",
+   "both": true,
+   "flag": "new",
+   "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-30"
+    },
+    {
+     "text_ja": "危険：2026年9月9日の報道では、カママウン〜パプン道路の一部は再開しましたが、パロンジー〜パプンの区間はまだ再開作業中とされています。行く前に現地で確認してください。",
+     "source": {
+      "name": "Myanmar International TV「Parts of Kamamaung–Hpapun Route Reopened」（2026年9月9日）",
+      "url": "https://www.myanmaritv.com/news/parts-kamamaung%E2%80%93hpapun-route-reopened-tatmadaw-columns-continuing-efforts-reopen-remaining",
+      "checked": "2026-12-30",
+      "date": "2026-09-09"
+     },
+     "checked": "2026-12-30",
+     "date": "2026-09-09"
+    }
+   ],
+   "options": [
+    {
+     "title": "行き方（情報未確認）",
+     "steps": [
+      {
+       "from": "パアン",
+       "to": "パプン",
+       "mode": "交通手段は未確認",
+       "fare": null,
+       "time": null,
+       "depart": "パアン"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": "パアン",
+     "notes": [
+      "パアンからパプンへの行き方は、2025年以降の日付がある運行情報を今回は確認できていません。",
+      "予約サイトMMBusTicket（2026年12月31日発）では、確認できた検索にこの町への便は表示されませんでした。一部は確認できていません。予約サイトに便がないことは、地元のバスがないという意味ではありません。",
+      "料金・時間は不明です。行く前に現地で確認してください。確認日：2026-12-30。"
+     ],
+     "caution": "危険：2026年9月9日の報道では、カママウン〜パプン道路の一部は再開しましたが、パロンジー〜パプンの区間はまだ再開作業中とされています。行く前に現地で確認してください。",
+     "sources": [
+      {
+       "name": "Myanmar International TV「Parts of Kamamaung–Hpapun Route Reopened」（2026年9月9日）",
+       "url": "https://www.myanmaritv.com/news/parts-kamamaung%E2%80%93hpapun-route-reopened-tatmadaw-columns-continuing-efforts-reopen-remaining",
+       "checked": "2026-12-30",
+       "date": "2026-09-09"
+      }
+     ],
+     "verification_evidence": [
+      {
+       "name": "Myanmar International TV「Parts of Kamamaung–Hpapun Route Reopened」（2026年9月9日）",
+       "url": "https://www.myanmaritv.com/news/parts-kamamaung%E2%80%93hpapun-route-reopened-tatmadaw-columns-continuing-efforts-reopen-remaining",
+       "checked": "2026-12-30",
+       "date": "2026-09-09"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-30",
+     "verification_status": "運休/危険",
+     "flag": "new",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [],
+      "source": []
+     },
+     "stops": [],
+     "boarding_stops": [],
+     "warning_reasons": [
+      "危険：2026年9月9日の報道では、カママウン〜パプン道路の一部は再開しましたが、パロンジー〜パプンの区間はまだ再開作業中とされています。行く前に現地で確認してください。"
+     ]
+    }
+   ]
+  },
+  {
+   "from": "myeik",
+   "to": "tanintharyi_town",
+   "both": true,
+   "flag": "new",
+   "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-30"
+    }
+   ],
+   "options": [
+    {
+     "title": "行き方（情報未確認）",
+     "steps": [
+      {
+       "from": "ミェイク",
+       "to": "タニンダーリ",
+       "mode": "交通手段は未確認",
+       "fare": null,
+       "time": null,
+       "depart": "ミェイク"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": "ミェイク",
+     "notes": [
+      "ミェイクからタニンダーリへの行き方は、2025年以降の日付がある運行情報を今回は確認できていません。",
+      "予約サイトMMBusTicket（2026年12月31日発）では、確認できた検索にこの町への便は表示されませんでした。一部は確認できていません。予約サイトに便がないことは、地元のバスがないという意味ではありません。",
+      "料金・時間は不明です。行く前に現地で確認してください。確認日：2026-12-30。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "MMBusTicketの検索結果と、2025年以降の運行情報の確認（2026-12-30）",
+       "url": "https://www.mmbusticket.com/",
+       "checked": "2026-12-30"
+      }
+     ],
+     "verification_evidence": [
+      {
+       "name": "MMBusTicketの検索結果と、2025年以降の運行情報の確認（2026-12-30）",
+       "url": "https://www.mmbusticket.com/",
+       "checked": "2026-12-30"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-30",
+     "verification_status": "不明",
+     "flag": "new",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [],
+      "source": []
+     },
+     "stops": [],
+     "boarding_stops": []
+    }
+   ]
+  },
+  {
+   "from": "dawei",
+   "to": "yebyu",
+   "both": true,
+   "flag": "new",
+   "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-30"
+    }
+   ],
+   "options": [
+    {
+     "title": "行き方（情報未確認）",
+     "steps": [
+      {
+       "from": "ダウェイ",
+       "to": "イェービュ",
+       "mode": "交通手段は未確認",
+       "fare": null,
+       "time": null,
+       "depart": "ダウェイ"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": "ダウェイ",
+     "notes": [
+      "ダウェイからイェービュへの行き方は、2025年以降の日付がある運行情報を今回は確認できていません。",
+      "予約サイトMMBusTicket（2026年12月31日発）では、確認できた検索にこの町への便は表示されませんでした。一部は確認できていません。予約サイトに便がないことは、地元のバスがないという意味ではありません。",
+      "料金・時間は不明です。行く前に現地で確認してください。確認日：2026-12-30。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "MMBusTicketの検索結果と、2025年以降の運行情報の確認（2026-12-30）",
+       "url": "https://www.mmbusticket.com/",
+       "checked": "2026-12-30"
+      }
+     ],
+     "verification_evidence": [
+      {
+       "name": "MMBusTicketの検索結果と、2025年以降の運行情報の確認（2026-12-30）",
+       "url": "https://www.mmbusticket.com/",
+       "checked": "2026-12-30"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-30",
+     "verification_status": "不明",
+     "flag": "new",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [],
+      "source": []
+     },
+     "stops": [],
+     "boarding_stops": []
+    }
+   ]
+  },
+  {
+   "from": "dawei",
+   "to": "thayetchaung",
+   "both": true,
+   "flag": "new",
+   "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-30"
+    }
+   ],
+   "options": [
+    {
+     "title": "行き方（情報未確認）",
+     "steps": [
+      {
+       "from": "ダウェイ",
+       "to": "タエッチャウン",
+       "mode": "交通手段は未確認",
+       "fare": null,
+       "time": null,
+       "depart": "ダウェイ"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": "ダウェイ",
+     "notes": [
+      "ダウェイからタエッチャウンへの行き方は、2025年以降の日付がある運行情報を今回は確認できていません。",
+      "予約サイトMMBusTicket（2026年12月31日発）では、確認できた検索にこの町への便は表示されませんでした。一部は確認できていません。予約サイトに便がないことは、地元のバスがないという意味ではありません。",
+      "料金・時間は不明です。行く前に現地で確認してください。確認日：2026-12-30。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "MMBusTicketの検索結果と、2025年以降の運行情報の確認（2026-12-30）",
+       "url": "https://www.mmbusticket.com/",
+       "checked": "2026-12-30"
+      }
+     ],
+     "verification_evidence": [
+      {
+       "name": "MMBusTicketの検索結果と、2025年以降の運行情報の確認（2026-12-30）",
+       "url": "https://www.mmbusticket.com/",
+       "checked": "2026-12-30"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-30",
+     "verification_status": "不明",
+     "flag": "new",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [],
+      "source": []
+     },
+     "stops": [],
+     "boarding_stops": []
+    }
+   ]
+  },
+  {
+   "from": "myeik",
+   "to": "kyunsu",
+   "both": true,
+   "flag": "new",
+   "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-30"
+    }
+   ],
+   "options": [
+    {
+     "title": "行き方（情報未確認）",
+     "steps": [
+      {
+       "from": "ミェイク",
+       "to": "チョンスー",
+       "mode": "交通手段は未確認",
+       "fare": null,
+       "time": null,
+       "depart": "ミェイク"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": "ミェイク",
+     "notes": [
+      "ミェイクからチョンスーへの行き方は、2025年以降の日付がある運行情報を今回は確認できていません。",
+      "GNLM（2025年7月29日）は、天候で止まっていたチョンスー〜ミェイクのフェリーが再開したと報じています。",
+      "Eleven Media（2026年6月13日）は、ミェイクとチョンスーを結ぶミンタン〜マウンラウ橋が6月12日に開通したと報じています。定期バスの時刻と料金は確認できていません。",
+      "予約サイトMMBusTicket（2026年12月31日発）では、確認できた検索にこの町への便は表示されませんでした。一部は確認できていません。予約サイトに便がないことは、地元のバスがないという意味ではありません。",
+      "料金・時間は不明です。行く前に現地で確認してください。確認日：2026-12-30。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "GNLM「Kyunsu, Myeik ferries back in service after weather halt」（2025年7月29日）",
+       "url": "https://www.gnlm.com.mm/kyunsu-myeik-ferries-back-in-service-after-weather-halt/",
+       "checked": "2026-12-30",
+       "date": "2025-07-29"
+      },
+      {
+       "name": "Eleven Media「Min Than–Maung Hlaw Bridge connecting Myeik and Kyunsu officially opened」（2026年6月13日）",
+       "url": "https://elevenmyanmar.com/news/2100-foot-min-than-maung-hlaw-bridge-connecting-myeik-and-kyunsu-officially-opened?language=en",
+       "checked": "2026-12-30",
+       "date": "2026-06-13"
+      }
+     ],
+     "verification_evidence": [
+      {
+       "name": "GNLM「Kyunsu, Myeik ferries back in service after weather halt」（2025年7月29日）",
+       "url": "https://www.gnlm.com.mm/kyunsu-myeik-ferries-back-in-service-after-weather-halt/",
+       "checked": "2026-12-30",
+       "date": "2025-07-29"
+      },
+      {
+       "name": "Eleven Media「Min Than–Maung Hlaw Bridge connecting Myeik and Kyunsu officially opened」（2026年6月13日）",
+       "url": "https://elevenmyanmar.com/news/2100-foot-min-than-maung-hlaw-bridge-connecting-myeik-and-kyunsu-officially-opened?language=en",
+       "checked": "2026-12-30",
+       "date": "2026-06-13"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-30",
+     "verification_status": "不明",
+     "flag": "new",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [],
+      "source": []
+     },
+     "stops": [],
+     "boarding_stops": []
+    }
+   ]
+  },
+  {
+   "from": "magway",
+   "to": "saw",
+   "both": true,
+   "flag": "new",
+   "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-30"
+    }
+   ],
+   "options": [
+    {
+     "title": "行き方（情報未確認）",
+     "steps": [
+      {
+       "from": "マグウェ",
+       "to": "ソー",
+       "mode": "交通手段は未確認",
+       "fare": null,
+       "time": null,
+       "depart": "マグウェ"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": "マグウェ",
+     "notes": [
+      "マグウェからソーへの行き方は、2025年以降の日付がある運行情報を今回は確認できていません。",
+      "予約サイトMMBusTicket（2026年12月31日発）では、確認できた検索にこの町への便は表示されませんでした。一部は確認できていません。予約サイトに便がないことは、地元のバスがないという意味ではありません。",
+      "料金・時間は不明です。行く前に現地で確認してください。確認日：2026-12-30。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "MMBusTicketの検索結果と、2025年以降の運行情報の確認（2026-12-30）",
+       "url": "https://www.mmbusticket.com/",
+       "checked": "2026-12-30"
+      }
+     ],
+     "verification_evidence": [
+      {
+       "name": "MMBusTicketの検索結果と、2025年以降の運行情報の確認（2026-12-30）",
+       "url": "https://www.mmbusticket.com/",
+       "checked": "2026-12-30"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-30",
+     "verification_status": "不明",
+     "flag": "new",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [],
+      "source": []
+     },
+     "stops": [],
+     "boarding_stops": []
+    }
+   ]
+  },
+  {
+   "from": "pakokku",
+   "to": "myaing",
+   "both": true,
+   "flag": "new",
+   "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-30"
+    }
+   ],
+   "options": [
+    {
+     "title": "行き方（情報未確認）",
+     "steps": [
+      {
+       "from": "パコック",
+       "to": "ミャイン",
+       "mode": "交通手段は未確認",
+       "fare": null,
+       "time": null,
+       "depart": "パコック"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": "パコック",
+     "notes": [
+      "パコックからミャインへの行き方は、2025年以降の日付がある運行情報を今回は確認できていません。",
+      "予約サイトMMBusTicket（2026年12月31日発）では、確認できた検索にこの町への便は表示されませんでした。一部は確認できていません。予約サイトに便がないことは、地元のバスがないという意味ではありません。",
+      "料金・時間は不明です。行く前に現地で確認してください。確認日：2026-12-30。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "MMBusTicketの検索結果と、2025年以降の運行情報の確認（2026-12-30）",
+       "url": "https://www.mmbusticket.com/",
+       "checked": "2026-12-30"
+      }
+     ],
+     "verification_evidence": [
+      {
+       "name": "MMBusTicketの検索結果と、2025年以降の運行情報の確認（2026-12-30）",
+       "url": "https://www.mmbusticket.com/",
+       "checked": "2026-12-30"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-30",
+     "verification_status": "不明",
+     "flag": "new",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [],
+      "source": []
+     },
+     "stops": [],
+     "boarding_stops": []
+    }
+   ]
+  },
+  {
+   "from": "pakokku",
+   "to": "yesagyo",
+   "both": true,
+   "flag": "new",
+   "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-30"
+    }
+   ],
+   "options": [
+    {
+     "title": "行き方（情報未確認）",
+     "steps": [
+      {
+       "from": "パコック",
+       "to": "イェサジョー",
+       "mode": "交通手段は未確認",
+       "fare": null,
+       "time": null,
+       "depart": "パコック"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": "パコック",
+     "notes": [
+      "パコックからイェサジョーへの行き方は、2025年以降の日付がある運行情報を今回は確認できていません。",
+      "予約サイトMMBusTicket（2026年12月31日発）では、確認できた検索にこの町への便は表示されませんでした。一部は確認できていません。予約サイトに便がないことは、地元のバスがないという意味ではありません。",
+      "料金・時間は不明です。行く前に現地で確認してください。確認日：2026-12-30。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "MMBusTicketの検索結果と、2025年以降の運行情報の確認（2026-12-30）",
+       "url": "https://www.mmbusticket.com/",
+       "checked": "2026-12-30"
+      }
+     ],
+     "verification_evidence": [
+      {
+       "name": "MMBusTicketの検索結果と、2025年以降の運行情報の確認（2026-12-30）",
+       "url": "https://www.mmbusticket.com/",
+       "checked": "2026-12-30"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-30",
+     "verification_status": "不明",
+     "flag": "new",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [],
+      "source": []
+     },
+     "stops": [],
+     "boarding_stops": []
+    }
+   ]
+  },
+  {
+   "from": "shwebo",
+   "to": "khin_u",
+   "both": true,
+   "flag": "new",
+   "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-30"
+    }
+   ],
+   "options": [
+    {
+     "title": "行き方（情報未確認）",
+     "steps": [
+      {
+       "from": "シュエボ",
+       "to": "キンウー",
+       "mode": "交通手段は未確認",
+       "fare": null,
+       "time": null,
+       "depart": "シュエボ"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": "シュエボ",
+     "notes": [
+      "シュエボからキンウーへの行き方は、2025年以降の日付がある運行情報を今回は確認できていません。",
+      "予約サイトMMBusTicket（2026年12月31日発）では、確認できた検索にこの町への便は表示されませんでした。一部は確認できていません。予約サイトに便がないことは、地元のバスがないという意味ではありません。",
+      "料金・時間は不明です。行く前に現地で確認してください。確認日：2026-12-30。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "MMBusTicketの検索結果と、2025年以降の運行情報の確認（2026-12-30）",
+       "url": "https://www.mmbusticket.com/",
+       "checked": "2026-12-30"
+      }
+     ],
+     "verification_evidence": [
+      {
+       "name": "MMBusTicketの検索結果と、2025年以降の運行情報の確認（2026-12-30）",
+       "url": "https://www.mmbusticket.com/",
+       "checked": "2026-12-30"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-30",
+     "verification_status": "不明",
+     "flag": "new",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [],
+      "source": []
+     },
+     "stops": [],
+     "boarding_stops": []
+    }
+   ]
+  },
+  {
+   "from": "shwebo",
+   "to": "wetlet",
+   "both": true,
+   "flag": "new",
+   "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-30"
+    },
+    {
+     "text_ja": "危険：2026年12月の報道では、ウェッレ周辺で戦闘があり、シュエボ〜モンユワ道路の一部などが一時封鎖されたとされています。行く前に現地で確認してください。",
+     "source": {
+      "name": "BNI「Heavy fighting in Sagaing Region displaces thousands, forces road closures」（2026年12月18日）",
+      "url": "https://www.bnionline.net/en/news/heavy-fighting-sagaing-region-displaces-thousands-forces-road-closures",
+      "checked": "2026-12-30",
+      "date": "2026-12-18"
+     },
+     "checked": "2026-12-30",
+     "date": "2026-12-18"
+    }
+   ],
+   "options": [
+    {
+     "title": "行き方（情報未確認）",
+     "steps": [
+      {
+       "from": "シュエボ",
+       "to": "ウェッレ",
+       "mode": "交通手段は未確認",
+       "fare": null,
+       "time": null,
+       "depart": "シュエボ"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": "シュエボ",
+     "notes": [
+      "シュエボからウェッレへの行き方は、2025年以降の日付がある運行情報を今回は確認できていません。",
+      "予約サイトMMBusTicket（2026年12月31日発）では、確認できた検索にこの町への便は表示されませんでした。一部は確認できていません。予約サイトに便がないことは、地元のバスがないという意味ではありません。",
+      "料金・時間は不明です。行く前に現地で確認してください。確認日：2026-12-30。"
+     ],
+     "caution": "危険：2026年12月の報道では、ウェッレ周辺で戦闘があり、シュエボ〜モンユワ道路の一部などが一時封鎖されたとされています。行く前に現地で確認してください。",
+     "sources": [
+      {
+       "name": "BNI「Heavy fighting in Sagaing Region displaces thousands, forces road closures」（2026年12月18日）",
+       "url": "https://www.bnionline.net/en/news/heavy-fighting-sagaing-region-displaces-thousands-forces-road-closures",
+       "checked": "2026-12-30",
+       "date": "2026-12-18"
+      }
+     ],
+     "verification_evidence": [
+      {
+       "name": "BNI「Heavy fighting in Sagaing Region displaces thousands, forces road closures」（2026年12月18日）",
+       "url": "https://www.bnionline.net/en/news/heavy-fighting-sagaing-region-displaces-thousands-forces-road-closures",
+       "checked": "2026-12-30",
+       "date": "2026-12-18"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-30",
+     "verification_status": "運休/危険",
+     "flag": "new",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [],
+      "source": []
+     },
+     "stops": [],
+     "boarding_stops": [],
+     "warning_reasons": [
+      "危険：2026年12月の報道では、ウェッレ周辺で戦闘があり、シュエボ〜モンユワ道路の一部などが一時封鎖されたとされています。行く前に現地で確認してください。"
+     ]
+    }
+   ]
+  },
+  {
+   "from": "monywa",
+   "to": "mawlaik",
+   "both": true,
+   "flag": "new",
+   "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-30"
+    }
+   ],
+   "options": [
+    {
+     "title": "行き方（情報未確認）",
+     "steps": [
+      {
+       "from": "モンユワ",
+       "to": "モーライ",
+       "mode": "交通手段は未確認",
+       "fare": null,
+       "time": null,
+       "depart": "モンユワ"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": "モンユワ",
+     "notes": [
+      "モンユワからモーライへの行き方は、2025年以降の日付がある運行情報を今回は確認できていません。",
+      "予約サイトMMBusTicket（2026年12月31日発）では、確認できた検索にこの町への便は表示されませんでした。一部は確認できていません。予約サイトに便がないことは、地元のバスがないという意味ではありません。",
+      "料金・時間は不明です。行く前に現地で確認してください。確認日：2026-12-30。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "MMBusTicketの検索結果と、2025年以降の運行情報の確認（2026-12-30）",
+       "url": "https://www.mmbusticket.com/",
+       "checked": "2026-12-30"
+      }
+     ],
+     "verification_evidence": [
+      {
+       "name": "MMBusTicketの検索結果と、2025年以降の運行情報の確認（2026-12-30）",
+       "url": "https://www.mmbusticket.com/",
+       "checked": "2026-12-30"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-30",
+     "verification_status": "不明",
+     "flag": "new",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [],
+      "source": []
+     },
+     "stops": [],
+     "boarding_stops": []
+    }
+   ]
+  },
+  {
+   "from": "monywa",
+   "to": "yinmabin",
+   "both": true,
+   "flag": "new",
+   "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-30"
+    }
+   ],
+   "options": [
+    {
+     "title": "行き方（情報未確認）",
+     "steps": [
+      {
+       "from": "モンユワ",
+       "to": "インマビン",
+       "mode": "交通手段は未確認",
+       "fare": null,
+       "time": null,
+       "depart": "モンユワ"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": "モンユワ",
+     "notes": [
+      "モンユワからインマビンへの行き方は、2025年以降の日付がある運行情報を今回は確認できていません。",
+      "予約サイトMMBusTicket（2026年12月31日発）では、確認できた検索にこの町への便は表示されませんでした。一部は確認できていません。予約サイトに便がないことは、地元のバスがないという意味ではありません。",
+      "料金・時間は不明です。行く前に現地で確認してください。確認日：2026-12-30。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "MMBusTicketの検索結果と、2025年以降の運行情報の確認（2026-12-30）",
+       "url": "https://www.mmbusticket.com/",
+       "checked": "2026-12-30"
+      }
+     ],
+     "verification_evidence": [
+      {
+       "name": "MMBusTicketの検索結果と、2025年以降の運行情報の確認（2026-12-30）",
+       "url": "https://www.mmbusticket.com/",
+       "checked": "2026-12-30"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-30",
+     "verification_status": "不明",
+     "flag": "new",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [],
+      "source": []
+     },
+     "stops": [],
+     "boarding_stops": []
+    }
+   ]
+  },
+  {
+   "from": "katha",
+   "to": "banmauk",
+   "both": true,
+   "flag": "new",
+   "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-30"
+    },
+    {
+     "text_ja": "注意：2026年1月22日の報道では、バンモウの町の一部をめぐる戦闘が続いていたとされています。その後の状況は今回確認できていません。行く前に現地で確認してください。",
+     "source": {
+      "name": "BNI「Half of Banmauk Town falls back into junta and SNA control」（2026年1月22日）",
+      "url": "https://www.bnionline.net/en/news/half-banmauk-town-falls-back-junta-and-sna-control",
+      "checked": "2026-12-30",
+      "date": "2026-01-22"
+     },
+     "checked": "2026-12-30",
+     "date": "2026-01-22"
+    }
+   ],
+   "options": [
+    {
+     "title": "行き方（情報未確認）",
+     "steps": [
+      {
+       "from": "カタ",
+       "to": "バンモウ",
+       "mode": "交通手段は未確認",
+       "fare": null,
+       "time": null,
+       "depart": "カタ"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": "カタ",
+     "notes": [
+      "カタからバンモウへの行き方は、2025年以降の日付がある運行情報を今回は確認できていません。",
+      "予約サイトMMBusTicket（2026年12月31日発）では、確認できた検索にこの町への便は表示されませんでした。一部は確認できていません。予約サイトに便がないことは、地元のバスがないという意味ではありません。",
+      "料金・時間は不明です。行く前に現地で確認してください。確認日：2026-12-30。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "BNI「Half of Banmauk Town falls back into junta and SNA control」（2026年1月22日）",
+       "url": "https://www.bnionline.net/en/news/half-banmauk-town-falls-back-junta-and-sna-control",
+       "checked": "2026-12-30",
+       "date": "2026-01-22"
+      }
+     ],
+     "verification_evidence": [
+      {
+       "name": "BNI「Half of Banmauk Town falls back into junta and SNA control」（2026年1月22日）",
+       "url": "https://www.bnionline.net/en/news/half-banmauk-town-falls-back-junta-and-sna-control",
+       "checked": "2026-12-30",
+       "date": "2026-01-22"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-30",
+     "verification_status": "不明",
+     "flag": "new",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [],
+      "source": []
+     },
+     "stops": [],
+     "boarding_stops": []
+    }
+   ]
+  },
+  {
+   "from": "mandalay",
+   "to": "thabeikkyin",
+   "both": true,
+   "flag": "new",
+   "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-30"
+    }
+   ],
+   "options": [
+    {
+     "title": "行き方（情報未確認）",
+     "steps": [
+      {
+       "from": "マンダレー",
+       "to": "タベイッキン",
+       "mode": "交通手段は未確認",
+       "fare": null,
+       "time": null,
+       "depart": "マンダレー"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": "マンダレー",
+     "notes": [
+      "マンダレーからタベイッキンへの行き方は、2025年以降の日付がある運行情報を今回は確認できていません。",
+      "予約サイトMMBusTicket（2026年12月31日発）では、確認できた検索にこの町への便は表示されませんでした。一部は確認できていません。予約サイトに便がないことは、地元のバスがないという意味ではありません。",
+      "料金・時間は不明です。行く前に現地で確認してください。確認日：2026-12-30。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "MMBusTicketの検索結果と、2025年以降の運行情報の確認（2026-12-30）",
+       "url": "https://www.mmbusticket.com/",
+       "checked": "2026-12-30"
+      }
+     ],
+     "verification_evidence": [
+      {
+       "name": "MMBusTicketの検索結果と、2025年以降の運行情報の確認（2026-12-30）",
+       "url": "https://www.mmbusticket.com/",
+       "checked": "2026-12-30"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-30",
+     "verification_status": "不明",
+     "flag": "new",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [],
+      "source": []
+     },
+     "stops": [],
+     "boarding_stops": []
+    }
+   ]
+  },
+  {
+   "from": "mandalay",
+   "to": "patheingyi",
+   "both": true,
+   "flag": "new",
+   "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-30"
+    }
+   ],
+   "options": [
+    {
+     "title": "行き方（情報未確認）",
+     "steps": [
+      {
+       "from": "マンダレー",
+       "to": "パテインジー",
+       "mode": "交通手段は未確認",
+       "fare": null,
+       "time": null,
+       "depart": "マンダレー"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": "マンダレー",
+     "notes": [
+      "マンダレーからパテインジーへの行き方は、2025年以降の日付がある運行情報を今回は確認できていません。",
+      "予約サイトMMBusTicket（2026年12月31日発）では、確認できた検索にこの町への便は表示されませんでした。一部は確認できていません。予約サイトに便がないことは、地元のバスがないという意味ではありません。",
+      "料金・時間は不明です。行く前に現地で確認してください。確認日：2026-12-30。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "MMBusTicketの検索結果と、2025年以降の運行情報の確認（2026-12-30）",
+       "url": "https://www.mmbusticket.com/",
+       "checked": "2026-12-30"
+      }
+     ],
+     "verification_evidence": [
+      {
+       "name": "MMBusTicketの検索結果と、2025年以降の運行情報の確認（2026-12-30）",
+       "url": "https://www.mmbusticket.com/",
+       "checked": "2026-12-30"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-30",
+     "verification_status": "不明",
+     "flag": "new",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [],
+      "source": []
+     },
+     "stops": [],
+     "boarding_stops": []
+    }
+   ]
+  },
+  {
+   "from": "mandalay",
+   "to": "ngazun",
+   "both": true,
+   "flag": "new",
+   "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-30"
+    }
+   ],
+   "options": [
+    {
+     "title": "行き方（情報未確認）",
+     "steps": [
+      {
+       "from": "マンダレー",
+       "to": "ガズン",
+       "mode": "交通手段は未確認",
+       "fare": null,
+       "time": null,
+       "depart": "マンダレー"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": "マンダレー",
+     "notes": [
+      "マンダレーからガズンへの行き方は、2025年以降の日付がある運行情報を今回は確認できていません。",
+      "予約サイトMMBusTicket（2026年12月31日発）では、確認できた検索にこの町への便は表示されませんでした。一部は確認できていません。予約サイトに便がないことは、地元のバスがないという意味ではありません。",
+      "料金・時間は不明です。行く前に現地で確認してください。確認日：2026-12-30。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "MMBusTicketの検索結果と、2025年以降の運行情報の確認（2026-12-30）",
+       "url": "https://www.mmbusticket.com/",
+       "checked": "2026-12-30"
+      }
+     ],
+     "verification_evidence": [
+      {
+       "name": "MMBusTicketの検索結果と、2025年以降の運行情報の確認（2026-12-30）",
+       "url": "https://www.mmbusticket.com/",
+       "checked": "2026-12-30"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-30",
+     "verification_status": "不明",
+     "flag": "new",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [],
+      "source": []
+     },
+     "stops": [],
+     "boarding_stops": []
+    }
+   ]
+  },
+  {
+   "from": "taunggyi",
+   "to": "mong_nai",
+   "both": true,
+   "flag": "new",
+   "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-30"
+    }
+   ],
+   "options": [
+    {
+     "title": "行き方（情報未確認）",
+     "steps": [
+      {
+       "from": "タウンジー",
+       "to": "モンナイ",
+       "mode": "交通手段は未確認",
+       "fare": null,
+       "time": null,
+       "depart": "タウンジー"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": "タウンジー",
+     "notes": [
+      "タウンジーからモンナイへの行き方は、2025年以降の日付がある運行情報を今回は確認できていません。",
+      "予約サイトMMBusTicket（2026年12月31日発）では、確認できた検索にこの町への便は表示されませんでした。一部は確認できていません。予約サイトに便がないことは、地元のバスがないという意味ではありません。",
+      "料金・時間は不明です。行く前に現地で確認してください。確認日：2026-12-30。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "MMBusTicketの検索結果と、2025年以降の運行情報の確認（2026-12-30）",
+       "url": "https://www.mmbusticket.com/",
+       "checked": "2026-12-30"
+      }
+     ],
+     "verification_evidence": [
+      {
+       "name": "MMBusTicketの検索結果と、2025年以降の運行情報の確認（2026-12-30）",
+       "url": "https://www.mmbusticket.com/",
+       "checked": "2026-12-30"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-30",
+     "verification_status": "不明",
+     "flag": "new",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [],
+      "source": []
+     },
+     "stops": [],
+     "boarding_stops": []
+    }
+   ]
+  },
+  {
+   "from": "taunggyi",
+   "to": "langkho",
+   "both": true,
+   "flag": "new",
+   "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-30"
+    }
+   ],
+   "options": [
+    {
+     "title": "行き方（情報未確認）",
+     "steps": [
+      {
+       "from": "タウンジー",
+       "to": "ランコー",
+       "mode": "交通手段は未確認",
+       "fare": null,
+       "time": null,
+       "depart": "タウンジー"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": "タウンジー",
+     "notes": [
+      "タウンジーからランコーへの行き方は、2025年以降の日付がある運行情報を今回は確認できていません。",
+      "予約サイトMMBusTicket（2026年12月31日発）では、確認できた検索にこの町への便は表示されませんでした。一部は確認できていません。予約サイトに便がないことは、地元のバスがないという意味ではありません。",
+      "料金・時間は不明です。行く前に現地で確認してください。確認日：2026-12-30。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "MMBusTicketの検索結果と、2025年以降の運行情報の確認（2026-12-30）",
+       "url": "https://www.mmbusticket.com/",
+       "checked": "2026-12-30"
+      }
+     ],
+     "verification_evidence": [
+      {
+       "name": "MMBusTicketの検索結果と、2025年以降の運行情報の確認（2026-12-30）",
+       "url": "https://www.mmbusticket.com/",
+       "checked": "2026-12-30"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-30",
+     "verification_status": "不明",
+     "flag": "new",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [],
+      "source": []
+     },
+     "stops": [],
+     "boarding_stops": []
+    }
+   ]
+  },
+  {
+   "from": "taunggyi",
+   "to": "laihka",
+   "both": true,
+   "flag": "new",
+   "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-30"
+    }
+   ],
+   "options": [
+    {
+     "title": "行き方（情報未確認）",
+     "steps": [
+      {
+       "from": "タウンジー",
+       "to": "ライカ",
+       "mode": "交通手段は未確認",
+       "fare": null,
+       "time": null,
+       "depart": "タウンジー"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": "タウンジー",
+     "notes": [
+      "タウンジーからライカへの行き方は、2025年以降の日付がある運行情報を今回は確認できていません。",
+      "予約サイトMMBusTicket（2026年12月31日発）では、確認できた検索にこの町への便は表示されませんでした。一部は確認できていません。予約サイトに便がないことは、地元のバスがないという意味ではありません。",
+      "料金・時間は不明です。行く前に現地で確認してください。確認日：2026-12-30。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "MMBusTicketの検索結果と、2025年以降の運行情報の確認（2026-12-30）",
+       "url": "https://www.mmbusticket.com/",
+       "checked": "2026-12-30"
+      }
+     ],
+     "verification_evidence": [
+      {
+       "name": "MMBusTicketの検索結果と、2025年以降の運行情報の確認（2026-12-30）",
+       "url": "https://www.mmbusticket.com/",
+       "checked": "2026-12-30"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-30",
+     "verification_status": "不明",
+     "flag": "new",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [],
+      "source": []
+     },
+     "stops": [],
+     "boarding_stops": []
+    }
+   ]
+  },
+  {
+   "from": "taunggyi",
+   "to": "hsihseng",
+   "both": true,
+   "flag": "new",
+   "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-30"
+    }
+   ],
+   "options": [
+    {
+     "title": "行き方（情報未確認）",
+     "steps": [
+      {
+       "from": "タウンジー",
+       "to": "シーセン",
+       "mode": "交通手段は未確認",
+       "fare": null,
+       "time": null,
+       "depart": "タウンジー"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": "タウンジー",
+     "notes": [
+      "タウンジーからシーセンへの行き方は、2025年以降の日付がある運行情報を今回は確認できていません。",
+      "予約サイトMMBusTicket（2026年12月31日発）では、確認できた検索にこの町への便は表示されませんでした。一部は確認できていません。予約サイトに便がないことは、地元のバスがないという意味ではありません。",
+      "料金・時間は不明です。行く前に現地で確認してください。確認日：2026-12-30。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "MMBusTicketの検索結果と、2025年以降の運行情報の確認（2026-12-30）",
+       "url": "https://www.mmbusticket.com/",
+       "checked": "2026-12-30"
+      }
+     ],
+     "verification_evidence": [
+      {
+       "name": "MMBusTicketの検索結果と、2025年以降の運行情報の確認（2026-12-30）",
+       "url": "https://www.mmbusticket.com/",
+       "checked": "2026-12-30"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-30",
+     "verification_status": "不明",
+     "flag": "new",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [],
+      "source": []
+     },
+     "stops": [],
+     "boarding_stops": []
+    }
+   ]
+  },
+  {
+   "from": "loilem",
+   "to": "kyethi",
+   "both": true,
+   "flag": "new",
+   "tips": [
+    {
+     "text_ja": "2025年以降の情報が見つからない",
+     "checked": "2026-12-30"
+    }
+   ],
+   "options": [
+    {
+     "title": "行き方（情報未確認）",
+     "steps": [
+      {
+       "from": "ロイレム",
+       "to": "チェーティー",
+       "mode": "交通手段は未確認",
+       "fare": null,
+       "time": null,
+       "depart": "ロイレム"
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": "ロイレム",
+     "notes": [
+      "ロイレムからチェーティーへの行き方は、2025年以降の日付がある運行情報を今回は確認できていません。",
+      "予約サイトMMBusTicket（2026年12月31日発）では、確認できた検索にこの町への便は表示されませんでした。一部は確認できていません。予約サイトに便がないことは、地元のバスがないという意味ではありません。",
+      "料金・時間は不明です。行く前に現地で確認してください。確認日：2026-12-30。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "MMBusTicketの検索結果と、2025年以降の運行情報の確認（2026-12-30）",
+       "url": "https://www.mmbusticket.com/",
+       "checked": "2026-12-30"
+      }
+     ],
+     "verification_evidence": [
+      {
+       "name": "MMBusTicketの検索結果と、2025年以降の運行情報の確認（2026-12-30）",
+       "url": "https://www.mmbusticket.com/",
+       "checked": "2026-12-30"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-30",
+     "verification_status": "不明",
+     "flag": "new",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [],
+      "source": []
+     },
+     "stops": [],
+     "boarding_stops": []
+    }
+   ]
+  },
+  {
+   "from": "yangon",
+   "to": "hsipaw",
+   "both": true,
+   "flag": "new",
+   "tips": [
+    {
+     "text_ja": "注意：シーポー〜ラシオの橋は、2025年11月14日から車は通れず、歩いて渡るか小さな船で渡る、と報じられています（Shan Herald、2026年7月8日時点）。2026年12月の状態は、今回は確認できていません。",
+     "checked": "2026-12-30",
+     "source": {
+      "name": "Shan Herald（2026年7月8日）",
+      "url": "https://english.shannews.org/archives/29911",
+      "checked": "2026-12-30",
+      "date": "2026-07-08"
+     },
+     "date": "2026-07-08"
+    }
+   ],
+   "options": [
+    {
+     "title": "バス（Shwe Kyaukme・直行、確認中）",
+     "steps": [
+      {
+       "from": "ヤンゴン",
+       "to": "シーポー",
+       "mode": "バス",
+       "fare": "120,000チャット（ハットリくん調べ・目安）",
+       "time": null,
+       "depart": null
+      }
+     ],
+     "fare": "120,000チャット（ハットリくん調べ・目安）",
+     "time": null,
+     "departure": null,
+     "notes": [
+      "ハットリくん調べ（Facebook、2026-11-26）：Shwe Kyaukmeの直行便、120,000チャット。",
+      "公開プレビューは、ヤンゴンからの料金を尋ねる質問で、Shwe Kyaukmeの120,000チャットはこちらでは確認できませんでした。",
+      "出典は1つで、本文も確認できていないため、不明のままです。",
+      "料金・時間は目安です。行く前に現地で確認してください。確認日：2026-12-30。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "Facebook投稿（2026-11-26、ハットリくん調べ）",
+       "url": "https://www.facebook.com/groups/409797231998973/permalink/1182259884752700/",
+       "checked": "2026-12-30",
+       "date": "2026-11-26"
+      }
+     ],
+     "verification_evidence": [
+      {
+       "name": "Facebook投稿（2026-11-26、ハットリくん調べ）",
+       "url": "https://www.facebook.com/groups/409797231998973/permalink/1182259884752700/",
+       "checked": "2026-12-30",
+       "date": "2026-11-26"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-30",
+     "verification_status": "不明",
+     "flag": "new",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [],
+      "source": []
+     },
+     "stops": [],
+     "boarding_stops": [],
+     "agent_phones": [
+      {
+       "operator": "Shwe Kyaukme の切符販売所",
+       "type": "agent",
+       "label": "切符販売所",
+       "phone": "09250816725",
+       "tel": "+959250816725",
+       "source": {
+        "name": "Facebook投稿（2026-11-26、ハットリくん調べ）",
+        "url": "https://www.facebook.com/groups/409797231998973/permalink/1182259884752700/",
+        "checked": "2026-12-30",
+        "date": "2026-11-26"
+       },
+       "post_date": "2026-11-26",
+       "checked": "2026-12-30",
+       "note": "Facebook投稿に書かれた番号、とハットリくんが報告した番号です。公開プレビューでは番号を確認できていません。バス会社の公式ページで確認した番号ではありません。"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "from": "mandalay",
+   "to": "naypyidaw",
+   "both": true,
+   "flag": "new",
+   "tips": [],
+   "options": [
+    {
+     "title": "高速バス（予約サイトの掲載・確認中）",
+     "steps": [
+      {
+       "from": "マンダレー",
+       "to": "ネピドー",
+       "mode": "高速バス",
+       "fare": "32,000チャットから（目安）",
+       "time": "約4時間36分（目安）",
+       "depart": null
+      }
+     ],
+     "fare": "32,000チャットから（目安）",
+     "time": "約4時間36分（目安）",
+     "departure": null,
+     "notes": [
+      "ハットリくん調べ（Easybook、2026-11-30）：10:30／13:00／17:30／20:00、所要4時間36分、32,000チャットから。",
+      "予約サイトEasybookのページは、こちらからは開けませんでした（表示拒否）。ハットリくんの記録として載せています。",
+      "外国人の扱いは会社によって違います。Shwe Aoe Siは外国人は乗れない、Shwe Mandalarは外国人も同じ料金、という報告があります（Facebook、2026-11-20、ハットリくん調べ）。",
+      "出典は予約サイト1つで、こちらではページを開けなかったため、不明のままです。",
+      "料金・時間は目安です。行く前に現地で確認してください。確認日：2026-12-30。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "Easybook マンダレー→ネピドー（2026-11-30、ハットリくん調べ）",
+       "url": "https://www.easybook.com/en-ph/bus/booking/chanmyashwepyikywesekan-to-naypyidaw",
+       "checked": "2026-12-30",
+       "date": "2026-11-30"
+      }
+     ],
+     "verification_evidence": [
+      {
+       "name": "Easybook マンダレー→ネピドー（2026-11-30、ハットリくん調べ）",
+       "url": "https://www.easybook.com/en-ph/bus/booking/chanmyashwepyikywesekan-to-naypyidaw",
+       "checked": "2026-12-30",
+       "date": "2026-11-30"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-30",
+     "verification_status": "不明",
+     "flag": "new",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [],
+      "source": []
+     },
+     "stops": [],
+     "boarding_stops": []
+    },
+    {
+     "title": "高速バス（Shwe Aoe Si・外国人不可）",
+     "steps": [
+      {
+       "from": "マンダレー",
+       "to": "ネピドー",
+       "mode": "高速バス",
+       "fare": null,
+       "time": null,
+       "depart": null
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [
+      "ハットリくん調べ（Facebook、2026-11-20）：Shwe Aoe Siは外国人は乗れません。",
+      "料金・時間は目安です。行く前に現地で確認してください。確認日：2026-12-30。",
+      "マンダレー→ネピドーについての情報です。反対向きの時刻や料金は現地で確認してください。"
+     ],
+     "caution": "外国人は乗れません。予約時に確認してください。",
+     "sources": [
+      {
+       "name": "Facebook投稿（2026-11-20、ハットリくん調べ、URLなし）",
+       "url": null,
+       "checked": "2026-12-30",
+       "date": "2026-11-20"
+      }
+     ],
+     "verification_evidence": [
+      {
+       "name": "Facebook投稿（2026-11-20、ハットリくん調べ、URLなし）",
+       "url": null,
+       "checked": "2026-12-30",
+       "date": "2026-11-20"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-30",
+     "verification_status": "不明",
+     "flag": "new",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [],
+      "source": []
+     },
+     "stops": [],
+     "boarding_stops": []
+    },
+    {
+     "title": "高速バス（Shwe Mandalar・外国人同額）",
+     "steps": [
+      {
+       "from": "マンダレー",
+       "to": "ネピドー",
+       "mode": "高速バス",
+       "fare": null,
+       "time": null,
+       "depart": null
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [
+      "ハットリくん調べ（Facebook、2026-11-20）：Shwe Mandalarは外国人も同じ料金です。この会社の具体的な金額は不明です。",
+      "料金・時間は目安です。行く前に現地で確認してください。確認日：2026-12-30。",
+      "マンダレー→ネピドーについての情報です。反対向きの時刻や料金は現地で確認してください。"
+     ],
+     "caution": "外国人も同じ料金、という報告があります。予約時に確認してください。",
+     "sources": [
+      {
+       "name": "Facebook投稿（2026-11-20、ハットリくん調べ、URLなし）",
+       "url": null,
+       "checked": "2026-12-30",
+       "date": "2026-11-20"
+      }
+     ],
+     "verification_evidence": [
+      {
+       "name": "Facebook投稿（2026-11-20、ハットリくん調べ、URLなし）",
+       "url": null,
+       "checked": "2026-12-30",
+       "date": "2026-11-20"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-30",
+     "verification_status": "不明",
+     "flag": "new",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [],
+      "source": []
+     },
+     "stops": [],
+     "boarding_stops": []
+    }
+   ]
+  },
+  {
+   "from": "mandalay",
+   "to": "dawei",
+   "both": true,
+   "flag": "new",
+   "tips": [],
+   "options": [
+    {
+     "title": "ヤンゴンで乗り換え（直行なし）",
+     "steps": [
+      {
+       "from": "マンダレー",
+       "to": "ダウェイ",
+       "mode": "乗り換え",
+       "fare": null,
+       "time": null,
+       "depart": null
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [
+      "ハットリくん調べ：マンダレーからダウェイへの直行便は見つからず、ヤンゴンで乗り換える、とのことです。",
+      "乗り換えの時刻と合計料金は、今回は確認できていません。",
+      "料金・時間は目安です。行く前に現地で確認してください。確認日：2026-12-30。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "ハットリくん調べ（2026-12-30、直行なし）",
+       "url": null,
+       "checked": "2026-12-30",
+       "date": "2026-12-30"
+      }
+     ],
+     "verification_evidence": [
+      {
+       "name": "ハットリくん調べ（2026-12-30、直行なし）",
+       "url": null,
+       "checked": "2026-12-30",
+       "date": "2026-12-30"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-30",
+     "verification_status": "不明",
+     "flag": "new",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [],
+      "source": []
+     },
+     "stops": [],
+     "boarding_stops": []
+    }
+   ]
+  },
+  {
+   "from": "mandalay",
+   "to": "myeik",
+   "both": true,
+   "flag": "new",
+   "tips": [
+    {
+     "text_ja": "ハットリくん調べ：マンダレー→ミェイクのFacebook投稿があります（2026-12-17）。本文は確認できておらず、直行便かどうかは不明です。",
+     "checked": "2026-12-30",
+     "source": {
+      "name": "Facebook投稿 マンダレー→ミェイク（2026-12-17、ハットリくん調べ）",
+      "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0QET3SJYcQ6cTyEczSBsS5QkbRZm9Hk2uBsNQ5dsSWbty25u3asvHL5gLSj2MrWGpl&id=100064878786998",
+      "checked": "2026-12-30",
+      "date": "2026-12-17"
+     },
+     "date": "2026-12-17"
+    }
+   ],
+   "options": [
+    {
+     "title": "ヤンゴンで乗り換え（直行なし）",
+     "steps": [
+      {
+       "from": "マンダレー",
+       "to": "ミェイク",
+       "mode": "乗り換え",
+       "fare": null,
+       "time": null,
+       "depart": null
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [
+      "ハットリくん調べ：マンダレーからミェイクへの直行便は見つからず、ヤンゴンで乗り換える、とのことです。",
+      "乗り換えの時刻と合計料金は、今回は確認できていません。",
+      "料金・時間は目安です。行く前に現地で確認してください。確認日：2026-12-30。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "ハットリくん調べ（2026-12-30、直行なし）",
+       "url": null,
+       "checked": "2026-12-30",
+       "date": "2026-12-30"
+      }
+     ],
+     "verification_evidence": [
+      {
+       "name": "ハットリくん調べ（2026-12-30、直行なし）",
+       "url": null,
+       "checked": "2026-12-30",
+       "date": "2026-12-30"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-30",
+     "verification_status": "不明",
+     "flag": "new",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [],
+      "source": []
+     },
+     "stops": [],
+     "boarding_stops": []
+    }
+   ]
+  },
+  {
+   "from": "kalaw",
+   "to": "taunggyi",
+   "both": true,
+   "flag": "new",
+   "tips": [],
+   "options": [
+    {
+     "title": "地元のシャトル（確認中）",
+     "steps": [
+      {
+       "from": "カロー",
+       "to": "タウンジー",
+       "mode": "シャトル",
+       "fare": null,
+       "time": null,
+       "depart": null
+      }
+     ],
+     "fare": null,
+     "time": null,
+     "departure": null,
+     "notes": [
+      "ハットリくん調べ（Facebook、2026-10-25）：地元のシャトルが朝6時、7時、8時、9時、10時。",
+      "公開プレビューはシャトルの時刻を尋ねる質問で、この時刻はこちらでは確認できませんでした。",
+      "出典は1つで、本文も確認できていないため、不明のままです。",
+      "料金・時間は目安です。行く前に現地で確認してください。確認日：2026-12-30。"
+     ],
+     "caution": null,
+     "sources": [
+      {
+       "name": "Facebook投稿（2026-10-25、ハットリくん調べ）",
+       "url": "https://www.facebook.com/groups/373891235343864/permalink/1129978913068422/",
+       "checked": "2026-12-30",
+       "date": "2026-10-25"
+      }
+     ],
+     "verification_evidence": [
+      {
+       "name": "Facebook投稿（2026-10-25、ハットリくん調べ）",
+       "url": "https://www.facebook.com/groups/373891235343864/permalink/1129978913068422/",
+       "checked": "2026-12-30",
+       "date": "2026-10-25"
+      }
+     ],
+     "status": "目安",
+     "checked": "2026-12-30",
+     "verification_status": "不明",
+     "flag": "new",
+     "ticket": {
+      "where_to_buy": null,
+      "how": null,
+      "advance_needed": null,
+      "notes": [],
+      "source": []
+     },
+     "stops": [],
+     "boarding_stops": [],
+     "agent_phones": [
+      {
+       "operator": "カロー〜タウンジーのシャトルの販売所",
+       "type": "agent",
+       "label": "販売所",
+       "phone": "09266977771",
+       "tel": "+959266977771",
+       "source": {
+        "name": "Facebook投稿（2026-10-25、ハットリくん調べ）",
+        "url": "https://www.facebook.com/groups/373891235343864/permalink/1129978913068422/",
+        "checked": "2026-12-30",
+        "date": "2026-10-25"
+       },
+       "post_date": "2026-10-25",
+       "checked": "2026-12-30",
+       "note": "Facebook投稿に書かれた番号、とハットリくんが報告した番号です。公開プレビューでは番号を確認できていません。公式ページで確認した番号ではありません。"
+      }
+     ]
+    }
+   ]
   }
  ],
  "stops": [
@@ -40904,6 +44849,17 @@
     "url": "https://www.facebook.com/groups/1050592116109262/permalink/1917555619412903/",
     "checked": "2026-12-30",
     "date": "2026-12-19"
+   }
+  },
+  {
+   "from": "mandalay",
+   "to": "yangon",
+   "text": "ハットリくん調べ（checkmybus、2026-12-27、マンダレー→ヤンゴン）：JJ 08:00／09:00／19:30／20:00、Mandalar Minn 07:00／08:30、所要9時間54分（目安）。",
+   "source": {
+    "name": "checkmybus マンダレー→ヤンゴン（2026-12-27、ハットリくん調べ）",
+    "url": "https://www.checkmybus.com/mandalay/yangon",
+    "checked": "2026-12-30",
+    "date": "2026-12-27"
    }
   }
  ]

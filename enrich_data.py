@@ -191,3 +191,13 @@ if __name__ == "__main__" and os.path.exists(_apply23d):
 _apply23e = os.path.join(BASE, "data", "research", "round23e", "apply_round23e.py")
 if __name__ == "__main__" and os.path.exists(_apply23e):
     subprocess.run([sys.executable, _apply23e], check=True)
+
+# 第24弾：主な町30とハットリくん調査G。
+_apply24g = os.path.join(BASE, "data", "research", "round24g", "apply_round24g.py")
+if __name__ == "__main__" and os.path.exists(_apply24g):
+    subprocess.run([sys.executable, _apply24g], check=True)
+
+# 第24弾追記：出典の修正と飛行機・会社別の行き方。
+_apply24h = os.path.join(BASE, "data", "research", "round24h", "apply_round24h.py")
+if __name__ == "__main__" and os.path.exists(_apply24h):
+    subprocess.run([sys.executable, _apply24h], check=True)
